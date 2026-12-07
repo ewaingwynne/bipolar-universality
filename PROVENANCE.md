@@ -1,0 +1,10 @@
+# Provenance of vendored and copied code
+
+| File | Origin | Changes | Licence |
+|---|---|---|---|
+| `tools/*` | `~/bipolar-busemann/tools` @ ca90e81 (author's own project) | module prefix `BipolarBusemann` → `BipolarUniversality`; `clos.py` also resolves `BipolarBusemann` | author's own code |
+| `BipolarUniversality/Infrastructure/DLQG1Imports.lean` | `~/bipolar-busemann/BipolarBusemann/Infrastructure/DLQG1Imports.lean` @ ca90e81 | header | author's own code |
+
+Dependencies (not copied): `bipolarbusemann` (Lake, `ewaingwynne/bipolar-busemann` @ ca90e81, private), and transitively
+DLQG1 (`jacopoborga/DLQG1-bipolar-triangulations-Lean` @ 5c4602b, Apache-2.0) and Mathlib (`9d581dff`). Any copied DLQG1
+lemma gets an attribution header naming the source file and commit 5c4602b, and a row here.
