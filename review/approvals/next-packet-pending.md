@@ -27,3 +27,6 @@
   form, path-level conjuncts); Q-C scales ∃ (default) vs explicit; Q-D k ∈ ℕ with (k+1)^{−2/d} X(⌊(k+1)t⌋)
   (default, DLQG1 precedent; a reindexing of the integer sequence) vs literal real k; Q-E ambient space DLQG1's
   whole-line càdlàg space with the local-J1 metric (default).
+- **§7/§8 modeling (design D-D, `review/plans/section7-design.md` §1 and adjudication).** `StageVtx` (non-missing
+  edges of the KMSW stage) as the formal cell M_{0,n}; `DiagWeights` (a = b only, (1.3)–(1.4), no (1.5)) for §8 rather
+  than changing the sealed `Weights`; Prop 1.14 with the maximal-drawup functional (E-2) and σ_{L⁰} from ν⁰.

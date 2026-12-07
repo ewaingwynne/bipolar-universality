@@ -62,6 +62,9 @@ Rulings (`R-n`) are author decisions. `AUTO-n` are orchestrator decisions under 
 - **AUTO-11 (2026-12-07, M1, D-C).** The Thm 1.6 route imports 17 generic DLQG1 `Probability.*` modules (union
   closure 63 modules, disjoint from the old allowed set, joint import clean) under AUTO-1, and vendors 12
   exponent-free UST HeavyTail files. The list and closure sizes are in `review/plans/fclt-design.md` §3.
+- **AUTO-12 (2026-12-07, M1, D-D).** Cors 1.11, 1.13 and 7.3 are joint statements (one C per δ for all bullets),
+  the literal reading. Cor 1.11 bullet 3 is quantified over every representative. Lemmas 7.4–7.8 are graph nodes,
+  not anchors.
 
 ## Errata candidates
 
