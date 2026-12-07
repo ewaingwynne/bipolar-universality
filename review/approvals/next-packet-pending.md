@@ -21,3 +21,9 @@
   says "after possibly shrinking r₀"); anchor (b) keeps `∃ r₁ ≤ r₀`. The value at 0 is S(0), pinned by (ii)
   (continuity of S on (−r₀, r₀) includes t = 0). Both are proved in a probe (`review/plans/harmonic-design.md`
   App. A). Default: freeze as is (a proved strengthening, as in Busemann R4 S-a/b/c).
+- **Thm 1.6 conventions (design D-C, `review/plans/fclt-design.md` §6).** Q-A negative-time convention (default:
+  DLQG1 right-continuous reversal, `wholeLineGlueZero`); Q-B stable-law predicate (default: characteristic exponent
+  c|u|^α(1 − iβ tan(πα/2) sign u), Samorodnitsky–Taqqu, with independent increments; alternatives: Lévy-measure
+  form, path-level conjuncts); Q-C scales ∃ (default) vs explicit; Q-D k ∈ ℕ with (k+1)^{−2/d} X(⌊(k+1)t⌋)
+  (default, DLQG1 precedent; a reindexing of the integer sequence) vs literal real k; Q-E ambient space DLQG1's
+  whole-line càdlàg space with the local-J1 metric (default).
