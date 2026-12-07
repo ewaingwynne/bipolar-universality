@@ -17,3 +17,7 @@
   "see Definition 3.2 for an alternative definition"). Default: Def 3.2 reading (lower = LL ∪ LR, upper =
   UL ∪ UR), with the stated outgoing/incoming non-missing edge conditions; "to the right of λ₀" = on LR at
   index ≥ 1. The two readings can differ only at dead vertices, which the edge conditions exclude.
+- **Prop 5.7 (FYI, strengthening).** The candidate anchor (a) proves continuous extension on the full r₀ (the paper
+  says "after possibly shrinking r₀"); anchor (b) keeps `∃ r₁ ≤ r₀`. The value at 0 is S(0), pinned by (ii)
+  (continuity of S on (−r₀, r₀) includes t = 0). Both are proved in a probe (`review/plans/harmonic-design.md`
+  App. A). Default: freeze as is (a proved strengthening, as in Busemann R4 S-a/b/c).
