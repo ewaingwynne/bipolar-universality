@@ -42,6 +42,15 @@ Rulings (`R-n`) are author decisions. `AUTO-n` are orchestrator decisions under 
 - **AUTO-4 (2026-12-07, M1, S2 P2–P4).** "After possibly shrinking r₀" is formalized as `∃ r₀ > 0` in every
   affected node, with r₀ shrunk explicitly along the chain Prop 5.2 → Lemma 5.4 → Props 5.5/5.6 (and its §6
   analogue).
+- **AUTO-5 (2026-12-07, M1, S3 Q1).** Cited classical tools that the paper applies only in a special case (the
+  Tauberian Lemmas 5.9 and 6.11, applied to ℕ-valued X + 1) are formalized as graph nodes in the generality
+  used (ℕ-valued), with a recorded deviation in RESULTS.md. They are not paper results and not anchors.
+- **AUTO-6 (2026-12-07, M1, S3 Q2).** §6.2 re-route: the explicit branch L_ε = 2 Log z + Log(ε/z²) (n = 0, m = 2)
+  replaces the abstract-logarithm construction. The graph gets a route node; Prop 2.3 and Thm 1.9 are unchanged.
+  The re-route keeps the statements.
+- **AUTO-7 (2026-12-07, M1, S3 Q3).** Thm 1.9 (vb) is split into `∃ c_S > 0` with (1.18)–(1.20) and (1.21)
+  substituted, plus a separate anchor for "E[X(0)−X(−1)] = E[X(1)−X(0)] = 0". There is no shared witness
+  between the two. (va) is one anchor `∃ c_L > 0` with (1.14)–(1.16) and (1.17).
 
 ## Errata candidates
 
