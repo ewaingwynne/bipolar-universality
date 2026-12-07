@@ -31,6 +31,17 @@ Rulings (`R-n`) are author decisions. `AUTO-n` are orchestrator decisions under 
   tightness 25–66) exceeds the old cap of 10, and all of them are already built with identical pins, so the
   cost is only name-clash risk, which the gate checks. Copying a small lemma stays preferred when it avoids a
   large closure.
+- **AUTO-2 (2026-12-07, M1, S2 Q2).** Prop 5.7 is frozen as two anchors in `Frozen/Anchors/` (it is a
+  numbered result): (a) continuous extension to 0 under (i)–(iii); (b) the gradient bound under (i)–(iv). It
+  is a conjunct split with no shared witness. Both are statements about an arbitrary real function on the
+  half-disk, with no source objects.
+- **AUTO-3 (2026-12-07, M1, S2 G14/P6).** Lemma 5.9 (and by analogy Lemma 6.11) is routed through DLQG1's
+  Laplace-form chain (`tendsto_tail_laplace_of_pgf_defect`, `tendsto_tail_power_of_boundary_expansion`), not
+  through `real_tauberian_below_one` (a characteristic-function statement with different boundary data). The
+  graph node keeps the paper's statement; only integer-valued Z is used.
+- **AUTO-4 (2026-12-07, M1, S2 P2–P4).** "After possibly shrinking r₀" is formalized as `∃ r₀ > 0` in every
+  affected node, with r₀ shrunk explicitly along the chain Prop 5.2 → Lemma 5.4 → Props 5.5/5.6 (and its §6
+  analogue).
 
 ## Errata candidates
 
