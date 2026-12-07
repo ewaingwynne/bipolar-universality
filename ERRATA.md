@@ -24,7 +24,13 @@ Rulings (`R-n`) are author decisions. `AUTO-n` are orchestrator decisions under 
 
 ## AUTO decisions
 
-(none yet)
+- **AUTO-1 (2026-12-07, M0).** DLQG1 import policy relaxed versus bipolar-busemann: any *generic* (not
+  triangulation-specific) DLQG1 module may be imported after a `tools/closure/clos.py` check, whatever its
+  closure size, if it is listed in `Infrastructure/DLQG1Imports.lean` and the joint-import gate passes. Reason
+  (survey S-B): every useful DLQG1 analysis module (Tauberian chain 31–38 modules, skewed-stable fdd and window
+  tightness 25–66) exceeds the old cap of 10, and all of them are already built with identical pins, so the
+  cost is only name-clash risk, which the gate checks. Copying a small lemma stays preferred when it avoids a
+  large closure.
 
 ## Errata candidates
 
