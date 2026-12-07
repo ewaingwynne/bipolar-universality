@@ -156,3 +156,25 @@ Not done: Monte Carlo of mutual independence of (A,B,C) given E and of Y(J) inde
 
 Riskiest: (1) L-A3 ball-event bridge (P6b); (2) vertex identification x'_m <-> old UR path across Glue (P3/P4), where literal comparison of M' and the M_0 stage is invalid; (3) first-step stage facts under shift (P7); (4) strong-Markov plumbing at random tau with measurability of A (opt over a random-length family).
 Open: (a) sign convention of H and exact (4.5)/(4.6) printed form (section 3); (b) whether a direct A-law via symmetry avoids L-A3 (not found); (c) whether the entry formula needs finiteness of ell for tau finite only a.s.; (d) a.s. finiteness of tau when mean of L-step is 0 requires the oscillation library, check `ae_oscZ` hypotheses for general nu.
+
+## 8. Orchestrator adjudication (2026-12-07, after `funceq-design-review.md`, verdict ACCEPT-WITH-CHANGES)
+
+Route X is adopted (AUTO-10: a re-route that keeps Props 4.3, 4.5, 4.6 and Cor 4.8 as stated). All 11 review
+findings are accepted:
+- F1: the divided stub is replaced by the review's literal `zpow` form. The frozen text of Prop 4.3 is fixed in
+  M2 from the PDF (conjugates as printed).
+- F2: a new reach-closed comparison lemma replaces `QEmb` for non-full inclusions. P2 is re-estimated at
+  1.5–2.5k lines and split if needed.
+- F3: P6b (E as a function of `hatMap'`, k read from the root position) is split into P6b-1 (root position
+  and k), P6b-2 (ball-event measurability) and P6b-3 (Y(J) ⊥ E, law of A). The total is 2–4k lines. Fable is a
+  candidate only after a Sonnet stall.
+- F4: a head variant of `exists_ring_dart` (about 50 lines) goes into P3.
+- F5: the exact Prop 4.6 / Cor 4.8 statements are taken from the review as M2 drafts. `firstStep_case3` uses
+  `ξ 1`.
+- F6: the Prop 4.5 packet follows the paper's proof (time reversal, strong Markov at the upward hitting time,
+  finiteness of S₀), with `ae_tauStop_ne_top` for a.s. finiteness of τ.
+- Oracles: `law_unif`/`law_sch` in `funceq_*.py` are truncated and have drift. Worker briefs must use exactly
+  centered finite-support laws for any quantitative check. Conditional-independence and law-of-A oracles are
+  still to be written (packet P5/P6b precondition).
+- Missing packet P0 is added: stage-level structure at τ (oracle F1/F2).
+- Revised total: about 12–20k lines. Order: P0, P1 → P2 → P3/P4 → P6a, P6b-1..3 → P5 → P7 → P8 → P9.

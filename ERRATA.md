@@ -55,6 +55,10 @@ Rulings (`R-n`) are author decisions. `AUTO-n` are orchestrator decisions under 
   follow the corrected formulas.
 - **AUTO-9 (2026-12-07, M1, S4 Q2).** "With probability tending to 1 as A → ∞, uniformly in r (or n)" is
   formalized as `∀ ε > 0, ∃ A, ∀ r, P(…) ≥ 1 − ε` (no rate).
+- **AUTO-10 (2026-12-07, M1, D-A).** §4 map side follows Route X (entry-vertex formula) instead of the paper's
+  M_I…M_V submap route. It is a re-route keeping Props 4.3, 4.5, 4.6 and Cor 4.8 as stated; the design was
+  reviewed by a fresh agent (`review/plans/funceq-design-review.md`, ACCEPT-WITH-CHANGES, all findings adopted
+  in `funceq-design.md` §8).
 
 ## Errata candidates
 
