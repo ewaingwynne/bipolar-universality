@@ -1,6 +1,6 @@
 # STATUS
 
-Phase: **launch plan drafted (2026-12-07)**, awaiting the author's answers to PLAN.md §11 Q1–Q3.
+Phase: **M0 (setup) started 2026-12-07.** Plan accepted (R1–R3 in ERRATA.md).
 
 ```text
 DRAFT_ANCHORS: 0

@@ -12,9 +12,15 @@ Rulings (`R-n`) are author decisions. `AUTO-n` are orchestrator decisions under 
   Deliverable: private repo `github.com/ewaingwynne/bipolar-universality`. Minimize approval requests:
   batch them and auto-approve obvious decisions.
 
-## Pending author questions
-
-Q1–Q3 in PLAN.md §11.
+- **R1 (2026-12-07, Q1).** §1.4 examples are IN SCOPE as a low-priority final batch: for each of the
+  seven weight families, the weights satisfy (1.3)–(1.5) and give the stated ν, ρ, γ (the [BGSP26]
+  forward references stay out).
+- **R2 (2026-12-07, Q2).** Default exclusions accepted: Conjectures 1.15–1.17 and §1.6, Remarks 1.8, 4.4,
+  4.9, 6.4 (unless a proof uses it), 8.3, footnotes, and the edge-count remark after Cor 1.11 (L594–599).
+  Remarks 2.2, 2.4 and 3.4 stay in as graph nodes.
+- **R3 (2026-12-07, Q3).** PDF only; no TeX source.
+- **Defaults (no veto):** reuse of the bipolar-busemann surface and sealed results through the Lake
+  dependency; no externals; approval policy of PLAN.md §10.
 
 ## AUTO decisions
 

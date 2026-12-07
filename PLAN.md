@@ -1,6 +1,7 @@
 # Launch plan: Lean formalization of *Universality of directed distances in bipolar-oriented planar maps*
 
-Status: **DRAFT 2026-12-07, awaiting the author's answers to Q1–Q3 (§11).** Everything else is an
+Status: **ACCEPTED 2026-12-07.** The author answered Q1–Q3 (§11): §1.4 examples in scope as a final
+batch (R1), default exclusions (R2), PDF only (R3); recorded in `ERRATA.md`. Everything else is an
 orchestrator default under the approval policy of §10.
 Repository: private `https://github.com/ewaingwynne/bipolar-universality`, local `~/bipolar-universality`,
 default branch `master`.
@@ -31,7 +32,7 @@ No TeX source of this paper was supplied (Q3).
 | 1.1 | Def 1.1 L140, Def 1.2 L150, Def 1.3 + (1.1)–(1.2) L210, standing assumptions (1.3)–(1.5) L233–248, ν (1.6) L251–264, σ_L, σ_R (1.7)–(1.8), ρ (1.9) L275, γ (1.10) L287, M_{−∞,∞}, β_0^L/β_0^R, Def 1.4 M_{0,∞} L326, x_k L375, **Prop 1.5** = [BGW26a, Thm 1.6] L389 | Definitions **reused** from the frozen surface of `bipolar-busemann` (§3). Prop 1.5 is an **imported proved result** (re-export anchor). New definition: γ from ρ (1.10). |
 | 1.2 | d_L, d_S, sk_L, sk_S (1.13) L411, **Thm 1.6** (scaling limit, local Skorokhod on ℝ) L408, **Prop 1.7** = [BGW26a, Thm 1.7] (i)–(iv) L434, **Thm 1.9** (va) (1.14)–(1.17), (vb) (1.18)–(1.21) + E = 0, L473–513, proof of Thm 1.6 via the heavy-tailed FCLT [Whi02] L516 | Thm 1.6 and 1.9 are **main anchors**. Prop 1.7 is imported (re-export). |
 | 1.3 | Def 1.10 (left-tilted map M̃(r), (1.22)) L540, **Cor 1.11** L567, size remark L594, M_{0,n} cells L617, **Cor 1.12** (1.23) L632, upper/lower boundary L639, **Cor 1.13** L644 | Anchors. The edge-count remark at L594 is out of scope (Q2). |
-| 1.4 | Examples: triangulations, Baxter, k-angulations, Schnyder, strong Baxter, plane bipolar posets (edges/vertices) L664–877 | **Out of scope by default (Q1)**, except one non-vacuity example (§5). |
+| 1.4 | Examples: triangulations, Baxter, k-angulations, Schnyder, strong Baxter, plane bipolar posets (edges/vertices) L664–877 | **In scope as a final low-priority batch (R1)**: weights satisfy (1.3)–(1.5), stated ν, ρ, γ. The triangulation example doubles as the non-vacuity example (§5). [BGSP26] claims out. |
 | 1.5 | Ω⁰ (only a = b), ν⁰ (1.25) L881–900, **Prop 1.14** (1.26) L911 | Anchor. Needs a separate weights structure without (1.5). |
 | 1.6 | Conjectures 1.15–1.17, directed LQG discussion L945–1032 | Out of scope. |
 | 2 | Ψ, Φ (2.1), (2.5), **Prop 2.1** (2.2)–(2.3) L1081, Remark 2.2 L1091, **Prop 2.3** (2.6)–(2.7) L1120, Remark 2.4 L1130, the heuristic §2.3 L1137–1336 | Props 2.1 and 2.3 are anchors (proved in §5.4 and §6.3). The content of Remarks 2.2/2.4 (c_L = c_ℓ/Γ(1−d_L/2), c_S = …) is a graph node inside the proof of Thm 1.9. §2.3 is exposition. |
@@ -174,6 +175,7 @@ Milestones roll over automatically (no "start M<k>?" questions).
   (worker template of the orchestrator skill plus hard rules verbatim). Seal flow for each anchor:
   provider proof → `tools/seal.py` → `check.sh` → commit → fresh Sonnet audit (lean-statement-audit) →
   STATUS `PROVED`. Push after each milestone commit.
+- **M10b — §1.4 examples (R1).** Seven weight families: (1.3)–(1.5), ν, ρ, γ (Sonnet, low priority).
 - **M11 — closure.** All anchors sealed and audited, closure audit, RESULTS.md (paper → Lean, with
   deviations), README, a clean in-place rebuild of this project, full gate, tag `verified-full-build`,
   push. A fresh-clone build of the whole stack needs about 15 GB; it is run only if disk allows.
@@ -209,7 +211,7 @@ instance trap of Busemann F7), not text; commits with explicit paths.
 - Never AUTO: externals, anything weaker than the literal source, scope changes.
 - Push to the private repo after each milestone commit. Never make it public without asking.
 
-## 11. Questions for the author (answer before M0 starts)
+## 11. Questions for the author (answered 2026-12-07: Q1 include at the end; Q2 defaults; Q3 PDF only)
 
 - **Q1 — Scope of §1.4 (examples).** Default: out of scope. The one non-vacuity example (§5) is kept.
   Alternative: also formalize, for each of the seven example families, that the weights satisfy
