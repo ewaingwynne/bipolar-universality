@@ -51,7 +51,24 @@ Rulings (`R-n`) are author decisions. `AUTO-n` are orchestrator decisions under 
 - **AUTO-7 (2026-12-07, M1, S3 Q3).** Thm 1.9 (vb) is split into `∃ c_S > 0` with (1.18)–(1.20) and (1.21)
   substituted, plus a separate anchor for "E[X(0)−X(−1)] = E[X(1)−X(0)] = 0". There is no shared witness
   between the two. (va) is one anchor `∃ c_L > 0` with (1.14)–(1.16) and (1.17).
+- **AUTO-8 (2026-12-07, M1).** Errata E-1 and E-2 are local proof-level fixes with a unique repair; the proofs
+  follow the corrected formulas.
+- **AUTO-9 (2026-12-07, M1, S4 Q2).** "With probability tending to 1 as A → ∞, uniformly in r (or n)" is
+  formalized as `∀ ε > 0, ∃ A, ∀ r, P(…) ≥ 1 − ε` (no rate).
 
 ## Errata candidates
 
-(none yet; to be confirmed by the M1 source audits)
+Confirmed by the M1 source audits (`review/source-audit/S1..S4.md`; T/P items are listed there and are applied
+silently in the formal statements; the items below change a displayed formula):
+
+- **E-1 (S4 F1, Lemma 8.2, paper.txt:L5080–5110).** (8.2) and "the upper-left boundary has length exactly
+  L⁰(n+1) − min L⁰" are off by one: by [BGW26a, Lemma 2.7(1)] the length is L⁰(n+1) − min_{[0,n+1]} L⁰ + 1, which
+  is what the stated diam = 1 + D_n needs. Checked exhaustively (132,638 step words). The statement of Lemma 8.2
+  is unaffected.
+- **E-2 (S4 F2, proof of Prop 1.14, paper.txt:L5186–5190).** The functional must be f ↦ sup_t (f(t) − inf_{s≤t} f(s))
+  (maximal drawup), not inf over s ∈ [0,1] (that is the range). (1.26) is stated correctly.
+- **E-3 (S4 P5/Q3 and Appendix B).** Table 1's row "[BG25, Lemma 3.10] ↔ [BGW26a, Lemma 2.12]" should point to
+  [BGW26a, Lemma 2.13] (2.12 is a Remark). The [BG25] §7 index identities assume every boundary vertex has an
+  outgoing edge; here x_k enumerates only the live ones, so the ported proofs use the live-vertex indexing.
+- **E-4 (S1 T1, S2, S3).** paper.txt drops complex-conjugate bars in (2.8), (4.5), (4.6), (4.15) and throughout §6;
+  the PDF is correct. (This is a transcript artifact, not a paper error; recorded so that no one "fixes" it.)

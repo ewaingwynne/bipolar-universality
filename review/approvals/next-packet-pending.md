@@ -13,3 +13,7 @@
   form becomes a graph node.
 - **Prop 4.3 form (S1 T1/P8).** paper.txt drops the complex-conjugate bars in (4.5)/(4.6); the frozen statement
   follows the PDF. Default: freeze the identity as displayed in the PDF (with the conjugates), on t ∈ (−r, r).
+- **Cor 1.13, boundaries of M_{0,n} (S4 Q3).** The paper defines the lower/upper boundary twice (L639–641, and
+  "see Definition 3.2 for an alternative definition"). Default: Def 3.2 reading (lower = LL ∪ LR, upper =
+  UL ∪ UR), with the stated outgoing/incoming non-missing edge conditions; "to the right of λ₀" = on LR at
+  index ≥ 1. The two readings can differ only at dead vertices, which the edge conditions exclude.
