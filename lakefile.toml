@@ -1,0 +1,26 @@
+name = "bipolaruniversality"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["BipolarUniversality"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+autoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+# Formalization of the companion paper [BGW26a] (Busemann functions for directed distances in
+# bipolar-oriented planar maps). Private repository; pinned at the commit after its
+# verified-full-build tag. Brings Mathlib v4.36.0-rc2 and DLQG1 (DirectedDistances @5c4602b)
+# transitively, with the same pins.
+[[require]]
+name = "bipolarbusemann"
+git = "https://github.com/ewaingwynne/bipolar-busemann.git"
+rev = "ca90e81d36dfd60998cff8872a5a0dfea4b4a67d"
+
+# No root aggregator module: an aggregator would import DRAFT_SORRY anchors and
+# break draft quarantine. Every module under BipolarUniversality/ is built via the glob.
+[[lean_lib]]
+name = "BipolarUniversality"
+globs = ["BipolarUniversality.+"]
