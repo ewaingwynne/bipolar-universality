@@ -37,4 +37,5 @@ FCLT), D-D (§7 port from DLQG1, est. 13–20k lines), §8. Author items queue: 
 - 2026-12-08: Lemma 5.3 walk side landed (`Internal/Lemma53/`, `Infrastructure/WalkTail/`): Step 0 reduction, persistence bound P(τ > n) ≤ C/√n proved in-project, Kolmogorov maximal inequality; `lemma_5_3_bound_of_domination` (remaining input: planar domination −X(1) ≤ #E₀,₁ ≤ τ′₋ + UR₋ under the mirror law).
 - 2026-12-08: Lemma 5.3 reduced to one planar statement (`APathBound`, via busemann's mirror coupling `Psi` + time reversal; `lemma_5_3_bound_of_aPathBound`). Two Sonnet attempts stalled on the window lemma; escalated to Fable (brief L53c).
 - 2026-12-08: §6 analytic chain landed (`Internal/Sec6/`, `Infrastructure/Sec6Aux/`, 2k lines): `prop_2_3_of_zero_means` (Prop 2.3 from the zero means of Lemma 6.3; binders and conclusion verbatim, plus four explicit integrability/mean hypotheses).
-  Running: Lemma 5.3 window bound (brief L53c, Fable); Lemma 6.3 zero means (brief S6-B, Sonnet).
+- 2026-12-08: Lemma 5.3 proved (Fable, `Internal/Lemma53/`: the window bound gives path length ≤ τ′, so UR is not needed); sealed Prop 2.1 (38/48 theorem anchors sealed).
+  Running: Lemma 6.3 zero means (brief S6-B, Sonnet).
