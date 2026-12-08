@@ -19,3 +19,8 @@ Appended after each slice review is applied. The global reviewer checks every re
   M_{1,inf}, Prop 4.5/4.6 laws, independence of Y and X on Z>=0, choice of r), locators re-pointed to record L23–L27, NOTE
   explains that the case bridges are proved directly (packet P7) instead of via `eq:4.21`, `eq:4.22`,
   `prop:4.3#case1-Eless`. Not reviewed in final form.
+
+## After slice E review (reviewer-E/sonnet)
+- `cor:1.13#skipfree-first-passage`: new SOURCE_GAP step added by reviewer-E (F4); not self-reviewable.
+- `cor:1.13#route-skipfree`: after the review the orchestrator replaced the wrong "S4 T5 / ruling R4" label by ERRATA
+  AUTO-16 (S4 §2.2 item 2 / G7) in TITLE, NOTE and the `bg25:lem7.6#regularity` EDGE label; EXTRACTION_SPEC §3 corrected.

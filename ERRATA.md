@@ -98,3 +98,8 @@ silently in the formal statements; the items below change a displayed formula):
   (consumed in the proof of Thm 1.9(vb), L4434). Remark 2.2 is consumed nowhere, and a node feeding no frozen root violates
   the graph invariant, so its coverage item is disposed to `thm:1.9.va#eq1.14`, whose conclusion is exactly the relation
   c_L = c_ell/Gamma(1-d_L/2) (L3381). Follows R2; no statement changes.
+- **AUTO-16 (2026-12-07, M3).** Cor 1.13 bullet 3, SDP lower bound: the BG25 Lemma 7.6 regularity input (7.21) ("a
+  spectrally positive stable process does not stay positive on any interval") may be proved by a discrete substitute — a
+  skip-free downward first-passage argument for the walk with the heavy tails of Thm 1.9(vb) (source audit S4 §2.2 item 2,
+  gap G7) — beside the paper's continuum route. A re-route that keeps the statement; graph node `cor:1.13#route-skipfree`.
+  (Earlier graph notes mislabelled this as "S4 T5" / "AUTO-10".)

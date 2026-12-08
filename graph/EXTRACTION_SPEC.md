@@ -43,9 +43,9 @@ External results: `external:<KEY>#<result>` with the paper's citation keys; unna
   - AUTO-3 / AUTO-5: the Tauberian steps (Lemmas 5.9 and 6.11, whatever their source route) beside a route through the DLQG1
     Laplace–Tauberian chain (`ext:dlqg1-tauberian`).
   - AUTO-6: §6.2's abstract logarithms beside an explicit branch L_ε = 2 Log z + Log(ε/z²).
-  - Cor 1.13 bullet 3 SDP lower bound (the BG25 Lemma 7.7 regularity input, S4 T5): beside the paper's route, a skip-free
-    downward first-passage route (`cor:1.13#route-skipfree`; ERRATA R4/§7 adjudication in `review/plans/section7-design.md` is
-    not a source — cite S4 T5 and model it by its inputs Prop 1.7(iii) and Thm 1.9(vb)).
+  - Cor 1.13 bullet 3 SDP lower bound (the BG25 Lemma 7.6 regularity input, S4 §2.2 item 2 / G7): beside the paper's route, a skip-free
+    downward first-passage route (`cor:1.13#route-skipfree`; ERRATA AUTO-16; `review/plans/section7-design.md` is
+    not a source — cite S4 G7 and model it by its inputs Prop 1.7(iii) and Thm 1.9(vb)).
 - Errata: E-1 (Lemma 8.2 proof off by one), E-2 (Prop 1.14 proof functional = maximal drawup), E-3 (BG25 index identities use
   live vertices; Table 1 row), E-4 (transcript drops conjugate bars). Read typos as corrected; mention them in NOTE.
 - Source-audit findings `review/source-audit/S1–S4.md`: where the source asserts a bridge without proof, model it as a

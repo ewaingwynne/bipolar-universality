@@ -6014,1014 +6014,1014 @@ KIND: heading
 SOURCE: source/paper.txt#heading-L4570@L4570-L4570
 DISPOSITION: EXCLUDED
 REASON: section heading (7, adaptations); content covered by the nodes of section 7 (sec7#*, bg25:* chains, cor:1.11-1.13 assembly nodes)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4571:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4571-BG25@L4571-L4571
 DISPOSITION: NODE bg25:thm1.12, bg25:thm1.13, cor:1.11#proof, bg25:lem7.2, bg25:lem7.4, bg25:lem7.6, sec7#boundary-prefix, sec7#busemann-common-w, sec7#path-stays, bg25:lem7.2#small-n, bg25:lem7.2#combine, bg25:lem7.3, bg25:lem7.4#X-bounds, bg25:lem7.4#diff-bound, bg25:lem7.4#step3-conclude, bg25:lem7.6#tau-ceil, bg25:lem7.6#on-LR, bg25:lem7.6#M0n-ge, ext:standard-stable-law-scaling-tail, bg25:lem7.2#product, bg25:lem7.2#tau-hit, bg25:lem7.3#stable-domination, bg25:lem7.2#iid-tail
-REASON: [BG25, Theorems 1.11-1.13] are the sources the three corollaries adapt: bg25:thm1.12, bg25:thm1.13 and (for Cor 1.11) the Lemmas 7.9-7.13 chain under cor:1.11#proof
-COVERAGE_STATUS: PROPOSED
+REASON: [BG25, Theorems 1.11-1.13] are the sources the three corollaries adapt: bg25:thm1.12, bg25:thm1.13 and (for Cor 1.11) the Lemmas 7.9-7.13 chain under cor:1.11#proof; BG25 sections 7.1 and 7.2 (Lemmas 7.2-7.4 and 7.6 with their sub-steps sec7#boundary-prefix, sec7#busemann-common-w, sec7#path-stays, bg25:lem7.2#*, bg25:lem7.3#*, bg25:lem7.4#*, bg25:lem7.6#* and the leaf ext:standard-stable-law-scaling-tail) have no paper.txt statement item of their own and are attached here as the lemma chains of Theorems 1.12 and 1.13
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4572:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4572-BG25@L4572-L4572
 DISPOSITION: NODE bg25:lem7.1, bg25:lem7.5, bg25:lem7.9, bg25:lem7.1#geodesics, bg25:lem7.1#exit-vertex, bg25:lem7.1#w-choice, bg25:lem7.1#boundary-segment, bg25:lem7.1#arith, bg25:lem7.5#w-choice, bg25:lem7.5#concat
 REASON: [BG25, Section 7]: the three subsections are represented by their lemma chains (7.1-7.4, 7.5-7.8, 7.9-7.13)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4574:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4574-BG25@L4574-L4574
 DISPOSITION: NODE bg25:lem7.1
 REASON: [BG25] Table 1 reference: the dictionary node app:B#table1 (slice A/B) is consumed by the bg25: nodes; here represented by bg25:lem7.1 as its first consumer
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4576:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4576-BG25@L4576-L4576
 DISPOSITION: NODE sec7#exponent-bookkeeping
 REASON: exponent replacement 3/4 -> 1/d_L, 3/8 -> 1/d_S and the general step law (1.6)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:7.1
 KIND: display
 SOURCE: source/paper.txt#eq-7.1@L4585-L4585
 DISPOSITION: NODE eq:7.1, sec7#tau-ladder
 REASON: (7.1): strict descending ladder process (H,T)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:7.2
 KIND: display
 SOURCE: source/paper.txt#eq-7.2@L4593-L4593
 DISPOSITION: NODE eq:7.2, sec7#live-index, ext:bgw26a-rem2.12
 REASON: (7.2): tau_k, with the live-vertex indexing (S4 P5/E-3)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4597:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4597-BG25@L4597-L4597
 DISPOSITION: NODE eq:7.2
 REASON: [BG25, (5.2)] replaced by (7.2)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4598:BGW26a
 KIND: citation
 SOURCE: source/paper.txt#cite-L4598-BGW26a@L4598-L4598
 DISPOSITION: NODE ext:bgw26a-lem4.3, sec7#tau-ladder
 REASON: [BGW26a, Lemma 4.3]: tau characterization (external leaf)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4601:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4601-BG25@L4601-L4601
 DISPOSITION: NODE sec7#tau-ladder
 REASON: [BG25, (5.3)] replaced by the Lemma 4.3 characterization (sec7#tau-ladder)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4602:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4602-BG25@L4602-L4602
 DISPOSITION: NODE sec7#tau-estimates
 REASON: "all the estimates of tau_k used in [BG25] still hold": unit sec7#tau-estimates and its sub-nodes
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4605:Fel71
 KIND: citation
 SOURCE: source/paper.txt#cite-L4605-Fel71@L4605-L4605
 DISPOSITION: NODE sec7#tau-tail, sec7#tau-iid
 REASON: [Fel71, XII.7 Thm 1a; XVIII.5 Thm 1]: tail P(tau_1 > x) ~ C x^{-1/2}; ext leaves ext:fel71-* are owned by slice C
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:proof:L4611
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L4611@L4611-L4611
 DISPOSITION: NODE cor:1.12#proof, sec7#sigma-concentration, sec7#boundary-length-bound
 REASON: Proof of Cor 1.12: assembly node cor:1.12#proof and the one listed modification (7.12), via the chain bg25:thm1.12 -> bg25:lem7.1-7.4
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4611:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4611-BG25@L4611-L4611
 DISPOSITION: NODE bg25:thm1.12
 REASON: [BG25, Theorem 1.12] adapted
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4613:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4613-BG25@L4613-L4613
 DISPOSITION: NODE sec7#sigma-concentration
 REASON: [BG25, (7.12)]: Hoeffding replaced by finite variance (error C A^{-2 eps})
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:proof:L4617
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L4617@L4617-L4617
 DISPOSITION: NODE cor:1.13#proof, cor:1.13#reversal, cor:1.13#joint-constant, ext:standard-union-bound, bg25:lem7.8#bullet1
 REASON: Proof of Cor 1.13: assembly node, the modified last paragraph (reversal) and the joint-constant step; the unmodified part is bg25:thm1.13 and bg25:lem7.5-7.8
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4617:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4617-BG25@L4617-L4617
 DISPOSITION: NODE bg25:thm1.13
 REASON: [BG25, Theorem 1.13] adapted
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4618:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4618-BG25@L4618-L4618
 DISPOSITION: NODE bg25:lem7.8, cor:1.13#reversal
 REASON: [BG25, proof of Lemma 7.8]: last paragraph replaced by the reversal argument
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:lemma:7.1
 KIND: lemma
 SOURCE: source/paper.txt#lemma-7.1@L4646-L4646
 DISPOSITION: NODE lem:7.1, lem:7.1.integrable
 REASON: Lemma 7.1: aggregate lem:7.1 and the frozen claim (7.4), lem:7.1.integrable
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:7.3
 KIND: display
 SOURCE: source/paper.txt#eq-7.3@L4659-L4659
 DISPOSITION: NODE lem:7.1, ext:bgw26a-lem2.18
 REASON: (7.3): external leaf ext:bgw26a-lem2.18 consumed by lem:7.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:7.4
 KIND: display
 SOURCE: source/paper.txt#eq-7.4@L4666-L4666
 DISPOSITION: NODE lem:7.1.integrable
 REASON: (7.4) is the frozen anchor lem:7.1.integrable
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4672:BGW26a
 KIND: citation
 SOURCE: source/paper.txt#cite-L4672-BGW26a@L4672-L4672
 DISPOSITION: NODE def:1.10.wd#boundary-length
 REASON: [BGW26a, Lemma 2.7(1)]: boundary lengths; leaf ext:bgw26a-lem2.7.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:proof:L4676
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L4676@L4676-L4676
 DISPOSITION: NODE lem:7.1, lem:7.1#as-finite, lem:7.1#martingale-stopping, lem:7.1#overshoot-integrable, lem:7.1#fatou, lem:7.1#on-E-bound, lem:7.1#conditional, ext:standard-optional-stopping
 REASON: Proof of Lemma 7.1: steps lem:7.1#* (a.s. finiteness, martingale/optional stopping, overshoot integrability, Fatou, bound on E, conditioning)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4676:BGW26a
 KIND: citation
 SOURCE: source/paper.txt#cite-L4676-BGW26a@L4676-L4676
 DISPOSITION: NODE ext:bgw26a-lem2.18
 REASON: [BGW26a, Lemma 2.18] = (7.3)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4677:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4677-BG25@L4677-L4677
 DISPOSITION: EXCLUDED
 REASON: strategy citation: "we then prove the second claim ... following [BG25, Lemma 3.12]"; the paper gives the proof in full (lem:7.1#* steps), no [BG25] result is consumed
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4694:Chu01
 KIND: citation
 SOURCE: source/paper.txt#cite-L4694-Chu01@L4694-L4694
 DISPOSITION: NODE ext:chu01-thm8.4.7, lem:7.1#overshoot-integrable
 REASON: [Chu01, Theorem 8.4.7]: external leaf used in the overshoot integrability step
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:7.5
 KIND: display
 SOURCE: source/paper.txt#eq-7.5@L4722-L4722
 DISPOSITION: NODE eq:7.5
 REASON: (7.5): renewal function U
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4728:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4728-BG25@L4728-L4728
 DISPOSITION: NODE eq:7.5
 REASON: [BG25, (4.1)]: counterpart of the renewal function definition (7.5)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4730:BGW26a
 KIND: citation
 SOURCE: source/paper.txt#cite-L4730-BGW26a@L4730-L4730
 DISPOSITION: NODE ext:bgw26a-lem3.9, eq:7.6
 REASON: [BGW26a, Lemma 3.9]: external leaf giving (7.6)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:7.6
 KIND: display
 SOURCE: source/paper.txt#eq-7.6@L4733-L4733
 DISPOSITION: NODE eq:7.6
 REASON: (7.6): U(x)/x -> c_U
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:definition:7.2
 KIND: definition
 SOURCE: source/paper.txt#definition-7.2@L4739-L4739
 DISPOSITION: NODE def:7.2.wd, def:7.2.prob, def:uJump, def:MRightMarked, def:uTiltedMass, def:uTiltedTotal, def:uTiltedLaw, def:7.2#marginal-mass, def:7.2#finite, def:7.2#positive, def:7.2#pair-space
 REASON: Def 7.2: two frozen roots (well-definedness, law), five frozen definition anchors and the justification steps def:7.2#*
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:7.7
 KIND: display
 SOURCE: source/paper.txt#eq-7.7@L4748-L4748
 DISPOSITION: NODE def:uTiltedMass, def:uTiltedLaw, def:7.2.prob
 REASON: (7.7): the weight and the law of (M(r), z(r))
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4775:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4775-BG25@L4775-L4775
 DISPOSITION: NODE def:7.2.wd, def:7.2#finite
 REASON: [BG25] (comparison with Def 1.10 weights; finiteness of C_r)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4778:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4778-BG25@L4778-L4778
 DISPOSITION: NODE def:7.2#marginal-mass, def:1.10.prob#normalize
 REASON: [BG25, second item of Def 1.10]: the marginal law of M(r)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:corollary:7.3
 KIND: corollary
 SOURCE: source/paper.txt#corollary-7.3@L4783-L4783
 DISPOSITION: NODE cor:7.3
 REASON: Cor 7.3 frozen anchor
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:proof:L4799
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L4799@L4799-L4799
 DISPOSITION: NODE cor:1.11#proof, eq:7.8
 REASON: Proof of Cor 1.11 assuming Cor 7.3: assembly node and the steps cor:1.11#*
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:7.8
 KIND: display
 SOURCE: source/paper.txt#eq-7.8@L4802-L4802
 DISPOSITION: NODE eq:7.8
 REASON: (7.8): M finite by asymptotic linearity of U
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4820:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4820-BG25@L4820-L4820
 DISPOSITION: NODE sec7#hat-submap
 REASON: [BG25, Section 7.3]: M-hat_{0,inf} and (M-hat(r), z-hat(r))
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4828:BGW26a
 KIND: citation
 SOURCE: source/paper.txt#cite-L4828-BGW26a@L4828-L4828
 DISPOSITION: NODE ext:bgw26a-lem4.2, sec7#hat-submap
 REASON: [BGW26a, Lemma 4.2]: reachability, external leaf
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4834:BD94
 KIND: citation
 SOURCE: source/paper.txt#cite-L4834-BD94@L4834-L4834
 DISPOSITION: NODE ext:bd94-conditioning, sec7#hat-walk
 REASON: [BD94]: conditioning a walk to stay non-negative (external leaf)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4835:BGW26a
 KIND: citation
 SOURCE: source/paper.txt#cite-L4835-BGW26a@L4835-L4835
 DISPOSITION: NODE sec7#hat-walk
 REASON: [BGW26a, Proposition 4.1]: encoding of the conditioned map; leaf ext:bgw26a-prop4.1 is owned by slice B
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4837:BGW26a
 KIND: citation
 SOURCE: source/paper.txt#cite-L4837-BGW26a@L4837-L4837
 DISPOSITION: NODE sec7#coupling-hat
 REASON: [BGW26a, Lemma 4.13]: coupling of Z-hat and Z; leaf ext:bgw26a-lem4.13 owned by slice B
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:7.9
 KIND: display
 SOURCE: source/paper.txt#eq-7.9@L4840-L4840
 DISPOSITION: NODE sec7#coupling-hat
 REASON: (7.9): S_m
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:7.10
 KIND: display
 SOURCE: source/paper.txt#eq-7.10@L4849-L4849
 DISPOSITION: NODE sec7#coupling-hat
 REASON: (7.10): coupling of the increments
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4855:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4855-BG25@L4855-L4855
 DISPOSITION: NODE cor:1.11#proof
 REASON: [BG25, Theorem 1.11]: assembly node cor:1.11#proof
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:lemma:7.4
 KIND: lemma
 SOURCE: source/paper.txt#lemma-7.4@L4858-L4858
 DISPOSITION: NODE lem:7.4, bg25:lem7.9, lem:7.4#bipolar-no-missing
 REASON: Lemma 7.4: root lem:7.4 with its BG25 counterpart bg25:lem7.9
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4858:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4858-BG25@L4858-L4858
 DISPOSITION: NODE bg25:lem7.9
 REASON: [BG25, Lemma 7.9]
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:7.11
 KIND: display
 SOURCE: source/paper.txt#eq-7.11@L4860-L4860
 DISPOSITION: NODE eq:7.11
 REASON: (7.11): hat tau
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:7.12
 KIND: display
 SOURCE: source/paper.txt#eq-7.12@L4877-L4877
-DISPOSITION: NODE lem:7.4, bg25:lem7.9#marginal-law
-REASON: (7.12): law of (M-hat(r), z-hat(r)) = (7.7), part of the conclusion of Lemma 7.4
-COVERAGE_STATUS: PROPOSED
+DISPOSITION: NODE lem:7.4, bg25:lem7.9#sizes
+REASON: (7.12): A^{-1} r^2 <= #E(M^(r)) <= A r^2 with probability tending to one as A -> infinity, uniformly in r; part of the conclusion of Lemma 7.4, proved in bg25:lem7.9#sizes
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:proof:L4881
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L4881@L4881-L4881
 DISPOSITION: NODE lem:7.4, bg25:lem7.9, bg25:lem7.9#marginal-RN, bg25:lem7.9#marginal-law, bg25:lem7.9#persistent-min, bg25:lem7.9#cond-law-z, bg25:lem7.9#sizes
 REASON: Proof of Lemma 7.4: bg25:lem7.9 with its steps and the listed modifications (U in place of ell+1)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4881:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4881-BG25@L4881-L4881
 DISPOSITION: NODE bg25:lem7.9
 REASON: [BG25, Lemma 7.9]
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4883:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4883-BG25@L4883-L4883
 DISPOSITION: NODE bg25:lem7.9#marginal-RN
 REASON: [BG25, the first display after (7.35)]: Radon-Nikodym derivative modification
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4891:BGW26a
 KIND: citation
 SOURCE: source/paper.txt#cite-L4891-BGW26a@L4891-L4891
 DISPOSITION: NODE ext:bgw26a-sec3.1, bg25:lem7.9#marginal-RN
 REASON: [BGW26a, Section 3.1]: the h-transform by U (external leaf)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4893:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4893-BG25@L4893-L4893
 DISPOSITION: NODE bg25:lem7.9#persistent-min
 REASON: [BG25, Lemma 4.10]: replaced by [BGW26a, Lemma 3.10]
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4893:BGW26a
 KIND: citation
 SOURCE: source/paper.txt#cite-L4893-BGW26a@L4893-L4893
 DISPOSITION: NODE bg25:lem7.9#persistent-min
 REASON: [BGW26a, Lemma 3.10]: leaf ext:bgw26a-lem3.10 owned by slice B/C
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4906:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4906-BG25@L4906-L4906
-DISPOSITION: NODE bg25:lem7.9#sizes
-REASON: [BG25, Section 7.3]: bounds on the number of edges
-COVERAGE_STATUS: PROPOSED
+DISPOSITION: NODE sec7#hat-source-sink, bg25:eq7.37
+REASON: [BG25, Section 7.3]: the identification of x_0 and x_r as the source and sink of M^(r) and (7.37)
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:lemma:7.5
 KIND: lemma
 SOURCE: source/paper.txt#lemma-7.5@L4910-L4910
 DISPOSITION: NODE lem:7.5, bg25:lem7.10
 REASON: Lemma 7.5
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4910:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4910-BG25@L4910-L4910
 DISPOSITION: NODE bg25:lem7.10
 REASON: [BG25, Lemma 7.10]
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:7.13
 KIND: display
 SOURCE: source/paper.txt#eq-7.13@L4914-L4914
 DISPOSITION: NODE lem:7.5
 REASON: (7.13): conclusion of Lemma 7.5
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:proof:L4916
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L4916@L4916-L4916
 DISPOSITION: NODE lem:7.5, bg25:lem7.10, bg25:lem7.10#tau-upper, bg25:lem7.10#inclusion, bg25:lem7.10#apply-cor1.12, bg25:eq7.37
 REASON: Proof of Lemma 7.5: bg25:lem7.10 steps
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4916:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4916-BG25@L4916-L4916
 DISPOSITION: NODE bg25:lem7.10
 REASON: [BG25, Lemma 7.10]
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:lemma:7.6
 KIND: lemma
 SOURCE: source/paper.txt#lemma-7.6@L4918-L4918
 DISPOSITION: NODE lem:7.6, bg25:lem7.11
 REASON: Lemma 7.6
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4918:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4918-BG25@L4918-L4918
 DISPOSITION: NODE bg25:lem7.11
 REASON: [BG25, Lemma 7.11]
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:7.14
 KIND: display
 SOURCE: source/paper.txt#eq-7.14@L4922-L4922
 DISPOSITION: NODE lem:7.6
 REASON: (7.14): conclusion of Lemma 7.6
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:proof:L4924
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L4924@L4924-L4924
 DISPOSITION: NODE lem:7.6, bg25:lem7.11, bg25:lem7.11#reduction, bg25:lem7.11#G-prob, bg25:lem7.11#RN-law, bg25:lem7.11#CS-estimate, bg25:lem7.11#Lhat-lower, bg25:lem7.11#conclude
 REASON: Proof of Lemma 7.6: bg25:lem7.11 steps
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4924:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4924-BG25@L4924-L4924
 DISPOSITION: NODE bg25:lem7.11
 REASON: [BG25, Lemma 7.11]
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4926:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4926-BG25@L4926-L4926
 DISPOSITION: NODE bg25:lem7.11#RN-law
 REASON: [BG25, the first display after (7.43)]
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4932:BGW26a
 KIND: citation
 SOURCE: source/paper.txt#cite-L4932-BGW26a@L4932-L4932
 DISPOSITION: NODE ext:bgw26a-sec3.1, bg25:lem7.11#RN-law
 REASON: [BGW26a, Section 3.1]
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4933:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4933-BG25@L4933-L4933
 DISPOSITION: NODE bg25:lem7.11#CS-estimate
 REASON: [BG25, Step 2 of the proof of Lemma 7.11]: the Cauchy-Schwarz estimate is Step 3 of v2 (S4 T4)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:lemma:7.7
 KIND: lemma
 SOURCE: source/paper.txt#lemma-7.7@L4937-L4937
 DISPOSITION: NODE lem:7.7, bg25:lem7.12
 REASON: Lemma 7.7
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4937:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4937-BG25@L4937-L4937
 DISPOSITION: NODE bg25:lem7.12
 REASON: [BG25, Lemma 7.12]
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:7.15
 KIND: display
 SOURCE: source/paper.txt#eq-7.15@L4942-L4942
 DISPOSITION: NODE lem:7.7
 REASON: (7.15): conclusion of Lemma 7.7
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:proof:L4944
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L4944@L4944-L4944
 DISPOSITION: NODE lem:7.7, bg25:lem7.12, bg25:lem7.12#tau-lower, bg25:lem7.12#inclusion, bg25:lem7.12#right-boundary, bg25:lem7.12#apply-lem7.6, bg25:lem7.6#inf-bound, bg25:lem7.6#combine
 REASON: Proof of Lemma 7.7: bg25:lem7.12 steps
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4944:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4944-BG25@L4944-L4944
 DISPOSITION: NODE bg25:lem7.12
 REASON: [BG25, Lemma 7.12]
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:lemma:7.8
 KIND: lemma
 SOURCE: source/paper.txt#lemma-7.8@L4946-L4946
 DISPOSITION: NODE lem:7.8, bg25:lem7.13
 REASON: Lemma 7.8
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4946:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4946-BG25@L4946-L4946
 DISPOSITION: NODE bg25:lem7.13
 REASON: [BG25, Lemma 7.13]
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:7.16
 KIND: display
 SOURCE: source/paper.txt#eq-7.16@L4950-L4950
 DISPOSITION: NODE lem:7.8
 REASON: (7.16): conclusion of Lemma 7.8
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:proof:L4952
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L4952@L4952-L4952
 DISPOSITION: NODE lem:7.8, bg25:lem7.13, bg25:lem7.13#step1-reachable, bg25:lem7.13#step1-cor1.13-bullet1, bg25:lem7.13#step1-planar-crossing, bg25:lem7.13#step2-decoration, bg25:lem7.13#step2-reversal-law, bg25:lem7.13#step2-y-prime, bg25:lem7.13#step2-subadditivity, bg25:lem7.13#step2-coupling, bg25:lem7.13#step2-ordering, bg25:lem7.13#step2-planarity-meet, bg25:lem7.13#final-concat
 REASON: Proof of Lemma 7.8: bg25:lem7.13 steps (Steps 1 and 2 with the listed modifications)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4952:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4952-BG25@L4952-L4952
 DISPOSITION: NODE bg25:lem7.13
 REASON: [BG25, Lemma 7.13]
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4954:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4954-BG25@L4954-L4954
 DISPOSITION: NODE bg25:lem7.13#step1-reachable, bg25:lem7.13#step1-cor1.13-bullet1, bg25:lem7.13#step1-planar-crossing
 REASON: [BG25, Step 1 of the proof of Lemma 7.13]
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L4963:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4963-BG25@L4963-L4963
 DISPOSITION: NODE bg25:lem7.13#step2-decoration, bg25:lem7.13#step2-reversal-law, bg25:lem7.13#step2-y-prime, bg25:lem7.13#step2-subadditivity, bg25:lem7.13#step2-coupling, bg25:lem7.13#step2-ordering, bg25:lem7.13#step2-planarity-meet
 REASON: [BG25, Step 2 of the proof of Lemma 7.13]
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L5014:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L5014-BG25@L5014-L5014
 DISPOSITION: NODE bg25:lem7.13#final-concat
 REASON: [BG25, Proof of Lemma 7.13]: last paragraph
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:proof:L5016
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L5016@L5016-L5016
 DISPOSITION: NODE cor:7.3, cor:7.3#transfer-law, cor:7.3#union-bound, sec7#hat-source-sink
 REASON: Proof of Cor 7.3: transfer by Lemma 7.4 and the union bound over Lemmas 7.5-7.8
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:heading:L5020
 KIND: heading
 SOURCE: source/paper.txt#heading-L5020@L5020-L5020
 DISPOSITION: EXCLUDED
 REASON: section heading (8, causal maps and gamma = 0); content covered by lem:8.1, lem:8.2, prop:1.14#proof
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:lemma:8.1
 KIND: lemma
 SOURCE: source/paper.txt#lemma-8.1@L5034-L5034
 DISPOSITION: NODE lem:8.1, def:8.1#M-ab, sec8#hh-faces
 REASON: Lemma 8.1 frozen anchor with the setup definition
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:proof:L5039
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L5039@L5039-L5039
 DISPOSITION: NODE lem:8.1#finite-induction, lem:8.1#stationarity, lem:8.1#limit
 REASON: Proof of Lemma 8.1: finite induction, stationarity, limit (S4 G16, G17)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:lemma:8.2
 KIND: lemma
 SOURCE: source/paper.txt#lemma-8.2@L5058-L5058
 DISPOSITION: NODE lem:8.2, def:drawupMax
 REASON: Lemma 8.2 frozen anchor and the frozen definition D_n
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:8.1
 KIND: display
 SOURCE: source/paper.txt#eq-8.1@L5068-L5068
 DISPOSITION: NODE lem:8.2
 REASON: (8.1): the conclusion of Lemma 8.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:proof:L5070
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L5070@L5070-L5070
 DISPOSITION: NODE lem:8.2#reduce-LDP, lem:8.2#base-case, lem:8.2#recursion-reduction, lem:8.2#UL-length, lem:8.2#completion, lem:8.2#no-longer-path, lem:8.2#recursion
 REASON: Proof of Lemma 8.2: reduction, base case, recursion, boundary length (E-1), completion (P12), no longer path
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:eq:8.2
 KIND: display
 SOURCE: source/paper.txt#eq-8.2@L5083-L5083
 DISPOSITION: NODE lem:8.2#recursion, lem:8.2#recursion-reduction
 REASON: (8.2): recursion (with the E-1 +1)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L5107:BGW26a
 KIND: citation
 SOURCE: source/paper.txt#cite-L5107-BGW26a@L5107-L5107
 DISPOSITION: NODE lem:8.2#UL-length
 REASON: [BGW26a, Lemma 2.7(1)]: length of the upper-left boundary
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:figure:9
 KIND: proof-region
 SOURCE: source/paper.txt#figure-9@L5147-L5147
 DISPOSITION: EXCLUDED
 REASON: Figure 9 illustrates Remark 8.3 (upper-left tree and causal map; ruling R2)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:proof:L5165
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L5165@L5165-L5165
 DISPOSITION: NODE prop:1.14#proof, prop:1.14#donsker, prop:1.14#functional, prop:1.14#cmt, prop:1.14#conclude, ext:standard-donsker, ext:standard-continuous-mapping-theorem
 REASON: Proof of Prop 1.14: Donsker, functional (E-2), continuous mapping, Lemma 8.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L5196:CHN20
 KIND: citation
 SOURCE: source/paper.txt#cite-L5196-CHN20@L5196-L5196
 DISPOSITION: EXCLUDED
 REASON: [CHN20, ArL99]: pointer to the literature on causal maps in Remark 8.3 (ruling R2)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:remark:8.3
 KIND: claim
 SOURCE: source/paper.txt#remark-8.3@L5198-L5198
 DISPOSITION: EXCLUDED
 REASON: Remark 8.3 (causal maps; ruling R2)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L5199:KMSW19
 KIND: citation
 SOURCE: source/paper.txt#cite-L5199-KMSW19@L5199-L5199
 DISPOSITION: EXCLUDED
 REASON: Remark 8.3 (causal maps; ruling R2)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L5199:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L5199-BG25@L5199-L5199
 DISPOSITION: EXCLUDED
 REASON: Remark 8.3 (causal maps; ruling R2)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:cite:L5207:KMSW19
 KIND: citation
 SOURCE: source/paper.txt#cite-L5207-KMSW19@L5207-L5207
 DISPOSITION: EXCLUDED
 REASON: Remark 8.3 (causal maps; ruling R2)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L4576:exponent-replacement
 KIND: proof-region
 SOURCE: source/paper.txt#sec7@L4573-L4579
 DISPOSITION: NODE sec7#exponent-bookkeeping
 REASON: unlabeled paragraph: replacement of the exponents and of the step law throughout section 7
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L4580:ladder-process
 KIND: proof-region
 SOURCE: source/paper.txt#sec7@L4580-L4591
 DISPOSITION: NODE sec7#tau-ladder, sec7#tau-iid
 REASON: paragraph around (7.1): strict descending ladder process and a.s. finiteness of T_k
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L4597:tau-characterization
 KIND: proof-region
 SOURCE: source/paper.txt#sec7@L4593-L4601
 DISPOSITION: NODE sec7#tau-ladder, sec7#live-index, ext:bgw26a-lem4.3
 REASON: paragraph around (7.2): tau_k and its characterization; hidden live-vertex indexing (S4 P5)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L4602:tau-estimates
 KIND: proof-region
 SOURCE: source/paper.txt#sec7@L4602-L4607
 DISPOSITION: NODE sec7#tau-estimates, sec7#tau-order-n2, sec7#tau-tail, sec7#tau-iid, sec7#tau-uniform-tail, sec7#tau-lower-tail
 REASON: unlabeled paragraph on the estimates of tau_k (order n^2, iid increments, regular-variation tail)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L4619:cor1.13-reversal
 KIND: proof-region
 SOURCE: source/paper.txt#cor-1.13-proof@L4619-L4637
 DISPOSITION: NODE cor:1.13#reversed-encoding, cor:1.13#dual-law, cor:1.13#dual-weights, cor:1.13#boundary-swap
 REASON: unlabeled paragraph: finite-map reversal, dual step law and weights (E-4: conjugate bars)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L4640:def110-well-defined
 KIND: proof-region
-SOURCE: source/paper.txt#def110@L4638-L4645
+SOURCE: source/paper.txt#def110@L4638-L4675
 DISPOSITION: NODE def:1.10.wd#boundary-length, def:1.10.wd#total-mass, def:1.10.wd#positivity, def:1.10.wd#proof, def:1.10.prob#normalize, def:1.10.prob#proof
-REASON: paragraph justifying that Definition 1.10 is well defined: C_r finite and positive
-COVERAGE_STATUS: PROPOSED
+REASON: paragraph justifying that Definition 1.10 is well defined (L4638-L4645) and the derivation from Lemma 7.1 (L4667-L4675): L(tau) = ell(m) on {M-prime(r) = m}, comparison of (7.3) and (1.22), C~_r finite and positive
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L4770:def72-well-defined
 KIND: proof-region
 SOURCE: source/paper.txt#def72@L4766-L4782
 DISPOSITION: NODE def:7.2#marginal-mass, def:7.2#finite, def:7.2#positive, def:7.2#pair-space
 REASON: paragraph justifying Definition 7.2: marginal mass bounded by sup (U(l)/(l+1)) times the Definition 1.10 mass
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L4814:cor111-RN
 KIND: proof-region
 SOURCE: source/paper.txt#cor-1.11-proof@L4799-L4818
 DISPOSITION: NODE cor:1.11#RN-bound, cor:1.11#marginal-transfer, cor:1.11#delta-rescale
 REASON: unlabeled paragraphs of the proof of Cor 1.11: Radon-Nikodym bound, transfer, rescaling of delta
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L4985:lem78-coupling
 KIND: proof-region
 SOURCE: source/paper.txt#lem-7.8-proof@L4985-L5013
 DISPOSITION: NODE bg25:lem7.13#step2-coupling, bg25:lem7.13#step2-ordering, bg25:lem7.13#step2-planarity-meet
 REASON: unlabeled paragraph: coupling of z-hat(r) with z-hat-prime(r) and planarity (S4 T3: denominator U(ell))
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L5085:lem82-recursion
 KIND: proof-region
 SOURCE: source/paper.txt#lem-8.2-proof@L5085-L5132
 DISPOSITION: NODE lem:8.2#recursion-reduction, lem:8.2#UL-length, lem:8.2#completion, lem:8.2#no-longer-path
 REASON: paragraphs of the proof of Lemma 8.2 after (8.2) (E-1, P12, P14)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L5172:prop114-functional
 KIND: proof-region
 SOURCE: source/paper.txt#prop-1.14-proof@L5172-L5192
 DISPOSITION: NODE prop:1.14#functional, prop:1.14#cmt
 REASON: unlabeled paragraph: continuity of the functional at continuous functions (E-2: maximal drawup)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L5192:prop114-conclusion
 KIND: proof-region
 SOURCE: source/paper.txt#prop-1.14-proof@L5192-L5193
 DISPOSITION: NODE prop:1.14#conclude, ext:standard-slutsky
 REASON: final sentence of the proof of Prop 1.14 (the +1 shift from E-1)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L5043:lem81-Mab
 KIND: proof-region
 SOURCE: source/paper.txt#lem-8.1-proof@L5043-L5050
 DISPOSITION: NODE def:8.1#M-ab, lem:8.1#stationarity
 REASON: paragraph introducing M^0_{a,b} and stationarity
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L4640:bg25-sdp-skipfree
 KIND: proof-region
 SOURCE: source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518
-DISPOSITION: NODE bg25:lem7.6#regularity, cor:1.13#route-paper, cor:1.13#route-skipfree, cor:1.13#levy-regular, ext:standard-portmanteau, ext:standard-levy-regularity-spectrally-positive, ext:standard-skipfree-first-passage
-REASON: BG25 Lemma 7.6 regularity input: paper route and AUTO-10 skip-free route (S4 T5, G7)
-COVERAGE_STATUS: PROPOSED
+DISPOSITION: NODE bg25:lem7.6#regularity, cor:1.13#route-paper, cor:1.13#route-skipfree, cor:1.13#skipfree-first-passage, cor:1.13#levy-regular, ext:standard-portmanteau, ext:standard-levy-regularity-spectrally-positive, ext:standard-skipfree-first-passage
+REASON: BG25 Lemma 7.6 regularity input (7.21): the paper route (Thm 1.6 scaling limit and Levy regularity) and the skip-free first-passage re-route (S4 section 2.2 item 2, G7; EXTRACTION_SPEC section 3)
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
 
 ITEM: inv:L5628:bg25-sdp-exit
 KIND: proof-region
-SOURCE: source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.8-proof@L5622-L5648
+SOURCE: source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.8-proof@L5563-L5648
 DISPOSITION: NODE bg25:lem7.8#step3-geodesic, bg25:lem7.8#step3-w, bg25:lem7.8#step3-conclude, sec7#Mn-stationarity, bg25:lem7.4#step3-join, bg25:lem7.8#step1-bounds, bg25:lem7.8#step2-diff, bg25:lem7.7
-REASON: BG25 Lemma 7.8 Step 3 (exit vertex, suffix, choice of w) for SDP (S4 G9)
-COVERAGE_STATUS: PROPOSED
+REASON: BG25 Lemma 7.8 for SDP: Step 1 (bounds on X and X_n, L5569-L5588), Step 2 (index identities and (7.30), L5589-L5621), Step 3 (exit vertex, suffix, choice of w, L5622-L5648; S4 G9), with its inputs bg25:lem7.7 (maximum bound, Lemma 7.7), sec7#Mn-stationarity and bg25:lem7.4#step3-join (the LDP Step 3 analog)
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet
-REVIEWER: -
+REVIEWER: reviewer-E/sonnet
