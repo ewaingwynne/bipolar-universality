@@ -123,7 +123,7 @@ definitions, sealed anchors and selected `Internal`/`Infrastructure` theorems ar
 
 ## 5. Size
 
-448 Lean modules under `BipolarUniversality/`, about 60,000 lines (no file over 1500 lines).
+447 Lean modules under `BipolarUniversality/`, about 60,000 lines (no file over 1500 lines).
 
 ## 6. How to check
 

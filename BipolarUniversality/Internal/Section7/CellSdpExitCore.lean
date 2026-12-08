@@ -10,7 +10,7 @@ public import BipolarBusemann.Internal.Section4.QBusLim
 /-!
 # The deterministic exit bound for the SDP upper bound of Corollary 1.13 (packet S7-G)
 
-`sdpExit_core_of_dict`: let `x = x_l` be a live lower-boundary vertex of the cell `M_{0,n}`.  Take a shortest path
+`sdpExit_core_of_dict_tail`: let `x = x_l` be a live lower-boundary vertex of the cell `M_{0,n}`.  Take a shortest path
 of `M_{0,∞}` from `x` to a far east merge vertex `w_j = x_{σ^R_0 + j}` (a common target of `M_{0,∞}` and
 `M_{n,∞}`), split it by `sdpExit_decomp` at its first exit `z` (tail of the first future arrow, on the upper
 boundary by Fact A) and its last exit `c` (the suffix after `c` is a path of `M_{n,∞}`).  The Busemann identities
@@ -64,13 +64,14 @@ theorem sdpExit_east_vtx_new {ζ : ℕ → Step} (hR : ∀ c : ℤ, ∃ m, Rw2 �
   rw [h3]
   exact sdpExit_east_new hR n k (by unfold sigmaR0 at hk; omega)
 
-/-- **Deterministic exit bound** (conditional on the boundary dictionary `hDict`).  From a live lower-boundary
+/-- **Deterministic exit bound with future tail**: the witness `y` is moreover the tail of a
+future arrow, `SdpFutureTail (shiftSeq ξ 0) n y.1` (conditional on the boundary dictionary `hDict`).  From a live lower-boundary
 vertex `x` of the cell, the shortest path of `M_{0,∞}` to a far east merge vertex splits (first exit, last
 exit); the prefix up to the first exit `z` is a cell path to an upper-boundary vertex, and its length is at most
 `X(l) - X_n(m) + X_n(σ^R_n) - X(σ^R_0) ≤ 4B`, where `x^n_m` is the boundary vertex of `M_{n,∞}` given by the
 dictionary for the last exit.  The hypothesis `hDict` says that a cell vertex that is the tail of a future arrow
 is (in the plane) a boundary vertex `x^n_m`, `-K ≤ m ≤ K`, of `M_{n,∞}`. -/
-theorem sdpExit_core_of_dict {ξ : ℤ → Step} (n : ℕ)
+theorem sdpExit_core_of_dict_tail {ξ : ℤ → Step} (n : ℕ)
     (hL : ∀ c : ℤ, ∃ m, Lw1 (shiftSeq ξ 0) m ≤ c)
     (hR : ∀ c : ℤ, ∃ m, Rw2 (shiftSeq ξ 0) m ≤ c) (X0 Xn : ℤ → ℤ)
     (hB0 : BusemannAlong XDPKind.sdp Set.univ (Set.mem_univ 0) (shiftSeq ξ 0)
@@ -95,6 +96,7 @@ theorem sdpExit_core_of_dict {ξ : ℤ → Step} (n : ℕ)
           planeCast ξ {t : ℤ | 0 ≤ t} {t : ℤ | (n : ℤ) ≤ t} (planeVtxOf ξ 0 (hpOf (shiftSeq ξ 0) v))) :
     ∀ x : StageVtx (stage ξ 0 n), IsLowerBdyVtx (stage ξ 0 n) x.1 → HasOutEdge (stage ξ 0 n) x.1 →
       ∃ y : StageVtx (stage ξ 0 n), IsUpperBdyVtx (stage ξ 0 n) y.1 ∧
+        SdpFutureTail (shiftSeq ξ 0) n y.1 ∧
         XDPKind.dist XDPKind.sdp x y ≤ (((4 * B : ℕ) : ℕ∞) : WithBot ℕ∞) := by
   intro x hxl hout
   set ζ := shiftSeq ξ 0 with hζ
@@ -241,7 +243,7 @@ theorem sdpExit_core_of_dict {ξ : ℤ → Step} (n : ℕ)
     have hX3 := abs_le.1 (hXn (σn : ℤ) (by omega) (by omega))
     have hX4 := abs_le.1 (hX0 (σ0 : ℤ) (by omega) (by omega))
     have hQ : Q.length ≤ 4 * B := by omega
-    refine ⟨z, sdpExit_futureTail_upper ζ n z.2 hz, ?_⟩
+    refine ⟨z, sdpExit_futureTail_upper ζ n z.2 hz, hz, ?_⟩
     show ((DirectedDistances.sdp x z : ℕ∞) : WithBot ℕ∞) ≤ _
     exact WithBot.coe_le_coe.2 ((DirectedDistances.sdp_le_length Q).trans (by exact_mod_cast hQ))
 

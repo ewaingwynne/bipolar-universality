@@ -17,14 +17,14 @@ public import BipolarUniversality.Internal.FuncEq.Locality
 /-!
 # The SDP upper bound of Corollary 1.13, bullet 1, conditional on the boundary dictionary (packet S7-G)
 
-`cellSdpUpper1_of_dict`: if almost surely every cell vertex that is the tail of a future arrow is, in the plane,
+`cellSdpUpper1_tail_of_dict`: if almost surely every cell vertex that is the tail of a future arrow is, in the plane,
 a boundary vertex `x^n_m`, `-|UL| ≤ m ≤ 1 + |UR|`, of `M_{n,∞}` (the dictionary `hdict`), then for each `δ > 0`
 there is `C > 1` such that for all `n ≥ 1`, with probability at least `1 - δ/3`, every lower-boundary vertex of
 `M_{0,n}` with an outgoing edge has an upper-boundary vertex at SDP-distance at most `⌊C n^{1/d_S}⌋`.
 
 Route ([BG25, Lemma 7.8], with the corrected last-exit argument): the boundary lengths are at most
 `2 max_{j ≤ n} |Z_j| + 1` (Doob); the Busemann functions `X` and `X_n = X ∘ shiftZ n` are bounded by
-`A k^{2/d_S}` on `[-k, k]`, `k = 2⌊a √n⌋ + 1` (`busemannSup_sdp`); on that event `sdpExit_core_of_dict` bounds the
+`A k^{2/d_S}` on `[-k, k]`, `k = 2⌊a √n⌋ + 1` (`busemannSup_sdp`); on that event `sdpExit_core_of_dict_tail` bounds the
 distance by `4 A k^{2/d_S}`.  Four failure events of probability `δ/12` each.
 -/
 
@@ -39,8 +39,9 @@ open BipolarBusemann.Internal.Section4 BipolarBusemann.Internal.Quadrant
 open BipolarBusemann.Internal.LocalLimit.Exhaust BipolarUniversality.Thm16
 open BipolarUniversality.FuncEq
 
-/-- **SDP upper bound, bullet 1 of Corollary 1.13, conditional on the boundary dictionary.** -/
-theorem cellSdpUpper1_of_dict (W : Weights) (δ : ℝ) (hδ : 0 < δ)
+/-- **SDP upper bound, bullet 1 of Corollary 1.13, with future-tail witnesses, conditional on the boundary
+dictionary.** -/
+theorem cellSdpUpper1_tail_of_dict (W : Weights) (δ : ℝ) (hδ : 0 < δ)
     (hdict : ∀ᵐ ξ ∂W.lawZ, ∀ n : ℕ, ∀ v t : ℕ, n < t → v < (stage ξ 0 n).nv →
       endId (shiftSeq ξ 0) t false = v →
       ∃ m : ℤ, -((stage ξ 0 n).UL.length : ℤ) ≤ m ∧ m ≤ 1 + ((stage ξ 0 n).UR.length : ℤ) ∧
@@ -48,13 +49,14 @@ theorem cellSdpUpper1_of_dict (W : Weights) (δ : ℝ) (hδ : 0 < δ)
           planeVtxOf ξ (n : ℤ) (hpOf (shiftSeq ξ (n : ℤ)) a) =
             planeCast ξ {t : ℤ | 0 ≤ t} {t : ℤ | (n : ℤ) ≤ t}
               (planeVtxOf ξ 0 (hpOf (shiftSeq ξ 0) v))) :
-    ∃ C : ℝ, 1 < C ∧ ∀ n : ℕ, 1 ≤ n →
-      1 - δ / 3 ≤ W.lawZ.real {ξ : ℤ → Step |
+    ∃ C : ℝ, 1 < C ∧ ∀ n : ℕ, 1 ≤ n → ∃ G : Set (ℤ → Step), MeasurableSet G ∧
+      1 - δ / 3 ≤ W.lawZ.real G ∧ ∀ᵐ ξ ∂W.lawZ, ξ ∈ G →
         ∀ x : StageVtx (stage ξ 0 n), IsLowerBdyVtx (stage ξ 0 n) x.1 →
           HasOutEdge (stage ξ 0 n) x.1 →
           ∃ y : StageVtx (stage ξ 0 n), IsUpperBdyVtx (stage ξ 0 n) y.1 ∧
+            SdpFutureTail (shiftSeq ξ 0) n y.1 ∧
             XDPKind.sdp.dist x y ≤
-              (((⌊C * (n : ℝ) ^ (1 / dS (gammaOf W))⌋₊ : ℕ) : ℕ∞) : WithBot ℕ∞)} := by
+              (((⌊C * (n : ℝ) ^ (1 / dS (gammaOf W))⌋₊ : ℕ) : ℕ∞) : WithBot ℕ∞) := by
   obtain ⟨X, hXm, hXB⟩ := (prop_1_5 W XDPKind.sdp).2
   obtain ⟨σL, hσL, hmaxL⟩ := lawN_maximal_L W
   obtain ⟨σR, hσR, hmaxR⟩ := lawN_maximal_R W
@@ -98,6 +100,8 @@ theorem cellSdpUpper1_of_dict (W : Weights) (δ : ℝ) (hδ : 0 < δ)
     measurableSet_walk_event Prod.fst measurable_fst _ n
   have hE2m : MeasurableSet {ζ : ℕ → Step | ∃ k, k ≤ n ∧ a * s ≤ |(((ZwalkN ζ k).2 : ℤ) : ℝ)|} :=
     measurableSet_walk_event Prod.snd measurable_snd _ n
+  have hE1m' : MeasurableSet E1 := (measurable_shiftSeq 0) hE1m
+  have hE2m' : MeasurableSet E2 := (measurable_shiftSeq 0) hE2m
   have hP1 : W.lawZ.real E1 ≤ δ / 12 := by
     have := real_preimage_eq (measurable_shiftSeq 0) (zl_map_shift0 W) hE1m
     have h2 : W.lawZ.real E1 = W.lawN.real {ζ : ℕ → Step | ∃ k, k ≤ n ∧ a * s ≤ |(((ZwalkN ζ k).1 : ℤ) : ℝ)|} := this
@@ -155,12 +159,14 @@ theorem cellSdpUpper1_of_dict (W : Weights) (δ : ℝ) (hδ : 0 < δ)
     have := Nat.floor_le hc0
     push_cast
     linarith
-  have hsub : Tᶜ ≤ᵐ[W.lawZ] {ξ : ℤ → Step |
-        ∀ x : StageVtx (stage ξ 0 n), IsLowerBdyVtx (stage ξ 0 n) x.1 →
+  have hTm : MeasurableSet T :=
+    (((hE1m'.union hE2m').union hGm.compl).union ((measurable_shiftZ n) hGm.compl))
+  have hsub : ∀ᵐ ξ ∂W.lawZ, ξ ∈ Tᶜ → ∀ x : StageVtx (stage ξ 0 n), IsLowerBdyVtx (stage ξ 0 n) x.1 →
           HasOutEdge (stage ξ 0 n) x.1 →
           ∃ y : StageVtx (stage ξ 0 n), IsUpperBdyVtx (stage ξ 0 n) y.1 ∧
+            SdpFutureTail (shiftSeq ξ 0) n y.1 ∧
             XDPKind.sdp.dist x y ≤
-              (((⌊C * (n : ℝ) ^ (1 / dS (gammaOf W))⌋₊ : ℕ) : ℕ∞) : WithBot ℕ∞)} := by
+              (((⌊C * (n : ℝ) ^ (1 / dS (gammaOf W))⌋₊ : ℕ) : ℕ∞) : WithBot ℕ∞) := by
     filter_upwards [ae_oscZ W, hXB, ae_shiftZ W n hXB, ae_east_admissible W,
       ae_shiftZ W n (ae_east_admissible W), ae_futureOnlyFrom_xk W, hdict] with
       ξ hO hBX hBXn hadm0 hadmn hFut hD hξ
@@ -180,7 +186,7 @@ theorem cellSdpUpper1_of_dict (W : Weights) (δ : ℝ) (hδ : 0 < δ)
         (∀ k : ℤ, xk (shiftSeq ξ (n : ℤ)) k = some (hpNat (u k))) →
         Admissible Set.univ u (seqOf (shiftSeq ξ (n : ℤ)) (eastVtx (shiftSeq ξ (n : ℤ)))) := by
       rw [cellUp_shiftSeq_shiftZ] at hadmn; exact hadmn
-    have hcore := sdpExit_core_of_dict (ξ := ξ) n (hL_of_oscZ hO) (hR_of_oscZ hO) (fun l => X ξ l)
+    have hcore := sdpExit_core_of_dict_tail (ξ := ξ) n (hL_of_oscZ hO) (hR_of_oscZ hO) (fun l => X ξ l)
       (fun l => X (shiftZ n ξ) l) hBX hBXn' hadm0 hadmn' hFut (K := K) (B := ⌊c⌋₊)
       (by show (stageN (shiftSeq ξ 0) n).LL.length ≤ K; omega)
       (by show (stageN (shiftSeq ξ 0) n).LR.length ≤ K; omega)
@@ -189,16 +195,35 @@ theorem cellSdpUpper1_of_dict (W : Weights) (δ : ℝ) (hδ : 0 < δ)
       (fun l hl1 hl2 => abs_le_floor_of (h3 l hl1 hl2))
       (fun l hl1 hl2 => abs_le_floor_of (h4 l hl1 hl2)) (hD n)
     intro x hxl hxo
-    obtain ⟨y, hyU, hy⟩ := hcore x hxl hxo
-    exact ⟨y, hyU, hy.trans (by exact_mod_cast hle)⟩
-  have h1 := one_sub_measureReal_le_compl W.lawZ T
-  have h2 : W.lawZ.real Tᶜ ≤ W.lawZ.real {ξ : ℤ → Step |
+    obtain ⟨y, hyU, hyT, hy⟩ := hcore x hxl hxo
+    exact ⟨y, hyU, hyT, hy.trans (by exact_mod_cast hle)⟩
+  refine ⟨Tᶜ, hTm.compl, ?_, hsub⟩
+  rw [probReal_compl_eq_one_sub hTm]
+  linarith
+
+/-- **SDP upper bound, bullet 1 of Corollary 1.13, conditional on the boundary dictionary.** -/
+theorem cellSdpUpper1_of_dict (W : Weights) (δ : ℝ) (hδ : 0 < δ)
+    (hdict : ∀ᵐ ξ ∂W.lawZ, ∀ n : ℕ, ∀ v t : ℕ, n < t → v < (stage ξ 0 n).nv →
+      endId (shiftSeq ξ 0) t false = v →
+      ∃ m : ℤ, -((stage ξ 0 n).UL.length : ℤ) ≤ m ∧ m ≤ 1 + ((stage ξ 0 n).UR.length : ℤ) ∧
+        ∃ a : ℕ, xk (shiftSeq ξ (n : ℤ)) m = some a ∧
+          planeVtxOf ξ (n : ℤ) (hpOf (shiftSeq ξ (n : ℤ)) a) =
+            planeCast ξ {t : ℤ | 0 ≤ t} {t : ℤ | (n : ℤ) ≤ t}
+              (planeVtxOf ξ 0 (hpOf (shiftSeq ξ 0) v))) :
+    ∃ C : ℝ, 1 < C ∧ ∀ n : ℕ, 1 ≤ n →
+      1 - δ / 3 ≤ W.lawZ.real {ξ : ℤ → Step |
         ∀ x : StageVtx (stage ξ 0 n), IsLowerBdyVtx (stage ξ 0 n) x.1 →
           HasOutEdge (stage ξ 0 n) x.1 →
           ∃ y : StageVtx (stage ξ 0 n), IsUpperBdyVtx (stage ξ 0 n) y.1 ∧
             XDPKind.sdp.dist x y ≤
-              (((⌊C * (n : ℝ) ^ (1 / dS (gammaOf W))⌋₊ : ℕ) : ℕ∞) : WithBot ℕ∞)} :=
-    ENNReal.toReal_mono (measure_ne_top _ _) (measure_mono_ae hsub)
-  linarith
+              (((⌊C * (n : ℝ) ^ (1 / dS (gammaOf W))⌋₊ : ℕ) : ℕ∞) : WithBot ℕ∞)} := by
+  obtain ⟨C, hC1, hC⟩ := cellSdpUpper1_tail_of_dict W δ hδ hdict
+  refine ⟨C, hC1, fun n hn => ?_⟩
+  obtain ⟨G, -, hG, hGae⟩ := hC n hn
+  refine hG.trans (ENNReal.toReal_mono (measure_ne_top _ _) (measure_mono_ae ?_))
+  filter_upwards [hGae] with ξ hξ hξG
+  intro x hxl hxo
+  obtain ⟨y, hyU, -, hy⟩ := hξ hξG x hxl hxo
+  exact ⟨y, hyU, hy⟩
 
 end BipolarUniversality.Section7
