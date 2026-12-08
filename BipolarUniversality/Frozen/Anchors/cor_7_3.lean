@@ -50,7 +50,7 @@ theorem cor_7_3 (W : Weights) (δ : ℝ) (hδ : 0 < δ) (hδ1 : δ < 1) :
             (((⌈C⁻¹ * (r : ℝ) ^ (2 / dS (gammaOf W))⌉₊ : ℕ) : ℕ∞) : WithBot ℕ∞) ≤
               XDPKind.sdp.dist s y)} :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact BipolarUniversality.Internal.cor_7_3 W δ hδ hδ1
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 
