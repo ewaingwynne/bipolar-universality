@@ -3,9 +3,21 @@ Universality of directed distances in bipolar-oriented planar maps: a Lean forma
 -/
 module
 
+public import Mathlib
+public import BipolarUniversality.Internal.Sec7Base.Def110Prob
+
 /-!
 # Provider for `BipolarUniversality.def_1_10_prob`
 
-Implementation module for the frozen anchor `BipolarUniversality/Frozen/Anchors/def_1_10_prob.lean`.
-Quarantined while that anchor is `DRAFT_SORRY`: only the anchor itself may import it.
+Implementation module for the frozen anchor `BipolarUniversality/Frozen/Anchors/def_1_10_prob.lean`: the proof
+`BipolarUniversality.Sec7Base.def_1_10_prob_proof` (normalisation of a finite positive weighted sum of Dirac masses; `Internal/Sec7Base/Def110Prob.lean`).
 -/
+
+public section
+
+namespace BipolarUniversality.Internal
+
+theorem def_1_10_prob : type_of% @BipolarUniversality.Sec7Base.def_1_10_prob_proof :=
+  @BipolarUniversality.Sec7Base.def_1_10_prob_proof
+
+end BipolarUniversality.Internal

@@ -26,7 +26,7 @@ open scoped ENNReal NNReal
 theorem def_7_2_wellDefined (W : Weights) (r : ℕ) (hr : 1 ≤ r) :
     0 < uTiltedTotal W r ∧ uTiltedTotal W r < ⊤ :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact BipolarUniversality.Internal.def_7_2_wellDefined W r hr
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

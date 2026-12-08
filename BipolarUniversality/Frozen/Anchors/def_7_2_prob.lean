@@ -25,7 +25,7 @@ open scoped ENNReal NNReal
 theorem def_7_2_prob (W : Weights) (r : ℕ) (hr : 1 ≤ r) :
     IsProbabilityMeasure (uTiltedLaw W r) :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact BipolarUniversality.Internal.def_7_2_prob W r hr
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

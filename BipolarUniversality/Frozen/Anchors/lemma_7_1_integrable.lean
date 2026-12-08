@@ -33,7 +33,7 @@ theorem lemma_7_1_integrable (W : Weights) (r : ℕ) (hr : 1 ≤ r) :
     ∫⁻ ξ, (((Zwalk ξ (tauR r ξ).toNat).1 + 1).toNat : ℝ≥0∞)
       ∂(cond W.lawZ (eventR r)) < ⊤ :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact BipolarUniversality.Internal.lemma_7_1_integrable W r hr
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 
