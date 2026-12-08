@@ -4115,7 +4115,7 @@
         "module": "BipolarUniversality.Internal.Anchors.thm_1_6_ldp",
         "export": "BipolarUniversality.Internal.thm_1_6_ldp"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "3efaa6b9f54f3c5c7e97c6dea0ee272f6838cdaca32fb694bd7c0a9faebce480",
       "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
       "draft_allowlist": {
@@ -4257,7 +4257,7 @@
         "module": "BipolarUniversality.Internal.Anchors.thm_1_9_va",
         "export": "BipolarUniversality.Internal.thm_1_9_va"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "79139eef8c2a8ea05281fecbeaa0c76f296c173a1d434449527d5d240e59cb78",
       "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
       "draft_allowlist": {
