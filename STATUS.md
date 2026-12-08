@@ -24,3 +24,7 @@ FCLT), D-D (§7 port from DLQG1, est. 13–20k lines), §8. Author items queue: 
 - Later 2026-12-07: StableFCLT P2/P3/P4/P6 + P10 (real k) landed (`halfLine_fclt_stable`, `wholeLine_fclt_stable`,
   `wholeLine_fclt_stable_busemannScalingPath`; 9bfccf0). M3: slices A–E extracted and merged (663 nodes), structural lint clean
   (296b7b8); fresh slice reviews running (A first), then global review. In progress: StableFCLT P5 (Gamma phase).
+- 2026-12-07 (cont.): M3 DONE — dependency graph reviewed (5 slice reviews + 4-part global review), all lint gates pass,
+  tag `depgraph-v1` (675 nodes, 780 coverage items). Proved: StableFCLT P5 (Gamma phase); Thm 1.6 conditional on the
+  Thm 1.9 conclusions (seal = one `exact`); Prop 4.5 SEALED; Route X P0 (stage at τ), P2 (locality), P3 (entry formula).
+  ERRATA AUTO-15 (Remark 2.2 coverage), AUTO-16 (skip-free route for Cor 1.13). Running: Route X P4, §8 Lemmas 8.1/8.2.
