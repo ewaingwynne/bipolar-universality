@@ -11123,9 +11123,9 @@ EDGE: prop:4.2.exists_y | source/paper.txt#eq6.1@L3540-L3542 | Y is the Busemann
 EDGE: prop:4.2.iii | source/paper.txt#eq6.1@L3543-L3548 | h supported on Z>=-1 (SDP case of Prop 4.2(iii))
 EDGE: def:charFunG | source/paper.txt#eq6.1@L3550-L3553 | G is the characteristic function of X(1)-X(0) of (2.4)
 EDGE: def:charFunH | source/paper.txt#eq6.1@L3550-L3553 | H is the characteristic function of Y(1)-Y(0)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -11150,9 +11150,9 @@ DEPS: eq:6.1
 ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:6.1 | source/paper.txt#eq6.2@L3556-L3559 | eps and delta-bar are defects of G and of conj(H)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -11180,9 +11180,9 @@ EDGE: lem:A.3 | source/paper.txt#eq6.2-nonvanishing@L3561-L3563 | real zeros of 
 EDGE: prop:1.7.iv | source/paper.txt#eq6.2-nonvanishing@L3561-L3562 | support of X(1)-X(0) not a singleton
 EDGE: prop:4.2.iv | source/paper.txt#eq6.2-nonvanishing@L3561-L3562 | support of Y(1)-Y(0) not a singleton
 EDGE: eq:6.2 | source/paper.txt#eq6.2-nonvanishing@L3563-L3565 | delta-bar(t)=1-H(-t)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -11210,9 +11210,9 @@ EDGE: prop:4.3.sdp | source/paper.txt#eq6.3@L3566-L3569 | functional equation (4
 EDGE: eq:6.2 | source/paper.txt#eq6.3@L3571-L3576 | G(t)=1-eps(t), conj(H(t))=1-delta-bar(t)
 EDGE: eq:1.6 | source/paper.txt#eq6.3@L3571-L3576 | (L,R) ~ nu with nu as in (1.6): the sum over I is the expectation
 EDGE: eq:6.2#nonvanishing | source/paper.txt#eq6.3@L3561-L3565 | r shrunk so that the negative powers are defined
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -11241,9 +11241,9 @@ EDGE: eq:5.6 | source/paper.txt#lem6.1-proof-omitted@L3580-L3581 | Taylor expans
 EDGE: eq:1.7 | source/paper.txt#lem6.1-proof-omitted@L3580-L3581 | E[L]=E[R]=0 and the variances sigma_L^2, sigma_R^2
 EDGE: eq:1.9 | source/paper.txt#lem6.1-proof-omitted@L3580-L3581 | covariance rho sigma_L sigma_R
 EDGE: eq:1.8 | source/paper.txt#lem6.1-proof-omitted@L3580-L3581 | (2+eta)-moments of L, R
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -11273,9 +11273,9 @@ EDGE: eq:6.2#nonvanishing | source/paper.txt#lem6.1-proof-omitted@L3580-L3581 | 
 EDGE: eq:1.6 | source/paper.txt#lem6.1-proof-omitted@L3580-L3581 | the atom (1,-1) of nu
 EDGE: eq:1.8 | source/paper.txt#lem6.1-proof-omitted@L3580-L3581 | (2+eta)-moments dominate the remainder
 EDGE: ext:standard-dominated-convergence | source/paper.txt#lem6.1-proof-omitted@L3580-L3581 | dominated convergence in the expectation over atoms
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -11301,9 +11301,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:6.1#expansion | source/paper.txt#lem6.1@L3582-L3587 | expansion and expectation reduce (6.4) to the remainder estimate
 EDGE: lem:6.1#remainder | source/paper.txt#lem6.1@L3582-L3587 | remainder estimate completes the proof
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -11329,9 +11329,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:6.1 | source/paper.txt#prop6.2-proof-omitted@L3580-L3581 | the quadratic relation (6.4) controls the ratio
 EDGE: eq:6.2#nonvanishing | source/paper.txt#prop6.2-proof-omitted@L3580-L3581 | delta-bar(t) != 0 so the ratio is defined
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -11359,9 +11359,9 @@ EDGE: lem:6.1 | source/paper.txt#prop6.2-proof-omitted@L3580-L3581 | divide (6.4
 EDGE: prop:6.2#bounded | source/paper.txt#prop6.2-proof-omitted@L3580-L3581 | the ratio stays bounded so limits exist along subsequences
 EDGE: eq:5.9 | source/paper.txt#prop6.2-proof-omitted@L3589-L3600 | the two roots lambda_pm of q
 EDGE: lem:A.1 | source/paper.txt#prop6.2-proof-omitted@L3580-L3581 | (abs(eps)+abs(delta-bar))^eta -> 0
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -11389,9 +11389,9 @@ EDGE: prop:6.2#bounded | source/paper.txt#prop6.2-proof-omitted@L3580-L3581 | bo
 EDGE: prop:6.2#limit-roots | source/paper.txt#prop6.2-proof-omitted@L3580-L3581 | all subsequential limits lie in {lambda_+,lambda_-}
 EDGE: eq:6.2#nonvanishing | source/paper.txt#prop6.2-proof-omitted@L3580-L3581 | zeta defined and continuous on (0,r)
 EDGE: lem:A.1 | source/paper.txt#prop6.2-proof-omitted@L3580-L3581 | continuity of eps, delta-bar on (0,r)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -11412,16 +11412,17 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: lem:6.1, prop:6.2#select-root, eq:5.9, eq:1.9
+DEPS: lem:6.1, prop:6.2#select-root, eq:5.9, eq:1.9, eq:3.2
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:6.1 | source/paper.txt#prop6.2-proof-omitted@L3580-L3581 | abs(zeta-lambda)=(2/sigma_R^2) abs(q(zeta))/abs(zeta-lambda')=o(a^eta) from (6.4)
 EDGE: prop:6.2#select-root | source/paper.txt#prop6.2-proof-omitted@L3580-L3581 | zeta -> lambda
 EDGE: eq:5.9 | source/paper.txt#prop6.2-proof-omitted@L3589-L3600 | lambda_pm=(sigma_L/sigma_R)e^{i theta_pm}; modulus sigma_L/sigma_R; Im lambda != 0 so arg is smooth at lambda
 EDGE: eq:1.9 | source/paper.txt#prop6.2-proof-omitted@L3589-L3600 | rho in (-1,0): non-real roots
-TOPOLOGY_STATUS: PROPOSED
+EDGE: eq:3.2 | source/paper.txt#prop6.2@L3609-L3614 | principal argument (3.2) is continuous (indeed smooth) at lambda, which is off the cut, turning (6.5) into (6.6)
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -11447,9 +11448,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:6.2 | source/paper.txt#prop6.2-proof-omitted@L3580-L3581 | real coefficients of G and of conj(H) give the conjugation symmetries
 EDGE: prop:6.2#error-arg-modulus | source/paper.txt#prop6.2-proof-omitted@L3580-L3581 | first lines transported to t up to 0
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -11479,9 +11480,9 @@ EDGE: prop:6.2#limit-roots | source/paper.txt#prop6.2@L3601-L3617 | limits are r
 EDGE: prop:6.2#select-root | source/paper.txt#prop6.2@L3601-L3617 | choice of lambda
 EDGE: prop:6.2#error-arg-modulus | source/paper.txt#prop6.2@L3601-L3617 | (6.5)-(6.7) for t down to 0
 EDGE: prop:6.2#negative-t | source/paper.txt#prop6.2@L3601-L3617 | t up to 0
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -11510,9 +11511,9 @@ EDGE: ext:bgw26a-prop4.1 | source/paper.txt#lem6.3-cut-vertices@L3629-L3632 | id
 EDGE: prop:1.5 | source/paper.txt#lem6.3-cut-vertices@L3632-L3634 | description of X through XDP differences along admissible sequences
 EDGE: prop:4.2.exists_y | source/paper.txt#lem6.3-cut-vertices@L3636-L3637 | same argument for Y (y_0=x_0, y_j a common vertex)
 EDGE: def:1.4#xk | source/paper.txt#lem6.3-cut-vertices@L3630-L3632 | boundary vertices x_k with outgoing edge
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -11544,9 +11545,9 @@ EDGE: prop:4.2.i | source/paper.txt#lem6.3-slln@L3636-L3637 | independent increm
 EDGE: prop:4.2.ii | source/paper.txt#lem6.3-slln@L3636-L3637 | identically distributed increments of Y
 EDGE: prop:4.2.iii | source/paper.txt#lem6.3-slln@L3628-L3629 | Y>=-1
 EDGE: ext:standard-slln | source/paper.txt#lem6.3-slln@L3634-L3636 | law of large numbers (incl. the infinite-mean case for variables bounded below)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -11574,9 +11575,9 @@ EDGE: lem:6.3#mean-nonpositive | source/paper.txt#lem6.3-taylor@L3638-L3641 | E[
 EDGE: ext:dur19-thm3.3.18 | source/paper.txt#lem6.3-taylor@L3641-L3643 | expansion of a characteristic function with finite mean
 EDGE: eq:6.2 | source/paper.txt#lem6.3-taylor@L3641-L3643 | definitions of eps and delta-bar (delta-bar(t)=1-H(-t))
 EDGE: eq:6.1 | source/paper.txt#lem6.3-taylor@L3641-L3643 | G, H are the characteristic functions of g, h
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -11603,9 +11604,9 @@ ROUTE_FOR: -
 EDGE: lem:6.3#char-fn-taylor | source/paper.txt#lem6.3-cases@L3644-L3664 | first-order expansions of eps and delta-bar
 EDGE: prop:6.2 | source/paper.txt#lem6.3-cases@L3644-L3664 | the limit lambda in (6.5) is finite, non-zero and non-real
 EDGE: eq:6.2#nonvanishing | source/paper.txt#lem6.3-cases@L3657-L3664 | delta-bar(t) != 0 for small t != 0, so the ratio is defined when b=0
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -11631,9 +11632,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:6.3#mean-nonpositive | source/paper.txt#lem6.3-proof@L3628-L3637 | first half: E[X]<=0, E[Y]<=0
 EDGE: lem:6.3#case-split | source/paper.txt#lem6.3-proof@L3638-L3664 | second half: a=b=0
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -11662,9 +11663,9 @@ EDGE: lem:A.6 | source/paper.txt#rem6.4@L3667-L3668 | Re eps>=0 and Im eps>=0 on
 EDGE: prop:1.7.iii | source/paper.txt#rem6.4@L3667-L3668 | X>=-1
 EDGE: prop:4.2.iii | source/paper.txt#rem6.4@L3667-L3668 | Y>=-1
 EDGE: eq:6.2#nonvanishing | source/paper.txt#rem6.4@L3667-L3668 | arg defined only where eps, delta-bar != 0 (small t)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -11691,9 +11692,9 @@ ROUTE_FOR: -
 EDGE: rem:6.4#arg-ranges | source/paper.txt#rem6.4@L3667-L3672 | argument ranges give (6.8)
 EDGE: prop:6.2 | source/paper.txt#rem6.4@L3672-L3675 | (6.6): arg lambda is the limit of arg(eps/delta-bar), forced into [0,pi] so lambda != lambda_-
 EDGE: eq:5.9 | source/paper.txt#rem6.4@L3672-L3675 | theta_pm=+-arccos(rho) with theta_+ in (pi/2,pi)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -11720,11 +11721,11 @@ ROUTE_FOR: -
 EDGE: lem:A.1 | source/paper.txt#eq6.9@L3694-L3698 | Lemma A.1 with any xi_0>0 since g, h live on Z>=-1; dictionary q=g, q=h
 EDGE: eq:6.1 | source/paper.txt#eq6.9@L3677-L3688 | G, H as sums over k>=-1
 EDGE: eq:6.2 | source/paper.txt#eq6.9@L3698-L3698 | delta(t)=conj(delta-bar(t))
-EDGE: def:laplacePsi | source/paper.txt#eq6.9@L4103-L4105 | Psi(y)=G(iy) (2.5)
-EDGE: def:laplacePhi | source/paper.txt#eq6.9@L4103-L4105 | Phi(y)=H(iy) (2.5)
-TOPOLOGY_STATUS: PROPOSED
+EDGE: def:laplacePsi | source/paper.txt#eq6.9@L3906-L3908 | Psi(y)=G(iy)=1-eps(iy) (2.5), (6.9)
+EDGE: def:laplacePhi | source/paper.txt#eq6.9@L3906-L3908 | Phi(y)=H(iy)=1-delta(iy) (2.5), (6.9)
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -11755,9 +11756,9 @@ EDGE: prop:1.7.iii | source/paper.txt#eq6.10@L3696-L3697 | X>=-1, the exponentia
 EDGE: prop:1.7.iv | source/paper.txt#eq6.10@L3712-L3716 | X non-constant, hypothesis of Lemma A.8
 EDGE: prop:4.2.iii | source/paper.txt#eq6.10@L3696-L3697 | Y>=-1
 EDGE: prop:4.2.iv | source/paper.txt#eq6.10@L3712-L3716 | Y non-constant
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -11795,9 +11796,9 @@ EDGE: prop:1.7.iv | source/paper.txt#eq6.10@L3712-L3716 | X non-constant
 EDGE: prop:4.2.iii | source/paper.txt#eq6.10@L3696-L3697 | Y>=-1
 EDGE: prop:4.2.iv | source/paper.txt#eq6.10@L3712-L3716 | Y non-constant
 EDGE: eq:3.3 | source/paper.txt#eq6.10@L3712-L3716 | principal Log
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -11824,9 +11825,9 @@ ROUTE_FOR: -
 EDGE: eq:6.9 | source/paper.txt#eq6.10@L3700-L3724 | eps, delta are holomorphic on the half-disc
 EDGE: eq:6.10#route-paper | source/paper.txt#eq6.10@L3700-L3724 | alternative route: route-paper
 EDGE: eq:6.10#route-explicit | source/paper.txt#eq6.10@L3700-L3724 | alternative route: route-explicit
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -11858,9 +11859,9 @@ EDGE: prop:6.2 | source/paper.txt#lem6.5-proof@L3752-L3763 | arg(eps/delta-bar) 
 EDGE: eq:6.2 | source/paper.txt#lem6.5-proof@L3752-L3757 | delta(t)=conj(delta-bar(t)), so arg(delta)=-arg(delta-bar)
 EDGE: eq:3.2 | source/paper.txt#lem6.5-proof@L3752-L3763 | principal argument; theta not on the cut so arg is continuous at lambda
 EDGE: eq:6.2#nonvanishing | source/paper.txt#lem6.5-proof@L3745-L3751 | eps(t), delta-bar(t) != 0 on (-r,r)\{0}
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -11888,9 +11889,9 @@ EDGE: lem:6.5#arg-bookkeeping | source/paper.txt#lem6.5-step1@L3796-L3812 | (6.1
 EDGE: eq:6.9 | source/paper.txt#lem6.5-step1@L3808-L3816 | continuity of zeta_p on D^+ and compactness of [s,r0-s]
 EDGE: eq:3.2 | source/paper.txt#lem6.5-step1@L3797-L3808 | principal arg; sectors lie in the slit plane
 EDGE: eq:3.3 | source/paper.txt#lem6.5-step1@L3808-L3816 | Log continuous on the sector
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -11917,9 +11918,9 @@ ROUTE_FOR: -
 EDGE: lem:6.5#sector-neighbourhood | source/paper.txt#lem6.5-step1@L3817-L3825 | zeta_p(U_s) in S_+ so Log(zeta_p) is holomorphic on U_s^o
 EDGE: eq:6.10 | source/paper.txt#lem6.5-step1@L3826-L3844 | e^{Lzeta_p}=zeta_p on D^o
 EDGE: eq:3.3 | source/paper.txt#lem6.5-step1@L3817-L3844 | principal Log, continuous on S_+
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -11945,9 +11946,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:6.5#integer-constant | source/paper.txt#lem6.5-step1@L3845-L3852 | the formula (6.17) on each interval
 EDGE: lem:6.5#arg-bookkeeping | source/paper.txt#lem6.5-step1@L3854-L3859 | (6.12) turns (6.18) into the asymptotic expansion
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -11968,15 +11969,14 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: lem:6.5#independence-of-s, lem:6.5#arg-bookkeeping, eq:6.2
+DEPS: lem:6.5#independence-of-s, lem:6.5#arg-bookkeeping
 ROUTES: -
 ROUTE_FOR: -
-EDGE: lem:6.5#independence-of-s | source/paper.txt#lem6.5-step2@L3860-L3866 | the same argument as Step 1 with -theta
+EDGE: lem:6.5#independence-of-s | source/paper.txt#lem6.5-step2@L3860-L3866 | the same argument as Step 1 with -theta, on [-r0+s,-s]
 EDGE: lem:6.5#arg-bookkeeping | source/paper.txt#lem6.5-step2@L3860-L3871 | (6.13) replaces (6.12)
-EDGE: eq:6.2 | source/paper.txt#lem6.5-step2@L3860-L3866 | zeta_p(-t)=conj(zeta_p(t)) (real coefficients)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12004,9 +12004,9 @@ EDGE: lem:6.5#sector-neighbourhood | source/paper.txt#lem6.5-step1@L3796-L3816 |
 EDGE: lem:6.5#integer-constant | source/paper.txt#lem6.5-step1@L3817-L3844 | n_s via connectedness
 EDGE: lem:6.5#independence-of-s | source/paper.txt#lem6.5-step1@L3845-L3859 | n independent of s
 EDGE: lem:6.5#negative-axis | source/paper.txt#lem6.5-step2@L3860-L3871 | m on the negative axis
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12039,9 +12039,9 @@ EDGE: eq:6.9 | source/paper.txt#lem6.5@L3728-L3743 | eps, delta as in (6.9)
 EDGE: eq:3.2 | source/paper.txt#lem6.5@L3728-L3743 | principal argument
 EDGE: eq:3.3 | source/paper.txt#lem6.5@L3728-L3743 | principal Log is continuous on the slit plane, so the explicit branch is continuous on D^+
 EDGE: prop:6.2 | source/paper.txt#lem6.5@L3728-L3743 | the sum Arg eps+Arg delta in (-pi,pi) equals the principal argument theta+o(a^eta) of eps/delta-bar
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12071,9 +12071,9 @@ EDGE: eq:6.9 | source/paper.txt#lem6.5-proof@L3745-L3747 | continuity of zeta_p 
 EDGE: prop:6.2 | source/paper.txt#lem6.5@L3728-L3743 | theta=arg(lambda)
 EDGE: lem:6.5#route-paper | source/paper.txt#lem6.5@L3728-L3743 | alternative route: route-paper
 EDGE: lem:6.5#route-explicit | source/paper.txt#lem6.5@L3728-L3743 | alternative route: route-explicit
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12102,9 +12102,9 @@ EDGE: eq:6.9 | source/paper.txt#lem6.6-proof@L3894-L3899 | eps, delta continuous
 EDGE: lem:A.1 | source/paper.txt#lem6.6-proof@L3894-L3899 | continuity on D^+
 EDGE: lem:A.3 | source/paper.txt#lem6.6-proof@L3894-L3899 | eps, delta != 0 on the real axis near 0
 EDGE: eq:6.2#nonvanishing | source/paper.txt#lem6.6-proof@L3894-L3899 | delta != 0 near 0
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12131,9 +12131,9 @@ ROUTE_FOR: -
 EDGE: prop:6.2 | source/paper.txt#lem6.6-proof@L3900-L3908 | (6.7) for the ratio of moduli
 EDGE: eq:1.7 | source/paper.txt#lem6.6-proof@L3900-L3910 | sigma_L, sigma_R>0
 EDGE: eq:6.10 | source/paper.txt#lem6.6-proof@L3892-L3894 | Re Lzeta_r=log abs(zeta_r)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12159,9 +12159,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:6.6#extension | source/paper.txt#lem6.6-proof@L3892-L3899 | continuous extension
 EDGE: lem:6.6#log-taylor | source/paper.txt#lem6.6-proof@L3900-L3910 | the asymptotic formula
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12189,9 +12189,9 @@ EDGE: eq:6.10 | source/paper.txt#eq6.20@L3929-L3945 | Lzeta_p
 EDGE: lem:6.5 | source/paper.txt#eq6.20@L3944-L3948 | n, m and continuity of Lzeta_p on D^+
 EDGE: rem:6.4 | source/paper.txt#eq6.20@L3944-L3946 | theta=theta_+=arg(lambda_+) in (pi/2,pi)
 EDGE: eq:3.3 | source/paper.txt#eq6.20@L3929-L3945 | principal Log(-iz)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12217,9 +12217,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:6.10 | source/paper.txt#eq6.21@L3929-L3945 | Lzeta_r
 EDGE: eq:1.7 | source/paper.txt#eq6.21@L3929-L3945 | sigma_L/sigma_R>0
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12247,9 +12247,9 @@ EDGE: eq:6.20 | source/paper.txt#eq6.22@L3946-L3948 | T1 holomorphic on D^o
 EDGE: eq:6.21 | source/paper.txt#eq6.22@L3946-L3948 | T2 holomorphic on D^o
 EDGE: lem:6.5 | source/paper.txt#eq6.22@L3946-L3948 | T1 extends continuously to D^+
 EDGE: lem:6.6 | source/paper.txt#eq6.22@L3946-L3948 | Re T2 extends continuously to D^+
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12277,9 +12277,9 @@ EDGE: eq:6.22 | source/paper.txt#eq6.22-boundary@L3953-L3958 | T1=U1+iV1 and T2=
 EDGE: lem:6.5 | source/paper.txt#eq6.22-boundary@L3953-L3966 | Lzeta_p on the real axis
 EDGE: lem:6.6 | source/paper.txt#eq6.22-boundary@L3953-L3971 | Re Lzeta_r on the real axis
 EDGE: eq:3.2 | source/paper.txt#eq6.22-boundary@L3958-L3964 | arg(-it)=-sgn(t) pi/2
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12307,9 +12307,9 @@ EDGE: lem:6.5 | source/paper.txt#lem6.7-proof@L3978-L3981 | V1(t)=o(a^eta) near 
 EDGE: lem:6.6 | source/paper.txt#lem6.7-proof@L3978-L3981 | U2(t)=o(a^eta) near 0
 EDGE: eq:6.22#boundary-values | source/paper.txt#lem6.7-proof@L3978-L3981 | V1 and U2 in terms of Lzeta_p and Lzeta_r
 EDGE: eq:6.2#nonvanishing | source/paper.txt#lem6.7-proof@L3978-L3981 | a(t) bounded below on compact subintervals away from 0
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12337,9 +12337,9 @@ EDGE: lem:6.7#boundary-estimate | source/paper.txt#lem6.7-proof@L3978-L3981 | (6
 EDGE: lem:6.3 | source/paper.txt#lem6.7-proof@L3982-L3984 | g, h have finite mean
 EDGE: eq:6.1 | source/paper.txt#lem6.7-proof@L3985-L3992 | eps(t)=E[1-e^{itX}]
 EDGE: eq:6.2 | source/paper.txt#lem6.7-proof@L3985-L3992 | delta-bar(t)=1-H(-t)=E[1-e^{-itY}]
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12365,9 +12365,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:6.7#boundary-estimate | source/paper.txt#lem6.7@L3978-L3981 | (6.23)
 EDGE: lem:6.7#linear-bound | source/paper.txt#lem6.7@L3982-L3992 | (6.24)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12393,9 +12393,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:6.7 | source/paper.txt#eq6.25@L3993-L3998 | (6.24) gives the limits
 EDGE: eq:6.22 | source/paper.txt#eq6.25@L3993-L3998 | V1, U2 continuous on (-r0,r0)\{0}
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12422,9 +12422,9 @@ ROUTE_FOR: -
 EDGE: eq:6.20 | source/paper.txt#eq6.26@L3999-L4015 | T1(iy) with Log(-i(iy))=log y
 EDGE: eq:6.10 | source/paper.txt#eq6.26@L4009-L4013 | zeta_p=e^{Lzeta_p} so Re Lzeta_p(iy)=log abs(zeta_p(iy))
 EDGE: eq:3.3 | source/paper.txt#eq6.26@L3999-L4015 | Log(y)=log y for y>0
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12450,9 +12450,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:6.21 | source/paper.txt#eq6.27@L4016-L4018 | T2
 EDGE: eq:6.10 | source/paper.txt#eq6.27@L4016-L4018 | zeta_r=e^{Lzeta_r}
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12473,16 +12473,17 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: eq:6.10, lem:A.8, eq:6.20, eq:6.22
+DEPS: eq:6.10, lem:A.8, eq:6.20, eq:6.22, eq:6.25
 ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:6.10 | source/paper.txt#prop6.8-proof@L4040-L4046 | Lzeta_p=Leps+Ldelta
-EDGE: lem:A.8 | source/paper.txt#prop6.8-proof@L4040-L4046 | Im Leps, Im Ldelta bounded on D^o (for the explicit branch the same bound holds, constant shift)
-EDGE: eq:6.20 | source/paper.txt#prop6.8-proof@L4040-L4046 | V1=Im T1
-EDGE: eq:6.22 | source/paper.txt#prop6.8-proof@L4040-L4046 | V1 continuous on D^+, hence bounded near the boundary by (ii)
-TOPOLOGY_STATUS: PROPOSED
+EDGE: lem:A.8 | source/paper.txt#prop6.8-proof@L4043-L4045 | Im Leps, Im Ldelta bounded on D^o (for the explicit branch the same bound holds, constant shift)
+EDGE: eq:6.20 | source/paper.txt#prop6.8-proof@L4038-L4042 | V1=Im T1
+EDGE: eq:6.22 | source/paper.txt#prop6.8-proof@L4038-L4040 | V1=Im T1 as in (6.22)
+EDGE: eq:6.25 | source/paper.txt#prop6.8-proof@L4044-L4045 | V1 bounded on the real axis (item (ii)), hence bounded on D^+ = D^o union (-r0,r0)\{0}
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12510,9 +12511,9 @@ EDGE: eq:6.22 | source/paper.txt#prop6.8-proof@L4036-L4038 | (i): V1=Im T1 harmo
 EDGE: eq:6.25 | source/paper.txt#prop6.8-proof@L4039-L4040 | (ii): V1 continuous and bounded on (-r0,r0)
 EDGE: prop:6.8#V1-bounded | source/paper.txt#prop6.8-proof@L4040-L4046 | (iii): V1 bounded
 EDGE: lem:6.7 | source/paper.txt#prop6.8-proof@L4049-L4055 | (iv): (6.24)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12541,9 +12542,9 @@ EDGE: prop:5.7.b | source/paper.txt#prop6.8-proof@L4034-L4034 | gradient bound w
 EDGE: prop:6.8#apply-5.7 | source/paper.txt#prop6.8-proof@L4034-L4056 | verification of (i)-(iv)
 EDGE: def:halfDiskOpen | source/paper.txt#prop6.8@L4028-L4033 | D^o
 EDGE: def:halfDiskPunctured | source/paper.txt#prop6.8@L4028-L4033 | D^+
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12571,9 +12572,9 @@ EDGE: eq:6.10 | source/paper.txt#prop6.9-proof@L4068-L4074 | Lzeta_r=Leps-Ldelta
 EDGE: lem:A.8 | source/paper.txt#prop6.9-proof@L4068-L4074 | logarithmic bounds (A.10) on Re Leps, Re Ldelta
 EDGE: eq:6.21 | source/paper.txt#prop6.9-proof@L4068-L4074 | U2=Re T2
 EDGE: eq:6.25 | source/paper.txt#prop6.9-proof@L4068-L4074 | extension to D^+ via item (ii)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12600,9 +12601,9 @@ ROUTE_FOR: -
 EDGE: eq:6.22 | source/paper.txt#prop6.9-proof@L4064-L4065 | (i)
 EDGE: eq:6.25 | source/paper.txt#prop6.9-proof@L4066-L4067 | (ii)
 EDGE: prop:6.9#U2-growth | source/paper.txt#prop6.9-proof@L4068-L4074 | (iii)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12630,9 +12631,9 @@ EDGE: prop:5.7.a | source/paper.txt#prop6.9-proof@L4062-L4062 | first part of Pr
 EDGE: prop:6.9#apply-5.7 | source/paper.txt#prop6.9-proof@L4062-L4075 | verification of the hypotheses
 EDGE: def:halfDiskOpen | source/paper.txt#prop6.9@L4057-L4061 | D^o
 EDGE: def:halfDiskPunctured | source/paper.txt#prop6.9@L4057-L4061 | D^+
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12659,9 +12660,9 @@ ROUTE_FOR: -
 EDGE: ext:standard-cauchy-riemann | source/paper.txt#lem6.10-proof@L4082-L4086 | Cauchy-Riemann equations: gradients of real and imaginary parts of a holomorphic function have equal modulus
 EDGE: eq:6.22 | source/paper.txt#lem6.10-proof@L4082-L4083 | T1=U1+iV1 holomorphic on D^o
 EDGE: prop:6.8 | source/paper.txt#lem6.10-proof@L4086-L4090 | gradient bound for V1
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12686,9 +12687,9 @@ DEPS: lem:6.10#cauchy-riemann-gradient
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:6.10#cauchy-riemann-gradient | source/paper.txt#lem6.10-proof@L4091-L4100 | gradient bound along the imaginary axis
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12714,9 +12715,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: prop:6.9 | source/paper.txt#lem6.10-proof@L4101-L4101 | U2 extends continuously to D^+ union {0}
 EDGE: eq:6.25 | source/paper.txt#lem6.10-proof@L4101-L4101 | U2(0)=lim U2(t)=0 on the real axis
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12742,9 +12743,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:6.10#cauchy-limit | source/paper.txt#lem6.10-proof@L4091-L4100 | existence of c1
 EDGE: lem:6.10#U2-limit | source/paper.txt#lem6.10-proof@L4101-L4101 | limit of U2
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12771,9 +12772,9 @@ ROUTE_FOR: -
 EDGE: lem:6.10 | source/paper.txt#prop2.3-proof@L4103-L4121 | limits c1 and 0 of U1(iy), U2(iy)
 EDGE: eq:6.26 | source/paper.txt#prop2.3-proof@L4111-L4121 | U1(iy) in terms of abs(zeta_p(iy))
 EDGE: eq:6.27 | source/paper.txt#prop2.3-proof@L4111-L4121 | U2(iy) in terms of abs(zeta_r(iy))
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12802,9 +12803,9 @@ EDGE: eq:6.9 | source/paper.txt#prop2.3-proof@L4140-L4145 | eps(iy)=1-G(iy)=1-E[
 EDGE: ext:standard-jensen | source/paper.txt#prop2.3-proof@L4140-L4145 | Jensen's inequality for the convex function x -> e^{-yx}
 EDGE: prop:1.7.iii | source/paper.txt#prop2.3-proof@L4140-L4145 | X>=-1 so the exponential moment is finite
 EDGE: prop:4.2.iii | source/paper.txt#prop2.3-proof@L4140-L4145 | Y>=-1
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12831,10 +12832,10 @@ ROUTE_FOR: -
 EDGE: prop:2.3#log-limits | source/paper.txt#prop2.3-proof@L4146-L4155 | (6.28), (6.29)
 EDGE: prop:2.3#iy-signs | source/paper.txt#prop2.3-proof@L4140-L4150 | signs: the square roots are taken with the minus sign
 EDGE: eq:6.9 | source/paper.txt#prop2.3-proof@L4136-L4140 | zeta_p(iy)=eps(iy)delta(iy), zeta_r(iy)=eps(iy)/delta(iy)
-EDGE: eq:3.1 | source/paper.txt#eq-3.1@L1343-L1354 | square-root convention used for the roots in the imaginary-axis asymptotics
-TOPOLOGY_STATUS: PROPOSED
+EDGE: eq:3.1 | source/paper.txt#prop2.3-proof@L4146-L4155 | square-root convention (3.1) for the roots in (6.30)-(6.31) (positive reals, so the positive root)
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12861,9 +12862,9 @@ ROUTE_FOR: -
 EDGE: prop:2.3#eps-delta-asymptotics | source/paper.txt#prop2.3-proof@L4163-L4170 | (6.30): eps(iy)=-c y^alpha+o(y^alpha)
 EDGE: prop:1.7.iii | source/paper.txt#prop2.3-proof@L4178-L4181 | X(1)-X(0)+1>=0 a.s.
 EDGE: def:laplacePsi | source/paper.txt#prop2.3-proof@L4170-L4173 | Psi(y)=E[e^{-y(X(1)-X(0))}]=1-eps(iy)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12892,9 +12893,9 @@ EDGE: lem:6.3 | source/paper.txt#prop2.3-proof@L4186-L4188 | E[X(1)-X(0)]=0
 EDGE: prop:1.7.iv | source/paper.txt#prop2.3-proof@L4194-L4196 | support of X(1)-X(0) is not a singleton
 EDGE: ext:standard-fatou | source/paper.txt#prop2.3-proof@L4188-L4194 | Fatou's lemma applied to F_y(X(1)-X(0))
 EDGE: def:laplacePsi | source/paper.txt#prop2.3-proof@L4188-L4194 | E[e^{-yX}]=Psi(y)=1-eps(iy)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12921,9 +12922,9 @@ ROUTE_FOR: -
 EDGE: lem:6.5 | source/paper.txt#prop2.3-proof@L4156-L4162 | n, m of Lemma 6.5 depend on the chosen logarithms
 EDGE: eq:6.10 | source/paper.txt#prop2.3-proof@L4156-L4162 | choice of logarithms
 EDGE: eq:6.20 | source/paper.txt#prop2.3-proof@L4156-L4162 | T1 is built from Lzeta_p, n, m
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12950,9 +12951,9 @@ ROUTE_FOR: prop:2.3#m-minus-n
 EDGE: prop:2.3#exclude-alpha-lt-1 | source/paper.txt#prop2.3-proof@L4163-L4181 | alpha>=1
 EDGE: prop:2.3#exclude-alpha-gt-2 | source/paper.txt#prop2.3-proof@L4182-L4196 | alpha<=2
 EDGE: rem:6.4 | source/paper.txt#prop2.3-proof@L4156-L4159 | theta=arccos(rho) in (pi/2,pi), so (m-n) in [1+theta/pi, 2+theta/pi] contains only the integer 2
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -12983,9 +12984,9 @@ EDGE: lem:A.3 | source/paper.txt#prop2.3-proof@L4156-L4162 | non-vanishing on th
 EDGE: lem:A.4 | source/paper.txt#prop2.3-proof@L4156-L4162 | Re eps>=0 on the real axis
 EDGE: lem:6.5#arg-bookkeeping | source/paper.txt#prop2.3-proof@L4156-L4162 | Arg eps+Arg delta=arg(zeta_p) on both sides of 0
 EDGE: rem:6.4 | source/paper.txt#prop2.3-proof@L4156-L4162 | theta=theta_+
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -13012,9 +13013,9 @@ ROUTE_FOR: -
 EDGE: rem:6.4 | source/paper.txt#prop2.3-proof@L4156-L4159 | theta=theta_+=arccos(rho)
 EDGE: prop:2.3#m-minus-n#route-exclusion | source/paper.txt#prop2.3-proof@L4156-L4196 | alternative route: route-exclusion
 EDGE: prop:2.3#m-minus-n#route-explicit | source/paper.txt#prop2.3-proof@L4156-L4196 | alternative route: route-explicit
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -13044,9 +13045,9 @@ EDGE: eq:1.10#gamma-exists | source/paper.txt#prop2.3-proof@L4156-L4162 | rho=-c
 EDGE: def:rhoOfGamma | source/paper.txt#prop2.3-proof@L4156-L4162 | rho(gamma)=-cos(gamma^2 pi/4)
 EDGE: def:gammaOf | source/paper.txt#prop2.3-proof@L4156-L4162 | gamma=gamma(rho)
 EDGE: def:dS | source/paper.txt#prop2.3-proof@L4156-L4162 | d_S=2+gamma^2/2
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -13075,9 +13076,9 @@ EDGE: prop:2.3#theta-value | source/paper.txt#prop2.3-proof@L4156-L4162 | expone
 EDGE: eq:6.9 | source/paper.txt#prop2.3-proof@L4103-L4105 | Psi(y)=1-eps(iy), Phi(y)=1-delta(iy)
 EDGE: def:dS | source/paper.txt#prop2.3-proof@L4156-L4162 | d_S
 EDGE: eq:1.7 | source/paper.txt#prop2.3-proof@L4146-L4155 | sigma_L, sigma_R in c_s and in (2.7)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -13101,9 +13102,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -13128,9 +13129,9 @@ DEPS: ext:bgt87-thm8.1.6
 ROUTES: -
 ROUTE_FOR: lem:6.11
 EDGE: ext:bgt87-thm8.1.6 | source/paper.txt#lem6.11@L4203-L4203 | the cited Tauberian theorem gives the tail asymptotics
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -13155,9 +13156,9 @@ DEPS: ext:dlqg1-tauberian
 ROUTES: -
 ROUTE_FOR: lem:6.11
 EDGE: ext:dlqg1-tauberian | source/paper.txt#lem6.11@L4203-L4214 | DLQG1 Laplace-Tauberian chain (Karamata and monotone-density pieces, tendsto_tail_laplace_of_pgf_defect)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -13183,9 +13184,9 @@ ROUTES: lem:6.11#route-bgt87, lem:6.11#route-dlqg1
 ROUTE_FOR: -
 EDGE: lem:6.11#route-bgt87 | source/paper.txt#lem6.11@L4203-L4214 | alternative route: route-bgt87
 EDGE: lem:6.11#route-dlqg1 | source/paper.txt#lem6.11@L4203-L4214 | alternative route: route-dlqg1
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -13215,9 +13216,9 @@ EDGE: def:dS | source/paper.txt#thm1.9-vb-1.18@L4216-L4221 | d_S=2+gamma^2/2, so
 EDGE: def:laplacePsi | source/paper.txt#thm1.9-vb-1.18@L4216-L4219 | E[e^{-y(X+1)}]=e^{-y}Psi(y)
 EDGE: prop:1.7.iii | source/paper.txt#thm1.9-vb-1.18@L4216-L4219 | X(1)-X(0)+1>=0, integer valued
 EDGE: eq:2.4#support-sdp | source/paper.txt#thm1.9-vb-1.18@L4216-L4219 | support on Z>=-1
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -13246,9 +13247,9 @@ EDGE: prop:2.3 | source/paper.txt#eq6.33@L4222-L4224 | the Laplace expansion (2.
 EDGE: def:laplacePhi | source/paper.txt#eq6.33@L4222-L4224 | E[e^{-y(Y+1)}]=e^{-y}Phi(y)
 EDGE: prop:4.2.iii | source/paper.txt#eq6.33@L4222-L4224 | Y(1)-Y(0)+1>=0
 EDGE: thm:1.9.vb#eq1.18 | source/paper.txt#eq6.33@L4222-L4224 | same relation c_S=c_s(d_S/2-1)/Gamma(2-d_S/2)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -13272,9 +13273,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -13299,9 +13300,9 @@ DEPS: lem:6.12#reduction
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:6.12#reduction | source/paper.txt#lem6.12-step1@L4247-L4251 | large-parameter regime
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -13327,9 +13328,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:6.12#reduction | source/paper.txt#lem6.12-step1@L4274-L4281 | theta t>=1
 EDGE: lem:6.12#truncation | source/paper.txt#lem6.12-step1@L4259-L4273 | definition of W_l, W^_l
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -13350,15 +13351,16 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: ext:dl01-bennett, lem:6.12#truncated-variance, lem:6.12#truncation
+DEPS: ext:dl01-bennett, lem:6.12#truncated-variance, lem:6.12#truncation, lem:6.12#reduction
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:dl01-bennett | source/paper.txt#lem6.12-step1@L4283-L4290 | Bennett's inequality [DL01, Exercise 2.2 in Section 2.6]
 EDGE: lem:6.12#truncated-variance | source/paper.txt#lem6.12-step1@L4274-L4283 | variance bound V and the bound W^_l<=C theta t
 EDGE: lem:6.12#truncation | source/paper.txt#lem6.12-step1@L4252-L4273 | reduction of the upper tail to the centered truncated sum (6.35)-(6.37)
-TOPOLOGY_STATUS: PROPOSED
+EDGE: lem:6.12#reduction | source/paper.txt#lem6.12-step1@L4301-L4312 | "m sufficiently large" and "increasing the lower bound on t^alpha/m": the large-parameter regime
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -13382,9 +13384,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -13410,9 +13412,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:6.39 | source/paper.txt#lem6.12-step2@L4379-L4388 | exponential moment bound in Markov's inequality
 EDGE: lem:6.12#reduction | source/paper.txt#lem6.12-step2@L4400-L4416 | reduction to large t^alpha/m
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -13438,9 +13440,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:6.12#bennett-bound | source/paper.txt#lem6.12-proof@L4247-L4335 | upper tail (Step 1)
 EDGE: lem:6.12#lower-tail | source/paper.txt#lem6.12-proof@L4336-L4416 | lower tail (Step 2)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -13477,9 +13479,9 @@ EDGE: prop:4.2.ii | source/paper.txt#vb-step1@L4426-L4427 | identically distribu
 EDGE: prop:4.2.iii | source/paper.txt#vb-step1@L4426-L4427 | Y_r in Z>=0
 EDGE: prop:4.2.v | source/paper.txt#vb-step1@L4426-L4427 | independence of Y' and X' restricted to [0,infinity)
 EDGE: rem:2.4 | source/paper.txt#vb-step1@L4432-L4434 | c_S = c_s (d_S/2-1)/Gamma(2-d_S/2) "as in Remark 2.4"
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -13506,9 +13508,9 @@ ROUTE_FOR: -
 EDGE: cor:4.8 | source/paper.txt#vb-step1@L4437-L4445 | -Y'(A)+X'(B) with (Y',X') independent of the events and (A,B)
 EDGE: thm:1.9.vb#step1-notation | source/paper.txt#vb-step1@L4437-L4445 | definition of T_b, S_a in terms of X', Y'
 EDGE: prop:4.5 | source/paper.txt#vb-step1@L4451-L4458 | law of the events, hence of (A,B)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -13535,9 +13537,9 @@ ROUTE_FOR: -
 EDGE: thm:1.9.vb#step1-notation | source/paper.txt#vb-step2@L4460-L4463 | i.i.d. X_s, Y_r with the regularly varying tails of Step 1
 EDGE: thm:1.9.va#step2-lower | source/paper.txt#vb-step2@L4460-L4463 | template: P(S_a>k)>=1-(1-P_Y(k))^a ~ a P_Y(k) from max_r Y_r>k
 EDGE: thm:1.9.va#step2-upper | source/paper.txt#vb-step2@L4460-L4463 | template: truncation upper bound a P_Y((1-eps)k)+C(a,2)P_Y(eps k/(a-1))^2
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -13565,9 +13567,9 @@ EDGE: thm:1.9.vb#step1-mixture | source/paper.txt#vb-step2@L4466-L4468 | conditi
 EDGE: eq:6.40 | source/paper.txt#vb-step2@L4469-L4475 | tails of T_b and S_a for fixed b, a
 EDGE: thm:1.9.va#step3-left | source/paper.txt#vb-step2@L4470-L4482 | template: the argument for (5.45), here with S, T roles swapped and a shift
 EDGE: eq:5.45 | source/paper.txt#vb-step2@L4470-L4482 | template: upper bound by dropping the independent non-negative variable, lower bound P(T_b>(1+eps)k)P(S_a<=eps k)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -13588,7 +13590,7 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: lem:6.12, lem:6.3, thm:1.9.vb#step1-mixture, thm:1.9.vb#eq1.18, eq:6.33, prop:1.7.iii, prop:4.2.iii
+DEPS: lem:6.12, lem:6.3, thm:1.9.vb#step1-notation, thm:1.9.vb#step1-mixture, thm:1.9.vb#eq1.18, eq:6.33, prop:1.7.iii, prop:4.2.iii, def:dS
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:6.12 | source/paper.txt#vb-step3@L4490-L4510 | (6.34) for the centered variables with alpha=d_S/2 in (1,2)
@@ -13598,9 +13600,11 @@ EDGE: thm:1.9.vb#eq1.18 | source/paper.txt#vb-step3@L4490-L4492 | tail bound P(Z
 EDGE: eq:6.33 | source/paper.txt#vb-step3@L4490-L4492 | tail bound for Y(1)-Y(0)
 EDGE: prop:1.7.iii | source/paper.txt#vb-step3@L4494-L4496 | bounded below by -1
 EDGE: prop:4.2.iii | source/paper.txt#vb-step3@L4494-L4496 | bounded below by -1
-TOPOLOGY_STATUS: PROPOSED
+EDGE: thm:1.9.vb#step1-notation | source/paper.txt#vb-step3@L4490-L4492 | X_s-1=X'(s)-X'(s-1), Y_r-1=Y'(r)-Y'(r-1): the i.i.d. variables to which Lemma 6.12 is applied
+EDGE: def:dS | source/paper.txt#vb-step3@L4486-L4489 | alpha:=d_S/2 in (1,2) (hypothesis alpha in (1,2) of Lemma 6.12)
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -13629,9 +13633,9 @@ EDGE: thm:1.9.vb#step3-uniform-bound | source/paper.txt#vb-step3@L4518-L4525 | d
 EDGE: thm:1.9.va#step4-moments-AB | source/paper.txt#vb-step3@L4526-L4532 | E[A], E[B] and integrability of A+B: the same direct computation as in section 5.4
 EDGE: thm:1.9.vb#step1-mixture | source/paper.txt#vb-step3@L4532-L4545 | the unconditional probability is the mixture over the law of (A,B)
 EDGE: ext:standard-dominated-convergence | source/paper.txt#vb-step3@L4532-L4545 | dominated convergence for the countable mixture
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -13662,9 +13666,9 @@ EDGE: prop:1.7.i | source/paper.txt#vb-step4@L4562-L4566 | X' has independent in
 EDGE: prop:1.7.ii | source/paper.txt#vb-step4@L4562-L4566 | X' has identically distributed increments
 EDGE: prop:4.2.i | source/paper.txt#vb-step4@L4562-L4566 | Y' has independent increments
 EDGE: prop:4.2.ii | source/paper.txt#vb-step4@L4562-L4566 | Y' has identically distributed increments
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -13690,9 +13694,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.9.vb#eq1.18 | source/paper.txt#vb-proof@L4216-L4221 | (1.18) with c_S=c_s(d_S/2-1)/Gamma(2-d_S/2)>0
 EDGE: thm:1.9.vb#step3-dominated | source/paper.txt#vb-proof@L4526-L4545 | (1.19)-(1.20) with the constants (1.21)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -13718,9 +13722,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:6.3 | source/paper.txt#vb-step4@L4551-L4553 | E[X(1)-X(0)]=0 (Lemma 6.3)
 EDGE: thm:1.9.vb#step4-centered | source/paper.txt#vb-step4@L4546-L4569 | E[X(0)-X(-1)]=0
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -13744,9 +13748,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -13770,9 +13774,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -13796,9 +13800,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -13822,9 +13826,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -13848,9 +13852,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -13874,9 +13878,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -13900,9 +13904,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -19319,13 +19323,13 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * Total nodes: **666**
 * Frozen anchors: **97**
 * Versioned statement contracts: **666**
-* Total edges: **1978**
+* Total edges: **1982**
 * Root-closure nodes: **666**
 * Dependency leaves in root closure: **98**
 * Assumption boundary leaves: **2**
 * External boundary leaves: **65**
 * Alternative routes: **23**
-* Topology review queue: **285**
+* Topology review queue: **190**
 * Explicit source gaps: **115**
 * Coverage items: **780**; excluded: **176**
 
@@ -19495,24 +19499,6 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `def:uTiltedLaw` [PROPOSED] — uTiltedLaw: the U-left-tilted marked map law (7.7) of Definition 7.2
 * `def:uTiltedMass` [PROPOSED] — uTiltedMass: the unnormalized weight (U(j)-U(j-1)) c^{s(m)} prod omega^{f(m)} of (7.7)
 * `def:uTiltedTotal` [PROPOSED] — uTiltedTotal: the normalizing constant C_r of (7.7)
-* `eq:6.1` [PROPOSED] — Laws f, g, h and characteristic functions G, H (SDP case)
-* `eq:6.10` [PROPOSED] — Choice of logarithms Leps, Ldelta on D^o; Lzeta_p=Leps+Ldelta, Lzeta_r=Leps-Ldelta
-* `eq:6.10#route-explicit` [PROPOSED] — Choice of logarithms via the explicit branch L_eps = 2 Log z + Log(eps/z^2) (AUTO-6)
-* `eq:6.10#route-paper` [PROPOSED] — Choice of logarithms via abstract holomorphic logarithms (Lemma A.8), paper route
-* `eq:6.2` [PROPOSED] — Defects eps(t)=1-G(t) and delta-bar(t)=1-conj(H(t))=1-H(-t)
-* `eq:6.2#nonvanishing` [PROPOSED] — Non-vanishing of eps and delta-bar near 0
-* `eq:6.20` [PROPOSED] — Definition of T1
-* `eq:6.21` [PROPOSED] — Definition of T2
-* `eq:6.22` [PROPOSED] — T1=U1+iV1, T2=U2+iV2: harmonic parts and continuity on D^+
-* `eq:6.22#boundary-values` [PROPOSED] — Boundary values of V1 and U2 on the real axis
-* `eq:6.25` [PROPOSED] — lim V1(t)=0 and lim U2(t)=0; continuous bounded extensions to (-r0,r0)
-* `eq:6.26` [PROPOSED] — U1 on the imaginary axis (6.26)
-* `eq:6.27` [PROPOSED] — U2 on the imaginary axis (6.27)
-* `eq:6.3` [PROPOSED] — Functional equation E[(1-eps)^R (1-delta-bar)^{-L}]=1
-* `eq:6.33` [PROPOSED] — Tail of Y(1)-Y(0): P(Y(1)-Y(0)>k)=(sigma_R/sigma_L) c_S k^{-d_S/2}+o(k^{-d_S/2})
-* `eq:6.39` [PROPOSED] — Exponential moment bound E[e^{-lambda Z_1}]<=e^{C lambda^alpha} for lambda in (0,1] (6.39)
-* `eq:6.40` [PROPOSED] — Tail asymptotics of T_m and S_m for fixed m in N0
-* `eq:6.9` [PROPOSED] — Extension of G,H to the closed upper half-plane; eps(z)=1-G(z), delta(z)=1-H(z)
 * `eq:7.1` [PROPOSED] — Strict descending ladder process (H,T) of L restricted to [0,inf) (7.1)
 * `eq:7.11` [PROPOSED] — tau^_r^R = min{n >= 0 : R^(n) = -r} (7.11)
 * `eq:7.2` [PROPOSED] — Time tau_k at which x_k is the initial vertex of the active edge (7.2)
@@ -19520,65 +19506,22 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `eq:7.6` [PROPOSED] — U(x)/x -> c_U in (0,inf) (7.6)
 * `eq:7.8` [PROPOSED] — M = sup_l (l+1)/U(l) + sup_l U(l)/(l+1) < infinity (7.8)
 * `ext:bd94-conditioning` [PROPOSED] — [BD94]: random walk conditioned to stay non-negative
-* `ext:bgt87-thm8.1.6` [PROPOSED] — BGT87 Theorem 8.1.6: Tauberian theorem for Laplace transforms with 1+nu expansion
 * `ext:bgw26a-lem2.18` [PROPOSED] — [BGW26a, Lemma 2.18]: law of the KMSW image of the walk conditioned on E(r)
 * `ext:bgw26a-lem3.9` [PROPOSED] — [BGW26a, Lemma 3.9]: asymptotic linearity of the renewal function U
 * `ext:bgw26a-lem4.2` [PROPOSED] — [BGW26a, Lemma 4.2]: vertices of M_{0,inf} reachable from x_0
 * `ext:bgw26a-lem4.3` [PROPOSED] — [BGW26a, Lemma 4.3]: stopping-time characterization of tau_k
-* `ext:bgw26a-prop3.3` [PROPOSED] — [BGW26a, Proposition 3.3]: infinitely many cut vertices of the quadrant map
 * `ext:bgw26a-rem2.12` [PROPOSED] — [BGW26a, Remark 2.12]: boundary vertices of M_{n,inf} may have no outgoing edge
 * `ext:bgw26a-sec3.1` [PROPOSED] — [BGW26a, Section 3.1]: the conditioned walk as a Doob h-transform by U
 * `ext:chu01-thm8.4.7` [PROPOSED] — [Chu01, Theorem 8.4.7]: integrability of the overshoot at the first strict descending ladder time
-* `ext:dl01-bennett` [PROPOSED] — Bennett's inequality [DL01, Exercise 2.2 in Section 2.6]
-* `ext:dur19-thm3.3.18` [PROPOSED] — Durrett [Dur19, Theorem 3.3.18]: expansion of a characteristic function with finite mean
-* `ext:standard-cauchy-riemann` [PROPOSED] — Cauchy-Riemann equations for holomorphic functions
 * `ext:standard-continuous-mapping-theorem` [PROPOSED] — Continuous mapping theorem
 * `ext:standard-donsker` [PROPOSED] — Donsker invariance principle
-* `ext:standard-fatou` [PROPOSED] — Fatou's lemma
-* `ext:standard-jensen` [PROPOSED] — Jensen's inequality
 * `ext:standard-levy-regularity-spectrally-positive` [PROPOSED] — Regularity of 0 for spectrally positive stable Levy processes of unbounded variation
 * `ext:standard-optional-stopping` [PROPOSED] — Optional stopping theorem (bounded stopping time)
 * `ext:standard-portmanteau` [PROPOSED] — Portmanteau theorem
 * `ext:standard-skipfree-first-passage` [PROPOSED] — Standard fluctuation theory of downward skip-free random walks: first-passage times and oscillation
-* `ext:standard-slln` [PROPOSED] — Strong law of large numbers (including random walks with infinite positive mean bounded below)
 * `ext:standard-slutsky` [PROPOSED] — Slutsky lemma
 * `ext:standard-stable-law-scaling-tail` [PROPOSED] — Strict stable laws: scaling of iid sums and tail bound
 * `ext:standard-union-bound` [PROPOSED] — Union bound (finite subadditivity of probability)
-* `lem:6.1` [PROPOSED] — Asymptotic relation (6.4) for eps and delta-bar
-* `lem:6.1#expansion` [PROPOSED] — Expand (6.3) with the Taylor formula (5.6) at (R,-L) and take expectations
-* `lem:6.1#remainder` [PROPOSED] — The remainder is o(a^{2+eta}) in expectation (dominated convergence over atoms of nu)
-* `lem:6.10` [PROPOSED] — Limits of U1(iy) and U2(iy)
-* `lem:6.10#U2-limit` [PROPOSED] — lim_{y down to 0} U2(iy)=0
-* `lem:6.10#cauchy-limit` [PROPOSED] — U1(iy) is Cauchy as y down to 0, hence converges to a finite c1
-* `lem:6.10#cauchy-riemann-gradient` [PROPOSED] — Cauchy-Riemann: abs(grad U1)=abs(grad V1); abs(grad U1(iy))<=C y^{eta-1}
-* `lem:6.11` [PROPOSED] — Tauberian theorem (above one): E[e^{-yX}]=1-mu1 y+C y^{1+nu}+o implies P(X>R)~C nu/Gamma(1-nu) R^{-nu-1}
-* `lem:6.11#route-bgt87` [PROPOSED] — Lemma 6.11 via [BGT87, Theorem 8.1.6] (source route)
-* `lem:6.11#route-dlqg1` [PROPOSED] — Lemma 6.11 via the DLQG1 Laplace-Tauberian chain (integer-valued X, AUTO-3/AUTO-5)
-* `lem:6.12` [PROPOSED] — Maximal-type tail bound P(abs(sum_{l<=m} Z_l)>t)<=C m t^{-alpha}
-* `lem:6.12#bennett-bound` [PROPOSED] — Bennett's inequality and choice of theta: P(sum W^_l>t)<=m t^{-alpha} (6.38)
-* `lem:6.12#lower-tail` [PROPOSED] — Lower tail P(sum Z_l<-t)<=C m t^{-alpha} by Markov and the choice of lambda
-* `lem:6.12#reduction` [PROPOSED] — Trivial cases and large-parameter reduction (t^alpha/m large, theta t>=1)
-* `lem:6.12#truncated-variance` [PROPOSED] — E[W_l^2]<=C (theta t)^{2-alpha} and W^_l<=C theta t
-* `lem:6.12#truncation` [PROPOSED] — Truncation and centering: (6.35)-(6.37)
-* `lem:6.3` [PROPOSED] — Zero means: E[X(1)-X(0)]=0 and E[Y(1)-Y(0)]=0
-* `lem:6.3#case-split` [PROPOSED] — Cases a,b zero or non-zero all contradict (6.5)
-* `lem:6.3#char-fn-taylor` [PROPOSED] — G(t)=1+iat+o(t), eps(t)=-iat+o(t), delta-bar(t)=ibt+o(t) with a=E[X], b=E[Y]
-* `lem:6.3#cut-vertices` [PROPOSED] — Infinitely many cut vertices: X(k)<0 and Y(j)<0 for infinitely many k, j
-* `lem:6.3#mean-nonpositive` [PROPOSED] — E[X(1)-X(0)] <= 0 and E[Y(1)-Y(0)] <= 0 (law of large numbers with possibly infinite mean)
-* `lem:6.5` [PROPOSED] — Extension of Lzeta_p to D^+ and the integers n, m
-* `lem:6.5#arg-bookkeeping` [PROPOSED] — zeta_p never vanishes on D^+ and arg(zeta_p(t))=theta+o(a^eta) (t>0), =-theta+o(a^eta) (t<0)
-* `lem:6.5#independence-of-s` [PROPOSED] — n_s independent of s; Lzeta_p extends continuously to (0,r0) with (6.18)
-* `lem:6.5#integer-constant` [PROPOSED] — Lzeta_p = Log(zeta_p)+2 pi i n_s on U_s^o, extension to U_s and (6.17)
-* `lem:6.5#negative-axis` [PROPOSED] — Step 2: extension to the negative real axis and the integer m
-* `lem:6.5#route-explicit` [PROPOSED] — Lemma 6.5 via the explicit branch: n=0, m=2 (AUTO-6)
-* `lem:6.5#route-paper` [PROPOSED] — Lemma 6.5 via sectors and connectedness (paper route, Steps 1-2)
-* `lem:6.5#sector-neighbourhood` [PROPOSED] — Construction: sectors S'_+, S_+ and the neighbourhood U_s with zeta_p(U_s) in S_+, U_s^o connected
-* `lem:6.6` [PROPOSED] — Re Lzeta_r extends continuously to D^+ and Re Lzeta_r(t)=log(sigma_L/sigma_R)+o(a^eta)
-* `lem:6.6#extension` [PROPOSED] — Re Lzeta_r = log abs(zeta_r) extends continuously to D^+
-* `lem:6.6#log-taylor` [PROPOSED] — Re Lzeta_r(t)=log(sigma_L/sigma_R)+o(a(t)^eta) from (6.7) and C^1-ness of log
-* `lem:6.7` [PROPOSED] — Boundary bounds (6.23)-(6.24) for V1 and U2
-* `lem:6.7#boundary-estimate` [PROPOSED] — (6.23): abs(V1(t)), abs(U2(t)) <= C1 (abs(eps)+abs(delta-bar))^eta on (-r0,r0)\{0}
-* `lem:6.7#linear-bound` [PROPOSED] — (6.24): abs(V1(t)), abs(U2(t)) <= C2 abs(t)^eta via abs(eps(t))<=abs(t)E[abs(X)]
 * `lem:7.1` [PROPOSED] — Lemma 7.1: KMSW encoding of Boltzmann maps with right boundary length r ((7.3) and (7.4))
 * `lem:7.1#as-finite` [PROPOSED] — sigma = min{n >= 0 : L(n) < 0} and tau are almost surely finite; E = {sigma > tau}
 * `lem:7.1#conditional` [PROPOSED] — Since P(E) > 0, E[L(tau) | E] < infinity, i.e. (7.4)
@@ -19610,34 +19553,9 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `prop:1.14#donsker` [PROPOSED] — Donsker: (L^0(floor(nt))/n^{1/2})_{t in [0,1]} converges in distribution to sigma_{L^0} B_t (uniform topology)
 * `prop:1.14#functional` [PROPOSED] — The maximal-drawup functional Phi(f) = sup_{t in [0,1]} (f(t) - inf_{s in [0,t]} f(s)) is 2-Lipschitz for the sup norm, hence continuous; and D_n/n^{1/2} = Phi applied to the step path (E-2)
 * `prop:1.14#proof` [PROPOSED] — Proof of Proposition 1.14 (assembly): Donsker, the maximal-drawup functional, continuous mapping, Lemma 8.2
-* `prop:2.3#eps-delta-asymptotics` [PROPOSED] — (6.30)-(6.31): eps(iy), delta(iy) asymptotics from zeta_p, zeta_r
-* `prop:2.3#exclude-alpha-gt-2` [PROPOSED] — Exponent alpha>2 is impossible (Fatou and non-degeneracy of X(1)-X(0))
-* `prop:2.3#exclude-alpha-lt-1` [PROPOSED] — Exponent alpha:=(m-n)-theta/pi<1 is impossible (Laplace transform of X(1)-X(0)+1<=1)
-* `prop:2.3#iy-signs` [PROPOSED] — eps(iy) and delta(iy) are real and non-positive (Jensen, Lemma 6.3)
-* `prop:2.3#log-limits` [PROPOSED] — Exponentiated limits (6.28)-(6.29) for abs(zeta_p(iy)) and abs(zeta_r(iy))
-* `prop:2.3#m-minus-n` [PROPOSED] — The integer m-n equals 2
-* `prop:2.3#m-minus-n#route-exclusion` [PROPOSED] — m-n=2 by the exponent bounds alpha in [1,2] (paper route)
-* `prop:2.3#m-minus-n#route-explicit` [PROPOSED] — m-n=2 from the explicit branch (n=0, m=2) (AUTO-6)
-* `prop:2.3#nm-invariance` [PROPOSED] — m-n and T1 are independent of the choice of logarithms (n,m shift together)
-* `prop:2.3#proof` [PROPOSED] — Proof of Proposition 2.3 (assembly): c_s=sqrt(sigma_L/sigma_R)e^{c1/2}
-* `prop:2.3#theta-value` [PROPOSED] — (m-n)-theta/pi = 2-arccos(rho)/pi = 1+gamma^2/4 = d_S/2
 * `prop:4.3.ldp#route-x` [PROPOSED] — Proposition 4.3 (LDP), AUTO-10 re-route (Route X), modelled by its top-level inputs
 * `prop:4.3.sdp#route-x` [PROPOSED] — Proposition 4.3 (SDP), AUTO-10 re-route (Route X), modelled by its top-level inputs
-* `prop:6.2` [PROPOSED] — Limit of eps/delta-bar: lambda in {lambda_+,lambda_-}
-* `prop:6.2#bounded` [PROPOSED] — The ratio eps/delta-bar is bounded along sequences t_n -> 0
-* `prop:6.2#error-arg-modulus` [PROPOSED] — Error term (6.5), argument (6.6) and modulus (6.7) as t down to 0
-* `prop:6.2#limit-roots` [PROPOSED] — Subsequential limits of eps/delta-bar are roots of the quadratic
-* `prop:6.2#negative-t` [PROPOSED] — The case t up to 0 by complex conjugation
-* `prop:6.2#select-root` [PROPOSED] — eps/delta-bar has a limit lambda in {lambda_+,lambda_-} as t down to 0
-* `prop:6.8` [PROPOSED] — V1 extends continuously to D^+ union {0} with gradient bound C y^{eta-1}
-* `prop:6.8#V1-bounded` [PROPOSED] — V1 is bounded on D^o and on D^+ (hypothesis (iii) of Prop 5.7)
-* `prop:6.8#apply-5.7` [PROPOSED] — Hypotheses (i)-(iv) of Prop 5.7 hold for S=V1 with xi=eta
-* `prop:6.9` [PROPOSED] — U2 extends continuously to D^+ union {0}
-* `prop:6.9#U2-growth` [PROPOSED] — U2=O(log(1/abs(z))) on D^o and D^+ (hypothesis (iii) of Prop 5.7)
-* `prop:6.9#apply-5.7` [PROPOSED] — Hypotheses (i)-(iii) of the first part of Prop 5.7 hold for S=U2
 * `rem:2.4` [PROPOSED] — Remark 2.4: c_S = c_s (d_S/2 - 1) / Gamma(2 - d_S/2) (relation between the constants of Prop 2.3 and Thm 1.9(vb))
-* `rem:6.4` [PROPOSED] — Remark 6.4: arg(eps/delta-bar) in [0,pi], hence lambda=lambda_+ and theta in (pi/2,pi)
-* `rem:6.4#arg-ranges` [PROPOSED] — arg(eps(t)) in [0,pi/2] and arg(delta-bar(t)) in [-pi/2,0] for t in (0,pi)
 * `sec7#Mn-stationarity` [PROPOSED] — M_{n,inf} has the law of M_{0,inf}, hence the Busemann function X_n of M_{n,inf} has the law of X
 * `sec7#boundary-length-bound` [PROPOSED] — Boundary lengths of M_{0,n}: sigma_0^{L,R}, sigma_n^{L,R} <= 2 max_{j<=n} abs(Z(j)) + 1 (BG25 (3.1))
 * `sec7#boundary-prefix` [PROPOSED] — Boundary prefix identities: beta_0^{R}(k + sigma_0^R) = beta_n^R(k + sigma_n^R) and the L analog; x_{k+sigma_0^R} = x^n_{k+sigma_n^R}, x_{-k-sigma_0^L} = x^n_{-k-sigma_n^L} (live indexing)
@@ -19658,15 +19576,6 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `sec7#tau-tail` [PROPOSED] — Tail asymptotics P(tau_{-1} > x) ~ C_L x^{-1/2} and P(tau_1 > x) ~ C_R x^{-1/2}
 * `sec7#tau-uniform-tail` [PROPOSED] — P(tau_{-m} > n) <= C m n^{-1/2} uniformly in m and n (analog of [BG25, (7.8)])
 * `sec8#hh-faces` [PROPOSED] — M^0_{-inf,inf} has only (h,h)-faces with h in H (each step of Z^0 is (1,-1), (0,0) or (-h,h))
-* `thm:1.9.vb#eq1.18` [PROPOSED] — Proof of (1.18): Lemma 6.11 applied to X(1)-X(0)+1 with (2.6); c_S=c_s (d_S/2-1)/Gamma(2-d_S/2)
-* `thm:1.9.vb#proof` [PROPOSED] — Proof of Theorem 1.9 (vb): (1.18)-(1.21) (assembly)
-* `thm:1.9.vb#step1-mixture` [PROPOSED] — Conditional-law representation: given (A,B)=(a,b), X(0)-X(-1) =d T_b-S_a+a-b
-* `thm:1.9.vb#step1-notation` [PROPOSED] — Step 1: notation X_s, Y_r, T_b, S_a and tails of X_1, Y_1
-* `thm:1.9.vb#step2-conditional` [PROPOSED] — Step 2: conditional tails given (A,B)=(a,b) with a deterministic shift a-b
-* `thm:1.9.vb#step3-dominated` [PROPOSED] — Dominated convergence for the mixture: (1.19)-(1.20) with (1.21)
-* `thm:1.9.vb#step3-uniform-bound` [PROPOSED] — Step 3: uniform bound k^{d_S/2}P(X(0)-X(-1)>k | A,B)<=C(A+B) via Lemma 6.12
-* `thm:1.9.vb#step4-centered` [PROPOSED] — Step 4: E[X(0)-X(-1)]=0 via -Y'(A)+X'(B), integrability and centered walks
-* `thm:1.9.vb_centered#proof` [PROPOSED] — Proof of Theorem 1.9 (vb), last sentence: E[X(0)-X(-1)]=E[X(1)-X(0)]=0 (assembly)
 
 ### Dependency leaves in root closure
 
@@ -19692,7 +19601,7 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `eq:3.1` [REVIEWED] — Convention: square root C -> closed upper half-plane (3.1), H^+ and closed H
 * `eq:3.2` [REVIEWED] — Convention: argument arg C minus {0} -> (-pi,pi] (3.2)
 * `eq:3.4` [REVIEWED] — Step set I = {(1,-1)} union {(-x,y): x,y in Z_{>=0}} (3.4)
-* `eq:6.39` [PROPOSED] — Exponential moment bound E[e^{-lambda Z_1}]<=e^{C lambda^alpha} for lambda in (0,1] (6.39)
+* `eq:6.39` [REVIEWED] — Exponential moment bound E[e^{-lambda Z_1}]<=e^{C lambda^alpha} for lambda in (0,1] (6.39)
 * `eq:A.1` [REVIEWED] — Definition of Q and eps for a Z-valued law with an exponential moment of the negative part
 * `ex:1.4.baxter#weights` [REVIEWED] — The uniform bipolar-oriented maps (Baxter permutations) weights satisfy (1.1) and (1.3)-(1.5)
 * `ex:1.4.kangulation#weights` [REVIEWED] — The bipolar-oriented k-angulations (k >= 3) weights satisfy (1.1) and (1.3)-(1.5)
@@ -19705,7 +19614,7 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `ext:abr01-thm9.17` [REVIEWED] — ABR01 Theorem 9.17: Laurent-type expansion of harmonic functions on an annulus
 * `ext:bd94-conditioning` [PROPOSED] — [BD94]: random walk conditioned to stay non-negative
 * `ext:bgt87-cor8.1.7` [REVIEWED] — BGT87 Corollary 8.1.7: Tauberian theorem for Laplace transforms
-* `ext:bgt87-thm8.1.6` [PROPOSED] — BGT87 Theorem 8.1.6: Tauberian theorem for Laplace transforms with 1+nu expansion
+* `ext:bgt87-thm8.1.6` [REVIEWED] — BGT87 Theorem 8.1.6: Tauberian theorem for Laplace transforms with 1+nu expansion
 * `ext:bgw26a-cor2.6` [REVIEWED] — [BGW26a, Corollary 2.6]: law of the KMSW image of the conditioned walk (J = I case of Lemma 3.5, part 2)
 * `ext:bgw26a-def3.1` [REVIEWED] — [BGW26a, Definition 3.1]: the quadrant map (M-hat, lambda-hat_0)
 * `ext:bgw26a-lem2.13` [REVIEWED] — [BGW26a, Lemma 2.13]: M_{n,inf} is the submap explored by KMSW after time n
@@ -19725,7 +19634,7 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `ext:bgw26a-lem4.5` [REVIEWED] — [BGW26a, Lemma 4.5] ([BG25, Lemma 5.5]): independence of the two sides of the q-most XDP geodesic from x_k in M_{0,inf}
 * `ext:bgw26a-prop1.8` [REVIEWED] — [BGW26a, Proposition 1.8]: the Busemann function Y along the leftmost directed path beta_0^V (and Y_{-1} along beta_{-1}^V) exists and has properties (i)-(v)
 * `ext:bgw26a-prop2.11` [REVIEWED] — [BGW26a, Proposition 2.11]: local limit and KMSW encoding by an iid walk
-* `ext:bgw26a-prop3.3` [PROPOSED] — [BGW26a, Proposition 3.3]: infinitely many cut vertices of the quadrant map
+* `ext:bgw26a-prop3.3` [REVIEWED] — [BGW26a, Proposition 3.3]: infinitely many cut vertices of the quadrant map
 * `ext:bgw26a-prop3.7` [REVIEWED] — [BGW26a, Proposition 3.7]: independence of the two sides of the leftmost XDP geodesic in the quadrant map
 * `ext:bgw26a-prop4.1` [REVIEWED] — [BGW26a, Proposition 4.1]: M_{n,inf} and the quadrant map
 * `ext:bgw26a-rem2.12` [PROPOSED] — [BGW26a, Remark 2.12]: boundary vertices of M_{n,inf} may have no outgoing edge
@@ -19734,22 +19643,22 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `ext:bgw26a-thm1.7` [REVIEWED] — [BGW26a, Theorem 1.7]: properties (i)-(iv) of the Busemann function X
 * `ext:bgw26a-thm2.5` [REVIEWED] — [BGW26a, Theorem 2.5]: KMSW bijection (J = I case of Lemma 3.5, part 1)
 * `ext:chu01-thm8.4.7` [PROPOSED] — [Chu01, Theorem 8.4.7]: integrability of the overshoot at the first strict descending ladder time
-* `ext:dl01-bennett` [PROPOSED] — Bennett's inequality [DL01, Exercise 2.2 in Section 2.6]
+* `ext:dl01-bennett` [REVIEWED] — Bennett's inequality [DL01, Exercise 2.2 in Section 2.6]
 * `ext:dlqg1-tauberian` [REVIEWED] — DLQG1 Laplace-Tauberian chain (AUTO-3 route for Lemma 5.9 / 6.11)
-* `ext:dur19-thm3.3.18` [PROPOSED] — Durrett [Dur19, Theorem 3.3.18]: expansion of a characteristic function with finite mean
+* `ext:dur19-thm3.3.18` [REVIEWED] — Durrett [Dur19, Theorem 3.3.18]: expansion of a characteristic function with finite mean
 * `ext:fel71-example-c-p447` [REVIEWED] — Feller vol. II, Example (c) page 447: Tauberian result for Laplace transforms
 * `ext:fel71-xii.7-thm1a` [REVIEWED] — Feller vol. II, XII.7 Theorem 1a: first ladder epoch tail
 * `ext:fel71-xviii.5-thm1` [REVIEWED] — Feller vol. II, XVIII.5 Theorem 1: domain-of-attraction criterion
 * `ext:kmsw19-sec1.2` [REVIEWED] — [KMSW19, Section 1.2]: cyclic structure of edges at a vertex of a bipolar-oriented map
 * `ext:kmsw19-thm2` [REVIEWED] — [KMSW19, Theorem 2]: the KMSW bijection
 * `ext:sch14-prop1.21` [REVIEWED] — Schlag Prop. 1.21: holomorphic logarithm of a non-vanishing holomorphic function on a disc
-* `ext:standard-cauchy-riemann` [PROPOSED] — Cauchy-Riemann equations for holomorphic functions
+* `ext:standard-cauchy-riemann` [REVIEWED] — Cauchy-Riemann equations for holomorphic functions
 * `ext:standard-continuous-mapping-theorem` [PROPOSED] — Continuous mapping theorem
 * `ext:standard-dominated-convergence` [REVIEWED] — Dominated convergence theorem
 * `ext:standard-donsker` [PROPOSED] — Donsker invariance principle
 * `ext:standard-doob-maximal-inequality` [REVIEWED] — Doob's maximal inequality (L^2 / Kolmogorov form)
-* `ext:standard-fatou` [PROPOSED] — Fatou's lemma
-* `ext:standard-jensen` [PROPOSED] — Jensen's inequality
+* `ext:standard-fatou` [REVIEWED] — Fatou's lemma
+* `ext:standard-jensen` [REVIEWED] — Jensen's inequality
 * `ext:standard-levy-regularity-spectrally-positive` [PROPOSED] — Regularity of 0 for spectrally positive stable Levy processes of unbounded variation
 * `ext:standard-minimum-principle-harmonic` [REVIEWED] — Minimum principle for harmonic functions
 * `ext:standard-optional-stopping` [PROPOSED] — Optional stopping theorem (bounded stopping time)
@@ -19758,7 +19667,7 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `ext:standard-schwarz-reflection-harmonic` [REVIEWED] — Schwarz reflection principle for harmonic functions
 * `ext:standard-skipfree-first-passage` [PROPOSED] — Standard fluctuation theory of downward skip-free random walks: first-passage times and oscillation
 * `ext:standard-skorokhod-continuous-mapping` [REVIEWED] — Continuous mapping theorem (Skorokhod-type topology)
-* `ext:standard-slln` [PROPOSED] — Strong law of large numbers (including random walks with infinite positive mean bounded below)
+* `ext:standard-slln` [REVIEWED] — Strong law of large numbers (including random walks with infinite positive mean bounded below)
 * `ext:standard-slutsky` [PROPOSED] — Slutsky lemma
 * `ext:standard-stable-law-scaling-tail` [PROPOSED] — Strict stable laws: scaling of iid sums and tail bound
 * `ext:standard-strong-markov` [REVIEWED] — Strong Markov property of a random walk (at a stopping time)
@@ -19766,7 +19675,7 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `ext:standard-union-bound` [PROPOSED] — Union bound (finite subadditivity of probability)
 * `ext:standard-weierstrass-holomorphic-limits` [REVIEWED] — Weierstrass theorem on locally uniform limits of holomorphic functions
 * `ext:whi02-thm4.5.1-4.5.3` [REVIEWED] — [Whi02, Theorems 4.5.1-4.5.3]: heavy-tailed functional central limit theorem
-* `lem:6.12#reduction` [PROPOSED] — Trivial cases and large-parameter reduction (t^alpha/m large, theta t>=1)
+* `lem:6.12#reduction` [REVIEWED] — Trivial cases and large-parameter reduction (t^alpha/m large, theta t>=1)
 * `lem:A.6#sin-bound` [REVIEWED] — sin(kt) <= k sin(t) on (0,pi) for integers k>=1
 
 ### Assumption boundary leaves
@@ -19780,7 +19689,7 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `ext:abr01-thm9.17` [REVIEWED] — ABR01 Theorem 9.17: Laurent-type expansion of harmonic functions on an annulus
 * `ext:bd94-conditioning` [PROPOSED] — [BD94]: random walk conditioned to stay non-negative
 * `ext:bgt87-cor8.1.7` [REVIEWED] — BGT87 Corollary 8.1.7: Tauberian theorem for Laplace transforms
-* `ext:bgt87-thm8.1.6` [PROPOSED] — BGT87 Theorem 8.1.6: Tauberian theorem for Laplace transforms with 1+nu expansion
+* `ext:bgt87-thm8.1.6` [REVIEWED] — BGT87 Theorem 8.1.6: Tauberian theorem for Laplace transforms with 1+nu expansion
 * `ext:bgw26a-cor2.6` [REVIEWED] — [BGW26a, Corollary 2.6]: law of the KMSW image of the conditioned walk (J = I case of Lemma 3.5, part 2)
 * `ext:bgw26a-def3.1` [REVIEWED] — [BGW26a, Definition 3.1]: the quadrant map (M-hat, lambda-hat_0)
 * `ext:bgw26a-lem2.13` [REVIEWED] — [BGW26a, Lemma 2.13]: M_{n,inf} is the submap explored by KMSW after time n
@@ -19800,7 +19709,7 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `ext:bgw26a-lem4.5` [REVIEWED] — [BGW26a, Lemma 4.5] ([BG25, Lemma 5.5]): independence of the two sides of the q-most XDP geodesic from x_k in M_{0,inf}
 * `ext:bgw26a-prop1.8` [REVIEWED] — [BGW26a, Proposition 1.8]: the Busemann function Y along the leftmost directed path beta_0^V (and Y_{-1} along beta_{-1}^V) exists and has properties (i)-(v)
 * `ext:bgw26a-prop2.11` [REVIEWED] — [BGW26a, Proposition 2.11]: local limit and KMSW encoding by an iid walk
-* `ext:bgw26a-prop3.3` [PROPOSED] — [BGW26a, Proposition 3.3]: infinitely many cut vertices of the quadrant map
+* `ext:bgw26a-prop3.3` [REVIEWED] — [BGW26a, Proposition 3.3]: infinitely many cut vertices of the quadrant map
 * `ext:bgw26a-prop3.7` [REVIEWED] — [BGW26a, Proposition 3.7]: independence of the two sides of the leftmost XDP geodesic in the quadrant map
 * `ext:bgw26a-prop4.1` [REVIEWED] — [BGW26a, Proposition 4.1]: M_{n,inf} and the quadrant map
 * `ext:bgw26a-rem2.12` [PROPOSED] — [BGW26a, Remark 2.12]: boundary vertices of M_{n,inf} may have no outgoing edge
@@ -19809,22 +19718,22 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `ext:bgw26a-thm1.7` [REVIEWED] — [BGW26a, Theorem 1.7]: properties (i)-(iv) of the Busemann function X
 * `ext:bgw26a-thm2.5` [REVIEWED] — [BGW26a, Theorem 2.5]: KMSW bijection (J = I case of Lemma 3.5, part 1)
 * `ext:chu01-thm8.4.7` [PROPOSED] — [Chu01, Theorem 8.4.7]: integrability of the overshoot at the first strict descending ladder time
-* `ext:dl01-bennett` [PROPOSED] — Bennett's inequality [DL01, Exercise 2.2 in Section 2.6]
+* `ext:dl01-bennett` [REVIEWED] — Bennett's inequality [DL01, Exercise 2.2 in Section 2.6]
 * `ext:dlqg1-tauberian` [REVIEWED] — DLQG1 Laplace-Tauberian chain (AUTO-3 route for Lemma 5.9 / 6.11)
-* `ext:dur19-thm3.3.18` [PROPOSED] — Durrett [Dur19, Theorem 3.3.18]: expansion of a characteristic function with finite mean
+* `ext:dur19-thm3.3.18` [REVIEWED] — Durrett [Dur19, Theorem 3.3.18]: expansion of a characteristic function with finite mean
 * `ext:fel71-example-c-p447` [REVIEWED] — Feller vol. II, Example (c) page 447: Tauberian result for Laplace transforms
 * `ext:fel71-xii.7-thm1a` [REVIEWED] — Feller vol. II, XII.7 Theorem 1a: first ladder epoch tail
 * `ext:fel71-xviii.5-thm1` [REVIEWED] — Feller vol. II, XVIII.5 Theorem 1: domain-of-attraction criterion
 * `ext:kmsw19-sec1.2` [REVIEWED] — [KMSW19, Section 1.2]: cyclic structure of edges at a vertex of a bipolar-oriented map
 * `ext:kmsw19-thm2` [REVIEWED] — [KMSW19, Theorem 2]: the KMSW bijection
 * `ext:sch14-prop1.21` [REVIEWED] — Schlag Prop. 1.21: holomorphic logarithm of a non-vanishing holomorphic function on a disc
-* `ext:standard-cauchy-riemann` [PROPOSED] — Cauchy-Riemann equations for holomorphic functions
+* `ext:standard-cauchy-riemann` [REVIEWED] — Cauchy-Riemann equations for holomorphic functions
 * `ext:standard-continuous-mapping-theorem` [PROPOSED] — Continuous mapping theorem
 * `ext:standard-dominated-convergence` [REVIEWED] — Dominated convergence theorem
 * `ext:standard-donsker` [PROPOSED] — Donsker invariance principle
 * `ext:standard-doob-maximal-inequality` [REVIEWED] — Doob's maximal inequality (L^2 / Kolmogorov form)
-* `ext:standard-fatou` [PROPOSED] — Fatou's lemma
-* `ext:standard-jensen` [PROPOSED] — Jensen's inequality
+* `ext:standard-fatou` [REVIEWED] — Fatou's lemma
+* `ext:standard-jensen` [REVIEWED] — Jensen's inequality
 * `ext:standard-levy-regularity-spectrally-positive` [PROPOSED] — Regularity of 0 for spectrally positive stable Levy processes of unbounded variation
 * `ext:standard-minimum-principle-harmonic` [REVIEWED] — Minimum principle for harmonic functions
 * `ext:standard-optional-stopping` [PROPOSED] — Optional stopping theorem (bounded stopping time)
@@ -19833,7 +19742,7 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `ext:standard-schwarz-reflection-harmonic` [REVIEWED] — Schwarz reflection principle for harmonic functions
 * `ext:standard-skipfree-first-passage` [PROPOSED] — Standard fluctuation theory of downward skip-free random walks: first-passage times and oscillation
 * `ext:standard-skorokhod-continuous-mapping` [REVIEWED] — Continuous mapping theorem (Skorokhod-type topology)
-* `ext:standard-slln` [PROPOSED] — Strong law of large numbers (including random walks with infinite positive mean bounded below)
+* `ext:standard-slln` [REVIEWED] — Strong law of large numbers (including random walks with infinite positive mean bounded below)
 * `ext:standard-slutsky` [PROPOSED] — Slutsky lemma
 * `ext:standard-stable-law-scaling-tail` [PROPOSED] — Strict stable laws: scaling of iid sums and tail bound
 * `ext:standard-strong-markov` [REVIEWED] — Strong Markov property of a random walk (at a stopping time)
@@ -19923,18 +19832,18 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `lem:5.3#planarity-w` [REVIEWED] — Planarity: P_{x_0} meets beta_1^V at a first point w; segment inside E_{0,1}; w lies between x_0 and z
 * `lem:5.3#stage-map` [REVIEWED] — E'_{0,1} = non-missing edges of M'_{s,0} plus edges for the missing upper-right boundary edges
 * `lem:5.3#z-endpoint-case` [REVIEWED] — Case: z is an endpoint of an edge of E_{0,1} (claim immediate)
-* `lem:6.1#expansion` [PROPOSED] — Expand (6.3) with the Taylor formula (5.6) at (R,-L) and take expectations
-* `lem:6.1#remainder` [PROPOSED] — The remainder is o(a^{2+eta}) in expectation (dominated convergence over atoms of nu)
-* `lem:6.3#cut-vertices` [PROPOSED] — Infinitely many cut vertices: X(k)<0 and Y(j)<0 for infinitely many k, j
-* `lem:6.3#mean-nonpositive` [PROPOSED] — E[X(1)-X(0)] <= 0 and E[Y(1)-Y(0)] <= 0 (law of large numbers with possibly infinite mean)
-* `lem:6.7#boundary-estimate` [PROPOSED] — (6.23): abs(V1(t)), abs(U2(t)) <= C1 (abs(eps)+abs(delta-bar))^eta on (-r0,r0)\{0}
+* `lem:6.1#expansion` [REVIEWED] — Expand (6.3) with the Taylor formula (5.6) at (R,-L) and take expectations
+* `lem:6.1#remainder` [REVIEWED] — The remainder is o(a^{2+eta}) in expectation (dominated convergence over atoms of nu)
+* `lem:6.3#cut-vertices` [REVIEWED] — Infinitely many cut vertices: X(k)<0 and Y(j)<0 for infinitely many k, j
+* `lem:6.3#mean-nonpositive` [REVIEWED] — E[X(1)-X(0)] <= 0 and E[Y(1)-Y(0)] <= 0 (law of large numbers with possibly infinite mean)
+* `lem:6.7#boundary-estimate` [REVIEWED] — (6.23): abs(V1(t)), abs(U2(t)) <= C1 (abs(eps)+abs(delta-bar))^eta on (-r0,r0)\{0}
 * `lem:8.1#finite-induction` [PROPOSED] — Lemma 8.1 for finite maps: almost surely for every n, any two directed paths in M^0_{0,n} with the same endpoints have the same length (inductive argument on n)
 * `lem:8.1#limit` [PROPOSED] — Passage to M^0_{-inf,inf}: sending b -> infinity then a -> -infinity (Remark 3.4); two directed paths use finitely many edges, each non-missing in M^0_{a,b} for |a|,b large
 * `lem:8.1#stationarity` [PROPOSED] — By stationarity of the increments of Z^0, M^0_{a,b} has the same law as M^0_{0,b-a}; hence almost surely any two directed paths in M^0_{a,b} with the same endpoints have the same length (all a < b)
 * `lem:8.2#completion` [PROPOSED] — The completed map M-bar_{0,n+1} (missing edges made non-missing) is a bipolar-oriented map with source s; there is a directed path from s to every vertex; it embeds as a submap/image in M^0_{-inf,inf}
 * `lem:8.2#recursion-reduction` [PROPOSED] — Reduction to the recursion (8.2): diam_L(M^0_{0,n+1}) = max{diam_L(M^0_{0,n}), max_{x in V(M^0_{0,n+1})} LDP(x,y)} with y the terminal vertex of lambda_{n+1}
 * `lem:A.6#sin-bound` [REVIEWED] — sin(kt) <= k sin(t) on (0,pi) for integers k>=1
-* `prop:2.3#nm-invariance` [PROPOSED] — m-n and T1 are independent of the choice of logarithms (n,m shift together)
+* `prop:2.3#nm-invariance` [REVIEWED] — m-n and T1 are independent of the choice of logarithms (n,m shift together)
 * `prop:4.3#case1-Eless` [REVIEWED] — Case 1 on E-tilde^{<0}: x_1 = y_1, hence X(1)-Y(1) = 0
 * `prop:4.5#as-finite` [REVIEWED] — Almost sure facts for L: every level l>=1 is hit (tau_l < infinity) and tau < infinity
 * `prop:4.5#skip-free` [REVIEWED] — Prop 4.5, Step 4: S_{i-k} = S_0 independent of the level (upward skip-freeness, strong Markov at tau_{i-k})
@@ -19946,12 +19855,12 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `prop:4.6#geo-z1` [REVIEWED] — Leftmost infinite XDP geodesic from z_1 lies in M_III union M_IV
 * `prop:4.6#laws-yz` [REVIEWED] — Conditional law of (I_{y,x-1}, I_{z0,z1}) given E^k_ij is that of (X(j+1)-X(0), Y(0)-Y(1)) for independent copies
 * `prop:5.6#U2-growth` [REVIEWED] — U2(z)=o(abs(z)^{-1}) on D^+ via Lemma A.7
-* `prop:6.2#bounded` [PROPOSED] — The ratio eps/delta-bar is bounded along sequences t_n -> 0
-* `prop:6.2#error-arg-modulus` [PROPOSED] — Error term (6.5), argument (6.6) and modulus (6.7) as t down to 0
-* `prop:6.2#limit-roots` [PROPOSED] — Subsequential limits of eps/delta-bar are roots of the quadratic
-* `prop:6.2#negative-t` [PROPOSED] — The case t up to 0 by complex conjugation
-* `prop:6.2#select-root` [PROPOSED] — eps/delta-bar has a limit lambda in {lambda_+,lambda_-} as t down to 0
-* `rem:6.4#arg-ranges` [PROPOSED] — arg(eps(t)) in [0,pi/2] and arg(delta-bar(t)) in [-pi/2,0] for t in (0,pi)
+* `prop:6.2#bounded` [REVIEWED] — The ratio eps/delta-bar is bounded along sequences t_n -> 0
+* `prop:6.2#error-arg-modulus` [REVIEWED] — Error term (6.5), argument (6.6) and modulus (6.7) as t down to 0
+* `prop:6.2#limit-roots` [REVIEWED] — Subsequential limits of eps/delta-bar are roots of the quadratic
+* `prop:6.2#negative-t` [REVIEWED] — The case t up to 0 by complex conjugation
+* `prop:6.2#select-root` [REVIEWED] — eps/delta-bar has a limit lambda in {lambda_+,lambda_-} as t down to 0
+* `rem:6.4#arg-ranges` [REVIEWED] — arg(eps(t)) in [0,pi/2] and arg(delta-bar(t)) in [-pi/2,0] for t in (0,pi)
 * `sec7#boundary-prefix` [PROPOSED] — Boundary prefix identities: beta_0^{R}(k + sigma_0^R) = beta_n^R(k + sigma_n^R) and the L analog; x_{k+sigma_0^R} = x^n_{k+sigma_n^R}, x_{-k-sigma_0^L} = x^n_{-k-sigma_n^L} (live indexing)
 * `sec7#busemann-common-w` [PROPOSED] — A common target w with Busemann identities X(l) = XDP_{M_{0,inf}}(x_l,w) - XDP_{M_{0,inf}}(x_0,w) and X_n(l) = XDP_{M_{n,inf}}(x^n_l,w) - XDP_{M_{n,inf}}(x^n_0,w) for all l in the finite boundary ranges
 * `sec7#coupling-hat` [PROPOSED] — Coupling of Z^ and Z via S_m = the m-th time lambda_n lies in M^_{0,inf} ((7.9), (7.10))
@@ -19966,5 +19875,5 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `thm:1.6#glue.sdp` [REVIEWED] — Gluing and reversal of the two limiting halves in the local Skorokhod topology (SDP)
 * `thm:1.6#halves-independent` [REVIEWED] — The two halves X restricted to [0,inf) and X(-.) restricted to [0,inf) are asymptotically independent
 * `thm:1.9.va#step4-moments-AB` [REVIEWED] — E[A]=sigma_L^2/(2 nu(1,-1)) and E[B]=-rho sigma_L sigma_R/nu(1,-1)
-* `thm:1.9.vb#step3-uniform-bound` [PROPOSED] — Step 3: uniform bound k^{d_S/2}P(X(0)-X(-1)>k | A,B)<=C(A+B) via Lemma 6.12
+* `thm:1.9.vb#step3-uniform-bound` [REVIEWED] — Step 3: uniform bound k^{d_S/2}P(X(0)-X(-1)>k | A,B)<=C(A+B) via Lemma 6.12
 <!-- END PROOF DEPGRAPH GENERATED -->
