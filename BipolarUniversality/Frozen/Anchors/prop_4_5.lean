@@ -37,7 +37,7 @@ open BipolarBusemann MeasureTheory ProbabilityTheory
 theorem prop_4_5 (W : Weights) (k i j : ℕ) (hk : 1 ≤ k) (hki : k ≤ i) :
     W.lawZ (EEvent k i j) = W.nuMass (Step.face i j) / W.nuMass Step.east :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact BipolarUniversality.Internal.prop_4_5 W k i j hk hki
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 
