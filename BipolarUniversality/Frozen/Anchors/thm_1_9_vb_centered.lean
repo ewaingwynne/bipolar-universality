@@ -45,7 +45,7 @@ theorem thm_1_9_vb_centered (W : Weights) (X : (ℤ → Step) → ℤ → ℤ) (
     ∫ ξ, ((X ξ 0 - X ξ (-1) : ℤ) : ℝ) ∂W.lawZ = 0 ∧
     ∫ ξ, ((X ξ 1 - X ξ 0 : ℤ) : ℝ) ∂W.lawZ = 0 :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact BipolarUniversality.Internal.thm_1_9_vb_centered W X hX hB
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

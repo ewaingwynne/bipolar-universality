@@ -59,7 +59,7 @@ theorem thm_1_6_sdp (W : Weights) (X : (ℤ → Step) → ℤ → ℤ) (hX : Mea
         wholeLineGlueZero (fun _ => W.lawZ)
         ((μR : Measure CadlagLocalZero).prod (μL : Measure CadlagLocalZero)) :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact BipolarUniversality.Internal.thm_1_6_sdp W X hX hB
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

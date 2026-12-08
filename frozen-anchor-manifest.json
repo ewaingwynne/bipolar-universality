@@ -4206,7 +4206,7 @@
         "module": "BipolarUniversality.Internal.Anchors.thm_1_6_sdp",
         "export": "BipolarUniversality.Internal.thm_1_6_sdp"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "868b465addf85d9ee36b98ebc4c4f0639f8382f1b7a5c4015472947839499da4",
       "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
       "draft_allowlist": {
@@ -4308,7 +4308,7 @@
         "module": "BipolarUniversality.Internal.Anchors.thm_1_9_vb",
         "export": "BipolarUniversality.Internal.thm_1_9_vb"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "787b0b0333d7bfad8188ec3800eb79c1e1d6f38b34fefe3f7a717282ceef25fa",
       "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
       "draft_allowlist": {
@@ -4359,7 +4359,7 @@
         "module": "BipolarUniversality.Internal.Anchors.thm_1_9_vb_centered",
         "export": "BipolarUniversality.Internal.thm_1_9_vb_centered"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "890e546ec292e5961bba54303b1f0fc71bd32f2d7c419f8ccad83976bfbfbdc2",
       "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
       "draft_allowlist": {
