@@ -2547,7 +2547,7 @@ REVIEWER: reviewer-B/sonnet
 ITEM: inv:proposition:4.3
 KIND: proposition
 SOURCE: source/paper.txt#proposition_4_3@L1677-L1696
-DISPOSITION: NODE prop:4.3.ldp, prop:4.3.sdp, prop:4.3.ldp#route-paper, prop:4.3.ldp#route-x, prop:4.3.sdp#route-paper, prop:4.3.sdp#route-x
+DISPOSITION: NODE prop:4.3.ldp, prop:4.3.sdp, prop:4.3.ldp#route-paper, prop:4.3.ldp#route-x, prop:4.3.sdp#route-paper, prop:4.3.sdp#route-x, prop:4.3#route-x-case-bridge, prop:4.3#route-x-combine
 REASON: Prop 4.3 split into the LDP and SDP anchors, each with the paper route and the AUTO-10 Route X
 COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
@@ -2655,7 +2655,7 @@ REVIEWER: reviewer-B/sonnet
 ITEM: inv:proposition:4.6
 KIND: proposition
 SOURCE: source/paper.txt#proposition_4_6@L1875-L1903
-DISPOSITION: NODE prop:4.6, prop:4.6#route-paper, prop:4.6#route-x
+DISPOSITION: NODE prop:4.6, prop:4.6#route-paper, prop:4.6#route-x, prop:4.6#route-x-locality
 REASON: Prop 4.6: frozen anchor with the paper route and the AUTO-10 Route X
 COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
@@ -7011,7 +7011,7 @@ REVIEWER: reviewer-E/sonnet
 ITEM: inv:L4640:bg25-sdp-skipfree
 KIND: proof-region
 SOURCE: source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518
-DISPOSITION: NODE bg25:lem7.6#regularity, cor:1.13#route-paper, cor:1.13#route-skipfree, cor:1.13#skipfree-first-passage, cor:1.13#levy-regular, ext:standard-portmanteau, ext:standard-levy-regularity-spectrally-positive, ext:standard-skipfree-first-passage
+DISPOSITION: NODE bg25:lem7.6#regularity, cor:1.13#route-paper, cor:1.13#route-skipfree, cor:1.13#skipfree-first-passage, ext:standard-stable-domain-scale, cor:1.13#levy-regular, ext:standard-portmanteau, ext:standard-levy-regularity-spectrally-positive, ext:standard-skipfree-first-passage
 REASON: BG25 Lemma 7.6 regularity input (7.21): the paper route (Thm 1.6 scaling limit and Levy regularity) and the skip-free first-passage re-route (S4 section 2.2 item 2, G7; EXTRACTION_SPEC section 3)
 COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet

@@ -4132,8 +4132,8 @@ NOTE: Paper route (BG25, Lemma 7.6, first paragraph). Weak convergence plus port
 NODE: cor:1.13#route-skipfree
 KIND: route
 TITLE: Cor 1.13 bullet 3 (7.21): skip-free first-passage route (re-route beside the paper route, ERRATA AUTO-16, S4 G7)
-STATEMENT_SOURCE: source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518
-PROOF_SOURCE: source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518
+STATEMENT_SOURCE: review/source-audit/S4.md#2.2-item2@L159-L159
+PROOF_SOURCE: review/source-audit/S4.md#2.2-item2@L159-L159
 CONTRACT_ID: E.cor_1_13_route_skipfree
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: delta > 0; X the SDP Busemann function; by Prop 1.7(iii) X(k)-X(k-1) >= -1 for k >= 1 (downward skip-free); by Prop 1.7(i),(ii) the increments for k >= 1 are iid; by Thm 1.9(vb) (1.18) the upward tail is regularly varying of index d_S/2 in (1,2) and the increments are centered
@@ -5446,7 +5446,7 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: ext:standard-skipfree-first-passage, prop:1.7.iii, prop:1.7.i, prop:1.7.ii, thm:1.9.vb, thm:1.9.vb_centered
+DEPS: ext:standard-skipfree-first-passage, ext:standard-stable-domain-scale, prop:1.7.iii, prop:1.7.i, prop:1.7.ii, thm:1.9.vb, thm:1.9.vb_centered
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:standard-skipfree-first-passage | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | hitting-time theorem P(T_m = n) = (m/n) P(S_n = -m)
@@ -5455,6 +5455,7 @@ EDGE: prop:1.7.i | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-p
 EDGE: prop:1.7.ii | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | identically distributed increments for k >= 1
 EDGE: thm:1.9.vb | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | regularly varying upward tail of index d_S/2
 EDGE: thm:1.9.vb_centered | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | centered increments
+EDGE: ext:standard-stable-domain-scale | review/source-audit/S4.md#2.2-item2@L159-L159 | scale passage for the walk X on [0,inf)
 TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: reviewer-E/sonnet
 REVIEWER: -
@@ -5463,6 +5464,31 @@ LEAN_REF: -
 LEAN_NOTE: -
 NOTE: SOURCE_GAP: S4 G7 (discrete substitute). Neither paper gives this derivation; passing from the hitting-time identity to the d_S/2-stable scale (order m^{d_S/2} for T_m) needs a local limit theorem or FCLT for the walk, and the oscillation of a centered walk.
 
+NODE: ext:standard-stable-domain-scale
+KIND: external
+TITLE: Stable-domain scale estimate: for iid centered integer increments with regularly varying upper tail of index alpha in (1,2), P(min_{n<=k} S_n <= -a k^{1/alpha}) -> 1 as a -> 0 uniformly, k -> infinity (Gnedenko-Kolmogorov / Skorokhod FCLT; Feller XVII.5)
+STATEMENT_SOURCE: external:Feller1971#XVII.5
+PROOF_SOURCE: -
+CONTRACT_ID: E.ext_standard_stable_domain_scale
+CONTRACT_VERSION: 1
+SOURCE_HYPOTHESES: iid centered integer increments with regularly varying upper tail of index alpha in (1,2) (domain of attraction of a spectrally positive alpha-stable law)
+SOURCE_QUANTIFIERS: for all delta > 0 exists a > 0 and k_0 such that for all k >= k_0
+SOURCE_CONCLUSION: P(min_{n<=k} S_n <= -a k^{1/alpha}) >= 1 - delta
+CONSTANT_SCOPE: a, k_0 depend on delta and the law
+FROZEN_FILE: -
+FROZEN_DECL: -
+FROZEN_ANCHOR_ID: -
+FROZEN_ABI_SHA256: -
+DEPS: -
+ROUTES: -
+ROUTE_FOR: -
+TOPOLOGY_STATUS: PROPOSED
+EXTRACTOR: reviewer-global-1/sonnet
+REVIEWER: -
+LEAN_STATUS: EXTERNAL
+LEAN_REF: -
+LEAN_NOTE: -
+NOTE: Added by reviewer-global-1 (fix F4), completed by the orchestrator: standard consequence of the stable functional limit theorem (Gnedenko-Kolmogorov; Skorokhod).
 
 ## Coverage
 
@@ -6468,7 +6494,7 @@ REVIEWER: reviewer-E/sonnet
 ITEM: inv:L4640:bg25-sdp-skipfree
 KIND: proof-region
 SOURCE: source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518
-DISPOSITION: NODE bg25:lem7.6#regularity, cor:1.13#route-paper, cor:1.13#route-skipfree, cor:1.13#skipfree-first-passage, cor:1.13#levy-regular, ext:standard-portmanteau, ext:standard-levy-regularity-spectrally-positive, ext:standard-skipfree-first-passage
+DISPOSITION: NODE bg25:lem7.6#regularity, cor:1.13#route-paper, cor:1.13#route-skipfree, cor:1.13#skipfree-first-passage, ext:standard-stable-domain-scale, cor:1.13#levy-regular, ext:standard-portmanteau, ext:standard-levy-regularity-spectrally-positive, ext:standard-skipfree-first-passage
 REASON: BG25 Lemma 7.6 regularity input (7.21): the paper route (Thm 1.6 scaling limit and Levy regularity) and the skip-free first-passage re-route (S4 section 2.2 item 2, G7; EXTRACTION_SPEC section 3)
 COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-E/sonnet

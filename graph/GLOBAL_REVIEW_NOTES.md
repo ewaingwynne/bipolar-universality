@@ -24,3 +24,11 @@ Appended after each slice review is applied. The global reviewer checks every re
 - `cor:1.13#skipfree-first-passage`: new SOURCE_GAP step added by reviewer-E (F4); not self-reviewable.
 - `cor:1.13#route-skipfree`: after the review the orchestrator replaced the wrong "S4 T5 / ruling R4" label by ERRATA
   AUTO-16 (S4 §2.2 item 2 / G7) in TITLE, NOTE and the `bg25:lem7.6#regularity` EDGE label; EXTRACTION_SPEC §3 corrected.
+
+## After global review part 1 (reviewer-global-1/sonnet)
+- New records from fixes F1, F2, F4 (`prop:4.3#route-x-case-bridge`, `prop:4.3#route-x-combine`, `prop:4.6#route-x-locality`,
+  `ext:standard-stable-domain-scale`) were proposed in abbreviated form; the orchestrator completed the template fields
+  (contract, source-statement fields, EDGE lines with the record locators, NOTE) and added them to the coverage items
+  `inv` of Props 4.3, 4.6 and the (7.21) item. Not reviewed in final form.
+- Part 1 skimmed the `lem:3.5` chain and some `def:7.2#*`, `cor:1.11#*`, `def:1.10.wd#*` nodes (its own report); a residual
+  fresh pass covers them.

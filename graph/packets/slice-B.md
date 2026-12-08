@@ -237,9 +237,10 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: -
+DEPS: def:1.2
 ROUTES: -
 ROUTE_FOR: -
+EDGE: def:1.2 | source/paper.txt#def-4.1@L1580-L1596 | maps and vertices of Definition 1.2 used in the entry-vertex definition
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
 REVIEWER: reviewer-B/sonnet
@@ -1484,26 +1485,19 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: def:3.3, def:1.4#kmsw-explored, def:4.3#walk, def:tauNeg, def:EEvent, prop:4.6#J-index, ext:bgw26a-lem2.13, ext:bgw26a-lem4.4, ext:bgw26a-prop4.1, prop:4.2.v, prop:4.2.exists_y, prop:4.2.exists_z, prop:1.5, ext:standard-strong-markov, prop:4.5#as-finite, prop:1.7.i, prop:4.5
+DEPS: prop:4.6#route-x-locality, ext:bgw26a-lem4.4, ext:bgw26a-prop4.1, prop:4.2.v, prop:4.2.exists_y, prop:4.2.exists_z, prop:1.5, prop:4.5#as-finite, prop:1.7.i, prop:4.5
 ROUTES: -
 ROUTE_FOR: prop:4.6
-EDGE: def:3.3 | review/plans/funceq-design.md#route-x@L12-L12 | KMSW procedure: x'_0 = x_{-1}, x'_{j+1} = y_J on E
-EDGE: def:1.4#kmsw-explored | review/plans/funceq-design.md#route-x@L8-L8 | M' = M_{tau,inf} built from the shifted walk
-EDGE: def:4.3#walk | review/plans/funceq-design.md#route-x@L7-L8 | walk with i.i.d. increments of law nu; fresh walk shiftN tau
-EDGE: def:tauNeg | review/plans/funceq-design.md#route-x@L7-L7 | tau
-EDGE: def:EEvent | review/plans/funceq-design.md#route-x@L7-L7 | conditioning event E
-EDGE: ext:bgw26a-lem2.13 | review/plans/funceq-design.md#route-x@L8-L8 | M_{tau,inf} inside M_{0,inf}
 EDGE: ext:bgw26a-lem4.4 | review/plans/funceq-design.md#route-x@L12-L12 | leftmost path of M' and leftmost XDP geodesics
 EDGE: ext:bgw26a-prop4.1 | review/plans/funceq-design.md#route-x@L20-L20 | Y(J) independent of E (record step 7)
 EDGE: prop:4.2.v | review/plans/funceq-design.md#route-x@L18-L19 | Y' independent of X' restricted to N (record step 6)
 EDGE: prop:4.2.exists_y | review/plans/funceq-design.md#route-x@L13-L13 | Y in the increments A, B
 EDGE: prop:4.2.exists_z | review/plans/funceq-design.md#route-x@L13-L13 | Y_{-1} in the increment C
 EDGE: prop:1.5 | review/plans/funceq-design.md#route-x@L13-L13 | X in A + B = X(0)-X(-1)
-EDGE: ext:standard-strong-markov | review/plans/funceq-design.md#route-x@L10-L10 | strong Markov at tau
 EDGE: prop:4.5#as-finite | review/plans/funceq-design.md#route-x@L10-L11 | a.s. finiteness of tau
 EDGE: prop:1.7.i | review/plans/funceq-design.md#route-x@L18-L19 | independent increments of X' (record step 6)
 EDGE: prop:4.5 | review/plans/funceq-design.md#route-x@L10-L10 | P(E) > 0 for the conditioning
-EDGE: prop:4.6#J-index | review/plans/funceq-design.md#route-x@L12-L12 | J = i+1-k and x'_{j+1} = y_J on E (record step 2)
+EDGE: prop:4.6#route-x-locality | review/plans/funceq-design.md#route-x@L7-L20 | locality and strong Markov
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
 REVIEWER: reviewer-B/sonnet
@@ -2142,24 +2136,14 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: eq:4.16, prop:4.5, prop:4.6, prop:4.3#setup-M1, eq:4.15, prop:4.2.i, prop:4.2.ii, prop:4.2.v, prop:1.7.i, prop:1.7.ii, def:3.3, def:1.4#kmsw-explored, prop:4.3#r-choice, def:charFunG, def:charFunH
+DEPS: prop:4.3#route-x-combine, prop:4.3#route-x-case-bridge, prop:4.5, prop:4.6, prop:4.3#r-choice
 ROUTES: -
 ROUTE_FOR: prop:4.3.ldp
-EDGE: eq:4.16 | review/plans/funceq-design.md#route-x@L23-L24 | first-step decomposition (walk side)
-EDGE: prop:4.5 | review/plans/funceq-design.md#route-x@L23-L24 | P(E^1_ij) for the shifted walk
-EDGE: prop:4.6 | review/plans/funceq-design.md#route-x@L23-L24 | conditional independence and laws of the Busemann increments
-EDGE: prop:4.3#setup-M1 | review/plans/funceq-design.md#route-x@L23-L24 | Busemann functions of M_{1,inf}, same laws
-EDGE: eq:4.15 | review/plans/funceq-design.md#route-x@L25-L26 | characteristic function of X(1)-Y(1)
-EDGE: prop:4.2.i | review/plans/funceq-design.md#route-x@L25-L26 | iid increments of Y
-EDGE: prop:4.2.ii | review/plans/funceq-design.md#route-x@L25-L26 | iid increments of Y
-EDGE: prop:4.2.v | review/plans/funceq-design.md#route-x@L25-L26 | independence of Y and X restricted to Z>=0
-EDGE: prop:1.7.i | review/plans/funceq-design.md#route-x@L25-L26 | iid increments of X on s>=0
-EDGE: prop:1.7.ii | review/plans/funceq-design.md#route-x@L25-L26 | iid increments of X on s>=0
-EDGE: def:3.3 | review/plans/funceq-design.md#route-x@L23-L24 | KMSW procedure for the comparison of M_{0,inf} and M_{1,inf}
-EDGE: def:1.4#kmsw-explored | review/plans/funceq-design.md#route-x@L23-L24 | M_{0,inf} as KMSW map
+EDGE: prop:4.5 | review/plans/funceq-design.md#route-x@L23-L24 | P(E^1_ij)
+EDGE: prop:4.6 | review/plans/funceq-design.md#route-x@L23-L24 | conditional independence and laws
 EDGE: prop:4.3#r-choice | review/plans/funceq-design.md#route-x@L27-L27 | choice of r
-EDGE: def:charFunG | review/plans/funceq-design.md#route-x@L25-L26 | G
-EDGE: def:charFunH | review/plans/funceq-design.md#route-x@L25-L26 | H
+EDGE: prop:4.3#route-x-combine | review/plans/funceq-design.md#route-x@L25-L27 | assembly of (4.5)
+EDGE: prop:4.3#route-x-case-bridge | review/plans/funceq-design.md#route-x@L23-L24 | M_{1,inf} vs M_{0,inf}
 TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: orchestrator/opus-5.5/session-87d54917
 REVIEWER: -
@@ -2446,6 +2430,106 @@ LEAN_REF: -
 LEAN_NOTE: -
 NOTE: ERRATA AUTO-10 (2026-12-07, M1, D-A): section 4 map side follows Route X; Cor 4.8 is kept as stated. Route X derives Cor 4.8 by telescoping A + B (eq:4.23) from the laws in Prop 4.6, with P(E) > 0 and tau < inf a.s. from Prop 4.5. The walk, tau and strong Markov inputs are inside the closure of prop:4.6 and are not repeated.
 
+NODE: prop:4.3#route-x-case-bridge
+KIND: step
+TITLE: Route X bridge: Busemann functions of M_{1,inf} have the laws of M_{0,inf}; case split on the first step
+STATEMENT_SOURCE: review/plans/funceq-design.md#route-x@L23-L24
+PROOF_SOURCE: review/plans/funceq-design.md#route-x@L23-L24
+CONTRACT_ID: B.prop_4_3_route_x_case_bridge
+CONTRACT_VERSION: 1
+SOURCE_HYPOTHESES: standing asm:weights; M_{1,inf} built from the walk shifted by one step
+SOURCE_QUANTIFIERS: none
+SOURCE_CONCLUSION: the Busemann functions of M_{1,inf} have the laws of those of M_{0,inf}; according to the first step, S = X(1)-Y(1) equals A+B+C (Case 1, step 1 east with k=1 at eta), X^1(j+1)-Y^1(1) (Case 2) or 0 (Case 3: x_1 = y_1)
+CONSTANT_SCOPE: none
+FROZEN_FILE: -
+FROZEN_DECL: -
+FROZEN_ANCHOR_ID: -
+FROZEN_ABI_SHA256: -
+DEPS: prop:4.3#setup-M1, def:3.3, def:1.4#kmsw-explored, prop:4.6, prop:4.2.i, prop:4.2.ii, prop:4.2.v
+ROUTES: -
+ROUTE_FOR: -
+EDGE: prop:4.3#setup-M1 | review/plans/funceq-design.md#route-x@L23-L24 | input of prop:4.3#route-x-case-bridge (Route X record)
+EDGE: def:3.3 | review/plans/funceq-design.md#route-x@L23-L24 | input of prop:4.3#route-x-case-bridge (Route X record)
+EDGE: def:1.4#kmsw-explored | review/plans/funceq-design.md#route-x@L23-L24 | input of prop:4.3#route-x-case-bridge (Route X record)
+EDGE: prop:4.6 | review/plans/funceq-design.md#route-x@L23-L24 | input of prop:4.3#route-x-case-bridge (Route X record)
+EDGE: prop:4.2.i | review/plans/funceq-design.md#route-x@L23-L24 | input of prop:4.3#route-x-case-bridge (Route X record)
+EDGE: prop:4.2.ii | review/plans/funceq-design.md#route-x@L23-L24 | input of prop:4.3#route-x-case-bridge (Route X record)
+EDGE: prop:4.2.v | review/plans/funceq-design.md#route-x@L23-L24 | input of prop:4.3#route-x-case-bridge (Route X record)
+TOPOLOGY_STATUS: PROPOSED
+EXTRACTOR: reviewer-global-1/sonnet
+REVIEWER: -
+LEAN_STATUS: NOT_STARTED
+LEAN_REF: -
+LEAN_NOTE: -
+NOTE: Added by reviewer-global-1 (fix F1), completed by the orchestrator: Route X record step 8 (L23-L24); case bridges proved directly (packet P7) instead of being read off Figure 6.
+
+NODE: prop:4.3#route-x-combine
+KIND: step
+TITLE: Route X assembly of the functional equation (4.5)
+STATEMENT_SOURCE: source/paper.txt#prop-4.3@L1677-L1696
+PROOF_SOURCE: review/plans/funceq-design.md#route-x@L25-L27
+CONTRACT_ID: B.prop_4_3_route_x_combine
+CONTRACT_VERSION: 1
+SOURCE_HYPOTHESES: standing asm:weights; XDP in {LDP, SDP}
+SOURCE_QUANTIFIERS: exists r > 0, for all t in (-r, r)
+SOURCE_CONCLUSION: the functional equation (4.5) (LDP) / (4.6) (SDP) as printed, from the un-divided identity PQ = nu(east) + sum nu(face x y) P^{y+1} Q^{x+1} divided by GH on (-r, r)
+CONSTANT_SCOPE: r depends only on the weights
+FROZEN_FILE: -
+FROZEN_DECL: -
+FROZEN_ANCHOR_ID: -
+FROZEN_ABI_SHA256: -
+DEPS: eq:4.16, prop:4.5, eq:4.15, prop:4.3#route-x-case-bridge, prop:4.3#r-choice, def:charFunG, def:charFunH
+ROUTES: -
+ROUTE_FOR: -
+EDGE: eq:4.16 | review/plans/funceq-design.md#route-x@L25-L27 | input of prop:4.3#route-x-combine (Route X record)
+EDGE: prop:4.5 | review/plans/funceq-design.md#route-x@L25-L27 | input of prop:4.3#route-x-combine (Route X record)
+EDGE: eq:4.15 | review/plans/funceq-design.md#route-x@L25-L27 | input of prop:4.3#route-x-combine (Route X record)
+EDGE: prop:4.3#route-x-case-bridge | review/plans/funceq-design.md#route-x@L25-L27 | input of prop:4.3#route-x-combine (Route X record)
+EDGE: prop:4.3#r-choice | review/plans/funceq-design.md#route-x@L25-L27 | input of prop:4.3#route-x-combine (Route X record)
+EDGE: def:charFunG | review/plans/funceq-design.md#route-x@L25-L27 | input of prop:4.3#route-x-combine (Route X record)
+EDGE: def:charFunH | review/plans/funceq-design.md#route-x@L25-L27 | input of prop:4.3#route-x-combine (Route X record)
+TOPOLOGY_STATUS: PROPOSED
+EXTRACTOR: reviewer-global-1/sonnet
+REVIEWER: -
+LEAN_STATUS: NOT_STARTED
+LEAN_REF: -
+LEAN_NOTE: -
+NOTE: Added by reviewer-global-1 (fix F1), completed by the orchestrator: Route X record steps 9-10 (L25-L27).
+
+NODE: prop:4.6#route-x-locality
+KIND: step
+TITLE: Route X locality: the entry vertex of M_{tau,inf} into M_{0,inf} is a function of the walk up to tau; strong Markov gives the conditional laws
+STATEMENT_SOURCE: source/paper.txt#prop-4.6@L1875-L1903
+PROOF_SOURCE: review/plans/funceq-design.md#route-x@L7-L20
+CONTRACT_ID: B.prop_4_6_route_x_locality
+CONTRACT_VERSION: 1
+SOURCE_HYPOTHESES: standing asm:weights; on E^k_ij with 1 <= k <= i
+SOURCE_QUANTIFIERS: none
+SOURCE_CONCLUSION: the entry vertex data of M_{tau,inf} in M_{0,inf} (x'_0 = x_{-1}, x'_{j+1} = y_J, J = i+1-k) and the past-subquiver distances c_s are functions of the walk up to tau; every path from x_{-1} uses only edges of time >= tau; with the strong Markov property at tau this gives the conditional laws of Prop 4.6
+CONSTANT_SCOPE: none
+FROZEN_FILE: -
+FROZEN_DECL: -
+FROZEN_ANCHOR_ID: -
+FROZEN_ABI_SHA256: -
+DEPS: def:3.3, def:1.4#kmsw-explored, def:4.3#walk, def:tauNeg, def:EEvent, ext:bgw26a-lem2.13, ext:standard-strong-markov, prop:4.6#J-index
+ROUTES: -
+ROUTE_FOR: -
+EDGE: def:3.3 | review/plans/funceq-design.md#route-x@L7-L20 | input of prop:4.6#route-x-locality (Route X record)
+EDGE: def:1.4#kmsw-explored | review/plans/funceq-design.md#route-x@L7-L20 | input of prop:4.6#route-x-locality (Route X record)
+EDGE: def:4.3#walk | review/plans/funceq-design.md#route-x@L7-L20 | input of prop:4.6#route-x-locality (Route X record)
+EDGE: def:tauNeg | review/plans/funceq-design.md#route-x@L7-L20 | input of prop:4.6#route-x-locality (Route X record)
+EDGE: def:EEvent | review/plans/funceq-design.md#route-x@L7-L20 | input of prop:4.6#route-x-locality (Route X record)
+EDGE: ext:bgw26a-lem2.13 | review/plans/funceq-design.md#route-x@L7-L20 | input of prop:4.6#route-x-locality (Route X record)
+EDGE: ext:standard-strong-markov | review/plans/funceq-design.md#route-x@L7-L20 | input of prop:4.6#route-x-locality (Route X record)
+EDGE: prop:4.6#J-index | review/plans/funceq-design.md#route-x@L7-L20 | input of prop:4.6#route-x-locality (Route X record)
+TOPOLOGY_STATUS: PROPOSED
+EXTRACTOR: reviewer-global-1/sonnet
+REVIEWER: -
+LEAN_STATUS: NOT_STARTED
+LEAN_REF: -
+LEAN_NOTE: -
+NOTE: Added by reviewer-global-1 (fix F2), completed by the orchestrator: Route X record steps 2-7 (L12-L22).
+
 ## Coverage
 
 ITEM: inv:heading:L1553
@@ -2550,7 +2634,7 @@ REVIEWER: reviewer-B/sonnet
 ITEM: inv:proposition:4.3
 KIND: proposition
 SOURCE: source/paper.txt#proposition_4_3@L1677-L1696
-DISPOSITION: NODE prop:4.3.ldp, prop:4.3.sdp, prop:4.3.ldp#route-paper, prop:4.3.ldp#route-x, prop:4.3.sdp#route-paper, prop:4.3.sdp#route-x
+DISPOSITION: NODE prop:4.3.ldp, prop:4.3.sdp, prop:4.3.ldp#route-paper, prop:4.3.ldp#route-x, prop:4.3.sdp#route-paper, prop:4.3.sdp#route-x, prop:4.3#route-x-case-bridge, prop:4.3#route-x-combine
 REASON: Prop 4.3 split into the LDP and SDP anchors, each with the paper route and the AUTO-10 Route X
 COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
@@ -2658,7 +2742,7 @@ REVIEWER: reviewer-B/sonnet
 ITEM: inv:proposition:4.6
 KIND: proposition
 SOURCE: source/paper.txt#proposition_4_6@L1875-L1903
-DISPOSITION: NODE prop:4.6, prop:4.6#route-paper, prop:4.6#route-x
+DISPOSITION: NODE prop:4.6, prop:4.6#route-paper, prop:4.6#route-x, prop:4.6#route-x-locality
 REASON: Prop 4.6: frozen anchor with the paper route and the AUTO-10 Route X
 COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
