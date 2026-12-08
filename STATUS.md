@@ -15,3 +15,9 @@ M0 done: tools adapted, gate passes; surveys `review/M0-survey-busemann-api.md`,
 M1 in progress: source audits S1–S4 done (F 0/0/0/2, the two F are proof-level errata E-1/E-2; G 16/15/14/17).
 Design spikes: D-A (functional equation, map side) and D-B (harmonic toolkit) running; queued: D-C (Thm 1.6
 FCLT), D-D (§7 port from DLQG1, est. 13–20k lines), §8. Author items queue: `review/approvals/next-packet-pending.md`.
+
+## 2026-12-07 update
+- M2 done: author packet M1-M2 approved (ERRATA R4); 102 declarations frozen (54 defs, 48 theorem anchors), manifest written,
+  16 anchors SEALED (re-exports Props 1.5, 1.7, 4.2, 4.7; Prop 5.7 a/b), 32 DRAFT_SORRY. Tag `surface-v1` (8a87e41).
+- Infrastructure landed: Harmonic (Prop 5.7), Params (ρ, γ), CharFun (Appendix A, Lemmas 5.1/6.1 abstract), StableFCLT P1.
+- In progress: StableFCLT P2 (Abelian lemma); M3 graph slice A extraction.
