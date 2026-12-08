@@ -107,3 +107,10 @@ silently in the formal statements; the items below change a displayed formula):
   olean in the dependency; closures DLQG1-only per `tools/closure/clos.py`, e.g. `TauberianPower` 31 modules) and
   `DirectedDistances.PaperProofs.AppendixA.TauberianAboveOne` are added to the allowed DLQG1 imports, for Lemmas 5.9
   and 6.11. Unbuilt DLQG1 modules stay forbidden (building them would write into `.lake/packages/`).
+- **AUTO-18 (2026-12-08), note for the author, no statement change.** Lemma 7.8 Step 1 ("P must intersect J_r by
+  planarity", via [BG25, Lemma 7.13 Step 1]) needs the endpoint of the short path P to be a vertex of the upper
+  boundary of M_{0,n} that is the tail of a *future* edge. The statement of Cor 1.13 bullet 1 only gives a vertex of
+  UL ∪ UR, and such a vertex can be the junction vertex, which may lie in I_r rather than J_r. The formalization uses the
+  stronger conclusion available from the proof of Cor 1.13 bullet 1 (`cellSdpUpper1_tail`: the witness is a future-arrow
+  tail), so Lemma 7.8 is proved as stated. Separately, Lemma 7.6 is proved by restarting the hat walk at a deterministic
+  time (Markov property of P̂ and a Cauchy-Schwarz comparison with the free walk), which is the paper's RN route.
