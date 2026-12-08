@@ -80,18 +80,18 @@ REVIEWER: -
 
 ITEM: inv:definition:1.1
 KIND: definition
-SOURCE: source/paper.txt#definition_1_1@L140-L140
-DISPOSITION: EXCLUDED
-REASON: pre-marked EXCLUDED in INVENTORY.md: §1 opening overview (exposition; ruling R2)
+SOURCE: source/paper.txt#definition_1.1@L140-L140
+DISPOSITION: NODE def:1.1
+REASON: Definition 1.1 is the node def:1.1 (directed planar map, acyclic and bipolar orientation)
 COVERAGE_STATUS: PROPOSED
 EXTRACTOR: extractor-A/sonnet
 REVIEWER: -
 
 ITEM: inv:definition:1.2
 KIND: definition
-SOURCE: source/paper.txt#definition_1_2@L150-L150
-DISPOSITION: EXCLUDED
-REASON: pre-marked EXCLUDED in INVENTORY.md: §1 opening overview (exposition; ruling R2)
+SOURCE: source/paper.txt#definition_1.2@L150-L150
+DISPOSITION: NODE def:1.2
+REASON: Definition 1.2 is the node def:1.2 (LDP, SDP, XDP)
 COVERAGE_STATUS: PROPOSED
 EXTRACTOR: extractor-A/sonnet
 REVIEWER: -
@@ -1178,9 +1178,9 @@ REVIEWER: -
 
 ITEM: inv:remark:2.2
 KIND: claim
-SOURCE: source/paper.txt#remark_2_2@L1091-L1091
-DISPOSITION: EXCLUDED
-REASON: Remark 2.2 feeds no frozen root (MERGE_NOTES item 3; the relation it records is proved inside the Thm 1.9 (v) assembly)
+SOURCE: source/paper.txt#remark_2.2@L1091-L1091
+DISPOSITION: NODE thm:1.9.va#eq1.14
+REASON: ERRATA R2 keeps Remark 2.2 in the graph; its relation c_L = c_ell/Gamma(1-d_L/2) is the conclusion of thm:1.9.va#eq1.14 (paper L3381 "as claimed in Remark 2.2"). A separate rem:2.2 node would feed no frozen root, which the graph invariants forbid (AUTO-15)
 COVERAGE_STATUS: PROPOSED
 EXTRACTOR: extractor-A/sonnet
 REVIEWER: -
@@ -1241,9 +1241,9 @@ REVIEWER: -
 
 ITEM: inv:remark:2.4
 KIND: claim
-SOURCE: source/paper.txt#remark_2_4@L1130-L1130
-DISPOSITION: EXCLUDED
-REASON: Remark 2.4 feeds no frozen root (MERGE_NOTES item 3; the relation it records is proved inside the Thm 1.9 (v) assembly)
+SOURCE: source/paper.txt#remark_2.4@L1130-L1130
+DISPOSITION: NODE rem:2.4
+REASON: Remark 2.4 stays a graph node by ERRATA R2; it records c_S = c_s (d_S/2-1)/Gamma(2-d_S/2), derived in thm:1.9.vb#eq1.18
 COVERAGE_STATUS: PROPOSED
 EXTRACTOR: extractor-A/sonnet
 REVIEWER: -

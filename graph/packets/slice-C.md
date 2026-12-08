@@ -3144,7 +3144,7 @@ REVIEWER: -
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Cross-slice: Remark 2.2 (rem:2.2, slice A) records exactly the relation c_L=c_ell/Gamma(1-d_L/2) proved here; Remark 2.2 is EXCLUDED (feeds no root, MERGE_NOTES 3). DEPS point to the root prop:2.1 (its statement).
+NOTE: Cross-slice: Remark 2.2 (rem:2.2, slice A) records exactly the relation c_L=c_ell/Gamma(1-d_L/2) proved here; Remark 2.2 is covered by this node (ERRATA R2, AUTO-15). DEPS point to the root prop:2.1 (its statement).
 
 NODE: eq:5.41
 KIND: claim

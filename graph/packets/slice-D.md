@@ -2126,7 +2126,7 @@ REVIEWER: -
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Records the relation of Remark 2.4 (Remark 2.4 itself is EXCLUDED: feeds no root, MERGE_NOTES 3). S3 P11: the shift R=k+1 (P(X>k)=P(X+1>k+1)) and y^2=o(y^alpha) are left implicit by the paper; the relation c_S=c_s(d_S/2-1)/Gamma(2-d_S/2) is as printed.
+NOTE: Records the relation of Remark 2.4 (Remark 2.4 is node rem:2.4, consumed by thm:1.9.vb#step1-notation). S3 P11: the shift R=k+1 (P(X>k)=P(X+1>k+1)) and y^2=o(y^alpha) are left implicit by the paper; the relation c_S=c_s(d_S/2-1)/Gamma(2-d_S/2) is as printed.
 
 NODE: eq:6.33
 KIND: claim
@@ -2366,7 +2366,7 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: cor:4.8, prop:4.5, def:EEvent, thm:1.9.vb#eq1.18, eq:6.33, prop:1.7.i, prop:1.7.ii, prop:1.7.iii, prop:4.2.i, prop:4.2.ii, prop:4.2.iii, prop:4.2.v
+DEPS: cor:4.8, prop:4.5, def:EEvent, thm:1.9.vb#eq1.18, eq:6.33, prop:1.7.i, prop:1.7.ii, prop:1.7.iii, prop:4.2.i, prop:4.2.ii, prop:4.2.iii, prop:4.2.v, rem:2.4
 ROUTES: -
 ROUTE_FOR: -
 EDGE: cor:4.8 | source/paper.txt#vb-step1@L4424-L4425 | A, B, E^k_ij and the copies X', Y'
@@ -2381,6 +2381,7 @@ EDGE: prop:4.2.i | source/paper.txt#vb-step1@L4426-L4427 | independent increment
 EDGE: prop:4.2.ii | source/paper.txt#vb-step1@L4426-L4427 | identically distributed increments of Y'
 EDGE: prop:4.2.iii | source/paper.txt#vb-step1@L4426-L4427 | Y_r in Z>=0
 EDGE: prop:4.2.v | source/paper.txt#vb-step1@L4426-L4427 | independence of Y' and X' restricted to [0,infinity)
+EDGE: rem:2.4 | source/paper.txt#vb-step1@L4432-L4434 | c_S = c_s (d_S/2-1)/Gamma(2-d_S/2) "as in Remark 2.4"
 TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: extractor-D/sonnet
 REVIEWER: -

@@ -94,3 +94,7 @@ silently in the formal statements; the items below change a displayed formula):
   outgoing edge; here x_k enumerates only the live ones, so the ported proofs use the live-vertex indexing.
 - **E-4 (S1 T1, S2, S3).** paper.txt drops complex-conjugate bars in (2.8), (4.5), (4.6), (4.15) and throughout §6;
   the PDF is correct. (This is a transcript artifact, not a paper error; recorded so that no one "fixes" it.)
+- **AUTO-15 (2026-12-07, M3).** Ruling R2 keeps Remarks 2.2, 2.4 and 3.4 in the dependency graph. Remark 2.4 is a node
+  (consumed in the proof of Thm 1.9(vb), L4434). Remark 2.2 is consumed nowhere, and a node feeding no frozen root violates
+  the graph invariant, so its coverage item is disposed to `thm:1.9.va#eq1.14`, whose conclusion is exactly the relation
+  c_L = c_ell/Gamma(1-d_L/2) (L3381). Follows R2; no statement changes.

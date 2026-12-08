@@ -197,8 +197,8 @@ DEPS: ext:bgw26a-lem2.13, def:1.4, rem:3.4
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:bgw26a-lem2.13 | source/paper.txt#m0inf-kmsw@L368-L370 | the identification is [BGW26a, Lemma 2.13]
-EDGE: def:1.4 | source/paper.txt#m0inf-kmsw@L326-L337 | left side of the identification
-EDGE: rem:3.4 | source/paper.txt#m0inf-kmsw@L1508-L1515 | one-sided infinite KMSW map m_{0,inf}
+EDGE: def:1.4 | source/paper.txt#m0inf-kmsw@L368-L369 | M_{0,inf} (left side of the identification) is the map of Definition 1.4
+EDGE: rem:3.4 | source/paper.txt#m0inf-kmsw@L368-L369 | the map explored by the KMSW procedure after time 0 is m_{0,inf} of Remark 3.4
 TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: extractor-A/sonnet
 REVIEWER: -
@@ -243,7 +243,7 @@ CONTRACT_ID: A.eq_1_6
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: Omega satisfies (1.3)-(1.4) (standing)
 SOURCE_QUANTIFIERS: x, y in Z_{>=0} or x = y = -1; I = {(1,-1)} union {(-x,y): x,y in Z_{>=0}}
-SOURCE_CONCLUSION: nu(-x,y) = c * omega_{y+1,x+1} for x,y >= 0, nu(1,-1) = c, with c = (1 + sum_{a,b} omega_{a,b})^{-1} < infinity; nu is a centered probability distribution on I with marginals having finite (2+eta)-moments
+SOURCE_CONCLUSION: nu(-x,y) = c * omega_{y+1,x+1} for x,y >= 0, nu(1,-1) = c, with c = (1 + sum_{a,b} omega_{a,b})^{-1} < infinity (so nu is a probability distribution on I); centering and the (2+eta)-moment bounds are the claims eq:1.7#centered, eq:1.7#sigma-pos, eq:1.8, not part of this node
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
 FROZEN_DECL: -
@@ -1654,13 +1654,14 @@ FROZEN_FILE: BipolarUniversality/Frozen/Anchors/prop_1_5.lean
 FROZEN_DECL: BipolarUniversality.prop_1_5
 FROZEN_ANCHOR_ID: thm.prop_1_5.v1
 FROZEN_ABI_SHA256: dee93ec6e4b02e030f366d50d23ee9d1e222fa23f52a1b0cc5094e8a7d141afa
-DEPS: ext:bgw26a-thm1.6, def:1.4, def:1.4#xk, def:1.4#kmsw-explored
+DEPS: ext:bgw26a-thm1.6, def:1.4, def:1.4#xk, def:1.4#kmsw-explored, def:1.2
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:bgw26a-thm1.6 | source/paper.txt#prop-1.5@L389-L389 | re-export of [BGW26a, Theorem 1.6]
 EDGE: def:1.4 | source/paper.txt#prop-1.5@L389-L391 | the map M_{0,inf}
 EDGE: def:1.4#xk | source/paper.txt#prop-1.5@L389-L391 | the boundary vertices x_k
 EDGE: def:1.4#kmsw-explored | source/paper.txt#prop-1.5@L389-L391 | KMSW description of M_{0,inf} underlying the frozen model
+EDGE: def:1.2 | source/paper.txt#prop-1.5@L389-L403 | XDP in {LDP,SDP} and XDP_{M_{0,inf}}(x_k,w_j) in (1.12)
 TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: extractor-A/sonnet
 REVIEWER: -
@@ -1812,7 +1813,7 @@ REVIEWER: -
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Frozen anchor (AUTO-7; one anchor with shared witness c_L, S1 P4; k real, S1 P3). AUTO-9 not relevant. Remark 2.2 (c_L = c_ell/Gamma(1-d_L/2)) is EXCLUDED (feeds no root; MERGE_NOTES 3).
+NOTE: Frozen anchor (AUTO-7; one anchor with shared witness c_L, S1 P4; k real, S1 P3). AUTO-9 not relevant. Remark 2.2 (c_L = c_ell/Gamma(1-d_L/2)) is covered by thm:1.9.va#eq1.14 (AUTO-15).
 
 NODE: thm:1.9.vb
 KIND: theorem
@@ -1845,7 +1846,7 @@ REVIEWER: -
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Frozen anchor (AUTO-7: split from the 'Moreover' sentence, no shared witness). Remark 2.4 is EXCLUDED (feeds no root; MERGE_NOTES 3).
+NOTE: Frozen anchor (AUTO-7: split from the 'Moreover' sentence, no shared witness). Remark 2.4 is node rem:2.4.
 
 NODE: thm:1.9.vb_centered
 KIND: theorem
@@ -2455,7 +2456,7 @@ FROZEN_FILE: BipolarUniversality/Frozen/Anchors/cor_1_11.lean
 FROZEN_DECL: BipolarUniversality.cor_1_11
 FROZEN_ANCHOR_ID: thm.cor_1_11.v1
 FROZEN_ABI_SHA256: d9cb9685a0f7a0960b3b2eecb7c52961d9e56935c53a5c7f76788c6693754e55
-DEPS: cor:1.11#proof, def:1.10.prob, def:leftTiltedLaw, def:MRight, def:IsRightBdyVtx, def:dL, def:dS, def:gammaOf
+DEPS: cor:1.11#proof, def:1.10.prob, def:leftTiltedLaw, def:MRight, def:IsRightBdyVtx, def:dL, def:dS, def:gammaOf, def:1.2
 ROUTES: -
 ROUTE_FOR: -
 EDGE: cor:1.11#proof | source/paper.txt#cor-1.11@L567-L591 | proof assembly (Cor 7.3 and the [BG25 Section 7] adaptations; owned by slice E)
@@ -2466,6 +2467,7 @@ EDGE: def:IsRightBdyVtx | source/paper.txt#cor-1.11@L586-L587 | right boundary v
 EDGE: def:dL | source/paper.txt#cor-1.11@L577-L579 | d_L
 EDGE: def:dS | source/paper.txt#cor-1.11@L581-L590 | d_S
 EDGE: def:gammaOf | source/paper.txt#cor-1.11@L567-L568 | d_L, d_S as functions of gamma
+EDGE: def:1.2 | source/paper.txt#cor-1.11@L577-L590 | LDP and SDP between Source(r) and Sink(r) or y
 TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: extractor-A/sonnet
 REVIEWER: -
@@ -2521,7 +2523,7 @@ DEPS: def:StageVtx, def:3.1
 ROUTES: -
 ROUTE_FOR: -
 EDGE: def:StageVtx | source/paper.txt#cell-M0n@L614-L631 | vertex set
-EDGE: def:3.1 | source/paper.txt#cell-M0n@L1377-L1382 | missing edges are not in E(m)
+EDGE: def:3.1 | source/paper.txt#cell-M0n@L657-L658 | footnote 10: M_{0,n} is a map with missing edges following Definition 3.1; missing edges are not edges of the quiver
 TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: extractor-A/sonnet
 REVIEWER: -
@@ -2685,15 +2687,16 @@ FROZEN_FILE: BipolarUniversality/Frozen/Anchors/cor_1_12.lean
 FROZEN_DECL: BipolarUniversality.cor_1_12
 FROZEN_ANCHOR_ID: thm.cor_1_12.v1
 FROZEN_ABI_SHA256: 1882c308dae62087daadbd369be0e02e45cfba4b0720ef9eaf67ecfeeb20d305
-DEPS: cor:1.12#proof, def:dL, def:StageVtx, def:instQuiverStageVtx, def:3.3#cell-M0n, def:gammaOf
+DEPS: cor:1.12#proof, def:dL, def:StageVtx, def:instQuiverStageVtx, def:3.3#cell-M0n, def:gammaOf, def:1.2
 ROUTES: -
 ROUTE_FOR: -
 EDGE: cor:1.12#proof | source/paper.txt#cor-1.12@L632-L637 | proof assembly (BG25 Section 7 adaptations; owned by slice E)
 EDGE: def:dL | source/paper.txt#cor-1.12@L632-L635 | d_L
 EDGE: def:StageVtx | source/paper.txt#cor-1.12@L632-L637 | vertices of M_{0,n}
 EDGE: def:instQuiverStageVtx | source/paper.txt#cor-1.12@L632-L637 | edges and directed paths of M_{0,n}
-EDGE: def:3.3#cell-M0n | source/paper.txt#cor-1.12@L616-L620 | the cell M_{0,n}
-EDGE: def:gammaOf | source/paper.txt#cor-1.12@L632-L633 | d_L, d_S as functions of gamma
+EDGE: def:3.3#cell-M0n | source/paper.txt#cor-1.12@L633-L635 | the map M_{0,n} in (1.23)
+EDGE: def:gammaOf | source/paper.txt#cor-1.12@L632-L633 | d_L as a function of gamma
+EDGE: def:1.2 | source/paper.txt#cor-1.12@L635-L637 | LDP_{M_{0,n}}(x,y) and the convention -infinity when there is no directed path
 TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: extractor-A/sonnet
 REVIEWER: -
@@ -2717,20 +2720,21 @@ FROZEN_FILE: BipolarUniversality/Frozen/Anchors/cor_1_13.lean
 FROZEN_DECL: BipolarUniversality.cor_1_13
 FROZEN_ANCHOR_ID: thm.cor_1_13.v1
 FROZEN_ABI_SHA256: f40574f6e47b676c9af7e726b106ef156ae0487ce04464bad628b8984cd0d698
-DEPS: cor:1.13#proof, def:dS, def:IsLowerBdyVtx, def:IsUpperBdyVtx, def:HasOutEdge, def:HasInEdge, def:IsLRHeadVtx, def:StageVtx, def:instQuiverStageVtx, def:3.3#cell-M0n, def:gammaOf
+DEPS: cor:1.13#proof, def:dS, def:IsLowerBdyVtx, def:IsUpperBdyVtx, def:HasOutEdge, def:HasInEdge, def:IsLRHeadVtx, def:StageVtx, def:instQuiverStageVtx, def:3.3#cell-M0n, def:gammaOf, def:1.2
 ROUTES: -
 ROUTE_FOR: -
 EDGE: cor:1.13#proof | source/paper.txt#cor-1.13@L644-L655 | proof assembly (BG25 Section 7 adaptations; owned by slice E)
-EDGE: def:dS | source/paper.txt#cor-1.13@L644-L649 | d_S
+EDGE: def:dS | source/paper.txt#cor-1.13@L644-L645 | d_S
 EDGE: def:IsLowerBdyVtx | source/paper.txt#cor-1.13@L648-L655 | lower boundary
 EDGE: def:IsUpperBdyVtx | source/paper.txt#cor-1.13@L649-L652 | upper boundary
-EDGE: def:HasOutEdge | source/paper.txt#cor-1.13@L647-L648 | outgoing non-missing edge
-EDGE: def:HasInEdge | source/paper.txt#cor-1.13@L650-L651 | incoming non-missing edge
-EDGE: def:IsLRHeadVtx | source/paper.txt#cor-1.13@L653-L655 | to the right of the root edge
-EDGE: def:StageVtx | source/paper.txt#cor-1.12@L632-L637 | vertices of M_{0,n}
-EDGE: def:instQuiverStageVtx | source/paper.txt#cor-1.12@L632-L637 | edges and directed paths of M_{0,n}
-EDGE: def:3.3#cell-M0n | source/paper.txt#cor-1.12@L616-L620 | the cell M_{0,n}
-EDGE: def:gammaOf | source/paper.txt#cor-1.12@L632-L633 | d_L, d_S as functions of gamma
+EDGE: def:HasOutEdge | source/paper.txt#cor-1.13@L648-L649 | outgoing non-missing edge
+EDGE: def:HasInEdge | source/paper.txt#cor-1.13@L651-L652 | incoming non-missing edge
+EDGE: def:IsLRHeadVtx | source/paper.txt#cor-1.13@L654-L655 | to the right of the root edge
+EDGE: def:StageVtx | source/paper.txt#cor-1.13@L648-L655 | vertices of M_{0,n}
+EDGE: def:instQuiverStageVtx | source/paper.txt#cor-1.13@L649-L652 | directed paths (SDP_{M_{0,n}}) in M_{0,n}
+EDGE: def:3.3#cell-M0n | source/paper.txt#cor-1.13@L648-L655 | the map M_{0,n}
+EDGE: def:gammaOf | source/paper.txt#cor-1.13@L644-L645 | d_S as a function of gamma
+EDGE: def:1.2 | source/paper.txt#cor-1.13@L649-L655 | SDP_{M_{0,n}}(x,y)
 TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: extractor-A/sonnet
 REVIEWER: -
@@ -3995,11 +3999,12 @@ FROZEN_FILE: BipolarUniversality/Frozen/Defs/diamL.lean
 FROZEN_DECL: BipolarUniversality.diamL
 FROZEN_ANCHOR_ID: def.diamL.v1
 FROZEN_ABI_SHA256: 5b3ca0e82e68e59a86c3292f9cc628b875c45101168fa8cf6c76dccf340224ee
-DEPS: def:StageVtx, def:instQuiverStageVtx
+DEPS: def:StageVtx, def:instQuiverStageVtx, def:1.2
 ROUTES: -
 ROUTE_FOR: -
 EDGE: def:StageVtx | source/paper.txt#prop-1.14@L914-L920 | vertices
 EDGE: def:instQuiverStageVtx | source/paper.txt#prop-1.14@L914-L920 | directed paths
+EDGE: def:1.2 | source/paper.txt#prop-1.14@L914-L922 | LDP_M(x,y) and the convention -infinity when there is no directed path
 TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: extractor-A/sonnet
 REVIEWER: -
@@ -4023,11 +4028,12 @@ FROZEN_FILE: BipolarUniversality/Frozen/Defs/diamS.lean
 FROZEN_DECL: BipolarUniversality.diamS
 FROZEN_ANCHOR_ID: def.diamS.v1
 FROZEN_ABI_SHA256: 5a3b552228ecbc3623a2bd8b16b1dfafa8180821acef1b7b80d2c05a1be635f2
-DEPS: def:StageVtx, def:instQuiverStageVtx
+DEPS: def:StageVtx, def:instQuiverStageVtx, def:1.2
 ROUTES: -
 ROUTE_FOR: -
 EDGE: def:StageVtx | source/paper.txt#prop-1.14@L917-L928 | vertices
 EDGE: def:instQuiverStageVtx | source/paper.txt#prop-1.14@L917-L928 | directed paths
+EDGE: def:1.2 | source/paper.txt#prop-1.14@L917-L928 | SDP_M(x,y) and the convention infinity when there is no directed path
 TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: extractor-A/sonnet
 REVIEWER: -
@@ -4077,7 +4083,7 @@ FROZEN_FILE: BipolarUniversality/Frozen/Anchors/prop_1_14.lean
 FROZEN_DECL: BipolarUniversality.prop_1_14
 FROZEN_ANCHOR_ID: thm.prop_1_14.v1
 FROZEN_ABI_SHA256: 28b90422464a7e8d3fd155415639668708dada813c369ac0906bcc575e909c75
-DEPS: prop:1.14#proof, def:3.3#cell-M0n-diag, def:DiagWeights.lawZ, def:DiagWeights.sigmaL, def:diamL, def:diamS, def:maxDrawup, eq:1.25#walk-structure
+DEPS: prop:1.14#proof, def:3.3#cell-M0n-diag, def:DiagWeights.lawZ, def:DiagWeights.sigmaL, def:diamL, def:diamS, def:maxDrawup
 ROUTES: -
 ROUTE_FOR: -
 EDGE: prop:1.14#proof | source/paper.txt#prop-1.14@L911-L942 | proof assembly (Section 8, Lemmas 8.1, 8.2; owned by slice E)
@@ -4087,7 +4093,6 @@ EDGE: def:DiagWeights.sigmaL | source/paper.txt#prop-1.14@L939-L942 | sigma_{L^0
 EDGE: def:diamL | source/paper.txt#prop-1.14@L914-L920 | diam_L
 EDGE: def:diamS | source/paper.txt#prop-1.14@L921-L928 | diam_S
 EDGE: def:maxDrawup | source/paper.txt#prop-1.14@L939-L940 | limiting functional
-EDGE: eq:1.25#walk-structure | source/paper.txt#prop-1.14@L902-L904 | Z^0 centered with L^0 = -R^0, sigma_{L^0} > 0 (input of the Donsker step in slice E)
 TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: extractor-A/sonnet
 REVIEWER: -
@@ -4312,6 +4317,88 @@ LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
 NOTE: Hub node for the BG25-to-paper dictionary; consumed by slice E's bg25:<item> nodes (the orchestrator wires the edges; direction bg25 node -> app:B#table1). In-paper counterparts (Prop 1.5, Thm 1.6, ...) are deliberately not dependencies, to avoid cycles via cor:1.12#proof. Erratum E-3: row [BG25, Lemma 3.10] must point to [BGW26a, Lemma 2.13] (2.12 is a Remark); the [BG25 Section 7] index identities use live-vertex indexing.
+
+NODE: def:1.1
+KIND: definition
+TITLE: Directed planar map; acyclic and bipolar orientation
+STATEMENT_SOURCE: source/paper.txt#def-1.1@L140-L148
+PROOF_SOURCE: -
+CONTRACT_ID: A.def_1_1
+CONTRACT_VERSION: 1
+SOURCE_HYPOTHESES: m a planar map
+SOURCE_QUANTIFIERS: none
+SOURCE_CONCLUSION: a directed planar map is a planar map with an orientation of its edges; the orientation is acyclic if there is no directed cycle; it is bipolar if it is acyclic with at most one source (vertex with only outgoing edges) and at most one sink (vertex with only incoming edges); the external face is the unbounded complementary component of the union of the edges; for a finite bipolar-oriented map with exactly one source and one sink both lie on the boundary of the external face
+CONSTANT_SCOPE: none
+FROZEN_FILE: -
+FROZEN_DECL: -
+FROZEN_ANCHOR_ID: -
+FROZEN_ABI_SHA256: -
+DEPS: -
+ROUTES: -
+ROUTE_FOR: -
+TOPOLOGY_STATUS: PROPOSED
+EXTRACTOR: reviewer-A/sonnet
+REVIEWER: -
+LEAN_STATUS: NOT_STARTED
+LEAN_REF: -
+LEAN_NOTE: -
+NOTE: Added by reviewer-A (fix F8): Definitions 1.1 and 1.2 were pre-excluded as the section 1 overview, but they are definitions used by statements. Footnote 1 (finite maps always have a source and a sink; the infinite source/sink may be at infinity) is folded in. Figure 1 is excluded.
+
+NODE: def:1.2
+KIND: definition
+TITLE: LDP, SDP and XDP in {LDP, SDP}: longest and shortest directed path lengths
+STATEMENT_SOURCE: source/paper.txt#def-1.2@L150-L161
+PROOF_SOURCE: -
+CONTRACT_ID: A.def_1_2
+CONTRACT_VERSION: 1
+SOURCE_HYPOTHESES: m a directed planar map; x, y vertices of m
+SOURCE_QUANTIFIERS: none
+SOURCE_CONCLUSION: LDP_m(x,y) (resp. SDP_m(x,y)) is the length of a longest (resp. shortest) directed path in m from x to y if one exists; if there is no directed path from x to y then LDP_m(x,y) = -infinity and SDP_m(x,y) = +infinity; XDP in {LDP, SDP} stands for either
+CONSTANT_SCOPE: none
+FROZEN_FILE: -
+FROZEN_DECL: -
+FROZEN_ANCHOR_ID: -
+FROZEN_ABI_SHA256: -
+DEPS: def:1.1
+ROUTES: -
+ROUTE_FOR: -
+EDGE: def:1.1 | source/paper.txt#def-1.2@L150-L151 | directed planar map
+TOPOLOGY_STATUS: PROPOSED
+EXTRACTOR: reviewer-A/sonnet
+REVIEWER: -
+LEAN_STATUS: NOT_STARTED
+LEAN_REF: -
+LEAN_NOTE: -
+NOTE: Added by reviewer-A (fix F8). The sealed XDPKind.dist models it in Lean (cor:1.11 NOTE); the graph still needs the vocabulary node so that roots using LDP/SDP depend on it (F2, F3, F7, F9, F10, F11). Slices B-E nodes that use XDP (e.g. def:4.1, Section 4 onward) should be attached by the orchestrator in the global pass; not required for slice A.
+
+NODE: rem:2.4
+KIND: claim
+TITLE: Remark 2.4: c_S = c_s (d_S/2 - 1) / Gamma(2 - d_S/2) (relation between the constants of Prop 2.3 and Thm 1.9(vb))
+STATEMENT_SOURCE: source/paper.txt#rem-2.4@L1130-L1132
+PROOF_SOURCE: source/paper.txt#thm1.9-vb-1.18@L4216-L4221
+CONTRACT_ID: A.rem_2_4
+CONTRACT_VERSION: 1
+SOURCE_HYPOTHESES: XDP = SDP; c_s the constant of Prop 2.3; c_S = c_S(Omega) the constant of Thm 1.9(vb)
+SOURCE_QUANTIFIERS: c_s and c_S are the constants furnished by Prop 2.3 and Thm 1.9(vb) in Section 6.3
+SOURCE_CONCLUSION: c_S = c_s (d_S/2 - 1) / Gamma(2 - d_S/2)
+CONSTANT_SCOPE: depends only on Omega
+FROZEN_FILE: -
+FROZEN_DECL: -
+FROZEN_ANCHOR_ID: -
+FROZEN_ABI_SHA256: -
+DEPS: thm:1.9.vb#eq1.18, prop:2.3, def:dS
+ROUTES: -
+ROUTE_FOR: -
+EDGE: thm:1.9.vb#eq1.18 | source/paper.txt#rem-2.4@L1130-L1132 | 'as we will see in Section 6.3': the relation is derived in the proof of (1.18)
+EDGE: prop:2.3 | source/paper.txt#rem-2.4@L1130-L1131 | the constant c_s of Prop 2.3
+EDGE: def:dS | source/paper.txt#rem-2.4@L1131-L1132 | d_S in the Gamma factor and in the coefficient
+TOPOLOGY_STATUS: PROPOSED
+EXTRACTOR: reviewer-A/sonnet
+REVIEWER: -
+LEAN_STATUS: NOT_STARTED
+LEAN_REF: -
+LEAN_NOTE: -
+NOTE: Added by reviewer-A (fix F13), ERRATA R2. Consumed by thm:1.9.vb#step1-notation (L4434 "as in Remark 2.4"). Formula read from PDF p. 19: c_S = c_s (d_S/2 - 1) / Gamma(2 - d_S/2).
 
 NODE: ext:bgw26a-prop1.8
 KIND: external
@@ -9871,7 +9958,7 @@ REVIEWER: -
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Cross-slice: Remark 2.2 (rem:2.2, slice A) records exactly the relation c_L=c_ell/Gamma(1-d_L/2) proved here; Remark 2.2 is EXCLUDED (feeds no root, MERGE_NOTES 3). DEPS point to the root prop:2.1 (its statement).
+NOTE: Cross-slice: Remark 2.2 (rem:2.2, slice A) records exactly the relation c_L=c_ell/Gamma(1-d_L/2) proved here; Remark 2.2 is covered by this node (ERRATA R2, AUTO-15). DEPS point to the root prop:2.1 (its statement).
 
 NODE: eq:5.41
 KIND: claim
@@ -13128,7 +13215,7 @@ REVIEWER: -
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Records the relation of Remark 2.4 (Remark 2.4 itself is EXCLUDED: feeds no root, MERGE_NOTES 3). S3 P11: the shift R=k+1 (P(X>k)=P(X+1>k+1)) and y^2=o(y^alpha) are left implicit by the paper; the relation c_S=c_s(d_S/2-1)/Gamma(2-d_S/2) is as printed.
+NOTE: Records the relation of Remark 2.4 (Remark 2.4 is node rem:2.4, consumed by thm:1.9.vb#step1-notation). S3 P11: the shift R=k+1 (P(X>k)=P(X+1>k+1)) and y^2=o(y^alpha) are left implicit by the paper; the relation c_S=c_s(d_S/2-1)/Gamma(2-d_S/2) is as printed.
 
 NODE: eq:6.33
 KIND: claim
@@ -13368,7 +13455,7 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: cor:4.8, prop:4.5, def:EEvent, thm:1.9.vb#eq1.18, eq:6.33, prop:1.7.i, prop:1.7.ii, prop:1.7.iii, prop:4.2.i, prop:4.2.ii, prop:4.2.iii, prop:4.2.v
+DEPS: cor:4.8, prop:4.5, def:EEvent, thm:1.9.vb#eq1.18, eq:6.33, prop:1.7.i, prop:1.7.ii, prop:1.7.iii, prop:4.2.i, prop:4.2.ii, prop:4.2.iii, prop:4.2.v, rem:2.4
 ROUTES: -
 ROUTE_FOR: -
 EDGE: cor:4.8 | source/paper.txt#vb-step1@L4424-L4425 | A, B, E^k_ij and the copies X', Y'
@@ -13383,6 +13470,7 @@ EDGE: prop:4.2.i | source/paper.txt#vb-step1@L4426-L4427 | independent increment
 EDGE: prop:4.2.ii | source/paper.txt#vb-step1@L4426-L4427 | identically distributed increments of Y'
 EDGE: prop:4.2.iii | source/paper.txt#vb-step1@L4426-L4427 | Y_r in Z>=0
 EDGE: prop:4.2.v | source/paper.txt#vb-step1@L4426-L4427 | independence of Y' and X' restricted to [0,infinity)
+EDGE: rem:2.4 | source/paper.txt#vb-step1@L4432-L4434 | c_S = c_s (d_S/2-1)/Gamma(2-d_S/2) "as in Remark 2.4"
 TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: extractor-D/sonnet
 REVIEWER: -
@@ -19222,18 +19310,18 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 
 ### Dashboard
 
-* Total nodes: **663**
+* Total nodes: **666**
 * Frozen anchors: **97**
-* Versioned statement contracts: **663**
-* Total edges: **1962**
-* Root-closure nodes: **663**
-* Dependency leaves in root closure: **97**
+* Versioned statement contracts: **666**
+* Total edges: **1972**
+* Root-closure nodes: **666**
+* Dependency leaves in root closure: **98**
 * Assumption boundary leaves: **2**
 * External boundary leaves: **65**
 * Alternative routes: **23**
-* Topology review queue: **663**
+* Topology review queue: **666**
 * Explicit source gaps: **114**
-* Coverage items: **780**; excluded: **181**
+* Coverage items: **780**; excluded: **177**
 
 ### Roots
 
@@ -19391,6 +19479,7 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `cor:7.3` [PROPOSED] — Corollary 7.3: directed distances in the U-left-tilted marked map M(r)
 * `cor:7.3#transfer-law` [PROPOSED] — (M^(r), x_0, x_r) has the law of (M(r), Source(r), Sink(r)); events transfer through Lemma 7.4
 * `cor:7.3#union-bound` [PROPOSED] — Union bound over the four events of Lemmas 7.5-7.8 with C(delta) = max of the A_i(delta/4) (one C for all bullets)
+* `def:1.1` [PROPOSED] — Directed planar map; acyclic and bipolar orientation
 * `def:1.1#infinite-map` [PROPOSED] — Infinite Omega-weighted bipolar-oriented planar map (M_{-inf,inf}, lambda_0)
 * `def:1.1#paths` [PROPOSED] — Leftmost/rightmost directed paths and the paths beta_0^L, beta_0^R
 * `def:1.10.prob` [PROPOSED] — Definition 1.10 defines a probability law on M_r
@@ -19401,6 +19490,7 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `def:1.10.wd#positivity` [PROPOSED] — C~_r > 0 (footnotes 9 and 24: some map in M_r has positive weight)
 * `def:1.10.wd#proof` [PROPOSED] — Proof of the well-definedness of Definition 1.10 (assembly): 0 < C~_r < infinity
 * `def:1.10.wd#total-mass` [PROPOSED] — C~_r = sum_m (ell(m)+1) c^{s(m)} prod omega^{f(m)} = C-prime_r E[L(tau)+1 | E] < infinity (comparison of (7.3) and (1.22))
+* `def:1.2` [PROPOSED] — LDP, SDP and XDP in {LDP, SDP}: longest and shortest directed path lengths
 * `def:1.3` [PROPOSED] — Random Omega-weighted bipolar-oriented planar map M_n of size n (with eqs (1.1), (1.2))
 * `def:1.4` [PROPOSED] — Rooted submap (M_{0,inf}, lambda_0) of M_{-inf,inf} (to the left of beta_0^R + lambda_0 + beta_0^L)
 * `def:1.4#kmsw-explored` [PROPOSED] — M_{0,inf} is the submap of M_{-inf,inf} explored by the KMSW procedure after time 0
@@ -19894,6 +19984,7 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `prop:6.9` [PROPOSED] — U2 extends continuously to D^+ union {0}
 * `prop:6.9#U2-growth` [PROPOSED] — U2=O(log(1/abs(z))) on D^o and D^+ (hypothesis (iii) of Prop 5.7)
 * `prop:6.9#apply-5.7` [PROPOSED] — Hypotheses (i)-(iii) of the first part of Prop 5.7 hold for S=U2
+* `rem:2.4` [PROPOSED] — Remark 2.4: c_S = c_s (d_S/2 - 1) / Gamma(2 - d_S/2) (relation between the constants of Prop 2.3 and Thm 1.9(vb))
 * `rem:3.4` [PROPOSED] — KMSW procedure for one-sided and bi-infinite walks (m_{n,inf}, m_{-inf,inf})
 * `rem:6.4` [PROPOSED] — Remark 6.4: arg(eps/delta-bar) in [0,pi], hence lambda=lambda_+ and theta in (pi/2,pi)
 * `rem:6.4#arg-ranges` [PROPOSED] — arg(eps(t)) in [0,pi/2] and arg(delta-bar(t)) in [-pi/2,0] for t in (0,pi)
@@ -19956,6 +20047,7 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 
 * `asm:weights` [PROPOSED] — Standing weights Omega with (1.1) and (1.3)-(1.5)
 * `asm:weights0` [PROPOSED] — Standing weights Omega^0 of Section 1.5 (gamma = 0)
+* `def:1.1` [PROPOSED] — Directed planar map; acyclic and bipolar orientation
 * `def:1.3` [PROPOSED] — Random Omega-weighted bipolar-oriented planar map M_n of size n (with eqs (1.1), (1.2))
 * `def:3.1` [PROPOSED] — Planar map with missing edges; directed planar map with missing edges
 * `def:4.1` [PROPOSED] — Busemann function of an infinite acyclically oriented map along a vertex collection {u_k}_{k in K}
