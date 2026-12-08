@@ -21,3 +21,6 @@ FCLT), D-D (§7 port from DLQG1, est. 13–20k lines), §8. Author items queue: 
   16 anchors SEALED (re-exports Props 1.5, 1.7, 4.2, 4.7; Prop 5.7 a/b), 32 DRAFT_SORRY. Tag `surface-v1` (8a87e41).
 - Infrastructure landed: Harmonic (Prop 5.7), Params (ρ, γ), CharFun (Appendix A, Lemmas 5.1/6.1 abstract), StableFCLT P1.
 - In progress: StableFCLT P2 (Abelian lemma); M3 graph slice A extraction.
+- Later 2026-12-07: StableFCLT P2/P3/P4/P6 + P10 (real k) landed (`halfLine_fclt_stable`, `wholeLine_fclt_stable`,
+  `wholeLine_fclt_stable_busemannScalingPath`; 9bfccf0). M3: slices A–E extracted and merged (663 nodes), structural lint clean
+  (296b7b8); fresh slice reviews running (A first), then global review. In progress: StableFCLT P5 (Gamma phase).

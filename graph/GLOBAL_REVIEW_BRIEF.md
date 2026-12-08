@@ -12,8 +12,8 @@ Inputs (read-only):
 - the merged `DEPGRAPH.md` and `DEPGRAPH_COVERAGE.md` (every slice A–E has had a fresh slice review, applied);
 - `graph/reviews/slice-*.review.md`, as context on what the slice reviewers already fixed;
 - `graph/GLOBAL_REVIEW_NOTES.md`: the records no fresh agent has reviewed in their final form;
-- for the adopted re-routes only: the line ranges of the CORPUS design records `review/plans/fluctuation-design.md` and
-  `review/plans/local-limit-design.md` that a route node's (or re-route-only step's) STATEMENT_SOURCE, PROOF_SOURCE or EDGE
+- for the adopted re-routes only: the line ranges of the CORPUS design record `review/plans/funceq-design.md` (Route X,
+  ERRATA AUTO-10) that a route node's (or re-route-only step's) STATEMENT_SOURCE, PROOF_SOURCE or EDGE
   cites, and nothing else in `review/plans/`;
 - for frozen-anchor identity only: `graph/anchor-table.md`, `frozen-anchor-manifest.json`, and the *statements* of
   the frozen files under `BipolarUniversality/Frozen/`.
