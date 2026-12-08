@@ -4130,7 +4130,7 @@ NOTE: Paper route (BG25, Lemma 7.6, first paragraph). Weak convergence plus port
 
 NODE: cor:1.13#route-skipfree
 KIND: route
-TITLE: Cor 1.13 bullet 3 (7.21): skip-free first-passage route (AUTO-10 re-route beside the paper route, S4 T5)
+TITLE: Cor 1.13 bullet 3 (7.21): skip-free first-passage route (re-route beside the paper route, S4 T5 / ruling R4)
 STATEMENT_SOURCE: source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518
 PROOF_SOURCE: source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518
 CONTRACT_ID: E.cor_1_13_route_skipfree
@@ -4159,7 +4159,7 @@ REVIEWER: -
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: AUTO-10: re-route that keeps the statement (S4 section 2.2 item 2 / G7 discrete substitute; cited as S4 T5 in the extraction brief): avoids the continuum Levy regularity. Modelled by its inputs Prop 1.7(iii) and Thm 1.9(vb). Inputs i, ii and centering are the standing facts about X|[0,inf).
+NOTE: S4 T5 / ruling R4 re-route that keeps the statement (S4 section 2.2 item 2 / G7 discrete substitute; cited as S4 T5 in the extraction brief): avoids the continuum Levy regularity. Modelled by its inputs Prop 1.7(iii) and Thm 1.9(vb). Inputs i, ii and centering are the standing facts about X|[0,inf).
 
 NODE: bg25:lem7.6#regularity
 KIND: step
@@ -4180,7 +4180,7 @@ DEPS: -
 ROUTES: cor:1.13#route-paper, cor:1.13#route-skipfree
 ROUTE_FOR: -
 EDGE: cor:1.13#route-paper | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | paper route: scaling limit and Levy regularity
-EDGE: cor:1.13#route-skipfree | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | AUTO-10 skip-free route
+EDGE: cor:1.13#route-skipfree | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | S4 T5 skip-free route
 TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: extractor-E/sonnet
 REVIEWER: -
@@ -5445,7 +5445,7 @@ REVIEWER: -
 ITEM: inv:cite:L4571:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4571-BG25@L4571-L4571
-DISPOSITION: NODE bg25:thm1.12, bg25:thm1.13, cor:1.11#proof
+DISPOSITION: NODE bg25:thm1.12, bg25:thm1.13, cor:1.11#proof, bg25:lem7.2, bg25:lem7.4, bg25:lem7.6, sec7#boundary-prefix, sec7#busemann-common-w, sec7#path-stays, bg25:lem7.2#small-n, bg25:lem7.2#combine, bg25:lem7.3, bg25:lem7.4#X-bounds, bg25:lem7.4#diff-bound, bg25:lem7.4#step3-conclude, bg25:lem7.6#tau-ceil, bg25:lem7.6#on-LR, bg25:lem7.6#M0n-ge, ext:standard-stable-law-scaling-tail, bg25:lem7.2#product, bg25:lem7.2#tau-hit, bg25:lem7.3#stable-domination, bg25:lem7.2#iid-tail
 REASON: [BG25, Theorems 1.11-1.13] are the sources the three corollaries adapt: bg25:thm1.12, bg25:thm1.13 and (for Cor 1.11) the Lemmas 7.9-7.13 chain under cor:1.11#proof
 COVERAGE_STATUS: PROPOSED
 EXTRACTOR: extractor-E/sonnet
@@ -5454,7 +5454,7 @@ REVIEWER: -
 ITEM: inv:cite:L4572:BG25
 KIND: citation
 SOURCE: source/paper.txt#cite-L4572-BG25@L4572-L4572
-DISPOSITION: NODE bg25:lem7.1, bg25:lem7.5, bg25:lem7.9
+DISPOSITION: NODE bg25:lem7.1, bg25:lem7.5, bg25:lem7.9, bg25:lem7.1#geodesics, bg25:lem7.1#exit-vertex, bg25:lem7.1#w-choice, bg25:lem7.1#boundary-segment, bg25:lem7.1#arith, bg25:lem7.5#w-choice, bg25:lem7.5#concat
 REASON: [BG25, Section 7]: the three subsections are represented by their lemma chains (7.1-7.4, 7.5-7.8, 7.9-7.13)
 COVERAGE_STATUS: PROPOSED
 EXTRACTOR: extractor-E/sonnet
@@ -5490,7 +5490,7 @@ REVIEWER: -
 ITEM: inv:eq:7.2
 KIND: display
 SOURCE: source/paper.txt#eq-7.2@L4593-L4593
-DISPOSITION: NODE eq:7.2, sec7#live-index
+DISPOSITION: NODE eq:7.2, sec7#live-index, ext:bgw26a-rem2.12
 REASON: (7.2): tau_k, with the live-vertex indexing (S4 P5/E-3)
 COVERAGE_STATUS: PROPOSED
 EXTRACTOR: extractor-E/sonnet
@@ -5544,7 +5544,7 @@ REVIEWER: -
 ITEM: inv:proof:L4611
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L4611@L4611-L4611
-DISPOSITION: NODE cor:1.12#proof, sec7#sigma-concentration
+DISPOSITION: NODE cor:1.12#proof, sec7#sigma-concentration, sec7#boundary-length-bound
 REASON: Proof of Cor 1.12: assembly node cor:1.12#proof and the one listed modification (7.12), via the chain bg25:thm1.12 -> bg25:lem7.1-7.4
 COVERAGE_STATUS: PROPOSED
 EXTRACTOR: extractor-E/sonnet
@@ -5571,7 +5571,7 @@ REVIEWER: -
 ITEM: inv:proof:L4617
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L4617@L4617-L4617
-DISPOSITION: NODE cor:1.13#proof, cor:1.13#reversal, cor:1.13#joint-constant
+DISPOSITION: NODE cor:1.13#proof, cor:1.13#reversal, cor:1.13#joint-constant, ext:standard-union-bound, bg25:lem7.8#bullet1
 REASON: Proof of Cor 1.13: assembly node, the modified last paragraph (reversal) and the joint-constant step; the unmodified part is bg25:thm1.13 and bg25:lem7.5-7.8
 COVERAGE_STATUS: PROPOSED
 EXTRACTOR: extractor-E/sonnet
@@ -5634,7 +5634,7 @@ REVIEWER: -
 ITEM: inv:proof:L4676
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L4676@L4676-L4676
-DISPOSITION: NODE lem:7.1, lem:7.1#as-finite, lem:7.1#martingale-stopping, lem:7.1#overshoot-integrable, lem:7.1#fatou, lem:7.1#on-E-bound, lem:7.1#conditional
+DISPOSITION: NODE lem:7.1, lem:7.1#as-finite, lem:7.1#martingale-stopping, lem:7.1#overshoot-integrable, lem:7.1#fatou, lem:7.1#on-E-bound, lem:7.1#conditional, ext:standard-optional-stopping
 REASON: Proof of Lemma 7.1: steps lem:7.1#* (a.s. finiteness, martingale/optional stopping, overshoot integrability, Fatou, bound on E, conditioning)
 COVERAGE_STATUS: PROPOSED
 EXTRACTOR: extractor-E/sonnet
@@ -5967,7 +5967,7 @@ REVIEWER: -
 ITEM: inv:proof:L4916
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L4916@L4916-L4916
-DISPOSITION: NODE lem:7.5, bg25:lem7.10, bg25:lem7.10#tau-upper, bg25:lem7.10#inclusion, bg25:lem7.10#apply-cor1.12
+DISPOSITION: NODE lem:7.5, bg25:lem7.10, bg25:lem7.10#tau-upper, bg25:lem7.10#inclusion, bg25:lem7.10#apply-cor1.12, bg25:eq7.37
 REASON: Proof of Lemma 7.5: bg25:lem7.10 steps
 COVERAGE_STATUS: PROPOSED
 EXTRACTOR: extractor-E/sonnet
@@ -6084,7 +6084,7 @@ REVIEWER: -
 ITEM: inv:proof:L4944
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L4944@L4944-L4944
-DISPOSITION: NODE lem:7.7, bg25:lem7.12, bg25:lem7.12#tau-lower, bg25:lem7.12#inclusion, bg25:lem7.12#right-boundary, bg25:lem7.12#apply-lem7.6
+DISPOSITION: NODE lem:7.7, bg25:lem7.12, bg25:lem7.12#tau-lower, bg25:lem7.12#inclusion, bg25:lem7.12#right-boundary, bg25:lem7.12#apply-lem7.6, bg25:lem7.6#inf-bound, bg25:lem7.6#combine
 REASON: Proof of Lemma 7.7: bg25:lem7.12 steps
 COVERAGE_STATUS: PROPOSED
 EXTRACTOR: extractor-E/sonnet
@@ -6174,7 +6174,7 @@ REVIEWER: -
 ITEM: inv:proof:L5016
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L5016@L5016-L5016
-DISPOSITION: NODE cor:7.3, cor:7.3#transfer-law, cor:7.3#union-bound
+DISPOSITION: NODE cor:7.3, cor:7.3#transfer-law, cor:7.3#union-bound, sec7#hat-source-sink
 REASON: Proof of Cor 7.3: transfer by Lemma 7.4 and the union bound over Lemmas 7.5-7.8
 COVERAGE_STATUS: PROPOSED
 EXTRACTOR: extractor-E/sonnet
@@ -6264,7 +6264,7 @@ REVIEWER: -
 ITEM: inv:proof:L5165
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L5165@L5165-L5165
-DISPOSITION: NODE prop:1.14#proof, prop:1.14#donsker, prop:1.14#functional, prop:1.14#cmt, prop:1.14#conclude
+DISPOSITION: NODE prop:1.14#proof, prop:1.14#donsker, prop:1.14#functional, prop:1.14#cmt, prop:1.14#conclude, ext:standard-donsker, ext:standard-continuous-mapping-theorem
 REASON: Proof of Prop 1.14: Donsker, functional (E-2), continuous mapping, Lemma 8.2
 COVERAGE_STATUS: PROPOSED
 EXTRACTOR: extractor-E/sonnet
@@ -6435,7 +6435,7 @@ REVIEWER: -
 ITEM: inv:L4640:bg25-sdp-skipfree
 KIND: proof-region
 SOURCE: source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518
-DISPOSITION: NODE bg25:lem7.6#regularity, cor:1.13#route-paper, cor:1.13#route-skipfree, cor:1.13#levy-regular
+DISPOSITION: NODE bg25:lem7.6#regularity, cor:1.13#route-paper, cor:1.13#route-skipfree, cor:1.13#levy-regular, ext:standard-portmanteau, ext:standard-levy-regularity-spectrally-positive, ext:standard-skipfree-first-passage
 REASON: BG25 Lemma 7.6 regularity input: paper route and AUTO-10 skip-free route (S4 T5, G7)
 COVERAGE_STATUS: PROPOSED
 EXTRACTOR: extractor-E/sonnet
@@ -6444,7 +6444,7 @@ REVIEWER: -
 ITEM: inv:L5628:bg25-sdp-exit
 KIND: proof-region
 SOURCE: source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.8-proof@L5622-L5648
-DISPOSITION: NODE bg25:lem7.8#step3-geodesic, bg25:lem7.8#step3-w, bg25:lem7.8#step3-conclude
+DISPOSITION: NODE bg25:lem7.8#step3-geodesic, bg25:lem7.8#step3-w, bg25:lem7.8#step3-conclude, sec7#Mn-stationarity, bg25:lem7.4#step3-join, bg25:lem7.8#step1-bounds, bg25:lem7.8#step2-diff, bg25:lem7.7
 REASON: BG25 Lemma 7.8 Step 3 (exit vertex, suffix, choice of w) for SDP (S4 G9)
 COVERAGE_STATUS: PROPOSED
 EXTRACTOR: extractor-E/sonnet
@@ -6460,7 +6460,7 @@ REVIEWER: -
 
 **Cross-slice edges (IDs I do not own).** `app:B#table1` (dictionary hub, consumed by the `bg25:` nodes), `asm:weights`, `asm:weights0`, `cor:1.12`, `cor:1.13` (consumed by `bg25:lem7.10#apply-cor1.12` and `bg25:lem7.13#step1-cor1.13-bullet1`), `def:1.1#infinite-map`, `def:1.1#paths`, `def:1.3`, `def:1.4`, `def:1.4#kmsw-explored`, `def:1.4#xk`, `def:3.2`, `def:3.3`, `def:3.3#cell-M0n`, `def:3.3#cell-M0n-diag`, `def:DiagWeights.lawZ`, `def:DiagWeights.sigmaL`, `def:HasOutEdge`, `def:IsRightBdyVtx`, `def:MRight`, `def:dL`, `def:dS`, `def:diamL`, `def:diamS`, `def:gammaOf`, `def:leftTiltedLaw/Mass/Total`, `def:maxDrawup`, `eq:1.6`-`eq:1.9`, `eq:1.7#centered`, `eq:1.10#gamma-exists`, `eq:1.25#walk-structure`, `prop:1.5`, `prop:1.7.i/ii/iii`, `rem:3.4`, `thm:1.6.sdp`, `thm:1.9.va`, `thm:1.9.vb`, `thm:1.9.vb_centered`, and the ext leaves `ext:bgw26a-lem2.7`, `-lem2.7.1`, `-lem2.8`, `-lem2.13`, `-lem3.10`, `-lem3.11`, `-lem4.4`, `-lem4.13`, `-prop4.1`, `ext:fel71-xii.7-thm1a`, `ext:fel71-xviii.5-thm1`, `ext:standard-doob-maximal-inequality`, `ext:standard-strong-markov`. Requests to other slices: slice A roots `cor:1.12`, `cor:1.13`, `prop:1.14`, `def:1.10.wd`, `def:1.10.prob`, `cor:1.11` should list `cor:1.12#proof`, `cor:1.13#proof`, `prop:1.14#proof`, `def:1.10.wd#proof`, `def:1.10.prob#proof`, `cor:1.11#proof` (slice A already does for 1.12, 1.13, 1.14); `app:B#table1` should keep consuming the `bg25:` nodes (direction `bg25:` -> `app:B#table1`).
 
-**Alternate routes.** `bg25:lem7.6#regularity` (the (7.21) input to Cor 1.13 bullet 3; DEPS none, ROUTES two): `cor:1.13#route-paper` (Thm 1.6 SDP plus Levy regularity, through the step `cor:1.13#levy-regular`) beside `cor:1.13#route-skipfree` (AUTO-10; inputs Prop 1.7(i)-(iii) and Thm 1.9(vb) and centering `thm:1.9.vb_centered`, plus the leaf `ext:standard-skipfree-first-passage`; cited S4 T5/G7). The paper's Cor 1.12/1.13 proofs are otherwise single-route; the finite-map reversal in Cor 1.13 is the paper's only modification besides (7.12).
+**Alternate routes.** `bg25:lem7.6#regularity` (the (7.21) input to Cor 1.13 bullet 3; DEPS none, ROUTES two): `cor:1.13#route-paper` (Thm 1.6 SDP plus Levy regularity, through the step `cor:1.13#levy-regular`) beside `cor:1.13#route-skipfree` (S4 T5 / R4; inputs Prop 1.7(i)-(iii) and Thm 1.9(vb) and centering `thm:1.9.vb_centered`, plus the leaf `ext:standard-skipfree-first-passage`; cited S4 T5/G7). The paper's Cor 1.12/1.13 proofs are otherwise single-route; the finite-map reversal in Cor 1.13 is the paper's only modification besides (7.12).
 
 **SOURCE_GAP nodes (about 40).** From S4: G1 `bg25:lem7.1#exit-vertex`, `#boundary-segment`; G2 `bg25:lem7.2#iid-tail`; G3 `bg25:lem7.3#stable-domination`, `bg25:lem7.7`; G5/G9 `sec7#busemann-common-w`, `bg25:lem7.8#step3-geodesic`, `#step3-w`; G6 `bg25:lem7.4#step3-join`; G7 `cor:1.13#levy-regular`, `bg25:lem7.6#regularity`; G8 `sec7#tau-order-n2`, `#tau-uniform-tail`, `#tau-lower-tail`, `bg25:lem7.2#tau-hit`, `bg25:lem7.6#tau-ceil`; G10 `cor:1.13#reversed-encoding`, `#dual-weights`; G12 `bg25:lem7.5#concat`; G11/G13-G15 in the `bg25:lem7.9`-`7.13` steps and `sec7#coupling-hat`, `sec7#hat-source-sink`, `bg25:lem7.13#step1-planar-crossing`, `#step2-planarity-meet`; G16 `lem:8.1#finite-induction`; G17 `lem:8.1#stationarity`, `#limit`; P5/E-3 `sec7#live-index`, `sec7#boundary-prefix`, `sec7#path-stays`; P12 `lem:8.2#completion`; P14 `lem:8.2#recursion-reduction`; plus `def:1.10.wd#positivity`, `def:7.2#positive` and `bg25:eq7.37` / `bg25:lem7.11` (own gaps, see their NOTEs). Errata: E-1 in `lem:8.2#UL-length` (and `#base-case`, `#recursion`, `prop:1.14#conclude`), E-2 in `prop:1.14#functional`, E-3 in `ext:bgw26a-rem2.12`, `bg25:lem7.8#step3-geodesic`, `sec7#live-index`, E-4 in `cor:1.13#dual-law`.
 

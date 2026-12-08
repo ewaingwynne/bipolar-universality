@@ -1730,12 +1730,13 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: prop:2.3#log-limits, prop:2.3#iy-signs, eq:6.9
+DEPS: prop:2.3#log-limits, prop:2.3#iy-signs, eq:6.9, eq:3.1
 ROUTES: -
 ROUTE_FOR: -
 EDGE: prop:2.3#log-limits | source/paper.txt#prop2.3-proof@L4146-L4155 | (6.28), (6.29)
 EDGE: prop:2.3#iy-signs | source/paper.txt#prop2.3-proof@L4140-L4150 | signs: the square roots are taken with the minus sign
 EDGE: eq:6.9 | source/paper.txt#prop2.3-proof@L4136-L4140 | zeta_p(iy)=eps(iy)delta(iy), zeta_r(iy)=eps(iy)/delta(iy)
+EDGE: eq:3.1 | source/paper.txt#eq-3.1@L1343-L1354 | square-root convention used for the roots in the imaginary-axis asymptotics
 TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: extractor-D/sonnet
 REVIEWER: -
@@ -2125,7 +2126,7 @@ REVIEWER: -
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Records the relation of Remark 2.4 (slice A rem:2.4 should depend on this node). S3 P11: the shift R=k+1 (P(X>k)=P(X+1>k+1)) and y^2=o(y^alpha) are left implicit by the paper; the relation c_S=c_s(d_S/2-1)/Gamma(2-d_S/2) is as printed.
+NOTE: Records the relation of Remark 2.4 (Remark 2.4 itself is EXCLUDED: feeds no root, MERGE_NOTES 3). S3 P11: the shift R=k+1 (P(X>k)=P(X+1>k+1)) and y^2=o(y^alpha) are left implicit by the paper; the relation c_S=c_s(d_S/2-1)/Gamma(2-d_S/2) is as printed.
 
 NODE: eq:6.33
 KIND: claim
@@ -3248,7 +3249,7 @@ REVIEWER: -
 ITEM: inv:proof:L4082
 KIND: proof-region
 SOURCE: source/paper.txt#lem6.10-proof@L4082-L4101
-DISPOSITION: NODE lem:6.10#cauchy-riemann-gradient, lem:6.10#cauchy-limit, lem:6.10#U2-limit
+DISPOSITION: NODE lem:6.10#cauchy-riemann-gradient, lem:6.10#cauchy-limit, lem:6.10#U2-limit, ext:standard-cauchy-riemann
 REASON: proof of Lemma 6.10 in three steps
 COVERAGE_STATUS: PROPOSED
 EXTRACTOR: extractor-D/sonnet

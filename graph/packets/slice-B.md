@@ -12,7 +12,7 @@ PROOF_SOURCE: external:BGW26a#proof
 CONTRACT_ID: B.ext_bgw26a_prop1_8
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: XDP in {LDP,SDP}; {y_k}_{k>=0} the vertices of the leftmost directed path beta_0^V from the starting vertex of lambda_0 (and {z_k} along beta_{-1}^V)
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: the Busemann function Y : Z>=0 -> Z of M_{0,inf} along {y_k} a.s. exists (Def 4.1 / [BGW26a, Def 1.5]) and (i) increments independent, (ii) identically distributed, (iii) LDP: increments <= -1, SDP: >= -1, (iv) support of Y(1) not a singleton, (v) Y independent of X restricted to [0,inf); likewise Y_{-1} along {z_k} exists and has the same law as Y
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -38,7 +38,7 @@ PROOF_SOURCE: external:BGW26a#proof
 CONTRACT_ID: B.ext_bgw26a_prop3_7
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: quadrant map (M-hat, lambda-hat_0) of [BGW26a, Definition 3.1]; P-hat the leftmost XDP geodesic from lambda-hat_0^- to infinity
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: the submaps M-hat^L and M-hat^R of M-hat lying weakly to the left and right of P-hat (including P-hat) are independent (the same holds with rightmost)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -64,7 +64,7 @@ PROOF_SOURCE: external:BGW26a#proof
 CONTRACT_ID: B.ext_bgw26a_lem4_5
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: k in Z; P_{x_k}^q the q-most XDP geodesic of [BGW26a, Lemma 4.4]
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: the submaps of M_{0,inf} to the left and to the right of P_{x_k}^q (including P) are independent (plus the stationarity statements for k>=0 / k<=0)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -90,7 +90,7 @@ PROOF_SOURCE: external:standard#proof
 CONTRACT_ID: B.ext_standard_strong_markov
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: Z a random walk with i.i.d. increments; T a stopping time of its natural filtration, a.s. finite
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: on {T<inf} the post-T increment sequence (Z(T+n)-Z(T))_{n>=0} has the law of Z and is independent of F_T
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -113,7 +113,7 @@ KIND: definition
 TITLE: Characteristic function G of the increment X(1)-X(0) (sign convention by XDP)
 STATEMENT_SOURCE: source/paper.txt#def-charFunG@L1066-L1075
 PROOF_SOURCE: -
-CONTRACT_ID: paper.charFunG`
+CONTRACT_ID: paper.charFunG
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: X the Busemann function of M_{0,inf} (Prop 1.5); XDP in {LDP,SDP}
 SOURCE_QUANTIFIERS: XDP; t real
@@ -140,7 +140,7 @@ KIND: definition
 TITLE: Characteristic function H of the increment Y(1)-Y(0) (sign convention by XDP)
 STATEMENT_SOURCE: source/paper.txt#def-charFunH@L1066-L1075
 PROOF_SOURCE: -
-CONTRACT_ID: paper.charFunH`
+CONTRACT_ID: paper.charFunH
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: Y the Busemann function of M_{0,inf} along {y_k}_{k>=0} (Prop 4.2); XDP in {LDP,SDP}
 SOURCE_QUANTIFIERS: XDP; t real
@@ -311,8 +311,8 @@ NODE: prop:4.2.exists_y
 KIND: theorem
 TITLE: Proposition 4.2, existence of Y
 STATEMENT_SOURCE: source/paper.txt#prop-4.2@L1615-L1654
-PROOF_SOURCE: -
-CONTRACT_ID: paper.prop_4_2_exists_y`
+PROOF_SOURCE: source/paper.txt#prop-4.2@L1615-L1654
+CONTRACT_ID: paper.prop_4_2_exists_y
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: XDP in {LDP,SDP}; {y_k}_{k in Z>=0} the vertices of beta_0^V as in Section 4.1 (M_{0,inf},lambda_0 of Def 1.4)
 SOURCE_QUANTIFIERS: XDP outermost; almost surely
@@ -340,8 +340,8 @@ NODE: prop:4.2.exists_z
 KIND: theorem
 TITLE: Proposition 4.2, existence of Y_{-1}
 STATEMENT_SOURCE: source/paper.txt#prop-4.2@L1655-L1658
-PROOF_SOURCE: -
-CONTRACT_ID: paper.prop_4_2_exists_z`
+PROOF_SOURCE: source/paper.txt#prop-4.2@L1655-L1658
+CONTRACT_ID: paper.prop_4_2_exists_z
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: XDP in {LDP,SDP}; {z_k}_{k in Z>=0} the vertices of beta_{-1}^V from x_{-1} as in Section 4.1
 SOURCE_QUANTIFIERS: XDP outermost; almost surely
@@ -369,8 +369,8 @@ NODE: prop:4.2.i
 KIND: theorem
 TITLE: Proposition 4.2 (i)
 STATEMENT_SOURCE: source/paper.txt#prop-4.2@L1618-L1619
-PROOF_SOURCE: -
-CONTRACT_ID: paper.prop_4_2_i`
+PROOF_SOURCE: source/paper.txt#prop-4.2@L1618-L1619
+CONTRACT_ID: paper.prop_4_2_i
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: XDP in {LDP,SDP}; {y_k}_{k in Z>=0} the vertices of beta_0^V as in Section 4.1 (M_{0,inf},lambda_0 of Def 1.4)
 SOURCE_QUANTIFIERS: XDP outermost; almost surely
@@ -399,8 +399,8 @@ NODE: prop:4.2.ii
 KIND: theorem
 TITLE: Proposition 4.2 (ii)
 STATEMENT_SOURCE: source/paper.txt#prop-4.2@L1644-L1645
-PROOF_SOURCE: -
-CONTRACT_ID: paper.prop_4_2_ii`
+PROOF_SOURCE: source/paper.txt#prop-4.2@L1644-L1645
+CONTRACT_ID: paper.prop_4_2_ii
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: XDP in {LDP,SDP}; {y_k}_{k in Z>=0} the vertices of beta_0^V as in Section 4.1 (M_{0,inf},lambda_0 of Def 1.4)
 SOURCE_QUANTIFIERS: XDP outermost; almost surely
@@ -429,8 +429,8 @@ NODE: prop:4.2.iii
 KIND: theorem
 TITLE: Proposition 4.2 (iii)
 STATEMENT_SOURCE: source/paper.txt#prop-4.2@L1648-L1649
-PROOF_SOURCE: -
-CONTRACT_ID: paper.prop_4_2_iii`
+PROOF_SOURCE: source/paper.txt#prop-4.2@L1648-L1649
+CONTRACT_ID: paper.prop_4_2_iii
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: XDP in {LDP,SDP}; {y_k}_{k in Z>=0} the vertices of beta_0^V as in Section 4.1 (M_{0,inf},lambda_0 of Def 1.4)
 SOURCE_QUANTIFIERS: XDP outermost; almost surely
@@ -459,8 +459,8 @@ NODE: prop:4.2.iv
 KIND: theorem
 TITLE: Proposition 4.2 (iv)
 STATEMENT_SOURCE: source/paper.txt#prop-4.2@L1651-L1651
-PROOF_SOURCE: -
-CONTRACT_ID: paper.prop_4_2_iv`
+PROOF_SOURCE: source/paper.txt#prop-4.2@L1651-L1651
+CONTRACT_ID: paper.prop_4_2_iv
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: XDP in {LDP,SDP}; {y_k}_{k in Z>=0} the vertices of beta_0^V as in Section 4.1 (M_{0,inf},lambda_0 of Def 1.4)
 SOURCE_QUANTIFIERS: XDP outermost; almost surely
@@ -489,8 +489,8 @@ NODE: prop:4.2.v
 KIND: theorem
 TITLE: Proposition 4.2 (v)
 STATEMENT_SOURCE: source/paper.txt#prop-4.2@L1653-L1654
-PROOF_SOURCE: -
-CONTRACT_ID: paper.prop_4_2_v`
+PROOF_SOURCE: source/paper.txt#prop-4.2@L1653-L1654
+CONTRACT_ID: paper.prop_4_2_v
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: XDP in {LDP,SDP}; {y_k}_{k in Z>=0} the vertices of beta_0^V as in Section 4.1 (M_{0,inf},lambda_0 of Def 1.4); X the Busemann function of Prop 1.5
 SOURCE_QUANTIFIERS: XDP outermost; almost surely
@@ -521,8 +521,8 @@ NODE: prop:4.2.law_z
 KIND: theorem
 TITLE: Proposition 4.2, Y_{-1} equal in law to Y
 STATEMENT_SOURCE: source/paper.txt#prop-4.2@L1655-L1658
-PROOF_SOURCE: -
-CONTRACT_ID: paper.prop_4_2_law_z`
+PROOF_SOURCE: source/paper.txt#prop-4.2@L1655-L1658
+CONTRACT_ID: paper.prop_4_2_law_z
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: XDP in {LDP,SDP}; {y_k}, {z_k} as in Section 4.1; Y and Y_{-1} the Busemann functions along them
 SOURCE_QUANTIFIERS: XDP outermost; almost surely
@@ -584,7 +584,7 @@ KIND: definition
 TITLE: Stopping time tau = inf{n>=1 : L(n) < 0} (4.7)
 STATEMENT_SOURCE: source/paper.txt#eq-4.7@L1711-L1713
 PROOF_SOURCE: -
-CONTRACT_ID: paper.tauNeg`
+CONTRACT_ID: paper.tauNeg
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: Z=(L,R) the KMSW encoding walk of (M_{0,inf},lambda_0), Z(0)=(0,0)
 SOURCE_QUANTIFIERS: n >= 1
@@ -611,7 +611,7 @@ KIND: definition
 TITLE: Events E^k_{ij} = {L(tau) = -k and Z(tau)-Z(tau-1) = (-i,j)} (4.8)
 STATEMENT_SOURCE: source/paper.txt#eq-4.8@L1714-L1718
 PROOF_SOURCE: -
-CONTRACT_ID: paper.EEvent`
+CONTRACT_ID: paper.EEvent
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: i >= k >= 1 and j >= 0; tau as in (4.7)
 SOURCE_QUANTIFIERS: i,k,j integers with i>=k>=1, j>=0
@@ -815,7 +815,7 @@ KIND: theorem
 TITLE: Proposition 4.5: P(E^k_ij) = nu(-i,j)/nu(1,-1)
 STATEMENT_SOURCE: source/paper.txt#prop-4.5@L1719-L1722
 PROOF_SOURCE: source/paper.txt#prop-4.5-proof@L1724-L1868
-CONTRACT_ID: paper.prop_4_5`
+CONTRACT_ID: paper.prop_4_5
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: i >= k >= 1 and j >= 0; E^k_ij as in (4.8) for the KMSW encoding walk Z of (M_{0,inf},lambda_0); nu as in (1.6)
 SOURCE_QUANTIFIERS: i,k,j fixed integers with i>=k>=1, j>=0
@@ -872,7 +872,7 @@ NODE: prop:4.5#route-x
 KIND: route
 TITLE: Proposition 4.5, AUTO-10 re-route (Route X), modelled by its top-level inputs
 STATEMENT_SOURCE: source/paper.txt#prop-4.5@L1719-L1722
-PROOF_SOURCE: -
+PROOF_SOURCE: review/plans/funceq-design.md#route-x@L5-L20
 CONTRACT_ID: B.prop_4_5_route_x
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: none (hypotheses of prop:4.5)
@@ -1411,7 +1411,7 @@ KIND: theorem
 TITLE: Proposition 4.6: conditional independence and laws of the three Busemann increments given E^k_ij
 STATEMENT_SOURCE: source/paper.txt#prop-4.6@L1875-L1903
 PROOF_SOURCE: source/paper.txt#prop-4.6-proof@L1912-L2057
-CONTRACT_ID: paper.prop_4_6`
+CONTRACT_ID: paper.prop_4_6
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: nu(-i,j) > 0 so that P(E^k_ij) > 0 (i>=k>=1, j>=0); E^k_ij as in (4.8); I_{x0,y_{i+1-k}}, I_{y_{i+1-k},x_{-1}}, I_{z0,z1} as in (4.9)
 SOURCE_QUANTIFIERS: i,k,j fixed; conditioning on E^k_ij
@@ -1473,7 +1473,7 @@ NODE: prop:4.6#route-x
 KIND: route
 TITLE: Proposition 4.6, AUTO-10 re-route (Route X, entry-vertex formula), modelled by its top-level inputs
 STATEMENT_SOURCE: source/paper.txt#prop-4.6@L1875-L1903
-PROOF_SOURCE: -
+PROOF_SOURCE: review/plans/funceq-design.md#route-x@L5-L20
 CONTRACT_ID: B.prop_4_6_route_x
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: none (hypotheses of prop:4.6)
@@ -1484,7 +1484,7 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: def:3.3, def:1.4#kmsw-explored, def:4.3#walk, def:tauNeg, def:EEvent, ext:bgw26a-lem2.13, ext:bgw26a-lem4.4, ext:bgw26a-prop4.1, prop:4.7, prop:4.2.v, prop:4.2.exists_y, prop:4.2.exists_z, prop:1.5, ext:standard-strong-markov, prop:4.5#as-finite
+DEPS: def:3.3, def:1.4#kmsw-explored, def:4.3#walk, def:tauNeg, def:EEvent, ext:bgw26a-lem2.13, ext:bgw26a-lem4.4, ext:bgw26a-prop4.1, prop:4.7, prop:4.2.v, prop:4.2.exists_y, prop:4.2.exists_z, prop:1.5, ext:standard-strong-markov, prop:4.5#as-finite, prop:1.7.i, prop:4.5
 ROUTES: -
 ROUTE_FOR: prop:4.6
 EDGE: def:3.3 | source/paper.txt#prop-4.6@L1875-L1906 | KMSW procedure underlying the map side
@@ -1502,6 +1502,8 @@ EDGE: prop:4.2.exists_z | source/paper.txt#prop-4.6@L1879-L1884 | Y_{-1}
 EDGE: prop:1.5 | source/paper.txt#prop-4.6@L1879-L1884 | X
 EDGE: ext:standard-strong-markov | source/paper.txt#prop-4.6@L1949-L1951 | strong Markov property at tau
 EDGE: prop:4.5#as-finite | source/paper.txt#prop-4.6@L1949-L1951 | tau < infinity a.s.
+EDGE: prop:1.7.i | review/plans/funceq-design.md#route-x@L5-L20 | i.i.d. increments of X' (Route X step 6)
+EDGE: prop:4.5 | review/plans/funceq-design.md#route-x@L5-L20 | P(E) > 0 (Route X conditioning)
 TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: extractor-B/sonnet
 REVIEWER: -
@@ -1514,8 +1516,8 @@ NODE: prop:4.7
 KIND: theorem
 TITLE: Proposition 4.7 ([BGW26a, Prop 3.7 and Lemma 4.5]): independence of the two sides of the leftmost XDP geodesic from x_k
 STATEMENT_SOURCE: source/paper.txt#prop-4.7@L1907-L1911
-PROOF_SOURCE: -
-CONTRACT_ID: paper.prop_4_7`
+PROOF_SOURCE: source/paper.txt#prop-4.7@L1907-L1911
+CONTRACT_ID: paper.prop_4_7
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: k in Z; P_{x_k} the leftmost XDP geodesic in M_{0,inf} from x_k to infinity; M-ring^L_{x_k,inf}, M-ring^R_{x_k,inf} the submaps of M_{0,inf} lying to the left and to the right of P_{x_k}, including the vertices and edges on P_{x_k}
 SOURCE_QUANTIFIERS: XDP in {LDP,SDP} outermost; for every k in Z
@@ -2067,7 +2069,7 @@ KIND: theorem
 TITLE: Proposition 4.3 (LDP case): the functional equation (4.5)
 STATEMENT_SOURCE: source/paper.txt#prop-4.3@L1677-L1696
 PROOF_SOURCE: source/paper.txt#prop-4.3-proof@L2060-L2312
-CONTRACT_ID: paper.prop_4_3_ldp`
+CONTRACT_ID: paper.prop_4_3_ldp
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: nu as in (1.6); XDP = LDP; G, H as in (4.1)/(4.2)
 SOURCE_QUANTIFIERS: exists r outermost; then for all t in (-r,r)
@@ -2128,7 +2130,7 @@ NODE: prop:4.3.ldp#route-x
 KIND: route
 TITLE: Proposition 4.3 (LDP), AUTO-10 re-route (Route X), modelled by its top-level inputs
 STATEMENT_SOURCE: source/paper.txt#prop-4.3@L1677-L1696
-PROOF_SOURCE: -
+PROOF_SOURCE: review/plans/funceq-design.md#route-x@L5-L20
 CONTRACT_ID: B.prop_4_3_ldp_route_x
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: none (hypotheses of prop:4.3.ldp)
@@ -2170,7 +2172,7 @@ KIND: theorem
 TITLE: Proposition 4.3 (SDP case): the functional equation (4.6)
 STATEMENT_SOURCE: source/paper.txt#prop-4.3@L1677-L1696
 PROOF_SOURCE: source/paper.txt#prop-4.3-proof@L2060-L2312
-CONTRACT_ID: paper.prop_4_3_sdp`
+CONTRACT_ID: paper.prop_4_3_sdp
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: nu as in (1.6); XDP = SDP; G, H as in (4.1)/(4.2)
 SOURCE_QUANTIFIERS: exists r outermost; then for all t in (-r,r)
@@ -2231,7 +2233,7 @@ NODE: prop:4.3.sdp#route-x
 KIND: route
 TITLE: Proposition 4.3 (SDP), AUTO-10 re-route (Route X), modelled by its top-level inputs
 STATEMENT_SOURCE: source/paper.txt#prop-4.3@L1677-L1696
-PROOF_SOURCE: -
+PROOF_SOURCE: review/plans/funceq-design.md#route-x@L5-L20
 CONTRACT_ID: B.prop_4_3_sdp_route_x
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: none (hypotheses of prop:4.3.sdp)
@@ -2358,7 +2360,7 @@ KIND: theorem
 TITLE: Corollary 4.8: X(0)-X(-1) given the events E^k_ij and (A,B) has the law of -Yp(A)+Xp(B)
 STATEMENT_SOURCE: source/paper.txt#cor-4.8@L2314-L2331
 PROOF_SOURCE: source/paper.txt#cor-4.8-proof@L2333-L2345
-CONTRACT_ID: paper.cor_4_8`
+CONTRACT_ID: paper.cor_4_8
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: E^k_ij as in (4.8); A := sum_{i>=1,j>=0} sum_{k=1}^i (i+1-k) 1_{E^k_ij}; B := sum_{i>=1,j>=0} sum_{k=1}^i (j+1) 1_{E^k_ij} (nonnegative integer-valued)
 SOURCE_QUANTIFIERS: XDP in {LDP,SDP}; conditioning on all events E^k_ij and the pair (A,B)
@@ -2416,7 +2418,7 @@ NODE: cor:4.8#route-x
 KIND: route
 TITLE: Corollary 4.8, AUTO-10 re-route (Route X), modelled by its top-level inputs
 STATEMENT_SOURCE: source/paper.txt#cor-4.8@L2314-L2331
-PROOF_SOURCE: -
+PROOF_SOURCE: review/plans/funceq-design.md#route-x@L5-L20
 CONTRACT_ID: B.cor_4_8_route_x
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: none (hypotheses of cor:4.8)
@@ -2427,22 +2429,13 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: def:3.3, def:1.4#kmsw-explored, def:4.3#walk, def:tauNeg, def:EEvent, ext:bgw26a-lem2.13, ext:bgw26a-lem4.4, ext:bgw26a-prop4.1, prop:4.7, prop:4.2.v, prop:4.2.exists_y, prop:4.2.exists_z, prop:1.5, prop:4.5, prop:4.5#as-finite, ext:standard-strong-markov, eq:4.23
+DEPS: prop:4.6, prop:4.5, prop:4.5#as-finite, eq:4.23, def:4.3#walk, def:tauNeg, def:EEvent, ext:standard-strong-markov
 ROUTES: -
 ROUTE_FOR: cor:4.8
-EDGE: def:3.3 | source/paper.txt#cor-4.8-proof@L2333-L2345 | KMSW procedure underlying the map side
-EDGE: def:1.4#kmsw-explored | source/paper.txt#cor-4.8-proof@L2333-L2345 | M_{0,inf} as the KMSW map of the walk
+EDGE: prop:4.6 | source/paper.txt#cor-4.8-proof@L2333-L2345 | joint laws of the Prop 4.6 increments (Route X telescoping A + B; ERRATA AUTO-10)
 EDGE: def:4.3#walk | source/paper.txt#cor-4.8-proof@L2333-L2345 | walk with i.i.d. increments of law nu
 EDGE: def:tauNeg | source/paper.txt#cor-4.8-proof@L2333-L2345 | tau
 EDGE: def:EEvent | source/paper.txt#cor-4.8-proof@L2333-L2345 | conditioning event
-EDGE: ext:bgw26a-lem2.13 | source/paper.txt#cor-4.8-proof@L2333-L2345 | M_{tau,inf} inside M_{0,inf}
-EDGE: ext:bgw26a-lem4.4 | source/paper.txt#cor-4.8-proof@L2333-L2345 | leftmost XDP geodesics
-EDGE: ext:bgw26a-prop4.1 | source/paper.txt#cor-4.8-proof@L2333-L2345 | independence of M-hat and M-hat prime
-EDGE: prop:4.7 | source/paper.txt#cor-4.8-proof@L2333-L2345 | independence of the two sides of a leftmost XDP geodesic
-EDGE: prop:4.2.v | source/paper.txt#cor-4.8-proof@L2333-L2345 | Y_{-1} independent of X on Z>=0
-EDGE: prop:4.2.exists_y | source/paper.txt#cor-4.8-proof@L2333-L2345 | Y
-EDGE: prop:4.2.exists_z | source/paper.txt#cor-4.8-proof@L2333-L2345 | Y_{-1}
-EDGE: prop:1.5 | source/paper.txt#cor-4.8-proof@L2333-L2345 | X
 EDGE: prop:4.5 | source/paper.txt#cor-4.8@L2315-L2331 | probabilities of the events E^k_ij
 EDGE: prop:4.5#as-finite | source/paper.txt#cor-4.8@L2315-L2318 | tau < infinity a.s.
 EDGE: ext:standard-strong-markov | source/paper.txt#cor-4.8-proof@L2333-L2345 | strong Markov property at tau
@@ -2453,7 +2446,7 @@ REVIEWER: -
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: ERRATA AUTO-10 (2026-12-07, M1, D-A): section 4 map side follows Route X instead of the paper submap route; Cor 4.8 is kept as stated. Modelled only by top-level inputs visible in the paper (those of prop:4.6#route-x plus Prop 4.5 and the telescoping); it bypasses Prop 4.6 as a node. The design documents are not sources: the orchestrator should refine this edge set against Route X when merging.
+NOTE: ERRATA AUTO-10 (2026-12-07, M1, D-A): section 4 map side follows Route X instead of the paper submap route; Cor 4.8 is kept as stated. Route X derives Cor 4.8 by telescoping A + B (eq:4.23) from the laws in Prop 4.6, with P(E)>0 and tau<inf a.s. from Prop 4.5 and the strong Markov property at tau.
 
 ## Coverage
 

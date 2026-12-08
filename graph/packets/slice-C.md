@@ -2900,11 +2900,12 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: prop:2.1#log-limits, eq:5.24#imag-axis-positive
+DEPS: prop:2.1#log-limits, eq:5.24#imag-axis-positive, eq:3.1
 ROUTES: -
 ROUTE_FOR: -
 EDGE: prop:2.1#log-limits | source/paper.txt#use-site@L3324-L3332 | exponentiate the two logarithmic limits: abs(eps delta)=e^{c_1}y^{2theta/pi}(1+o(1)) and abs(eps)/abs(delta)=(sigma_L/sigma_R)(1+o(1))
 EDGE: eq:5.24#imag-axis-positive | source/paper.txt#use-site@L3333-L3338 | eps(iy),delta(iy) real and non-negative, so abs() can be dropped and the square root taken
+EDGE: eq:3.1 | source/paper.txt#eq-3.1@L1343-L1354 | square-root convention used for the roots in the imaginary-axis asymptotics
 TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: extractor-C/sonnet
 REVIEWER: -
@@ -3143,7 +3144,7 @@ REVIEWER: -
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Cross-slice: Remark 2.2 (rem:2.2, slice A) records exactly the relation c_L=c_ell/Gamma(1-d_L/2) proved here; rem:2.2 should depend on this node. DEPS point to the root prop:2.1 (its statement).
+NOTE: Cross-slice: Remark 2.2 (rem:2.2, slice A) records exactly the relation c_L=c_ell/Gamma(1-d_L/2) proved here; Remark 2.2 is EXCLUDED (feeds no root, MERGE_NOTES 3). DEPS point to the root prop:2.1 (its statement).
 
 NODE: eq:5.41
 KIND: claim
@@ -4355,7 +4356,7 @@ REVIEWER: -
 ITEM: inv:proof:L2423
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L2423@L2423-L2508
-DISPOSITION: NODE lem:5.1#expectation, lem:5.1#bound-A, lem:5.1#limit-A, lem:5.1#atom-complement, eq:5.8, eq:5.6, eq:5.7
+DISPOSITION: NODE lem:5.1#expectation, lem:5.1#bound-A, lem:5.1#limit-A, lem:5.1#atom-complement, eq:5.8, eq:5.6, eq:5.7, ext:standard-taylor-integral-remainder, ext:standard-dominated-convergence
 REASON: proof of Lemma 5.1 split into Taylor expansion (5.6)-(5.7), expectation identity, the three remainder estimates and dominated convergence
 COVERAGE_STATUS: PROPOSED
 EXTRACTOR: extractor-C/sonnet
@@ -4499,7 +4500,7 @@ REVIEWER: -
 ITEM: inv:proof:L2677
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L2677@L2677-L2850
-DISPOSITION: NODE lem:5.3#reduction, lem:5.3#E01-region, lem:5.3#geodesics-coalesce, lem:5.3#planarity-w, lem:5.3#z-endpoint-case, lem:5.3#length-inequality, lem:5.3#bound-X1, lem:5.3#mirror-construction, lem:5.3#mirror-law, lem:5.3#E01prime-description, lem:5.3#walk-setup, lem:5.3#stage-map, lem:5.3#UR-count, lem:5.3#reversed-walk, lem:5.3#ladder-tail, lem:5.3#doob, lem:5.3#tail-sum, lem:5.3#tail-E01, lem:5.3#tail-X1
+DISPOSITION: NODE lem:5.3#reduction, lem:5.3#E01-region, lem:5.3#geodesics-coalesce, lem:5.3#planarity-w, lem:5.3#z-endpoint-case, lem:5.3#length-inequality, lem:5.3#bound-X1, lem:5.3#mirror-construction, lem:5.3#mirror-law, lem:5.3#E01prime-description, lem:5.3#walk-setup, lem:5.3#stage-map, lem:5.3#UR-count, lem:5.3#reversed-walk, lem:5.3#ladder-tail, lem:5.3#doob, lem:5.3#tail-sum, lem:5.3#tail-E01, lem:5.3#tail-X1, ext:standard-doob-maximal-inequality
 REASON: proof of Lemma 5.3: reduction to a tail bound, Step 1 (planar bound |X(1)|<=#E_{0,1}), Step 2a (mirror coupling and (5.17)), Step 2b (ladder and Doob tails)
 COVERAGE_STATUS: PROPOSED
 EXTRACTOR: extractor-C/sonnet
@@ -4724,7 +4725,7 @@ REVIEWER: -
 ITEM: inv:proof:L3026
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L3026@L3026-L3237
-DISPOSITION: NODE prop:5.7#poisson-extension, prop:5.7#reflection-remainder, prop:5.7#laurent-removable, prop:5.7#gradient-remainder, prop:5.7#gradient-poisson-integral, prop:5.7#gradient-poisson-power, prop:5.7#gradient-combination
+DISPOSITION: NODE prop:5.7#poisson-extension, prop:5.7#reflection-remainder, prop:5.7#laurent-removable, prop:5.7#gradient-remainder, prop:5.7#gradient-poisson-integral, prop:5.7#gradient-poisson-power, prop:5.7#gradient-combination, ext:abr01-thm2.4-cor2.5, ext:standard-poisson-halfplane, ext:standard-schwarz-reflection-harmonic
 REASON: proof of Prop 5.7 split into Poisson extension, reflected remainder, Laurent argument, gradient of R, gradient of the Poisson part, combination
 COVERAGE_STATUS: PROPOSED
 EXTRACTOR: extractor-C/sonnet
@@ -4922,7 +4923,7 @@ REVIEWER: -
 ITEM: inv:lemma:5.9
 KIND: lemma
 SOURCE: source/paper.txt#lemma-5.9@L3361-L3374
-DISPOSITION: NODE lem:5.9
+DISPOSITION: NODE lem:5.9, lem:5.9#route-fel71, lem:5.9#route-bgt87, lem:5.9#route-dlqg1, ext:dlqg1-tauberian
 REASON: statement of Lemma 5.9 with its routes (source citations and AUTO-3 DLQG1 route)
 COVERAGE_STATUS: PROPOSED
 EXTRACTOR: extractor-C/sonnet
@@ -5030,7 +5031,7 @@ REVIEWER: -
 ITEM: inv:lemma:A.1
 KIND: lemma
 SOURCE: source/paper.txt#lemma-A.1@L5237-L5241
-DISPOSITION: NODE lem:A.1
+DISPOSITION: NODE lem:A.1, ext:standard-weierstrass-holomorphic-limits
 REASON: statement and proof closure of Lemma A.1
 COVERAGE_STATUS: PROPOSED
 EXTRACTOR: extractor-C/sonnet
@@ -5246,7 +5247,7 @@ REVIEWER: -
 ITEM: inv:proof:L5509
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L5509@L5509-L5733
-DISPOSITION: NODE lem:A.8#moment-setup, lem:A.8#Kn-positivity, lem:A.8#AB-functions, lem:A.8#factorization, lem:A.8#M-region, lem:A.8#epsilon-formula, lem:A.8#phi-log, lem:A.8#log-definition, lem:A.8#lower-bound, lem:A.8#upper-bound, lem:A.8#re-im-bounds
+DISPOSITION: NODE lem:A.8#moment-setup, lem:A.8#Kn-positivity, lem:A.8#AB-functions, lem:A.8#factorization, lem:A.8#M-region, lem:A.8#epsilon-formula, lem:A.8#phi-log, lem:A.8#log-definition, lem:A.8#lower-bound, lem:A.8#upper-bound, lem:A.8#re-im-bounds, ext:standard-minimum-principle-harmonic
 REASON: proof of Lemma A.8 split into moment setup, K_n positivity, A and B, factorization, the region U, the formula for eps, L_phi, the definition of L_eps and the bounds
 COVERAGE_STATUS: PROPOSED
 EXTRACTOR: extractor-C/sonnet

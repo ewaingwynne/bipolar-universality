@@ -1,8 +1,8 @@
 # Proof dependency database: Universality of directed distances in bipolar-oriented planar maps
 
-GRAPH_VERSION: 1
+GRAPH_VERSION: 4
 ROOTS: thm:1.6.ldp, thm:1.6.sdp, prop:1.5, prop:1.7.i, prop:1.7.ii, prop:1.7.iii, prop:1.7.iv, thm:1.9.va, thm:1.9.vb, thm:1.9.vb_centered, def:1.10.wd, def:1.10.prob, cor:1.11, cor:1.12, cor:1.13, prop:1.14, ex:1.4.triangulation, ex:1.4.baxter, ex:1.4.kangulation, ex:1.4.schnyder, ex:1.4.strong_baxter, ex:1.4.poset_edges, ex:1.4.poset_vertices, prop:2.1, prop:2.3, lem:3.5, prop:4.2.exists_y, prop:4.2.exists_z, prop:4.2.i, prop:4.2.ii, prop:4.2.iii, prop:4.2.iv, prop:4.2.v, prop:4.2.law_z, prop:4.3.ldp, prop:4.3.sdp, prop:4.5, prop:4.6, prop:4.7, cor:4.8, prop:5.7.a, prop:5.7.b, lem:7.1.integrable, def:7.2.wd, def:7.2.prob, cor:7.3, lem:8.1, lem:8.2
-CORPUS: source/paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49; secondary source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt (hash in source/SHA256SUMS)
+CORPUS: source/paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49; secondary source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt (hash in source/SHA256SUMS); re-route record (PROOF_SOURCE of the AUTO-10 route-x nodes) review/plans/funceq-design.md sha256:3ad05081adf53e74f4409e73db447c7dc17e4232b363d51ac9c50d4dbbe44309
 CONVENTIONS: see graph/EXTRACTION_SPEC.md §3 (rulings R1-R4, AUTO-1-AUTO-14, errata E-1-E-4, source findings S1-S4)
 STANDING_ASSUMPTIONS: asm:weights, asm:weights0
 EXTERNAL_POLICY: cited results and named standard theorems explicitly invoked by a proof are KIND external leaves (graph/EXTRACTION_SPEC.md §5); companion-paper results are ext:bgw26a-* leaves; adopted re-routes are KIND route alternatives beside the source's route; routine facts below the step threshold are not nodes

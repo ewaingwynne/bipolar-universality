@@ -90,7 +90,7 @@ PROOF_SOURCE: -
 CONTRACT_ID: A.def_1_1_infinite_map
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: Omega satisfies the standing assumptions; Z bi-infinite walk with iid steps in I of law nu (1.6)
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: (M_{-inf,inf}, lambda_0) is an infinite bipolar-oriented planar map with directed root edge lambda_0, no source or sink (source at -inf, sink at +inf), the directed Benjamini-Schramm local limit of random Omega-weighted maps of size n rooted at a uniform edge; realized by the bi-infinite KMSW procedure applied to Z
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -147,7 +147,7 @@ PROOF_SOURCE: -
 CONTRACT_ID: A.def_1_4
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: (M_{-inf,inf}, lambda_0), beta_0^L, beta_0^R as in L321-324
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: M_{0,inf} = rooted submap consisting of the vertices, edges and faces of M_{-inf,inf} lying to the left of beta_0^R + lambda_0 + beta_0^L; all vertices on the path, lambda_0 and the edges of beta_0^R are in M_{0,inf}, edges of beta_0^L are missing edges; hence an infinite acyclically oriented map with missing boundary edges
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -254,11 +254,11 @@ NODE: eq:1.7#centered
 KIND: step
 TITLE: E[L] = E[R] = 0 for (L,R) ~ nu
 STATEMENT_SOURCE: source/paper.txt#eq-1.7-centered@L267-L270
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#eq-1.7-centered@L267-L270
 CONTRACT_ID: A.eq_1_7_centered
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: (L,R) ~ nu of (1.6); (1.3), (1.4)
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: E[L] = c - c sum (b-1) omega_{a,b} = 0 and E[R] = -c + c sum (a-1) omega_{a,b} = 0
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -286,7 +286,7 @@ PROOF_SOURCE: -
 CONTRACT_ID: A.eq_1_8
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: (L,R) ~ nu of (1.6); eta from (1.3)
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: E[abs(L)^{2+eta}] < infinity and E[abs(R)^{2+eta}] < infinity
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -310,11 +310,11 @@ NODE: eq:1.7#sigma-pos
 KIND: step
 TITLE: 0 < sigma_L, sigma_R < infinity
 STATEMENT_SOURCE: source/paper.txt#eq-1.7-sigma@L267-L270
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#eq-1.7-sigma@L267-L270
 CONTRACT_ID: A.eq_1_7_sigma_pos
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: (L,R) ~ nu; L, R centered with finite (2+eta)-moments
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: 0 < Var(L), Var(R) < infinity, so sigma_L = sqrt(Var L), sigma_R = sqrt(Var R) are well defined and positive
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -343,7 +343,7 @@ PROOF_SOURCE: -
 CONTRACT_ID: A.eq_1_7
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: (L,R) ~ nu of (1.6)
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: E[L] = E[R] = 0, 0 < sqrt(Var L) =: sigma_L < infinity, 0 < sqrt(Var R) =: sigma_R < infinity
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -367,11 +367,11 @@ NODE: eq:1.9#rho-range
 KIND: step
 TITLE: Cov(L,R) = rho sigma_L sigma_R with rho in (-1,0) (uses (1.5))
 STATEMENT_SOURCE: source/paper.txt#eq-1.9-range@L273-L284
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#eq-1.9-range@L273-L284
 CONTRACT_ID: A.eq_1_9_rho_range
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: (L,R) ~ nu with centered marginals, sigma_L, sigma_R in (0,inf); omega_{a,b} != 0 for some a != b (1.5)
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: the correlation rho = Cov(L,R)/(sigma_L sigma_R) lies in the open interval (-1,0)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -400,7 +400,7 @@ PROOF_SOURCE: -
 CONTRACT_ID: A.eq_1_9
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: (L,R) ~ nu of (1.6); (1.5)
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: Cov(L,R) = rho sigma_L sigma_R for some rho = rho(Omega) in (-1,0)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -424,11 +424,11 @@ NODE: eq:1.10#gamma-exists
 KIND: step
 TITLE: Existence and uniqueness of gamma in (0,sqrt 2) with rho = -cos(gamma^2 pi/4)
 STATEMENT_SOURCE: source/paper.txt#eq-1.10-gamma@L283-L287
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#eq-1.10-gamma@L283-L287
 CONTRACT_ID: A.eq_1_10_gamma_exists
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: rho in (-1,0) as in (1.9)
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: there is a unique gamma in (0, sqrt 2) with rho = -cos(gamma^2 pi/4) (= gammaOf: gamma = sqrt((4/pi) arccos(-rho)))
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -482,7 +482,7 @@ PROOF_SOURCE: -
 CONTRACT_ID: paper.gammaOf
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: rho = rho(Omega) in (-1,0) from (1.9)
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: gamma in (0, sqrt 2) with rho = -cos(gamma^2 pi/4); equivalently gamma = sqrt((4/pi) arccos(-rho))
 CONSTANT_SCOPE: none
 FROZEN_FILE: BipolarUniversality/Frozen/Defs/gammaOf.lean
@@ -669,7 +669,7 @@ PROOF_SOURCE: -
 CONTRACT_ID: paper.IsStrictStableLaw
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: alpha in (0,2), alpha != 1, c > 0, beta in [-1,1]
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: mu is the law of the Levy process with characteristic exponent stableExponent(alpha,c,beta)
 CONSTANT_SCOPE: none
 FROZEN_FILE: BipolarUniversality/Frozen/Defs/IsStrictStableLaw.lean
@@ -697,7 +697,7 @@ PROOF_SOURCE: -
 CONTRACT_ID: paper.IsNegStableSubordinatorLaw
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: alpha < 1
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: -X is an alpha-stable subordinator, i.e. a strictly alpha-stable process with skewness -1 (all jumps downward)
 CONSTANT_SCOPE: none
 FROZEN_FILE: BipolarUniversality/Frozen/Defs/IsNegStableSubordinatorLaw.lean
@@ -724,7 +724,7 @@ PROOF_SOURCE: -
 CONTRACT_ID: paper.IsSpectrallyPositiveStableLaw
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: 1 < alpha < 2
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: strictly alpha-stable Levy process with skewness 1 (only upward jumps)
 CONSTANT_SCOPE: none
 FROZEN_FILE: BipolarUniversality/Frozen/Defs/IsSpectrallyPositiveStableLaw.lean
@@ -829,7 +829,7 @@ PROOF_SOURCE: -
 CONTRACT_ID: A.eq_3_3
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: z != 0
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: Log z = log abs(z) + i arg z; holomorphic on C minus (-inf,0]
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -856,7 +856,7 @@ PROOF_SOURCE: -
 CONTRACT_ID: A.eq_3_4
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: none
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: I = {(1,-1)} union {(-x,y) : x, y in Z_{>=0}}, the possible increments of the KMSW encoding walk
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -882,7 +882,7 @@ PROOF_SOURCE: -
 CONTRACT_ID: A.def_3_1
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: m a planar map
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: m has missing and non-missing edges; missing edges lie on the boundary of the external face and are not in E(m) and not oriented; E(m) carries an acyclic orientation; the external face boundary consists of four (possibly empty) sets of consecutive all-missing or all-non-missing edges, alternating when all non-empty
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -908,7 +908,7 @@ PROOF_SOURCE: -
 CONTRACT_ID: A.def_3_2
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: m an oriented planar map with missing edges
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: upper-left (resp. lower-right) boundary = edges of E(m) on the external face boundary oriented so that the external face is immediately to the left (resp. right); upper-right (resp. lower-left) boundary = consecutive missing edges between the terminal (resp. initial) vertices of the upper-left and lower-right boundaries; for bipolar m without missing edges the upper-left/lower-right boundaries are called left/right boundary; a distinguished edge on the upper-left boundary is the active edge
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -964,7 +964,7 @@ PROOF_SOURCE: -
 CONTRACT_ID: A.rem_3_4
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: n in Z; Z : Z_{>=n} -> Z^2 (resp. Z : Z -> Z^2) with increments in I
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: m_{n,inf} = increasing union of the maps m_j (j >= n) with root edge the initial active edge lambda_n; its four boundary intervals are the sets of edges belonging to the corresponding boundary of m_j for infinitely many j; m_{-inf,inf} = union of the increasing (as n decreases) maps m_{n,inf} with root edge lambda_0; all four boundary intervals may be empty
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -1075,7 +1075,7 @@ PROOF_SOURCE: external:KMSW19#proof
 CONTRACT_ID: A.ext_kmsw19_thm2
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: n, l, r >= 1
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: the KMSW procedure restricts to a bijection between walks with increments in I from (0,0) to (l-1,-r+1) of n-1 steps staying in [0,inf) x [-r+1,inf) and bipolar-oriented planar maps with n edges, l left and r right boundary edges
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -1101,7 +1101,7 @@ PROOF_SOURCE: external:BGW26a#proof
 CONTRACT_ID: A.ext_bgw26a_thm2_5
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: n, l, r in Z_{>=1}
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: the KMSW procedure restricts to a bijection between walks with increments in I starting at (0,0), ending at (l-1,-r+1), with n-1 steps staying in [0,inf) x [-r+1,inf), and bipolar-oriented planar maps of size n with left boundary length l and right boundary length r (no missing edges)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -1127,7 +1127,7 @@ PROOF_SOURCE: external:BGW26a#proof
 CONTRACT_ID: A.ext_bgw26a_cor2_6
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: n, l, r >= 1; Omega satisfies (1.3)-(1.5); nu as in (1.6); P(E(n,l,r)) > 0 where E(n,l,r) = {Z(n-1) = (l-1,-r+1), Z stays in the cone}
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: conditionally on E(n,l,r) the image M_n of Z restricted to [0,n-1] under KMSW is a random Omega-weighted bipolar-oriented planar map of size n with l left and r right boundary edges (Def 1.3); C_{n,l,r} = P(E(n,l,r))/c^{n-1}
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -1179,7 +1179,7 @@ PROOF_SOURCE: external:BGW26a#proof
 CONTRACT_ID: A.ext_bgw26a_lem2_13
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: almost surely, for all n in Z
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: boundaries of M_{n,j} and M_{-j,n} increase to beta_n^L, {lambda_n} + beta_n^R, ...; M_{n,inf} is the submap of M_{-inf,inf} weakly left of beta_n^L + lambda_n + beta_n^R, with the edges of beta_n^L missing
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -1350,7 +1350,7 @@ PROOF_SOURCE: external:BGW26a#proof
 CONTRACT_ID: A.ext_bgw26a_thm1_6
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: XDP in {LDP,SDP}; {x_k} the boundary vertices of M_{0,inf} with an outgoing edge
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: the Busemann function X : Z -> Z of M_{0,inf} along {x_k} almost surely exists in the sense of [BGW26a, Definition 1.5] (X(0)=0, X(k')-X(k) = XDP(x_k',w_j)-XDP(x_k,w_j) for large j)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -1376,7 +1376,7 @@ PROOF_SOURCE: external:BGW26a#proof
 CONTRACT_ID: A.ext_bgw26a_thm1_7
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: XDP in {LDP,SDP}; X the Busemann function of [BGW26a, Theorem 1.6]
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: (i) increments {X(k)-X(k-1)}_{k in Z} independent; (ii) increments for k >= 1 identically distributed and for k <= 0 identically distributed; (iii) LDP: X(k)-X(k-1) <= -1, SDP: X(k)-X(k-1) >= -1 for k >= 1; (iv) the support of X(1) is not a singleton
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -1428,7 +1428,7 @@ PROOF_SOURCE: external:BGW26a#proof
 CONTRACT_ID: A.ext_bgw26a_def3_1
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: Z-hat from (0,0) with the law of the walk with first coordinate conditioned to stay non-negative
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: (M-hat, lambda-hat_0) = infinite bipolar-oriented planar map obtained from Z-hat by the infinite KMSW procedure
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -1454,7 +1454,7 @@ PROOF_SOURCE: external:BGW26a#proof
 CONTRACT_ID: A.ext_bgw26a_lem3_10
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: U as in (3.2) of [BGW26a]; (x,y) in Z_{>=0} x Z, s in [0,x] cap Z
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: P_(x,y)[L-hat(j) >= x - s for all j >= 0] = U(s)/..., the conditioned-walk harmonic function identity (busemann.txt L1793-1800)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -1506,7 +1506,7 @@ PROOF_SOURCE: external:BGW26a#proof
 CONTRACT_ID: A.ext_bgw26a_prop4_1
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: n in Z
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: the maps (M-hat_{n,inf}, lambda_n) and M-hat'_{n,inf} are independent and (M_{n,inf}, lambda_n) has the same law as the quadrant map (M-hat, lambda-hat_0)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -1558,7 +1558,7 @@ PROOF_SOURCE: external:BGW26a#proof
 CONTRACT_ID: A.ext_bgw26a_lem4_13
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: definition of the quadrant map
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: the law of Z-hat is exactly the law P-hat_(0,0) of the walk from (0,0) with first coordinate conditioned to stay non-negative (via [Ber93, Theorems 2.3, 2.4(i)])
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -1584,7 +1584,7 @@ PROOF_SOURCE: external:Whi02#proof
 CONTRACT_ID: A.ext_whi02_thm4_5_1_4_5_3
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: iid summands with regularly varying tails of index alpha in (0,2) (one- or two-sided with tail constants c^+, c^-); centered when alpha > 1
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: the rescaled partial-sum processes {n^{-1/alpha} S_{floor(nt)}} converge in law, in the Skorokhod J_1 topology on D[0,inf), to an alpha-stable Levy process whose Levy measure is determined by (c^+,c^-), with skewness (c^+ - c^-)/(c^+ + c^-)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -1610,7 +1610,7 @@ PROOF_SOURCE: external:standard#proof
 CONTRACT_ID: A.ext_standard_skorokhod_continuous_mapping
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: X_n converges in law to X in a metric space; g measurable and continuous at almost every point of the support of the law of X
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: g(X_n) converges in law to g(X)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -1632,7 +1632,7 @@ NODE: prop:1.5
 KIND: theorem
 TITLE: Existence and uniqueness of the Busemann function X of M_{0,inf}
 STATEMENT_SOURCE: source/paper.txt#prop-1.5@L389-L403
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#prop-1.5@L389-L403
 CONTRACT_ID: paper.prop_1_5
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: XDP in {LDP,SDP}; {x_k}_{k in Z} the boundary vertices of M_{0,inf} with an outgoing edge
@@ -1662,7 +1662,7 @@ NODE: prop:1.7.i
 KIND: theorem
 TITLE: Proposition 1.7(i): independent increments
 STATEMENT_SOURCE: source/paper.txt#prop-1.7@L434-L459
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#prop-1.7@L434-L459
 CONTRACT_ID: paper.prop_1_7_i
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: XDP in {LDP,SDP}; X the Busemann function of Proposition 1.5
@@ -1690,7 +1690,7 @@ NODE: prop:1.7.ii
 KIND: theorem
 TITLE: Proposition 1.7(ii): stationary increments
 STATEMENT_SOURCE: source/paper.txt#prop-1.7@L434-L459
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#prop-1.7@L434-L459
 CONTRACT_ID: paper.prop_1_7_ii
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: XDP in {LDP,SDP}; X the Busemann function of Proposition 1.5
@@ -1718,7 +1718,7 @@ NODE: prop:1.7.iii
 KIND: theorem
 TITLE: Proposition 1.7(iii): bounds on the increments for k >= 1
 STATEMENT_SOURCE: source/paper.txt#prop-1.7@L434-L459
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#prop-1.7@L434-L459
 CONTRACT_ID: paper.prop_1_7_iii
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: XDP in {LDP,SDP}; X the Busemann function of Proposition 1.5
@@ -1746,7 +1746,7 @@ NODE: prop:1.7.iv
 KIND: theorem
 TITLE: Proposition 1.7(iv): non-trivial support
 STATEMENT_SOURCE: source/paper.txt#prop-1.7@L434-L459
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#prop-1.7@L434-L459
 CONTRACT_ID: paper.prop_1_7_iv
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: XDP in {LDP,SDP}; X the Busemann function of Proposition 1.5
@@ -1774,7 +1774,7 @@ NODE: thm:1.9.va
 KIND: theorem
 TITLE: Theorem 1.9(va): tail estimates for the LDP Busemann function (1.14)-(1.17)
 STATEMENT_SOURCE: source/paper.txt#thm-1.9@L473-L491
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#sec5.4@L3355-L3535
 CONTRACT_ID: paper.thm_1_9_va
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: XDP = LDP; XDP as indicated; X the Busemann function of Proposition 1.5; Omega standing; d_L, d_S as in (1.13); sigma_L, sigma_R, rho, nu as in (1.6)-(1.9)
@@ -1801,13 +1801,13 @@ REVIEWER: -
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Frozen anchor (AUTO-7; one anchor with shared witness c_L, S1 P4; k real, S1 P3). AUTO-9 not relevant. Remark 2.2 (c_L = c_ell/Gamma(1-d_L/2)) is node rem:2.2.
+NOTE: Frozen anchor (AUTO-7; one anchor with shared witness c_L, S1 P4; k real, S1 P3). AUTO-9 not relevant. Remark 2.2 (c_L = c_ell/Gamma(1-d_L/2)) is EXCLUDED (feeds no root; MERGE_NOTES 3).
 
 NODE: thm:1.9.vb
 KIND: theorem
 TITLE: Theorem 1.9(vb): tail estimates for the SDP Busemann function (1.18)-(1.21)
 STATEMENT_SOURCE: source/paper.txt#thm-1.9@L493-L511
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#vb-proof@L4216-L4545
 CONTRACT_ID: paper.thm_1_9_vb
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: XDP = SDP; XDP as indicated; X the Busemann function of Proposition 1.5; Omega standing; d_L, d_S as in (1.13); sigma_L, sigma_R, rho, nu as in (1.6)-(1.9)
@@ -1834,17 +1834,17 @@ REVIEWER: -
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Frozen anchor (AUTO-7: split from the 'Moreover' sentence, no shared witness). Remark 2.4 is node rem:2.4.
+NOTE: Frozen anchor (AUTO-7: split from the 'Moreover' sentence, no shared witness). Remark 2.4 is EXCLUDED (feeds no root; MERGE_NOTES 3).
 
 NODE: thm:1.9.vb_centered
 KIND: theorem
 TITLE: Theorem 1.9(vb), last sentence: E[X(0)-X(-1)] = E[X(1)-X(0)] = 0 in the SDP case
 STATEMENT_SOURCE: source/paper.txt#thm-1.9-centered@L513-L513
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#vb-step4@L4546-L4569
 CONTRACT_ID: paper.thm_1_9_vb_centered
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: XDP = SDP; X the Busemann function of Proposition 1.5
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: E[X(0)-X(-1)] = E[X(1)-X(0)] = 0 (the Lean statement adds integrability of both increments)
 CONSTANT_SCOPE: none
 FROZEN_FILE: BipolarUniversality/Frozen/Anchors/thm_1_9_vb_centered.lean
@@ -1868,11 +1868,11 @@ NODE: thm:1.6#alpha-ranges
 KIND: step
 TITLE: Tail exponents alpha_L = d_L/2 in (1/2,1) and alpha_S = d_S/2 in (1,3/2)
 STATEMENT_SOURCE: source/paper.txt#thm-1.6-proof@L516-L522
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#thm-1.6-proof@L516-L522
 CONTRACT_ID: A.thm_1_6_alpha_ranges
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: gamma in (0,sqrt 2)
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: d_L(gamma)/2 = 1 - gamma^2/4 in (1/2,1) and d_S(gamma)/2 = 1 + gamma^2/4 in (1,3/2), placing the tails of (1.14)-(1.21) in the regimes of the heavy-tailed FCLT (no centering for alpha < 1; mean zero for alpha > 1)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -1897,11 +1897,11 @@ NODE: thm:1.6#skew.ldp
 KIND: step
 TITLE: Skewness of the left half in the LDP case: (c_L^+ - c_L^-)/(c_L^+ + c_L^-) = sk_L
 STATEMENT_SOURCE: source/paper.txt#thm-1.6-proof@L517-L522
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#thm-1.6-proof@L517-L522
 CONTRACT_ID: A.thm_1_6_skew_ldp
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: c_L^+, c_L^- from (1.17)
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: (c_L^+ - c_L^-)/(c_L^+ + c_L^-) = (1+2rho)/(1-2rho) = sk_L; the reversed left half then has skewness -sk_L (footnote 8 convention)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -1926,11 +1926,11 @@ NODE: thm:1.6#skew.sdp
 KIND: step
 TITLE: Skewness of the left half in the SDP case: (c_S^+ - c_S^-)/(c_S^+ + c_S^-) = sk_S
 STATEMENT_SOURCE: source/paper.txt#thm-1.6-proof@L517-L522
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#thm-1.6-proof@L517-L522
 CONTRACT_ID: A.thm_1_6_skew_sdp
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: c_S^+, c_S^- from (1.21)
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: (c_S^+ - c_S^-)/(c_S^+ + c_S^-) = -(1+2rho)/(1-2rho) = sk_S; the reversed left half then has skewness -sk_S
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -2085,7 +2085,7 @@ NODE: thm:1.6#halves-independent
 KIND: step
 TITLE: The two halves X restricted to [0,inf) and X(-.) restricted to [0,inf) are asymptotically independent
 STATEMENT_SOURCE: source/paper.txt#thm-1.6-proof@L516-L522
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#thm-1.6-proof@L516-L522
 CONTRACT_ID: A.thm_1_6_halves_independent
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: X(k)-X(k-1), k in Z, independent (Prop 1.7(i))
@@ -2112,7 +2112,7 @@ NODE: thm:1.6#glue.ldp
 KIND: application
 TITLE: Gluing and reversal of the two limiting halves in the local Skorokhod topology (LDP)
 STATEMENT_SOURCE: source/paper.txt#thm-1.6-proof@L516-L522
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#thm-1.6-proof@L516-L522
 CONTRACT_ID: A.thm_1_6_glue_ldp
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: joint convergence of the right half and the reversed left half (product limit)
@@ -2142,7 +2142,7 @@ NODE: thm:1.6#glue.sdp
 KIND: application
 TITLE: Gluing and reversal of the two limiting halves in the local Skorokhod topology (SDP)
 STATEMENT_SOURCE: source/paper.txt#thm-1.6-proof@L516-L522
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#thm-1.6-proof@L516-L522
 CONTRACT_ID: A.thm_1_6_glue_sdp
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: joint convergence of the right half and the reversed left half (product limit)
@@ -2244,7 +2244,7 @@ PROOF_SOURCE: -
 CONTRACT_ID: paper.MRight
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: r in Z_{>=1}
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: M_r = set of finite bipolar-oriented planar maps with r right boundary edges (all sizes and left boundary lengths)
 CONSTANT_SCOPE: none
 FROZEN_FILE: BipolarUniversality/Frozen/Defs/MRight.lean
@@ -2270,7 +2270,7 @@ PROOF_SOURCE: -
 CONTRACT_ID: paper.leftTiltedMass
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: m in M_r; s(m) = number of edges, l(m) = number of left-boundary edges, f_{a,b}(m) = number of non-external faces of type (a,b); c = (1 + sum omega_{a,b})^{-1}
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: (l(m)+1) c^{s(m)} prod_{a,b>=1} (omega_{a,b})^{f_{a,b}(m)}
 CONSTANT_SCOPE: none
 FROZEN_FILE: BipolarUniversality/Frozen/Defs/leftTiltedMass.lean
@@ -2299,7 +2299,7 @@ PROOF_SOURCE: -
 CONTRACT_ID: paper.leftTiltedTotal
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: r in Z_{>=1}
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: C~_r = sum_{m in M_r} (l(m)+1) c^{s(m)} prod omega^{f(m)} (total unnormalized mass)
 CONSTANT_SCOPE: none
 FROZEN_FILE: BipolarUniversality/Frozen/Defs/leftTiltedTotal.lean
@@ -2350,7 +2350,7 @@ NODE: def:1.10.wd
 KIND: theorem
 TITLE: Definition 1.10 is well defined: 0 < C~_r < infinity
 STATEMENT_SOURCE: source/paper.txt#def-1.10-wd@L556-L564
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#lem-7.1@L4640-L4673
 CONTRACT_ID: paper.def_1_10_wellDefined
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: r in Z_{>=1}; Omega standing; footnote 9 (positivity of some weighted map in M_r)
@@ -2378,7 +2378,7 @@ NODE: def:1.10.prob
 KIND: theorem
 TITLE: Definition 1.10 defines a probability law on M_r
 STATEMENT_SOURCE: source/paper.txt#def-1.10-prob@L540-L564
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#lem-7.1@L4640-L4673
 CONTRACT_ID: paper.def_1_10_prob
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: r in Z_{>=1}; Omega standing
@@ -2433,7 +2433,7 @@ NODE: cor:1.11
 KIND: theorem
 TITLE: Corollary 1.11: directed distances in the left-tilted map
 STATEMENT_SOURCE: source/paper.txt#cor-1.11@L567-L591
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#cor-1.11-proof@L4799-L4817
 CONTRACT_ID: paper.cor_1_11
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: d_L, d_S as in (1.13); r in Z_{>=1}; M~(r) a left-tilted Omega-weighted map with right boundary length r (Def 1.10); Source(r), Sink(r) its source and sink; delta in (0,1)
@@ -2471,7 +2471,7 @@ PROOF_SOURCE: -
 CONTRACT_ID: paper.StageVtx
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: s a KMSW state (the map M_{0,n} built from Z restricted to [0,n])
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: V(M_{0,n}) = the vertices of the map produced by the KMSW procedure (including endpoints of missing edges)
 CONSTANT_SCOPE: none
 FROZEN_FILE: BipolarUniversality/Frozen/Defs/StageVtx.lean
@@ -2499,7 +2499,7 @@ PROOF_SOURCE: -
 CONTRACT_ID: paper.instQuiverStageVtx
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: s a KMSW state
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: E(M_{0,n}) = present (non-missing) edges, each from its tail to its head; directed paths, LDP and SDP of M_{0,n} are those of this graph (missing edges are not edges, Def 3.1)
 CONSTANT_SCOPE: none
 FROZEN_FILE: BipolarUniversality/Frozen/Defs/instQuiverStageVtx.lean
@@ -2663,7 +2663,7 @@ NODE: cor:1.12
 KIND: theorem
 TITLE: Corollary 1.12: LDP diameter of the size-n KMSW cell M_{0,n} (1.23)
 STATEMENT_SOURCE: source/paper.txt#cor-1.12@L632-L637
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#cor-1.12-proof@L4611-L4615
 CONTRACT_ID: paper.cor_1_12
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: d_L as in (1.13); delta in (0,1); LDP_{M_{0,n}}(x,y) = -infinity if there is no directed path
@@ -2695,7 +2695,7 @@ NODE: cor:1.13
 KIND: theorem
 TITLE: Corollary 1.13: SDP across the size-n KMSW cell
 STATEMENT_SOURCE: source/paper.txt#cor-1.13@L644-L655
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#cor-1.13-proof@L4617-L4637
 CONTRACT_ID: paper.cor_1_13
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: d_S as in (1.13); delta in (0,1); lower and upper boundaries of M_{0,n} as in Def 3.2; SDP = infinity if no path
@@ -2732,11 +2732,11 @@ NODE: ex:1.4.triangulation#weights
 KIND: step
 TITLE: The uniform bipolar-oriented triangulations weights satisfy (1.1) and (1.3)-(1.5)
 STATEMENT_SOURCE: source/paper.txt#ex-triangulation@L665-L675
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#ex-triangulation@L665-L675
 CONTRACT_ID: A.ex_1_4_triangulation_weights
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: omega_{1,2} = omega_{2,1} = 1 and omega_{a,b} = 0 otherwise
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: omega_{a,b} >= 0 and Omega satisfies (1.3), (1.4), (1.5): (1.3) and (1.4) by finite sums (sum (a-1) omega = omega_{2,1} = 1 = sum (b-1) omega), (1.5) since omega_{1,2} != 0
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -2758,11 +2758,11 @@ NODE: ex:1.4.triangulation#nu
 KIND: step
 TITLE: Step law nu of the uniform bipolar-oriented triangulations family
 STATEMENT_SOURCE: source/paper.txt#ex-triangulation@L665-L675
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#ex-triangulation@L665-L675
 CONTRACT_ID: A.ex_1_4_triangulation_nu
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: omega_{1,2} = omega_{2,1} = 1 and omega_{a,b} = 0 otherwise; nu defined by (1.6)
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: nu(1,-1) = nu(-1,0) = nu(0,1) = 1/3 (all other steps have mass 0) (steps not listed have mass 0)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -2786,11 +2786,11 @@ NODE: ex:1.4.triangulation#rho
 KIND: step
 TITLE: Correlation rho of the uniform bipolar-oriented triangulations family
 STATEMENT_SOURCE: source/paper.txt#ex-triangulation@L665-L675
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#ex-triangulation@L665-L675
 CONTRACT_ID: A.ex_1_4_triangulation_rho
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: step law nu as above
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: rho = -1/2 (defined by (1.9): Cov(L,R) = rho sigma_L sigma_R)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -2815,11 +2815,11 @@ NODE: ex:1.4.triangulation#gamma
 KIND: step
 TITLE: Parameter gamma of the uniform bipolar-oriented triangulations family
 STATEMENT_SOURCE: source/paper.txt#ex-triangulation@L665-L675
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#ex-triangulation@L665-L675
 CONTRACT_ID: A.ex_1_4_triangulation_gamma
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: rho as above
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: gamma = sqrt(4/3) (the solution of rho = -cos(gamma^2 pi/4) in (0,sqrt 2))
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -2874,11 +2874,11 @@ NODE: ex:1.4.baxter#weights
 KIND: step
 TITLE: The uniform bipolar-oriented maps (Baxter permutations) weights satisfy (1.1) and (1.3)-(1.5)
 STATEMENT_SOURCE: source/paper.txt#ex-baxter@L676-L690
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#ex-baxter@L676-L690
 CONTRACT_ID: A.ex_1_4_baxter_weights
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: omega_{a,b} = 2^{-(a+b)}, a,b >= 1
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: omega_{a,b} >= 0 and Omega satisfies (1.3), (1.4), (1.5): (1.3) and (1.4) by geometric sums (sum (a-1) 2^{-a-b} = 1/2 * ... = 1), (1.5) since omega_{1,2} != 0
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -2900,11 +2900,11 @@ NODE: ex:1.4.baxter#nu
 KIND: step
 TITLE: Step law nu of the uniform bipolar-oriented maps (Baxter permutations) family
 STATEMENT_SOURCE: source/paper.txt#ex-baxter@L676-L690
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#ex-baxter@L676-L690
 CONTRACT_ID: A.ex_1_4_baxter_nu
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: omega_{a,b} = 2^{-(a+b)}, a,b >= 1; nu defined by (1.6)
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: nu(1,-1) = 1/2 and nu(-x,y) = 2^{-x-y-3} for x,y >= 0 (steps not listed have mass 0)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -2928,11 +2928,11 @@ NODE: ex:1.4.baxter#rho
 KIND: step
 TITLE: Correlation rho of the uniform bipolar-oriented maps (Baxter permutations) family
 STATEMENT_SOURCE: source/paper.txt#ex-baxter@L676-L690
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#ex-baxter@L676-L690
 CONTRACT_ID: A.ex_1_4_baxter_rho
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: step law nu as above
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: rho = -1/2 (defined by (1.9): Cov(L,R) = rho sigma_L sigma_R)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -2957,11 +2957,11 @@ NODE: ex:1.4.baxter#gamma
 KIND: step
 TITLE: Parameter gamma of the uniform bipolar-oriented maps (Baxter permutations) family
 STATEMENT_SOURCE: source/paper.txt#ex-baxter@L676-L690
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#ex-baxter@L676-L690
 CONTRACT_ID: A.ex_1_4_baxter_gamma
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: rho as above
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: gamma = sqrt(4/3) (the solution of rho = -cos(gamma^2 pi/4) in (0,sqrt 2))
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -3016,11 +3016,11 @@ NODE: ex:1.4.kangulation#weights
 KIND: step
 TITLE: The bipolar-oriented k-angulations (k >= 3) weights satisfy (1.1) and (1.3)-(1.5)
 STATEMENT_SOURCE: source/paper.txt#ex-kangulation@L703-L713
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#ex-kangulation@L703-L713
 CONTRACT_ID: A.ex_1_4_kangulation_weights
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: omega_{a,b} = (2/((k-1)(k-2))) 1_{a+b=k}, a,b >= 1
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: omega_{a,b} >= 0 and Omega satisfies (1.3), (1.4), (1.5): (1.3) finite sum; (1.4) sum (a-1) omega = (2/((k-1)(k-2))) sum_{a=1}^{k-1} (a-1) = 1; (1.5) since omega_{1,k-1} != 0 with k - 1 != 1
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -3042,11 +3042,11 @@ NODE: ex:1.4.kangulation#nu
 KIND: step
 TITLE: Step law nu of the bipolar-oriented k-angulations (k >= 3) family
 STATEMENT_SOURCE: source/paper.txt#ex-kangulation@L703-L713
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#ex-kangulation@L703-L713
 CONTRACT_ID: A.ex_1_4_kangulation_nu
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: omega_{a,b} = (2/((k-1)(k-2))) 1_{a+b=k}, a,b >= 1; nu defined by (1.6)
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: nu(1,-1) = (k-2)/k and nu(-x,y) = (2/(k(k-1))) 1_{x+y=k-2} for x,y >= 0 (steps not listed have mass 0)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -3070,11 +3070,11 @@ NODE: ex:1.4.kangulation#rho
 KIND: step
 TITLE: Correlation rho of the bipolar-oriented k-angulations (k >= 3) family
 STATEMENT_SOURCE: source/paper.txt#ex-kangulation@L703-L713
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#ex-kangulation@L703-L713
 CONTRACT_ID: A.ex_1_4_kangulation_rho
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: step law nu as above
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: rho = -1/2 (defined by (1.9): Cov(L,R) = rho sigma_L sigma_R)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -3099,11 +3099,11 @@ NODE: ex:1.4.kangulation#gamma
 KIND: step
 TITLE: Parameter gamma of the bipolar-oriented k-angulations (k >= 3) family
 STATEMENT_SOURCE: source/paper.txt#ex-kangulation@L703-L713
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#ex-kangulation@L703-L713
 CONTRACT_ID: A.ex_1_4_kangulation_gamma
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: rho as above
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: gamma = sqrt(4/3) (the solution of rho = -cos(gamma^2 pi/4) in (0,sqrt 2))
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -3158,11 +3158,11 @@ NODE: ex:1.4.schnyder#weights
 KIND: step
 TITLE: The Schnyder-wood decorated maps (1.24) weights satisfy (1.1) and (1.3)-(1.5)
 STATEMENT_SOURCE: source/paper.txt#ex-schnyder@L715-L727
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#ex-schnyder@L715-L727
 CONTRACT_ID: A.ex_1_4_schnyder_weights
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: omega_{a,b} = 2^{-a} 1_{b=2}, a,b >= 1 (1.24)
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: omega_{a,b} >= 0 and Omega satisfies (1.3), (1.4), (1.5): (1.3), (1.4) by geometric sums (sum (a-1) 2^{-a} = 1, sum (b-1) omega = sum_a 2^{-a} = 1), (1.5) since omega_{1,2} != 0
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -3184,11 +3184,11 @@ NODE: ex:1.4.schnyder#nu
 KIND: step
 TITLE: Step law nu of the Schnyder-wood decorated maps (1.24) family
 STATEMENT_SOURCE: source/paper.txt#ex-schnyder@L715-L727
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#ex-schnyder@L715-L727
 CONTRACT_ID: A.ex_1_4_schnyder_nu
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: omega_{a,b} = 2^{-a} 1_{b=2}, a,b >= 1 (1.24); nu defined by (1.6)
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: nu(1,-1) = 1/2 and nu(-1,y) = 2^{-y-2} for y >= 0 (nu(-x,y) = 0 for x != 1) (steps not listed have mass 0)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -3212,11 +3212,11 @@ NODE: ex:1.4.schnyder#rho
 KIND: step
 TITLE: Correlation rho of the Schnyder-wood decorated maps (1.24) family
 STATEMENT_SOURCE: source/paper.txt#ex-schnyder@L715-L727
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#ex-schnyder@L715-L727
 CONTRACT_ID: A.ex_1_4_schnyder_rho
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: step law nu as above
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: rho = -1/sqrt 2 (defined by (1.9): Cov(L,R) = rho sigma_L sigma_R)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -3241,11 +3241,11 @@ NODE: ex:1.4.schnyder#gamma
 KIND: step
 TITLE: Parameter gamma of the Schnyder-wood decorated maps (1.24) family
 STATEMENT_SOURCE: source/paper.txt#ex-schnyder@L715-L727
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#ex-schnyder@L715-L727
 CONTRACT_ID: A.ex_1_4_schnyder_gamma
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: rho as above
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: gamma = 1 (the solution of rho = -cos(gamma^2 pi/4) in (0,sqrt 2))
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -3300,11 +3300,11 @@ NODE: ex:1.4.strong_baxter#q
 KIND: step
 TITLE: Existence and uniqueness of the parameter q for the strong Baxter permutations family
 STATEMENT_SOURCE: source/paper.txt#ex-strong_baxter@L744-L758
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#ex-strong_baxter@L744-L758
 CONTRACT_ID: A.ex_1_4_strong_baxter_q
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: q ranges over (0,1)
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: q in (0,1) the unique solution of q^3 = (1-q)^2 (existence and uniqueness)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -3326,11 +3326,11 @@ NODE: ex:1.4.strong_baxter#weights
 KIND: step
 TITLE: The strong Baxter permutations weights satisfy (1.1) and (1.3)-(1.5)
 STATEMENT_SOURCE: source/paper.txt#ex-strong_baxter@L744-L758
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#ex-strong_baxter@L744-L758
 CONTRACT_ID: A.ex_1_4_strong_baxter_weights
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: omega_{a,b} = q^{a+b} 1_{{a=1} or {b=1}}, with q as in the hypothesis ; q in (0,1) the unique solution of q^3 = (1-q)^2
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: omega_{a,b} >= 0 and Omega satisfies (1.3), (1.4), (1.5): (1.3) by geometric sums; (1.4): sum (a-1) q^{a+b} 1_{a=1 or b=1} = q^3/(1-q)^2 = 1 by the defining equation; (1.5) since omega_{1,2} != 0
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -3353,11 +3353,11 @@ NODE: ex:1.4.strong_baxter#nu
 KIND: step
 TITLE: Step law nu of the strong Baxter permutations family
 STATEMENT_SOURCE: source/paper.txt#ex-strong_baxter@L744-L758
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#ex-strong_baxter@L744-L758
 CONTRACT_ID: A.ex_1_4_strong_baxter_nu
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: omega_{a,b} = q^{a+b} 1_{{a=1} or {b=1}}, with q as in the hypothesis; nu defined by (1.6)
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: c = (1-q)/(1-q+q^2+q^3), nu(1,-1) = c, nu(0,0) = c q^2, nu(-x,0) = c q^{x+2} (x >= 1), nu(0,y) = c q^{y+2} (y >= 1) (steps not listed have mass 0)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -3381,11 +3381,11 @@ NODE: ex:1.4.strong_baxter#rho
 KIND: step
 TITLE: Correlation rho of the strong Baxter permutations family
 STATEMENT_SOURCE: source/paper.txt#ex-strong_baxter@L744-L758
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#ex-strong_baxter@L744-L758
 CONTRACT_ID: A.ex_1_4_strong_baxter_rho
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: step law nu as above
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: rho = -(1-q)/2 (approximately -0.215) (defined by (1.9): Cov(L,R) = rho sigma_L sigma_R)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -3410,11 +3410,11 @@ NODE: ex:1.4.strong_baxter#gamma
 KIND: step
 TITLE: Parameter gamma of the strong Baxter permutations family
 STATEMENT_SOURCE: source/paper.txt#ex-strong_baxter@L744-L758
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#ex-strong_baxter@L744-L758
 CONTRACT_ID: A.ex_1_4_strong_baxter_gamma
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: rho as above
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: gamma = ((4/pi) arccos((1-q)/2))^{1/2} (approximately 1.313) (the solution of rho = -cos(gamma^2 pi/4) in (0,sqrt 2))
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -3470,11 +3470,11 @@ NODE: ex:1.4.poset_edges#q
 KIND: step
 TITLE: Existence and uniqueness of the parameter q for the plane bipolar posets counted by edges family
 STATEMENT_SOURCE: source/paper.txt#ex-poset_edges@L791-L813
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#ex-poset_edges@L791-L813
 CONTRACT_ID: A.ex_1_4_poset_edges_q
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: q ranges over (0,1)
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: q_e in (0,1) the unique solution of q_e^4 = (1-q_e)^3 (existence and uniqueness)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -3496,11 +3496,11 @@ NODE: ex:1.4.poset_edges#weights
 KIND: step
 TITLE: The plane bipolar posets counted by edges weights satisfy (1.1) and (1.3)-(1.5)
 STATEMENT_SOURCE: source/paper.txt#ex-poset_edges@L791-L813
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#ex-poset_edges@L791-L813
 CONTRACT_ID: A.ex_1_4_poset_edges_weights
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: omega^e_{a,b} = q_e^{a+b} 1_{a >= 2, b >= 2} ; q_e in (0,1) the unique solution of q_e^4 = (1-q_e)^3
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: omega_{a,b} >= 0 and Omega satisfies (1.3), (1.4), (1.5): (1.3) by geometric sums; (1.4): sum_{a,b>=2} (a-1) q_e^{a+b} = q_e^4/(1-q_e)^3 = 1 by the definition of q_e (L799-801); (1.5) since omega^e_{2,3} != 0
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -3523,11 +3523,11 @@ NODE: ex:1.4.poset_edges#nu
 KIND: step
 TITLE: Step law nu of the plane bipolar posets counted by edges family
 STATEMENT_SOURCE: source/paper.txt#ex-poset_edges@L791-L813
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#ex-poset_edges@L791-L813
 CONTRACT_ID: A.ex_1_4_poset_edges_nu
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: omega^e_{a,b} = q_e^{a+b} 1_{a >= 2, b >= 2}; nu defined by (1.6)
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: c_e = 1/(2-q_e), nu_e(1,-1) = c_e, nu_e(-x,y) = c_e q_e^{x+y+2} for x,y >= 1 (steps not listed have mass 0)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -3551,11 +3551,11 @@ NODE: ex:1.4.poset_edges#rho
 KIND: step
 TITLE: Correlation rho of the plane bipolar posets counted by edges family
 STATEMENT_SOURCE: source/paper.txt#ex-poset_edges@L791-L813
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#ex-poset_edges@L791-L813
 CONTRACT_ID: A.ex_1_4_poset_edges_rho
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: step law nu as above
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: rho_e = -(2-q_e)/2 (approximately -0.725) (defined by (1.9): Cov(L,R) = rho sigma_L sigma_R)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -3580,11 +3580,11 @@ NODE: ex:1.4.poset_edges#gamma
 KIND: step
 TITLE: Parameter gamma of the plane bipolar posets counted by edges family
 STATEMENT_SOURCE: source/paper.txt#ex-poset_edges@L791-L813
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#ex-poset_edges@L791-L813
 CONTRACT_ID: A.ex_1_4_poset_edges_gamma
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: rho as above
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: gamma_e = ((4/pi) arccos((2-q_e)/2))^{1/2} (approximately 0.983) (the solution of rho = -cos(gamma^2 pi/4) in (0,sqrt 2))
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -3640,11 +3640,11 @@ NODE: ex:1.4.poset_vertices#weights
 KIND: step
 TITLE: The plane bipolar posets counted by vertices and plane permutations weights satisfy (1.1) and (1.3)-(1.5)
 STATEMENT_SOURCE: source/paper.txt#ex-poset_vertices@L824-L865
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#ex-poset_vertices@L824-L865
 CONTRACT_ID: A.ex_1_4_poset_vertices_weights
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: q_v = (3-sqrt 5)/2 and omega^v_{a,b} = (q_v^{a+b-2}/(1-q_v)) 1_{a >= 2, b >= 2}
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: omega_{a,b} >= 0 and Omega satisfies (1.3), (1.4), (1.5): (1.3) by geometric sums; (1.4): sum_{a,b>=2} (a-1) q_v^{a+b-2}/(1-q_v) = q_v^2/(1-q_v)^4 = 1 iff q_v^2 - 3 q_v + 1 = 0, true for q_v = (3-sqrt 5)/2; (1.5) since omega^v_{2,3} != 0
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -3666,11 +3666,11 @@ NODE: ex:1.4.poset_vertices#nu
 KIND: step
 TITLE: Step law nu of the plane bipolar posets counted by vertices and plane permutations family
 STATEMENT_SOURCE: source/paper.txt#ex-poset_vertices@L824-L865
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#ex-poset_vertices@L824-L865
 CONTRACT_ID: A.ex_1_4_poset_vertices_nu
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: q_v = (3-sqrt 5)/2 and omega^v_{a,b} = (q_v^{a+b-2}/(1-q_v)) 1_{a >= 2, b >= 2}; nu defined by (1.6)
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: nu_v(1,-1) = 1 - q_v and nu_v(-x,y) = q_v^{x+y} for x,y >= 1 (steps not listed have mass 0)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -3694,11 +3694,11 @@ NODE: ex:1.4.poset_vertices#rho
 KIND: step
 TITLE: Correlation rho of the plane bipolar posets counted by vertices and plane permutations family
 STATEMENT_SOURCE: source/paper.txt#ex-poset_vertices@L824-L865
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#ex-poset_vertices@L824-L865
 CONTRACT_ID: A.ex_1_4_poset_vertices_rho
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: step law nu as above
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: rho_v = -(2-q_v)/2 = -(1+sqrt 5)/4 = -cos(pi/5) (defined by (1.9): Cov(L,R) = rho sigma_L sigma_R)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -3723,11 +3723,11 @@ NODE: ex:1.4.poset_vertices#gamma
 KIND: step
 TITLE: Parameter gamma of the plane bipolar posets counted by vertices and plane permutations family
 STATEMENT_SOURCE: source/paper.txt#ex-poset_vertices@L824-L865
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#ex-poset_vertices@L824-L865
 CONTRACT_ID: A.ex_1_4_poset_vertices_gamma
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: rho as above
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: gamma_v = 2/sqrt 5 (the solution of rho = -cos(gamma^2 pi/4) in (0,sqrt 2))
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -3786,7 +3786,7 @@ PROOF_SOURCE: -
 CONTRACT_ID: paper.DiagWeights
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: (1.3) and (1.4) for Omega^0
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: structure consisting of omega^0_{a,b} >= 0, eta > 0, (1.3), (1.4) and omega^0_{a,b} = 0 for a != b (no (1.5))
 CONSTANT_SCOPE: none
 FROZEN_FILE: BipolarUniversality/Frozen/Defs/DiagWeights.lean
@@ -3813,7 +3813,7 @@ PROOF_SOURCE: -
 CONTRACT_ID: paper.DiagWeights_c
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: Omega^0 diagonal
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: c = (1 + sum_h omega^0_{h,h})^{-1} < infinity
 CONSTANT_SCOPE: none
 FROZEN_FILE: BipolarUniversality/Frozen/Defs/DiagWeights_c.lean
@@ -3840,7 +3840,7 @@ PROOF_SOURCE: -
 CONTRACT_ID: paper.DiagWeights_nuMass
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: Omega^0 diagonal
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: nu^0(1,-1) = c and nu^0(-h,h) = c omega^0_{h+1,h+1} for h >= 0 (zero off the diagonal)
 CONSTANT_SCOPE: none
 FROZEN_FILE: BipolarUniversality/Frozen/Defs/DiagWeights_nuMass.lean
@@ -3867,7 +3867,7 @@ PROOF_SOURCE: -
 CONTRACT_ID: paper.DiagWeights_nu
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: Omega^0 diagonal
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: nu^0 = sum over steps of nu^0(step) delta_step, a probability on I
 CONSTANT_SCOPE: none
 FROZEN_FILE: BipolarUniversality/Frozen/Defs/DiagWeights_nu.lean
@@ -3894,7 +3894,7 @@ PROOF_SOURCE: -
 CONTRACT_ID: paper.DiagWeights_lawZ
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: nu^0 of (1.25)
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: Z^0 : Z -> Z^2 has iid increments distributed as nu^0
 CONSTANT_SCOPE: none
 FROZEN_FILE: BipolarUniversality/Frozen/Defs/DiagWeights_lawZ.lean
@@ -3921,7 +3921,7 @@ PROOF_SOURCE: -
 CONTRACT_ID: paper.DiagWeights_sigmaL
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: nu^0 of (1.25)
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: sigma_{L^0}^2 = Var(L^0) for (L^0,R^0) ~ nu^0, 'computed from nu^0 as in (1.7)'
 CONSTANT_SCOPE: none
 FROZEN_FILE: BipolarUniversality/Frozen/Defs/DiagWeights_sigmaL.lean
@@ -3945,11 +3945,11 @@ NODE: eq:1.25#walk-structure
 KIND: step
 TITLE: Z^0 is a pair of centered random walks with L^0 = -R^0 and sigma_{L^0} > 0
 STATEMENT_SOURCE: source/paper.txt#sec-1.5-walk@L902-L904
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#sec-1.5-walk@L902-L904
 CONTRACT_ID: A.eq_1_25_walk_structure
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: Omega^0 satisfies (1.3), (1.4) and is diagonal; nu^0 as in (1.25)
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: E[L^0] = E[R^0] = 0, L^0 = -R^0 on every step of nu^0 (supported on (1,-1) and (-h,h)), and sigma_{L^0} in (0,infinity) (some omega^0_{h,h} > 0 with h >= 2 by (1.4))
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -3977,7 +3977,7 @@ PROOF_SOURCE: -
 CONTRACT_ID: paper.diamL
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: M a directed map with missing edges
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: diam_L(M) = sup over x,y in V(M) of LDP_M(x,y), with LDP_M(x,y) = -infinity if there is no directed path
 CONSTANT_SCOPE: none
 FROZEN_FILE: BipolarUniversality/Frozen/Defs/diamL.lean
@@ -4005,7 +4005,7 @@ PROOF_SOURCE: -
 CONTRACT_ID: paper.diamS
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: M a directed map with missing edges
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: diam_S(M) = sup of SDP_M(x,y) over x,y in V(M) with SDP_M(x,y) < infinity (SDP = infinity if there is no directed path)
 CONSTANT_SCOPE: none
 FROZEN_FILE: BipolarUniversality/Frozen/Defs/diamS.lean
@@ -4033,7 +4033,7 @@ PROOF_SOURCE: -
 CONTRACT_ID: paper.maxDrawup
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: f a continuous path on [0,1]
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: sup_{t in [0,1]} (f(t) - inf_{s in [0,t]} f(s))
 CONSTANT_SCOPE: none
 FROZEN_FILE: BipolarUniversality/Frozen/Defs/maxDrawup.lean
@@ -4055,7 +4055,7 @@ NODE: prop:1.14
 KIND: theorem
 TITLE: Proposition 1.14: diameters of the gamma = 0 KMSW cell
 STATEMENT_SOURCE: source/paper.txt#prop-1.14@L911-L942
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#prop-1.14-proof@L5165-L5193
 CONTRACT_ID: paper.prop_1_14
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: Omega^0 as in Section 1.5; M^0_{0,n} the KMSW map of Z^0 restricted to [0,n]; diam_L, diam_S as defined; LDP = -infinity, SDP = infinity without a directed path; B standard Brownian motion; sigma_{L^0} computed from nu^0 as in (1.7)
@@ -4089,11 +4089,11 @@ NODE: eq:2.1#support-ldp
 KIND: step
 TITLE: LDP: X(1)-X(0) and Y(1)-Y(0) are supported on Z_{<=-1}
 STATEMENT_SOURCE: source/paper.txt#eq-2.1-support@L1070-L1071
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#eq-2.1-support@L1070-L1071
 CONTRACT_ID: A.eq_2_1_support_ldp
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: XDP = LDP; X Busemann function of Prop 1.5, Y Busemann function of Prop 4.2
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: X(1)-X(0) and Y(1)-Y(0) take values in Z_{<=-1} (so G, H extend to the upper half plane and Psi, Phi are Laplace transforms)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -4117,11 +4117,11 @@ NODE: eq:2.4#support-sdp
 KIND: step
 TITLE: SDP: X(1)-X(0) and Y(1)-Y(0) are supported on Z_{>=-1}
 STATEMENT_SOURCE: source/paper.txt#eq-2.4-support@L1101-L1102
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#eq-2.4-support@L1101-L1102
 CONTRACT_ID: A.eq_2_4_support_sdp
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: XDP = SDP; X, Y as above
-SOURCE_QUANTIFIERS: -
+SOURCE_QUANTIFIERS: none
 SOURCE_CONCLUSION: X(1)-X(0) and Y(1)-Y(0) take values in Z_{>=-1} (both signs occur, footnote 13)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -4203,7 +4203,7 @@ NODE: prop:2.1
 KIND: theorem
 TITLE: Proposition 2.1: Laplace expansions for the LDP case
 STATEMENT_SOURCE: source/paper.txt#prop-2.1@L1081-L1089
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#prop2.1-proof@L3309-L3353
 CONTRACT_ID: paper.prop_2_1
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: XDP = LDP; X Busemann function of Prop 1.5; Y Busemann function of Prop 4.2; Psi(y) = G(iy), Phi(y) = H(iy) (2.1); d_L as in (1.13); sigma_L, sigma_R as in (1.7)
@@ -4237,7 +4237,7 @@ NODE: prop:2.3
 KIND: theorem
 TITLE: Proposition 2.3: Laplace expansions for the SDP case
 STATEMENT_SOURCE: source/paper.txt#prop-2.3@L1120-L1128
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#prop2.3-proof@L4111-L4196
 CONTRACT_ID: paper.prop_2_3
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: XDP = SDP; X, Y as in Prop 2.1 for SDP; Psi(y) = G(iy), Phi(y) = H(iy) (2.5); d_S as in (1.13); sigma_L, sigma_R as in (1.7)
@@ -4267,69 +4267,11 @@ LEAN_REF: -
 LEAN_NOTE: -
 NOTE: Frozen anchor.
 
-NODE: rem:2.2
-KIND: claim
-TITLE: Remark 2.2: c_L = c_ell / Gamma(1 - d_L/2)
-STATEMENT_SOURCE: source/paper.txt#rem-2.2@L1091-L1095
-PROOF_SOURCE: source/paper.txt#thm-1.9-va-proof@L3376-L3381
-CONTRACT_ID: A.rem_2_2
-CONTRACT_VERSION: 1
-SOURCE_HYPOTHESES: c_ell from Prop 2.1; c_L = c_L(Omega) from Thm 1.9(va)
-SOURCE_QUANTIFIERS: -
-SOURCE_CONCLUSION: c_L = c_ell / Gamma(1 - d_L/2)
-CONSTANT_SCOPE: none
-FROZEN_FILE: -
-FROZEN_DECL: -
-FROZEN_ANCHOR_ID: -
-FROZEN_ABI_SHA256: -
-DEPS: prop:2.1, lem:5.9, def:dL
-ROUTES: -
-ROUTE_FOR: -
-EDGE: prop:2.1 | source/paper.txt#thm-1.9-va-proof@L3376-L3381 | relation derived from (2.2) via the Tauberian lemma
-EDGE: lem:5.9 | source/paper.txt#thm-1.9-va-proof@L3376-L3381 | Tauberian lemma applied to -(X(1)-X(0)), giving the relation (slice C)
-EDGE: def:dL | source/paper.txt#rem-2.2@L1091-L1095 | d_L
-TOPOLOGY_STATUS: PROPOSED
-EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
-LEAN_NOTE: -
-NOTE: Remark kept as a node by R2. Proof text is 'Proof of (1.14)' at L3376-3381 (slice C, thm:1.9.va#proof). No root consumes it directly in this packet; the orchestrator may let thm:1.9.va#proof record this remark as a by-product (it cannot be a dependency of the root without a cycle through thm:1.9.va#proof).
-
-NODE: rem:2.4
-KIND: claim
-TITLE: Remark 2.4: c_S = c_s (d_S/2 - 1) / Gamma(2 - d_S/2)
-STATEMENT_SOURCE: source/paper.txt#rem-2.4@L1130-L1132
-PROOF_SOURCE: source/paper.txt#thm-1.9-vb-proof@L4216-L4220
-CONTRACT_ID: A.rem_2_4
-CONTRACT_VERSION: 1
-SOURCE_HYPOTHESES: c_s from Prop 2.3; c_S = c_S(Omega) from Thm 1.9(vb)
-SOURCE_QUANTIFIERS: -
-SOURCE_CONCLUSION: c_S = c_s (d_S/2 - 1) / Gamma(2 - d_S/2)
-CONSTANT_SCOPE: none
-FROZEN_FILE: -
-FROZEN_DECL: -
-FROZEN_ANCHOR_ID: -
-FROZEN_ABI_SHA256: -
-DEPS: prop:2.3, lem:6.11, def:dS
-ROUTES: -
-ROUTE_FOR: -
-EDGE: prop:2.3 | source/paper.txt#thm-1.9-vb-proof@L4216-L4220 | relation derived from (2.6) via the Tauberian lemma
-EDGE: lem:6.11 | source/paper.txt#thm-1.9-vb-proof@L4216-L4220 | Tauberian lemma applied to X(1)-X(0)+1, giving the relation (slice D)
-EDGE: def:dS | source/paper.txt#rem-2.4@L1130-L1132 | d_S
-TOPOLOGY_STATUS: PROPOSED
-EXTRACTOR: extractor-A/sonnet
-REVIEWER: -
-LEAN_STATUS: NOT_STARTED
-LEAN_REF: -
-LEAN_NOTE: -
-NOTE: Remark kept as a node by R2; proof text is the proof of (1.18) at L4216-4220 (slice D). Same orphan caveat as rem:2.2.
-
 NODE: app:B#table1
 KIND: claim
 TITLE: Table 1 (Appendix B): correspondence of results used in [BG25, Section 7] with their counterparts
 STATEMENT_SOURCE: source/paper.txt#appendix-B-table1@L5734-L5764
-PROOF_SOURCE: -
+PROOF_SOURCE: source/paper.txt#appendix-B-table1@L5734-L5764
 CONTRACT_ID: A.app_B_table1
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: the results of [BG25, Section 7] cited in the adaptations of Cors 1.11-1.13, Def 7.2, Cor 7.3
@@ -5535,8 +5477,8 @@ REVIEWER: -
 ITEM: inv:remark:2.2
 KIND: claim
 SOURCE: source/paper.txt#remark_2_2@L1091-L1091
-DISPOSITION: NODE rem:2.2
-REASON: Remark 2.2 stays a node (R2)
+DISPOSITION: EXCLUDED
+REASON: Remark 2.2 feeds no frozen root (MERGE_NOTES item 3; the relation it records is proved inside the Thm 1.9 (v) assembly)
 COVERAGE_STATUS: PROPOSED
 EXTRACTOR: extractor-A/sonnet
 REVIEWER: -
@@ -5598,8 +5540,8 @@ REVIEWER: -
 ITEM: inv:remark:2.4
 KIND: claim
 SOURCE: source/paper.txt#remark_2_4@L1130-L1130
-DISPOSITION: NODE rem:2.4
-REASON: Remark 2.4 stays a node (R2)
+DISPOSITION: EXCLUDED
+REASON: Remark 2.4 feeds no frozen root (MERGE_NOTES item 3; the relation it records is proved inside the Thm 1.9 (v) assembly)
 COVERAGE_STATUS: PROPOSED
 EXTRACTOR: extractor-A/sonnet
 REVIEWER: -
