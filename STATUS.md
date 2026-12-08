@@ -34,4 +34,5 @@ FCLT), D-D (§7 port from DLQG1, est. 13–20k lines), §8. Author items queue: 
 - 2026-12-07 (cont.): sealed Prop 4.6 and Cor 4.8 (Route X P5+P9; 35/48 theorem anchors sealed).
 - 2026-12-08: §5 analytic chain landed (`Internal/Sec5/`, 2.4k lines): `prop_2_1_of_funceq_lemma53` (Prop 2.1 from the Prop 4.3 LDP conclusion and the Lemma 5.3 bound; seal = one `exact`). Route X P7 prefix (first-step zero cases) landed.
 - 2026-12-08: sealed Prop 4.3 LDP and SDP (Route X P7+P8; Route X complete; 37/48 theorem anchors sealed).
-  Running: Lemma 5.3 (map side).
+- 2026-12-08: Lemma 5.3 walk side landed (`Internal/Lemma53/`, `Infrastructure/WalkTail/`): Step 0 reduction, persistence bound P(τ > n) ≤ C/√n proved in-project, Kolmogorov maximal inequality; `lemma_5_3_bound_of_domination` (remaining input: planar domination −X(1) ≤ #E₀,₁ ≤ τ′₋ + UR₋ under the mirror law).
+  Running: §6 SDP analysis (Prop 2.3, brief S6-A); Lemma 5.3 planar domination (brief L53b).
