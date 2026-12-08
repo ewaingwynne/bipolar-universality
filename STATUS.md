@@ -32,4 +32,5 @@ FCLT), D-D (§7 port from DLQG1, est. 13–20k lines), §8. Author items queue: 
 - 2026-12-07 (cont.): sealed Lemma 7.1 (integrability) and Defs 1.10 / 7.2 (well-definedness, probability) via `Internal/Sec7Base/` (33/48 theorem anchors sealed).
   Route X P4 (B, C, A identification) and P6 (law of A, walk-level independence of E and Zhat; no planar decoder) landed.
 - 2026-12-07 (cont.): sealed Prop 4.6 and Cor 4.8 (Route X P5+P9; 35/48 theorem anchors sealed).
-  Running: §5 LDP analysis (Prop 2.1 conditional on Prop 4.3 + Lemma 5.3, brief S5-A); Route X P7+P8 (Prop 4.3, brief FuncEq-P7P8).
+- 2026-12-08: §5 analytic chain landed (`Internal/Sec5/`, 2.4k lines): `prop_2_1_of_funceq_lemma53` (Prop 2.1 from the Prop 4.3 LDP conclusion and the Lemma 5.3 bound; seal = one `exact`). Route X P7 prefix (first-step zero cases) landed.
+  Running: Route X P7+P8 continuation (Prop 4.3); Lemma 5.3 (map side).
