@@ -3112,13 +3112,13 @@ ROUTES: -
 ROUTE_FOR: lem:5.9
 EDGE: ext:dlqg1-tauberian | source/paper.txt#use-site@L3361-L3361 | DLQG1 pgf-defect to tail chain (tendsto_tail_laplace_of_pgf_defect, tendsto_tail_power_of_boundary_expansion)
 EDGE: lem:5.9#step-laplace-to-pgf-adapter | source/paper.txt#use-site@L3361-L3361 | substitution r=e^{-y} (1-r ~ y) converts Psi(y)=1-C y^nu(1+o(1)) into the pgf-defect form
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global-4/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: AUTO-3 / AUTO-5 route: modeled by its top-level input only. An adapter from Psi(y)=1-C y^nu(1+o(1)) (Laplace transform of an integer law, r=1-e^{-y}) to the pgf-defect form is needed (S2 G14). DLQG1 real_tauberian_below_one is NOT the provider (characteristic-function form, S2 G14).
+NOTE: AUTO-3 / AUTO-5 route: modeled by its top-level input and the adapter. The adapter takes Psi(y) = E[e^{-yZ}] = 1 - C y^nu(1+o(1)) of an integer law to the pgf-defect form by r = e^{-y} (1 - r ~ y) (S2 G14). DLQG1 real_tauberian_below_one is NOT the provider (characteristic-function form, S2 G14).
 
 NODE: thm:1.9.va#eq1.14
 KIND: step
@@ -3143,9 +3143,9 @@ EDGE: prop:2.1 | source/paper.txt#use-site@L3376-L3378 | the Laplace expansion (
 EDGE: def:dL | source/paper.txt#use-site@L3376-L3378 | d_L=2-gamma^2/2 so nu=d_L/2 in (1/2,1) subset (0,1)
 EDGE: prop:1.7.iii | source/paper.txt#use-site@L3376-L3378 | Z=-(X(1)-X(0)) in Z>=1, non-negative integer valued
 EDGE: def:laplacePsi | source/paper.txt#use-site@L3376-L3378 | Psi(y)=G(iy)=E[e^{-yZ}]
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global-4/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4306,9 +4306,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: reviewer-global-2/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global-4/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -

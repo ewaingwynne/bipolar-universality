@@ -2061,13 +2061,13 @@ DEPS: lem:6.11#step-one-plus-nu-glue
 ROUTES: -
 ROUTE_FOR: lem:6.11
 EDGE: lem:6.11#step-one-plus-nu-glue | source/paper.txt#lem6.11@L4203-L4214 | glue from the 1+nu Laplace expansion to the tail asymptotic through the DLQG1 chain
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global-4/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: AUTO-3 / AUTO-5 (ERRATA): modeled by its top-level input only (canonical leaf ext:dlqg1-tauberian, defined in slice C). Caveat (S3 G11, Q1): Lemma 6.11 is the 1+nu expansion, not the below-one form of Lemma 5.9; the glue from the 1+nu Laplace expansion to the tail-sum Laplace transform (T_2(x)=integral_x^infty P(X>u)du, then Karamata and the monotone density theorem twice) is new work on the Lean side and is NOT a source step. DLQG1 real_tauberian_above_one is the characteristic-function version and is not the provider.
+NOTE: AUTO-3 / AUTO-5 (ERRATA): the route depends on the glue step lem:6.11#step-one-plus-nu-glue, which holds the edge to the canonical leaf ext:dlqg1-tauberian (defined in slice C). Lemma 6.11 is the 1+nu expansion, not the below-one form of Lemma 5.9; the glue from the 1+nu Laplace expansion to the T_2 Laplace transform (Karamata and the monotone density theorem twice) is a SOURCE_GAP step, not a source step. DLQG1 real_tauberian_above_one is the characteristic-function version and is not the provider.
 
 NODE: lem:6.11
 KIND: lemma
@@ -2836,9 +2836,9 @@ DEPS: ext:dlqg1-tauberian
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:dlqg1-tauberian | review/source-audit/S3.md#G11@L179-L179 | the chain (Karamata and monotone density pieces) is applied to T_2 between the two halves of the glue
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: reviewer-global-2/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global-4/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -

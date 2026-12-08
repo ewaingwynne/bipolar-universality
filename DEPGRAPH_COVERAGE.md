@@ -2657,9 +2657,9 @@ KIND: proposition
 SOURCE: source/paper.txt#proposition_4_6@L1875-L1903
 DISPOSITION: NODE prop:4.6, prop:4.6#route-paper, prop:4.6#route-x, prop:4.6#route-x-locality, prop:4.6#route-x-entry-formula, prop:4.6#route-x-law-of-A
 REASON: Prop 4.6: frozen anchor with the paper route and the AUTO-10 Route X (locality, entry formula and law-of-A steps)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-global-3/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global-4/sonnet
 
 ITEM: inv:eq:4.9
 KIND: display
