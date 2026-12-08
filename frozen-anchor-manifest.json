@@ -2761,7 +2761,7 @@
         "module": "BipolarUniversality.Internal.Anchors.lemma_3_5",
         "export": "BipolarUniversality.Internal.lemma_3_5"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "eac7e672c796c39e9209a960621f7660278980964b9be15501678658020c18ce",
       "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
       "draft_allowlist": {

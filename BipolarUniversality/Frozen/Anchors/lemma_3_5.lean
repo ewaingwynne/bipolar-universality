@@ -53,7 +53,7 @@ theorem lemma_3_5 (W : Weights) (𝒥 : Set Step) (h𝒥 : Step.east ∈ 𝒥) (
             {ξ | KReps (runSteps (walkPrefix ξ (n - 1))) (Quotient.mk (isoSetoid n ℓ r) M)} =
           (C : ENNReal)⁻¹ * (weightRepJ W.ω 𝒥 M : ENNReal)) :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact BipolarUniversality.Internal.lemma_3_5 W 𝒥 h𝒥 n ℓ r hn hℓ hr
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 
