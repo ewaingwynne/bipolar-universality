@@ -1275,15 +1275,16 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: ext:bgw26a-thm2.5, ext:kmsw19-thm2, def:FacesIn
+DEPS: ext:bgw26a-thm2.5, ext:kmsw19-thm2, def:FacesIn, def:3.3
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:bgw26a-thm2.5 | source/paper.txt#lem-3.5-bij@L1526-L1535 | the J = I case; each face step creates exactly one face of the corresponding type and a (1,-1) step none, so the bijection restricts
 EDGE: ext:kmsw19-thm2 | source/paper.txt#lem-3.5-bij@L1526-L1526 | original [KMSW19, Theorem 2]
 EDGE: def:FacesIn | source/paper.txt#lem-3.5-bij@L1533-L1534 | faces from J
-TOPOLOGY_STATUS: REVIEWED
+EDGE: def:3.3 | source/paper.txt#lem-3.5-bij@L1526-L1528 | the KMSW procedure that restricts to the bijection
+TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: reviewer-A/sonnet
+REVIEWER: -
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1304,7 +1305,7 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: lem:3.5#j-bijection, ext:bgw26a-cor2.6, eq:1.6, def:weightRepJ, def:1.3
+DEPS: lem:3.5#j-bijection, ext:bgw26a-cor2.6, eq:1.6, def:weightRepJ, def:1.3, def:3.3
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:3.5#j-bijection | source/paper.txt#lem-3.5-law@L1536-L1539 | the conditioned walk is uniform-weighted over J-walks, which biject with J-face maps
@@ -1312,9 +1313,10 @@ EDGE: ext:bgw26a-cor2.6 | source/paper.txt#lem-3.5-law@L1536-L1550 | the J = I c
 EDGE: eq:1.6 | source/paper.txt#lem-3.5-law@L1536-L1538 | step law and nu(1,-1)^{n-1-#faces} * prod omega factors
 EDGE: def:weightRepJ | source/paper.txt#lem-3.5-law@L1540-L1546 | the weight in (3.5)
 EDGE: def:1.3 | source/paper.txt#lem-3.5-law@L1547-L1550 | identification with the Omega-weighted map law (1.2) conditioned on J-faces
-TOPOLOGY_STATUS: REVIEWED
+EDGE: def:3.3 | source/paper.txt#lem-3.5-law@L1538-L1540 | the image M_n of Z under the KMSW procedure
+TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: reviewer-A/sonnet
+REVIEWER: -
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4336,9 +4338,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: reviewer-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global-3/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4363,9 +4365,9 @@ DEPS: def:1.1
 ROUTES: -
 ROUTE_FOR: -
 EDGE: def:1.1 | source/paper.txt#def-1.2@L150-L151 | directed planar map
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: reviewer-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global-3/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4392,9 +4394,9 @@ ROUTE_FOR: -
 EDGE: thm:1.9.vb#eq1.18 | source/paper.txt#rem-2.4@L1130-L1132 | 'as we will see in Section 6.3': the relation is derived in the proof of (1.18)
 EDGE: prop:2.3 | source/paper.txt#rem-2.4@L1130-L1131 | the constant c_s of Prop 2.3
 EDGE: def:dS | source/paper.txt#rem-2.4@L1131-L1132 | d_S in the Gamma factor and in the coefficient
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: reviewer-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global-3/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4637,13 +4639,13 @@ DEPS: def:1.2
 ROUTES: -
 ROUTE_FOR: -
 EDGE: def:1.2 | source/paper.txt#def-4.1@L1580-L1596 | maps and vertices of Definition 1.2 used in the entry-vertex definition
-TOPOLOGY_STATUS: REVIEWED
+TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: reviewer-B/sonnet
+REVIEWER: -
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Includes the displays (4.3) and (4.4) (folded; coverage items eq:4.3 and eq:4.4 map here). XDP_M distances (Defs 1.1-1.2, in the R2-excluded overview) are not nodes (see slice A uncertainty 3). Same notion as [BGW26a, Definition 1.5].
+NOTE: Includes the displays (4.3) and (4.4) (folded; coverage items eq:4.3 and eq:4.4 map here). XDP_M distances are those of Definition 1.2 (def:1.2, a DEP since global review part 1). Same notion as [BGW26a, Definition 1.5].
 
 NODE: def:4.1#X-busemann-along
 KIND: application
@@ -5881,11 +5883,10 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: prop:4.6#route-x-locality, ext:bgw26a-lem4.4, ext:bgw26a-prop4.1, prop:4.2.v, prop:4.2.exists_y, prop:4.2.exists_z, prop:1.5, prop:4.5#as-finite, prop:1.7.i, prop:4.5
+DEPS: prop:4.6#route-x-locality, prop:4.6#route-x-entry-formula, prop:4.6#route-x-law-of-A, ext:bgw26a-lem4.4, prop:4.2.v, prop:4.2.exists_y, prop:4.2.exists_z, prop:1.5, prop:4.5#as-finite, prop:1.7.i, prop:4.5
 ROUTES: -
 ROUTE_FOR: prop:4.6
 EDGE: ext:bgw26a-lem4.4 | review/plans/funceq-design.md#route-x@L12-L12 | leftmost path of M' and leftmost XDP geodesics
-EDGE: ext:bgw26a-prop4.1 | review/plans/funceq-design.md#route-x@L20-L20 | Y(J) independent of E (record step 7)
 EDGE: prop:4.2.v | review/plans/funceq-design.md#route-x@L18-L19 | Y' independent of X' restricted to N (record step 6)
 EDGE: prop:4.2.exists_y | review/plans/funceq-design.md#route-x@L13-L13 | Y in the increments A, B
 EDGE: prop:4.2.exists_z | review/plans/funceq-design.md#route-x@L13-L13 | Y_{-1} in the increment C
@@ -5893,10 +5894,12 @@ EDGE: prop:1.5 | review/plans/funceq-design.md#route-x@L13-L13 | X in A + B = X(
 EDGE: prop:4.5#as-finite | review/plans/funceq-design.md#route-x@L10-L11 | a.s. finiteness of tau
 EDGE: prop:1.7.i | review/plans/funceq-design.md#route-x@L18-L19 | independent increments of X' (record step 6)
 EDGE: prop:4.5 | review/plans/funceq-design.md#route-x@L10-L10 | P(E) > 0 for the conditioning
-EDGE: prop:4.6#route-x-locality | review/plans/funceq-design.md#route-x@L7-L20 | locality and strong Markov
-TOPOLOGY_STATUS: REVIEWED
+EDGE: prop:4.6#route-x-locality | review/plans/funceq-design.md#route-x@L12-L15 | locality and strong Markov
+EDGE: prop:4.6#route-x-entry-formula | review/plans/funceq-design.md#route-x@L16-L17 | A as a function of F_tau data and the increments of X' with index >= j+2
+EDGE: prop:4.6#route-x-law-of-A | review/plans/funceq-design.md#route-x@L20-L22 | law of the first increment given E
+TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: reviewer-B/sonnet
+REVIEWER: -
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -5917,7 +5920,7 @@ FROZEN_FILE: BipolarUniversality/Frozen/Anchors/prop_4_7.lean
 FROZEN_DECL: BipolarUniversality.prop_4_7
 FROZEN_ANCHOR_ID: thm.prop_4_7.v1
 FROZEN_ABI_SHA256: 381b3af3c6e9c33df375b9cad6a3fcb49c99090f496a47fc3cae9f594ba5574f
-DEPS: ext:bgw26a-prop3.7, ext:bgw26a-lem4.5, ext:bgw26a-lem4.4, def:1.4, def:1.4#xk
+DEPS: ext:bgw26a-prop3.7, ext:bgw26a-lem4.5, ext:bgw26a-lem4.4, def:1.4, def:1.4#xk, def:1.2
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:bgw26a-prop3.7 | source/paper.txt#prop-4.7@L1907-L1907 | re-export: the quadrant version [BGW26a, Proposition 3.7]
@@ -5925,9 +5928,10 @@ EDGE: ext:bgw26a-lem4.5 | source/paper.txt#prop-4.7@L1907-L1907 | re-export: the
 EDGE: ext:bgw26a-lem4.4 | source/paper.txt#prop-4.7@L1908-L1908 | existence and uniqueness of the leftmost XDP geodesic P_{x_k}
 EDGE: def:1.4 | source/paper.txt#prop-4.7@L1908-L1910 | the map M_{0,inf}
 EDGE: def:1.4#xk | source/paper.txt#prop-4.7@L1908-L1908 | the vertices x_k
-TOPOLOGY_STATUS: REVIEWED
+EDGE: def:1.2 | source/paper.txt#prop-4.7@L1908-L1908 | XDP geodesics (shortest or longest directed paths) of Definition 1.2
+TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: extractor-B/sonnet
-REVIEWER: reviewer-B/sonnet
+REVIEWER: -
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -6625,24 +6629,14 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: eq:4.16, prop:4.5, prop:4.6, prop:4.3#setup-M1, eq:4.15, prop:4.2.i, prop:4.2.ii, prop:4.2.v, prop:1.7.i, prop:1.7.ii, def:3.3, def:1.4#kmsw-explored, prop:4.3#r-choice, def:charFunG, def:charFunH
+DEPS: prop:4.3#route-x-combine, prop:4.3#route-x-case-bridge, prop:4.5, prop:4.6, prop:4.3#r-choice
 ROUTES: -
 ROUTE_FOR: prop:4.3.sdp
-EDGE: eq:4.16 | review/plans/funceq-design.md#route-x@L23-L24 | first-step decomposition (walk side)
-EDGE: prop:4.5 | review/plans/funceq-design.md#route-x@L23-L24 | P(E^1_ij) for the shifted walk
+EDGE: prop:4.5 | review/plans/funceq-design.md#route-x@L23-L24 | P(E^1_ij)
 EDGE: prop:4.6 | review/plans/funceq-design.md#route-x@L23-L24 | conditional independence and laws of the Busemann increments
-EDGE: prop:4.3#setup-M1 | review/plans/funceq-design.md#route-x@L23-L24 | Busemann functions of M_{1,inf}, same laws
-EDGE: eq:4.15 | review/plans/funceq-design.md#route-x@L25-L26 | characteristic function of X(1)-Y(1)
-EDGE: prop:4.2.i | review/plans/funceq-design.md#route-x@L25-L26 | iid increments of Y
-EDGE: prop:4.2.ii | review/plans/funceq-design.md#route-x@L25-L26 | iid increments of Y
-EDGE: prop:4.2.v | review/plans/funceq-design.md#route-x@L25-L26 | independence of Y and X restricted to Z>=0
-EDGE: prop:1.7.i | review/plans/funceq-design.md#route-x@L25-L26 | iid increments of X on s>=0
-EDGE: prop:1.7.ii | review/plans/funceq-design.md#route-x@L25-L26 | iid increments of X on s>=0
-EDGE: def:3.3 | review/plans/funceq-design.md#route-x@L23-L24 | KMSW procedure for the comparison of M_{0,inf} and M_{1,inf}
-EDGE: def:1.4#kmsw-explored | review/plans/funceq-design.md#route-x@L23-L24 | M_{0,inf} as KMSW map
 EDGE: prop:4.3#r-choice | review/plans/funceq-design.md#route-x@L27-L27 | choice of r
-EDGE: def:charFunG | review/plans/funceq-design.md#route-x@L25-L26 | G
-EDGE: def:charFunH | review/plans/funceq-design.md#route-x@L25-L26 | H
+EDGE: prop:4.3#route-x-combine | review/plans/funceq-design.md#route-x@L25-L27 | assembly of (4.6) from the first-step decomposition and the product formula
+EDGE: prop:4.3#route-x-case-bridge | review/plans/funceq-design.md#route-x@L23-L24 | M_{1,inf} vs M_{0,inf} and the first-step decomposition
 TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: orchestrator/opus-5.5/session-87d54917
 REVIEWER: -
@@ -6835,29 +6829,31 @@ CONTRACT_ID: B.prop_4_3_route_x_case_bridge
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: standing asm:weights; M_{1,inf} built from the walk shifted by one step
 SOURCE_QUANTIFIERS: none
-SOURCE_CONCLUSION: the Busemann functions of M_{1,inf} have the laws of those of M_{0,inf}; according to the first step, S = X(1)-Y(1) equals A+B+C (Case 1, step 1 east with k=1 at eta), X^1(j+1)-Y^1(1) (Case 2) or 0 (Case 3: x_1 = y_1)
+SOURCE_CONCLUSION: the Busemann functions of M_{1,inf} have the laws of those of M_{0,inf}; and the first-step decomposition P(X(1)-Y(1)=m) = 1_{m=0} nu(east) + sum_{i,j>=0} nu(face i j) P(X'(j+1)-Y'(i+1)=m) holds (Route X record step 9), obtained by the case analysis of record step 8 with nu(east) P(E^1_ij) = nu(face i j) and the conditional laws of Prop 4.6
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: prop:4.3#setup-M1, def:3.3, def:1.4#kmsw-explored, prop:4.6, prop:4.2.i, prop:4.2.ii, prop:4.2.v
+DEPS: prop:4.3#setup-M1, def:3.3, def:1.4#kmsw-explored, prop:4.6, prop:4.2.i, prop:4.2.ii, prop:4.2.v, prop:4.5, def:EEvent
 ROUTES: -
 ROUTE_FOR: -
-EDGE: prop:4.3#setup-M1 | review/plans/funceq-design.md#route-x@L23-L24 | input of prop:4.3#route-x-case-bridge (Route X record)
-EDGE: def:3.3 | review/plans/funceq-design.md#route-x@L23-L24 | input of prop:4.3#route-x-case-bridge (Route X record)
-EDGE: def:1.4#kmsw-explored | review/plans/funceq-design.md#route-x@L23-L24 | input of prop:4.3#route-x-case-bridge (Route X record)
-EDGE: prop:4.6 | review/plans/funceq-design.md#route-x@L23-L24 | input of prop:4.3#route-x-case-bridge (Route X record)
-EDGE: prop:4.2.i | review/plans/funceq-design.md#route-x@L23-L24 | input of prop:4.3#route-x-case-bridge (Route X record)
-EDGE: prop:4.2.ii | review/plans/funceq-design.md#route-x@L23-L24 | input of prop:4.3#route-x-case-bridge (Route X record)
-EDGE: prop:4.2.v | review/plans/funceq-design.md#route-x@L23-L24 | input of prop:4.3#route-x-case-bridge (Route X record)
+EDGE: prop:4.3#setup-M1 | review/plans/funceq-design.md#route-x@L23-L24 | Busemann functions of M_{1,inf} with the laws of X, Y, Y_{-1}
+EDGE: def:3.3 | review/plans/funceq-design.md#route-x@L23-L24 | KMSW procedure: lambda_0 is the only edge of time < 1 so distances from vertices other than x_0 agree in M_0 and M_1
+EDGE: def:1.4#kmsw-explored | review/plans/funceq-design.md#route-x@L23-L24 | M_{0,inf} as the KMSW map
+EDGE: prop:4.6 | review/plans/funceq-design.md#route-x@L23-L24 | conditional independence and laws of the three increments used for A+B+C
+EDGE: prop:4.2.i | review/plans/funceq-design.md#route-x@L23-L24 | iid increments of Y
+EDGE: prop:4.2.ii | review/plans/funceq-design.md#route-x@L23-L24 | identically distributed increments of Y
+EDGE: prop:4.2.v | review/plans/funceq-design.md#route-x@L23-L24 | independence of Y and X restricted to the nonnegative integers
+EDGE: prop:4.5 | review/plans/funceq-design.md#route-x@L23-L24 | P(E^1_ij) = nu(face i j)/nu(east) weights the cases
+EDGE: def:EEvent | review/plans/funceq-design.md#route-x@L23-L24 | the events E^1_ij of the shifted walk
 TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: reviewer-global-1/sonnet
 REVIEWER: -
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Added by reviewer-global-1 (fix F1), completed by the orchestrator: Route X record step 8 (L23-L24); case bridges proved directly (packet P7) instead of being read off Figure 6.
+NOTE: Added by reviewer-global-1 (fix F1), completed by the orchestrator: Route X record step 8 (L23-L24); case bridges proved directly (packet P7) instead of being read off Figure 6. reviewer-global-3: the case labels of record step 8 (which first step gives S = 0) contradict record step 9 and the printed (4.5)/(4.6); the conclusion above follows step 9, which is the only reading consistent with (4.6) times G conj(H); the author should confirm (see global-3 review, question 3).
 
 NODE: prop:4.3#route-x-combine
 KIND: step
@@ -6874,57 +6870,128 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: eq:4.16, prop:4.5, eq:4.15, prop:4.3#route-x-case-bridge, prop:4.3#r-choice, def:charFunG, def:charFunH
+DEPS: eq:4.16, prop:4.5, eq:4.15, prop:4.3#route-x-case-bridge, prop:4.3#r-choice, def:charFunG, def:charFunH, prop:1.7.i, prop:1.7.ii, prop:4.2.i, prop:4.2.ii, prop:4.2.v
 ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:4.16 | review/plans/funceq-design.md#route-x@L25-L27 | input of prop:4.3#route-x-combine (Route X record)
 EDGE: prop:4.5 | review/plans/funceq-design.md#route-x@L25-L27 | input of prop:4.3#route-x-combine (Route X record)
 EDGE: eq:4.15 | review/plans/funceq-design.md#route-x@L25-L27 | input of prop:4.3#route-x-combine (Route X record)
 EDGE: prop:4.3#route-x-case-bridge | review/plans/funceq-design.md#route-x@L25-L27 | input of prop:4.3#route-x-combine (Route X record)
-EDGE: prop:4.3#r-choice | review/plans/funceq-design.md#route-x@L25-L27 | input of prop:4.3#route-x-combine (Route X record)
+EDGE: prop:4.3#r-choice | review/plans/funceq-design.md#route-x@L27-L27 | choice of r by division by GH
 EDGE: def:charFunG | review/plans/funceq-design.md#route-x@L25-L27 | input of prop:4.3#route-x-combine (Route X record)
 EDGE: def:charFunH | review/plans/funceq-design.md#route-x@L25-L27 | input of prop:4.3#route-x-combine (Route X record)
+EDGE: prop:1.7.i | review/plans/funceq-design.md#route-x@L25-L26 | iid increments of X on s>=0, so X'(j+1) has characteristic function G^{j+1}
+EDGE: prop:1.7.ii | review/plans/funceq-design.md#route-x@L25-L26 | identically distributed increments of X on s>=0
+EDGE: prop:4.2.i | review/plans/funceq-design.md#route-x@L25-L26 | iid increments of Y, so Y'(i+1) has characteristic function H^{i+1}
+EDGE: prop:4.2.ii | review/plans/funceq-design.md#route-x@L25-L26 | identically distributed increments of Y
+EDGE: prop:4.2.v | review/plans/funceq-design.md#route-x@L25-L26 | independence of Y and X restricted to the nonnegative integers, so the characteristic function of X'(j+1)-Y'(i+1) factorizes
 TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: reviewer-global-1/sonnet
 REVIEWER: -
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Added by reviewer-global-1 (fix F1), completed by the orchestrator: Route X record steps 9-10 (L25-L27).
+NOTE: Added by reviewer-global-1 (fix F1), completed by the orchestrator; reviewer-global-3 added the five edges for the product formula P^{j+1} Q^{i+1} of record step 9 (without them the node used ingredients that were not DEPS). Route X record steps 9-10 (L25-L27).
 
 NODE: prop:4.6#route-x-locality
 KIND: step
-TITLE: Route X locality: the entry vertex of M_{tau,inf} into M_{0,inf} is a function of the walk up to tau; strong Markov gives the conditional laws
+TITLE: Route X locality: x'_0 = x_{-1}, x'_{j+1} = y_J and the z-path are determined by the walk up to tau; every path from x_{-1} stays in M_{tau,inf}
 STATEMENT_SOURCE: source/paper.txt#prop-4.6@L1875-L1903
-PROOF_SOURCE: review/plans/funceq-design.md#route-x@L7-L20
+PROOF_SOURCE: review/plans/funceq-design.md#route-x@L12-L15
 CONTRACT_ID: B.prop_4_6_route_x_locality
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: standing asm:weights; on E^k_ij with 1 <= k <= i
 SOURCE_QUANTIFIERS: none
-SOURCE_CONCLUSION: the entry vertex data of M_{tau,inf} in M_{0,inf} (x'_0 = x_{-1}, x'_{j+1} = y_J, J = i+1-k) and the past-subquiver distances c_s are functions of the walk up to tau; every path from x_{-1} uses only edges of time >= tau; with the strong Markov property at tau this gives the conditional laws of Prop 4.6
+SOURCE_CONCLUSION: on E^k_ij with 1 <= k <= i the entry vertex data of M_{tau,inf} in M_{0,inf} (x'_0 = x_{-1}, x'_{j+1} = y_J with J = i+1-k, the z-path equal to the leftmost path of M') are functions of the walk up to tau; every directed path from x_{-1} uses only edges of time >= tau, hence B = X'(j+1) and C = -Y'(1); with the strong Markov property at tau the walk after tau is independent of the walk up to tau and has the law of Z
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: def:3.3, def:1.4#kmsw-explored, def:4.3#walk, def:tauNeg, def:EEvent, ext:bgw26a-lem2.13, ext:standard-strong-markov, prop:4.6#J-index
+DEPS: def:3.3, def:1.4#kmsw-explored, def:4.3#walk, def:tauNeg, def:EEvent, ext:bgw26a-lem2.13, ext:bgw26a-lem4.2, ext:standard-strong-markov, prop:4.6#J-index
 ROUTES: -
 ROUTE_FOR: -
-EDGE: def:3.3 | review/plans/funceq-design.md#route-x@L7-L20 | input of prop:4.6#route-x-locality (Route X record)
-EDGE: def:1.4#kmsw-explored | review/plans/funceq-design.md#route-x@L7-L20 | input of prop:4.6#route-x-locality (Route X record)
-EDGE: def:4.3#walk | review/plans/funceq-design.md#route-x@L7-L20 | input of prop:4.6#route-x-locality (Route X record)
-EDGE: def:tauNeg | review/plans/funceq-design.md#route-x@L7-L20 | input of prop:4.6#route-x-locality (Route X record)
-EDGE: def:EEvent | review/plans/funceq-design.md#route-x@L7-L20 | input of prop:4.6#route-x-locality (Route X record)
-EDGE: ext:bgw26a-lem2.13 | review/plans/funceq-design.md#route-x@L7-L20 | input of prop:4.6#route-x-locality (Route X record)
-EDGE: ext:standard-strong-markov | review/plans/funceq-design.md#route-x@L7-L20 | input of prop:4.6#route-x-locality (Route X record)
-EDGE: prop:4.6#J-index | review/plans/funceq-design.md#route-x@L7-L20 | input of prop:4.6#route-x-locality (Route X record)
+EDGE: def:3.3 | review/plans/funceq-design.md#route-x@L12-L15 | input of prop:4.6#route-x-locality (Route X record)
+EDGE: def:1.4#kmsw-explored | review/plans/funceq-design.md#route-x@L12-L15 | input of prop:4.6#route-x-locality (Route X record)
+EDGE: def:4.3#walk | review/plans/funceq-design.md#route-x@L12-L15 | input of prop:4.6#route-x-locality (Route X record)
+EDGE: def:tauNeg | review/plans/funceq-design.md#route-x@L12-L15 | input of prop:4.6#route-x-locality (Route X record)
+EDGE: def:EEvent | review/plans/funceq-design.md#route-x@L12-L15 | input of prop:4.6#route-x-locality (Route X record)
+EDGE: ext:bgw26a-lem2.13 | review/plans/funceq-design.md#route-x@L12-L15 | M_{tau,inf} as the submap explored by KMSW after time tau
+EDGE: ext:standard-strong-markov | review/plans/funceq-design.md#route-x@L8-L8 | the walk after tau is fresh and independent of F_tau
+EDGE: prop:4.6#J-index | review/plans/funceq-design.md#route-x@L12-L12 | J = i+1-k so y_J = y_{i+1-k}
+EDGE: ext:bgw26a-lem4.2 | review/plans/funceq-design.md#route-x@L14-L15 | Claim R: the vertices reachable from x_{-1} = lambda_tau^- lie in the submap of time >= tau (reachability, BG25 Lemma 5.2 analogue)
 TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: reviewer-global-1/sonnet
 REVIEWER: -
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Added by reviewer-global-1 (fix F2), completed by the orchestrator: Route X record steps 2-7 (L12-L22).
+NOTE: Added by reviewer-global-1 (fix F2), completed by the orchestrator; reviewer-global-3 restricted it to record steps 2-4 (L12-L15) and added the reachability input ext:bgw26a-lem4.2 for Claim R (record step 4). Record step 5 is node prop:4.6#route-x-entry-formula, step 7 is node prop:4.6#route-x-law-of-A.
+
+NODE: prop:4.6#route-x-entry-formula
+KIND: step
+TITLE: Route X entry formula: A = opt over s of [c_s + X'(j+1+s) - X'(j+1)] with c_s measurable with respect to the walk up to tau
+STATEMENT_SOURCE: review/plans/funceq-design.md#route-x@L16-L17
+PROOF_SOURCE: review/plans/funceq-design.md#route-x@L16-L17
+CONTRACT_ID: B.prop_4_6_route_x_entry_formula
+CONTRACT_VERSION: 1
+SOURCE_HYPOTHESES: standing asm:weights; XDP in {LDP, SDP}; on E^k_ij with 1 <= k <= i; A = XDP(x_0,w) - XDP(y_J,w) for w far away, B and C as in record step 3
+SOURCE_QUANTIFIERS: none
+SOURCE_CONCLUSION: directed paths from x_0 enter the future region M_{tau,inf} only through the vertices x'_m with m >= j+1, so A = opt_{0<=s<=ell} [c_s + X'(j+1+s) - X'(j+1)] with opt = max (LDP) resp. min (SDP) and c_s the past-subquiver distance from x_0 to the s-th vertex of the old upper-right path; c_s is measurable with respect to the walk up to tau, so A is a function of that data and of the increments of X' with index >= j+2
+CONSTANT_SCOPE: none
+FROZEN_FILE: -
+FROZEN_DECL: -
+FROZEN_ANCHOR_ID: -
+FROZEN_ABI_SHA256: -
+DEPS: prop:4.6#route-x-locality, def:3.3, def:1.4#kmsw-explored, ext:bgw26a-lem4.4, prop:1.5, prop:4.2.exists_y
+ROUTES: -
+ROUTE_FOR: -
+EDGE: prop:4.6#route-x-locality | review/plans/funceq-design.md#route-x@L16-L17 | entry vertices and locality of paths
+EDGE: def:3.3 | review/plans/funceq-design.md#route-x@L16-L17 | KMSW procedure: past subquiver and old upper-right path
+EDGE: def:1.4#kmsw-explored | review/plans/funceq-design.md#route-x@L16-L17 | M_{0,inf} as the KMSW map
+EDGE: ext:bgw26a-lem4.4 | review/plans/funceq-design.md#route-x@L16-L17 | leftmost XDP geodesics from the entry vertices coalesce, so X' increments are the Busemann increments of M'
+EDGE: prop:1.5 | review/plans/funceq-design.md#route-x@L16-L17 | X' is the Busemann function of M_{tau,inf} along its boundary vertices
+EDGE: prop:4.2.exists_y | review/plans/funceq-design.md#route-x@L16-L17 | Y along beta_0^V in the definition of A
+TOPOLOGY_STATUS: PROPOSED
+EXTRACTOR: reviewer-/sonnet
+REVIEWER: -
+LEAN_STATUS: NOT_STARTED
+LEAN_REF: -
+LEAN_NOTE: -
+NOTE: Added by reviewer-global-3 (fix F5). Route X record step 5 ("the new idea"); the paper uses the submap route instead. Exposed as a step because the joint independence of A, B, C (record step 6) is read off this formula and no other node states it. SOURCE_GAP: the planar-topology part (paths from x_0 enter the future region only through {x'_m : m >= j+1}; Lean exists_ring_dart) has no source-level dependency; the design record is not a source (EXTRACTION_SPEC section 3).
+
+NODE: prop:4.6#route-x-law-of-A
+KIND: step
+TITLE: Route X law of A: Y(J) is a function of the hat-map and 1_E an event of the dual hat-map, so A given E has the law of Y(0) - Y(i+1-k)
+STATEMENT_SOURCE: review/plans/funceq-design.md#route-x@L20-L22
+PROOF_SOURCE: review/plans/funceq-design.md#route-x@L20-L22
+CONTRACT_ID: B.prop_4_6_route_x_law_of_A
+CONTRACT_VERSION: 1
+SOURCE_HYPOTHESES: standing asm:weights; XDP in {LDP, SDP}; nu(-i,j) > 0, E^k_ij with 1 <= k <= i
+SOURCE_QUANTIFIERS: none
+SOURCE_CONCLUSION: Y(J) is a measurable function of the hat-map of M_{0,inf}, and 1_E is an event of the dual hat-map (the face left of the root edge has type (j+1,i+1), k = number of its right-boundary edges before x_0); by the independence of the two hat-maps Y(J) is independent of E, and J = i+1-k on E, so the law of A = Y(0) - Y(J) given E is the law of Y'(0) - Y'(i+1-k)
+CONSTANT_SCOPE: none
+FROZEN_FILE: -
+FROZEN_DECL: -
+FROZEN_ANCHOR_ID: -
+FROZEN_ABI_SHA256: -
+DEPS: ext:bgw26a-prop4.1, prop:4.6#route-x-locality, prop:4.6#J-index, def:EEvent, prop:4.2.exists_y, def:4.1#paths-yz, def:3.3
+ROUTES: -
+ROUTE_FOR: -
+EDGE: ext:bgw26a-prop4.1 | review/plans/funceq-design.md#route-x@L20-L22 | the hat-map and the dual hat-map of M_{0,inf} are independent
+EDGE: prop:4.6#route-x-locality | review/plans/funceq-design.md#route-x@L20-L22 | strong Markov at tau and shift invariance of the walk after tau
+EDGE: prop:4.6#J-index | review/plans/funceq-design.md#route-x@L20-L20 | J = i+1-k on E
+EDGE: def:EEvent | review/plans/funceq-design.md#route-x@L21-L22 | the event E^k_ij read as a ball event of the dual hat-map
+EDGE: prop:4.2.exists_y | review/plans/funceq-design.md#route-x@L20-L21 | Y along beta_0^V
+EDGE: def:4.1#paths-yz | review/plans/funceq-design.md#route-x@L20-L21 | the path beta_0^V and its labelling y_k
+EDGE: def:3.3 | review/plans/funceq-design.md#route-x@L21-L22 | KMSW face of type (j+1,i+1) added at time tau
+TOPOLOGY_STATUS: PROPOSED
+EXTRACTOR: reviewer-/sonnet
+REVIEWER: -
+LEAN_STATUS: NOT_STARTED
+LEAN_REF: -
+LEAN_NOTE: -
+NOTE: Added by reviewer-global-3 (fix F6). Route X record step 7, the bridges (L-A2) and (L-A3) that the record calls the riskiest part. SOURCE_GAP: neither bridge is in the paper or in [BGW26a]; the design record is not a source.
 
 NODE: ext:bgw26a-lem2.7
 KIND: external
@@ -10007,10 +10074,10 @@ DEPS: ext:dlqg1-tauberian, lem:5.9#step-laplace-to-pgf-adapter
 ROUTES: -
 ROUTE_FOR: lem:5.9
 EDGE: ext:dlqg1-tauberian | source/paper.txt#use-site@L3361-L3361 | DLQG1 pgf-defect to tail chain (tendsto_tail_laplace_of_pgf_defect, tendsto_tail_power_of_boundary_expansion)
-EDGE: lem:5.9#step-laplace-to-pgf-adapter | source/paper.txt#use-site@L3361-L3361 | substitution r=1-e^{-y} converts Psi(y)=1-C y^nu(1+o(1)) into the pgf-defect form
-TOPOLOGY_STATUS: REVIEWED
+EDGE: lem:5.9#step-laplace-to-pgf-adapter | source/paper.txt#use-site@L3361-L3361 | substitution r=e^{-y} (1-r ~ y) converts Psi(y)=1-C y^nu(1+o(1)) into the pgf-defect form
+TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: reviewer-C/sonnet
+REVIEWER: -
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -10039,13 +10106,13 @@ EDGE: prop:2.1 | source/paper.txt#use-site@L3376-L3378 | the Laplace expansion (
 EDGE: def:dL | source/paper.txt#use-site@L3376-L3378 | d_L=2-gamma^2/2 so nu=d_L/2 in (1/2,1) subset (0,1)
 EDGE: prop:1.7.iii | source/paper.txt#use-site@L3376-L3378 | Z=-(X(1)-X(0)) in Z>=1, non-negative integer valued
 EDGE: def:laplacePsi | source/paper.txt#use-site@L3376-L3378 | Psi(y)=G(iy)=E[e^{-yZ}]
-TOPOLOGY_STATUS: REVIEWED
+TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: reviewer-C/sonnet
+REVIEWER: -
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Cross-slice: Remark 2.2 (rem:2.2, slice A) records exactly the relation c_L=c_ell/Gamma(1-d_L/2) proved here; Remark 2.2 is covered by this node (ERRATA R2, AUTO-15). DEPS point to the root prop:2.1 (its statement).
+NOTE: Remark 2.2 (no separate node; ERRATA AUTO-15) records exactly the relation c_L=c_ell/Gamma(1-d_L/2) proved here and is covered by this node (coverage item inv:remark:2.2). DEPS point to the root prop:2.1 (its statement).
 
 NODE: eq:5.41
 KIND: claim
@@ -11186,7 +11253,7 @@ NOTE: SDP-only tool (E[X]=0 fails in the LDP case); not used by section 5. Displ
 
 NODE: lem:5.9#step-laplace-to-pgf-adapter
 KIND: step
-TITLE: Adapter from the Laplace expansion of an integer law to the pgf-defect form (r=1-e^{-y})
+TITLE: Adapter from the Laplace expansion of an integer law to the pgf-defect form (substitution r=e^{-y}, 1-r = 1-e^{-y} ~ y)
 STATEMENT_SOURCE: source/paper.txt#lem5.9@L3361-L3374
 PROOF_SOURCE: review/source-audit/S2.md#G14@L460-L462
 CONTRACT_ID: C.lem_5_9_step_laplace_to_pgf_adapter
@@ -13263,14 +13330,13 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: ext:dlqg1-tauberian, lem:6.11#step-one-plus-nu-glue
+DEPS: lem:6.11#step-one-plus-nu-glue
 ROUTES: -
 ROUTE_FOR: lem:6.11
-EDGE: ext:dlqg1-tauberian | source/paper.txt#lem6.11@L4203-L4214 | DLQG1 Laplace-Tauberian chain (Karamata and monotone-density pieces, tendsto_tail_laplace_of_pgf_defect)
-EDGE: lem:6.11#step-one-plus-nu-glue | source/paper.txt#lem6.11@L4203-L4214 | derive the tail-sum Laplace expansion from the 1+nu expansion before applying the chain
-TOPOLOGY_STATUS: REVIEWED
+EDGE: lem:6.11#step-one-plus-nu-glue | source/paper.txt#lem6.11@L4203-L4214 | glue from the 1+nu Laplace expansion to the tail asymptotic through the DLQG1 chain
+TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: reviewer-D/sonnet
+REVIEWER: -
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -14033,22 +14099,23 @@ CONTRACT_ID: D.lem_6_11_step_one_plus_nu_glue
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: X non-negative integer-valued; nu in (0,1); E[e^{-yX}]=1-mu1 y+C y^{1+nu}+o(y^{1+nu})
 SOURCE_QUANTIFIERS: C, mu1, nu given
-SOURCE_CONCLUSION: Laplace transform of T_2(x)=int_x^inf P(X>u)du is mu1-related with C y^{nu} leading term, enabling Karamata and monotone-density theorem to yield P(X>R)=(C nu/Gamma(1-nu)) R^{-nu-1}+o(R^{-nu-1})
+SOURCE_CONCLUSION: from E e^{-yX} = 1 - mu1 y + C y^{1+nu} + o(y^{1+nu}): E X = mu1 and int_0^inf (1-e^{-yx}) P(X>x) dx = C y^nu + o(y^nu), i.e. the Laplace expansion of T_2(x) = int_x^inf P(X>u) du (non-increasing) in the form consumed by the DLQG1 Laplace-Tauberian chain; and from the chain's tail asymptotic for T_2 the monotone-density passage to P(X>R) = (C nu/Gamma(1-nu)) R^{-nu-1} + o(R^{-nu-1}) as R -> infinity
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: -
+DEPS: ext:dlqg1-tauberian
 ROUTES: -
 ROUTE_FOR: -
+EDGE: ext:dlqg1-tauberian | review/source-audit/S3.md#G11@L179-L179 | the chain (Karamata and monotone density pieces) is applied to T_2 between the two halves of the glue
 TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: reviewer-global-2/sonnet
 REVIEWER: -
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: SOURCE_GAP: S3 G11/Q1: not a source step (paper cites a Tauberian theorem); needed by AUTO-3/AUTO-5.
+NOTE: SOURCE_GAP: S3 G11/Q1: not a source step (paper cites a Tauberian theorem); needed by AUTO-3/AUTO-5. reviewer-global-3: the node now depends on the leaf, since its conclusion (the full tail asymptotic) cannot hold without the Tauberian input.
 
 NODE: ext:bgw26a-lem2.18
 KIND: external
@@ -18167,13 +18234,13 @@ FROZEN_ABI_SHA256: -
 DEPS: cor:1.13#skipfree-first-passage, prop:1.7.iii, prop:1.7.i, prop:1.7.ii, thm:1.9.vb, thm:1.9.vb_centered, sec7#exponent-bookkeeping
 ROUTES: -
 ROUTE_FOR: bg25:lem7.6#regularity
-EDGE: prop:1.7.iii | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | X(k)-X(k-1) >= -1 for k >= 1 (SDP): downward skip-free
-EDGE: prop:1.7.i | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | independence of the increments
-EDGE: prop:1.7.ii | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | identical distribution of the increments on k >= 1
-EDGE: thm:1.9.vb | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | tail (1.18) of the upward jump, index d_S/2
-EDGE: thm:1.9.vb_centered | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | centered increments
-EDGE: sec7#exponent-bookkeeping | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | 3/4 -> 2/d_S
-EDGE: cor:1.13#skipfree-first-passage | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | first-passage bound for the skip-free centered walk X restricted to [0,inf) gives (7.21)
+EDGE: prop:1.7.iii | review/source-audit/S4.md#2.2-item2@L159-L159 | X(k)-X(k-1) >= -1 for k >= 1 (SDP): downward skip-free
+EDGE: prop:1.7.i | review/source-audit/S4.md#2.2-item2@L159-L159 | independence of the increments
+EDGE: prop:1.7.ii | review/source-audit/S4.md#2.2-item2@L159-L159 | identical distribution of the increments on k >= 1
+EDGE: thm:1.9.vb | review/source-audit/S4.md#2.2-item2@L159-L159 | tail (1.18) of the upward jump, index d_S/2
+EDGE: thm:1.9.vb_centered | review/source-audit/S4.md#2.2-item2@L159-L159 | centered increments
+EDGE: sec7#exponent-bookkeeping | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | 3/4 -> 2/d_S in the statement (7.21) that the route proves
+EDGE: cor:1.13#skipfree-first-passage | review/source-audit/S4.md#2.2-item2@L159-L159 | first-passage bound for the skip-free centered walk X restricted to [0,inf) gives (7.21)
 TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: orchestrator/opus-5.5/session-87d54917
 REVIEWER: -
@@ -19455,7 +19522,7 @@ NODE: cor:1.13#skipfree-first-passage
 KIND: step
 TITLE: First passage of the downward skip-free centered walk X|[0,inf) to -a k^{2/d_S} happens before time k with probability >= 1 - delta/2, for k >= k_*
 STATEMENT_SOURCE: source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518
-PROOF_SOURCE: source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518
+PROOF_SOURCE: review/source-audit/S4.md#2.2-item2@L159-L159
 CONTRACT_ID: paper.cor_1_13_skipfree_first_passage
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: XDP = SDP; X the Busemann function; increments X(k)-X(k-1), k >= 1, iid (Prop 1.7(i),(ii)), >= -1 (Prop 1.7(iii)), centered, with upward tail P(X(1)-X(0) > t) ~ c t^{-d_S/2} (Thm 1.9(vb)), d_S/2 in (1,2)
@@ -19469,12 +19536,12 @@ FROZEN_ABI_SHA256: -
 DEPS: ext:standard-skipfree-first-passage, ext:standard-stable-domain-scale, prop:1.7.iii, prop:1.7.i, prop:1.7.ii, thm:1.9.vb, thm:1.9.vb_centered
 ROUTES: -
 ROUTE_FOR: -
-EDGE: ext:standard-skipfree-first-passage | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | hitting-time theorem P(T_m = n) = (m/n) P(S_n = -m)
-EDGE: prop:1.7.iii | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | downward skip-free increments
-EDGE: prop:1.7.i | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | independent increments
-EDGE: prop:1.7.ii | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | identically distributed increments for k >= 1
-EDGE: thm:1.9.vb | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | regularly varying upward tail of index d_S/2
-EDGE: thm:1.9.vb_centered | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | centered increments
+EDGE: ext:standard-skipfree-first-passage | review/source-audit/S4.md#2.2-item2@L159-L159 | hitting-time theorem P(T_m = n) = (m/n) P(S_n = -m)
+EDGE: prop:1.7.iii | review/source-audit/S4.md#2.2-item2@L159-L159 | downward skip-free increments
+EDGE: prop:1.7.i | review/source-audit/S4.md#2.2-item2@L159-L159 | independent increments
+EDGE: prop:1.7.ii | review/source-audit/S4.md#2.2-item2@L159-L159 | identically distributed increments for k >= 1
+EDGE: thm:1.9.vb | review/source-audit/S4.md#2.2-item2@L159-L159 | regularly varying upward tail of index d_S/2
+EDGE: thm:1.9.vb_centered | review/source-audit/S4.md#2.2-item2@L159-L159 | centered increments
 EDGE: ext:standard-stable-domain-scale | review/source-audit/S4.md#2.2-item2@L159-L159 | scale passage for the walk X on [0,inf)
 TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: reviewer-E/sonnet
@@ -19502,9 +19569,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: reviewer-global-1/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global-3/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -19517,17 +19584,17 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 
 ### Dashboard
 
-* Total nodes: **673**
+* Total nodes: **675**
 * Frozen anchors: **97**
-* Versioned statement contracts: **673**
-* Total edges: **1997**
-* Root-closure nodes: **673**
-* Dependency leaves in root closure: **100**
+* Versioned statement contracts: **675**
+* Total edges: **2012**
+* Root-closure nodes: **675**
+* Dependency leaves in root closure: **99**
 * Assumption boundary leaves: **2**
 * External boundary leaves: **66**
 * Alternative routes: **23**
-* Topology review queue: **13**
-* Explicit source gaps: **119**
+* Topology review queue: **19**
+* Explicit source gaps: **121**
 * Coverage items: **780**; excluded: **176**
 
 ### Roots
@@ -19570,7 +19637,7 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `prop:4.3.sdp` [REVIEWED; frozen] — contract `paper.prop_4_3_sdp@1`
 * `prop:4.5` [REVIEWED; frozen] — contract `paper.prop_4_5@1`
 * `prop:4.6` [REVIEWED; frozen] — contract `paper.prop_4_6@1`
-* `prop:4.7` [REVIEWED; frozen] — contract `paper.prop_4_7@1`
+* `prop:4.7` [PROPOSED; frozen] — contract `paper.prop_4_7@1`
 * `cor:4.8` [REVIEWED; frozen] — contract `paper.cor_4_8@1`
 * `prop:5.7.a` [REVIEWED; frozen] — contract `paper.prop_5_7_extension@1`
 * `prop:5.7.b` [REVIEWED; frozen] — contract `paper.prop_5_7_gradient@1`
@@ -19585,23 +19652,29 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 
 * `cor:1.13#route-skipfree` [PROPOSED] — Cor 1.13 bullet 3 (7.21): skip-free first-passage route (re-route beside the paper route, ERRATA AUTO-16, S4 G7)
 * `cor:1.13#skipfree-first-passage` [PROPOSED] — First passage of the downward skip-free centered walk X|[0,inf) to -a k^{2/d_S} happens before time k with probability >= 1 - delta/2, for k >= k_*
-* `def:1.1` [PROPOSED] — Directed planar map; acyclic and bipolar orientation
-* `def:1.2` [PROPOSED] — LDP, SDP and XDP in {LDP, SDP}: longest and shortest directed path lengths
-* `ext:standard-stable-domain-scale` [PROPOSED] — Stable-domain scale estimate: for iid centered integer increments with regularly varying upper tail of index alpha in (1,2), P(min_{n<=k} S_n <= -a k^{1/alpha}) -> 1 as a -> 0 uniformly, k -> infinity (Gnedenko-Kolmogorov / Skorokhod FCLT; Feller XVII.5)
-* `lem:5.9#step-laplace-to-pgf-adapter` [PROPOSED] — Adapter from the Laplace expansion of an integer law to the pgf-defect form (r=1-e^{-y})
+* `def:4.1` [PROPOSED] — Busemann function of an infinite acyclically oriented map along a vertex collection {u_k}_{k in K}
+* `lem:3.5#j-bijection` [PROPOSED] — J-restriction of the KMSW bijection
+* `lem:3.5#j-law` [PROPOSED] — Law of the KMSW image of the J-conditioned walk
+* `lem:5.9#route-dlqg1` [PROPOSED] — Lemma 5.9 via the DLQG1 Laplace-Tauberian chain (integer Z>=1)
+* `lem:5.9#step-laplace-to-pgf-adapter` [PROPOSED] — Adapter from the Laplace expansion of an integer law to the pgf-defect form (substitution r=e^{-y}, 1-r = 1-e^{-y} ~ y)
+* `lem:6.11#route-dlqg1` [PROPOSED] — Lemma 6.11 via the DLQG1 Laplace-Tauberian chain (integer-valued X, AUTO-3/AUTO-5)
 * `lem:6.11#step-one-plus-nu-glue` [PROPOSED] — Glue from the 1+nu Laplace expansion to the tail asymptotic (T_2, Karamata, monotone density twice)
 * `prop:4.3#route-x-case-bridge` [PROPOSED] — Route X bridge: Busemann functions of M_{1,inf} have the laws of M_{0,inf}; case split on the first step
 * `prop:4.3#route-x-combine` [PROPOSED] — Route X assembly of the functional equation (4.5)
 * `prop:4.3.ldp#route-x` [PROPOSED] — Proposition 4.3 (LDP), AUTO-10 re-route (Route X), modelled by its top-level inputs
 * `prop:4.3.sdp#route-x` [PROPOSED] — Proposition 4.3 (SDP), AUTO-10 re-route (Route X), modelled by its top-level inputs
-* `prop:4.6#route-x-locality` [PROPOSED] — Route X locality: the entry vertex of M_{tau,inf} into M_{0,inf} is a function of the walk up to tau; strong Markov gives the conditional laws
-* `rem:2.4` [PROPOSED] — Remark 2.4: c_S = c_s (d_S/2 - 1) / Gamma(2 - d_S/2) (relation between the constants of Prop 2.3 and Thm 1.9(vb))
+* `prop:4.6#route-x` [PROPOSED] — Proposition 4.6, AUTO-10 re-route (Route X, entry-vertex formula), modelled by its top-level inputs
+* `prop:4.6#route-x-entry-formula` [PROPOSED] — Route X entry formula: A = opt over s of [c_s + X'(j+1+s) - X'(j+1)] with c_s measurable with respect to the walk up to tau
+* `prop:4.6#route-x-law-of-A` [PROPOSED] — Route X law of A: Y(J) is a function of the hat-map and 1_E an event of the dual hat-map, so A given E has the law of Y(0) - Y(i+1-k)
+* `prop:4.6#route-x-locality` [PROPOSED] — Route X locality: x'_0 = x_{-1}, x'_{j+1} = y_J and the z-path are determined by the walk up to tau; every path from x_{-1} stays in M_{tau,inf}
+* `prop:4.7` [PROPOSED] — Proposition 4.7 ([BGW26a, Prop 3.7 and Lemma 4.5]): independence of the two sides of the leftmost XDP geodesic from x_k
+* `thm:1.9.va#eq1.14` [PROPOSED] — Proof of (1.14): Lemma 5.9 applied to -(X(1)-X(0)) with (2.2); c_L = c_ell/Gamma(1-d_L/2)
 
 ### Dependency leaves in root closure
 
 * `asm:weights` [REVIEWED] — Standing weights Omega with (1.1) and (1.3)-(1.5)
 * `asm:weights0` [REVIEWED] — Standing weights Omega^0 of Section 1.5 (gamma = 0)
-* `def:1.1` [PROPOSED] — Directed planar map; acyclic and bipolar orientation
+* `def:1.1` [REVIEWED] — Directed planar map; acyclic and bipolar orientation
 * `def:1.3` [REVIEWED] — Random Omega-weighted bipolar-oriented planar map M_n of size n (with eqs (1.1), (1.2))
 * `def:3.1` [REVIEWED] — Planar map with missing edges; directed planar map with missing edges
 * `def:5.3.1` [REVIEWED] — Half-disc domains D^o and D^+ with r_0 in (0,1)
@@ -19688,15 +19761,14 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `ext:standard-skorokhod-continuous-mapping` [REVIEWED] — Continuous mapping theorem (Skorokhod-type topology)
 * `ext:standard-slln` [REVIEWED] — Strong law of large numbers (including random walks with infinite positive mean bounded below)
 * `ext:standard-slutsky` [REVIEWED] — Slutsky lemma
-* `ext:standard-stable-domain-scale` [PROPOSED] — Stable-domain scale estimate: for iid centered integer increments with regularly varying upper tail of index alpha in (1,2), P(min_{n<=k} S_n <= -a k^{1/alpha}) -> 1 as a -> 0 uniformly, k -> infinity (Gnedenko-Kolmogorov / Skorokhod FCLT; Feller XVII.5)
+* `ext:standard-stable-domain-scale` [REVIEWED] — Stable-domain scale estimate: for iid centered integer increments with regularly varying upper tail of index alpha in (1,2), P(min_{n<=k} S_n <= -a k^{1/alpha}) -> 1 as a -> 0 uniformly, k -> infinity (Gnedenko-Kolmogorov / Skorokhod FCLT; Feller XVII.5)
 * `ext:standard-stable-law-scaling-tail` [REVIEWED] — Strict stable laws: scaling of iid sums and tail bound
 * `ext:standard-strong-markov` [REVIEWED] — Strong Markov property of a random walk (at a stopping time)
 * `ext:standard-taylor-integral-remainder` [REVIEWED] — Taylor formula with integral remainder
 * `ext:standard-union-bound` [REVIEWED] — Union bound (finite subadditivity of probability)
 * `ext:standard-weierstrass-holomorphic-limits` [REVIEWED] — Weierstrass theorem on locally uniform limits of holomorphic functions
 * `ext:whi02-thm4.5.1-4.5.3` [REVIEWED] — [Whi02, Theorems 4.5.1-4.5.3]: heavy-tailed functional central limit theorem
-* `lem:5.9#step-laplace-to-pgf-adapter` [PROPOSED] — Adapter from the Laplace expansion of an integer law to the pgf-defect form (r=1-e^{-y})
-* `lem:6.11#step-one-plus-nu-glue` [PROPOSED] — Glue from the 1+nu Laplace expansion to the tail asymptotic (T_2, Karamata, monotone density twice)
+* `lem:5.9#step-laplace-to-pgf-adapter` [PROPOSED] — Adapter from the Laplace expansion of an integer law to the pgf-defect form (substitution r=e^{-y}, 1-r = 1-e^{-y} ~ y)
 * `lem:6.12#reduction` [REVIEWED] — Trivial cases and large-parameter reduction (t^alpha/m large, theta t>=1)
 * `lem:A.6#sin-bound` [REVIEWED] — sin(kt) <= k sin(t) on (0,pi) for integers k>=1
 
@@ -19766,7 +19838,7 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `ext:standard-skorokhod-continuous-mapping` [REVIEWED] — Continuous mapping theorem (Skorokhod-type topology)
 * `ext:standard-slln` [REVIEWED] — Strong law of large numbers (including random walks with infinite positive mean bounded below)
 * `ext:standard-slutsky` [REVIEWED] — Slutsky lemma
-* `ext:standard-stable-domain-scale` [PROPOSED] — Stable-domain scale estimate: for iid centered integer increments with regularly varying upper tail of index alpha in (1,2), P(min_{n<=k} S_n <= -a k^{1/alpha}) -> 1 as a -> 0 uniformly, k -> infinity (Gnedenko-Kolmogorov / Skorokhod FCLT; Feller XVII.5)
+* `ext:standard-stable-domain-scale` [REVIEWED] — Stable-domain scale estimate: for iid centered integer increments with regularly varying upper tail of index alpha in (1,2), P(min_{n<=k} S_n <= -a k^{1/alpha}) -> 1 as a -> 0 uniformly, k -> infinity (Gnedenko-Kolmogorov / Skorokhod FCLT; Feller XVII.5)
 * `ext:standard-stable-law-scaling-tail` [REVIEWED] — Strict stable laws: scaling of iid sums and tail bound
 * `ext:standard-strong-markov` [REVIEWED] — Strong Markov property of a random walk (at a stopping time)
 * `ext:standard-taylor-integral-remainder` [REVIEWED] — Taylor formula with integral remainder
@@ -19850,14 +19922,14 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `ex:1.4.triangulation#nu` [REVIEWED] — Step law nu of the uniform bipolar-oriented triangulations family
 * `ex:1.4.triangulation#rho` [REVIEWED] — Correlation rho of the uniform bipolar-oriented triangulations family
 * `ex:1.4.triangulation#weights` [REVIEWED] — The uniform bipolar-oriented triangulations weights satisfy (1.1) and (1.3)-(1.5)
-* `lem:3.5#j-bijection` [REVIEWED] — J-restriction of the KMSW bijection
-* `lem:3.5#j-law` [REVIEWED] — Law of the KMSW image of the J-conditioned walk
+* `lem:3.5#j-bijection` [PROPOSED] — J-restriction of the KMSW bijection
+* `lem:3.5#j-law` [PROPOSED] — Law of the KMSW image of the J-conditioned walk
 * `lem:5.3#E01prime-description` [REVIEWED] — phi maps leftmost to rightmost paths: E'_{0,1} is the closed region between rightmost paths
 * `lem:5.3#mirror-construction` [REVIEWED] — Mirror map M' = phi(M_{-inf,inf}), root edge and region E'_{0,1}
 * `lem:5.3#planarity-w` [REVIEWED] — Planarity: P_{x_0} meets beta_1^V at a first point w; segment inside E_{0,1}; w lies between x_0 and z
 * `lem:5.3#stage-map` [REVIEWED] — E'_{0,1} = non-missing edges of M'_{s,0} plus edges for the missing upper-right boundary edges
 * `lem:5.3#z-endpoint-case` [REVIEWED] — Case: z is an endpoint of an edge of E_{0,1} (claim immediate)
-* `lem:5.9#step-laplace-to-pgf-adapter` [PROPOSED] — Adapter from the Laplace expansion of an integer law to the pgf-defect form (r=1-e^{-y})
+* `lem:5.9#step-laplace-to-pgf-adapter` [PROPOSED] — Adapter from the Laplace expansion of an integer law to the pgf-defect form (substitution r=e^{-y}, 1-r = 1-e^{-y} ~ y)
 * `lem:6.1#expansion` [REVIEWED] — Expand (6.3) with the Taylor formula (5.6) at (R,-L) and take expectations
 * `lem:6.1#remainder` [REVIEWED] — The remainder is o(a^{2+eta}) in expectation (dominated convergence over atoms of nu)
 * `lem:6.11#step-one-plus-nu-glue` [PROPOSED] — Glue from the 1+nu Laplace expansion to the tail asymptotic (T_2, Karamata, monotone density twice)
@@ -19881,6 +19953,8 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `prop:4.6#geo-xm1` [REVIEWED] — Leftmost infinite XDP geodesic from x_{-1}=z_0 lies in M_III union M_IV
 * `prop:4.6#geo-z1` [REVIEWED] — Leftmost infinite XDP geodesic from z_1 lies in M_III union M_IV
 * `prop:4.6#laws-yz` [REVIEWED] — Conditional law of (I_{y,x-1}, I_{z0,z1}) given E^k_ij is that of (X(j+1)-X(0), Y(0)-Y(1)) for independent copies
+* `prop:4.6#route-x-entry-formula` [PROPOSED] — Route X entry formula: A = opt over s of [c_s + X'(j+1+s) - X'(j+1)] with c_s measurable with respect to the walk up to tau
+* `prop:4.6#route-x-law-of-A` [PROPOSED] — Route X law of A: Y(J) is a function of the hat-map and 1_E an event of the dual hat-map, so A given E has the law of Y(0) - Y(i+1-k)
 * `prop:5.6#U2-growth` [REVIEWED] — U2(z)=o(abs(z)^{-1}) on D^+ via Lemma A.7
 * `prop:6.2#bounded` [REVIEWED] — The ratio eps/delta-bar is bounded along sequences t_n -> 0
 * `prop:6.2#error-arg-modulus` [REVIEWED] — Error term (6.5), argument (6.6) and modulus (6.7) as t down to 0

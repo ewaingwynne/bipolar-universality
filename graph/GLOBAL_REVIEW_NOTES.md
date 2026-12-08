@@ -38,3 +38,14 @@ Appended after each slice review is applied. The global reviewer checks every re
   abbreviated form; the orchestrator completed the template fields (contract IDs, PROOF_SOURCE = the source-audit gap
   locators S2 G14 / S3 G11, NOTE prefixed SOURCE_GAP) and added them to the Lemma 5.9 / 6.11 coverage items.
 - F5 (optional separate `rem:2.2` node) not applied: it would feed no root; part 2 itself judged the AUTO-15 coverage sound.
+
+## After global review part 3 (reviewer-global-3/sonnet, residual)
+- Fixes F1–F13, F15, F16 applied (multi-target headings F9–F12 split per target). Records PASSed by part 3 and unchanged
+  were marked REVIEWED by reviewer-global-3. Every record part 3 created or changed is left PROPOSED for a final distinct
+  check (part 4): see `grep -n PROPOSED DEPGRAPH*.md`.
+- Orchestrator adjudication of part 3's questions: (1) Remark 2.2 coverage by `thm:1.9.va#eq1.14` stays (AUTO-15; a node
+  would feed no root). (2) `ext:standard-stable-domain-scale` stays one external leaf (the stable FCLT is proved in Lean,
+  `Infrastructure/StableFCLT`). (3) Steps 8/9 of the Route X record: step 9 is the reading that reproduces the printed
+  (4.5)/(4.6) (first step east gives S = 0, face gives the shifted walk); F2 follows it. (4) The entry formula and the
+  L-A2/L-A3 bridges are SOURCE_GAP steps of the AUTO-10 re-route (a re-route that keeps the statements; the paper route
+  remains in the graph). (5) `ext:bgw26a-lem4.2` as the Claim R input is checked at Lean level (P2 used `contain_arrows`).

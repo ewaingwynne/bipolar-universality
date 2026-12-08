@@ -3111,10 +3111,10 @@ DEPS: ext:dlqg1-tauberian, lem:5.9#step-laplace-to-pgf-adapter
 ROUTES: -
 ROUTE_FOR: lem:5.9
 EDGE: ext:dlqg1-tauberian | source/paper.txt#use-site@L3361-L3361 | DLQG1 pgf-defect to tail chain (tendsto_tail_laplace_of_pgf_defect, tendsto_tail_power_of_boundary_expansion)
-EDGE: lem:5.9#step-laplace-to-pgf-adapter | source/paper.txt#use-site@L3361-L3361 | substitution r=1-e^{-y} converts Psi(y)=1-C y^nu(1+o(1)) into the pgf-defect form
-TOPOLOGY_STATUS: REVIEWED
+EDGE: lem:5.9#step-laplace-to-pgf-adapter | source/paper.txt#use-site@L3361-L3361 | substitution r=e^{-y} (1-r ~ y) converts Psi(y)=1-C y^nu(1+o(1)) into the pgf-defect form
+TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: reviewer-C/sonnet
+REVIEWER: -
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3143,13 +3143,13 @@ EDGE: prop:2.1 | source/paper.txt#use-site@L3376-L3378 | the Laplace expansion (
 EDGE: def:dL | source/paper.txt#use-site@L3376-L3378 | d_L=2-gamma^2/2 so nu=d_L/2 in (1/2,1) subset (0,1)
 EDGE: prop:1.7.iii | source/paper.txt#use-site@L3376-L3378 | Z=-(X(1)-X(0)) in Z>=1, non-negative integer valued
 EDGE: def:laplacePsi | source/paper.txt#use-site@L3376-L3378 | Psi(y)=G(iy)=E[e^{-yZ}]
-TOPOLOGY_STATUS: REVIEWED
+TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: reviewer-C/sonnet
+REVIEWER: -
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Cross-slice: Remark 2.2 (rem:2.2, slice A) records exactly the relation c_L=c_ell/Gamma(1-d_L/2) proved here; Remark 2.2 is covered by this node (ERRATA R2, AUTO-15). DEPS point to the root prop:2.1 (its statement).
+NOTE: Remark 2.2 (no separate node; ERRATA AUTO-15) records exactly the relation c_L=c_ell/Gamma(1-d_L/2) proved here and is covered by this node (coverage item inv:remark:2.2). DEPS point to the root prop:2.1 (its statement).
 
 NODE: eq:5.41
 KIND: claim
@@ -4290,7 +4290,7 @@ NOTE: SDP-only tool (E[X]=0 fails in the LDP case); not used by section 5. Displ
 
 NODE: lem:5.9#step-laplace-to-pgf-adapter
 KIND: step
-TITLE: Adapter from the Laplace expansion of an integer law to the pgf-defect form (r=1-e^{-y})
+TITLE: Adapter from the Laplace expansion of an integer law to the pgf-defect form (substitution r=e^{-y}, 1-r = 1-e^{-y} ~ y)
 STATEMENT_SOURCE: source/paper.txt#lem5.9@L3361-L3374
 PROOF_SOURCE: review/source-audit/S2.md#G14@L460-L462
 CONTRACT_ID: C.lem_5_9_step_laplace_to_pgf_adapter

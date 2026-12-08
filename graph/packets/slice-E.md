@@ -4147,13 +4147,13 @@ FROZEN_ABI_SHA256: -
 DEPS: cor:1.13#skipfree-first-passage, prop:1.7.iii, prop:1.7.i, prop:1.7.ii, thm:1.9.vb, thm:1.9.vb_centered, sec7#exponent-bookkeeping
 ROUTES: -
 ROUTE_FOR: bg25:lem7.6#regularity
-EDGE: prop:1.7.iii | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | X(k)-X(k-1) >= -1 for k >= 1 (SDP): downward skip-free
-EDGE: prop:1.7.i | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | independence of the increments
-EDGE: prop:1.7.ii | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | identical distribution of the increments on k >= 1
-EDGE: thm:1.9.vb | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | tail (1.18) of the upward jump, index d_S/2
-EDGE: thm:1.9.vb_centered | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | centered increments
-EDGE: sec7#exponent-bookkeeping | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | 3/4 -> 2/d_S
-EDGE: cor:1.13#skipfree-first-passage | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | first-passage bound for the skip-free centered walk X restricted to [0,inf) gives (7.21)
+EDGE: prop:1.7.iii | review/source-audit/S4.md#2.2-item2@L159-L159 | X(k)-X(k-1) >= -1 for k >= 1 (SDP): downward skip-free
+EDGE: prop:1.7.i | review/source-audit/S4.md#2.2-item2@L159-L159 | independence of the increments
+EDGE: prop:1.7.ii | review/source-audit/S4.md#2.2-item2@L159-L159 | identical distribution of the increments on k >= 1
+EDGE: thm:1.9.vb | review/source-audit/S4.md#2.2-item2@L159-L159 | tail (1.18) of the upward jump, index d_S/2
+EDGE: thm:1.9.vb_centered | review/source-audit/S4.md#2.2-item2@L159-L159 | centered increments
+EDGE: sec7#exponent-bookkeeping | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | 3/4 -> 2/d_S in the statement (7.21) that the route proves
+EDGE: cor:1.13#skipfree-first-passage | review/source-audit/S4.md#2.2-item2@L159-L159 | first-passage bound for the skip-free centered walk X restricted to [0,inf) gives (7.21)
 TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: orchestrator/opus-5.5/session-87d54917
 REVIEWER: -
@@ -5435,7 +5435,7 @@ NODE: cor:1.13#skipfree-first-passage
 KIND: step
 TITLE: First passage of the downward skip-free centered walk X|[0,inf) to -a k^{2/d_S} happens before time k with probability >= 1 - delta/2, for k >= k_*
 STATEMENT_SOURCE: source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518
-PROOF_SOURCE: source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518
+PROOF_SOURCE: review/source-audit/S4.md#2.2-item2@L159-L159
 CONTRACT_ID: paper.cor_1_13_skipfree_first_passage
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: XDP = SDP; X the Busemann function; increments X(k)-X(k-1), k >= 1, iid (Prop 1.7(i),(ii)), >= -1 (Prop 1.7(iii)), centered, with upward tail P(X(1)-X(0) > t) ~ c t^{-d_S/2} (Thm 1.9(vb)), d_S/2 in (1,2)
@@ -5449,12 +5449,12 @@ FROZEN_ABI_SHA256: -
 DEPS: ext:standard-skipfree-first-passage, ext:standard-stable-domain-scale, prop:1.7.iii, prop:1.7.i, prop:1.7.ii, thm:1.9.vb, thm:1.9.vb_centered
 ROUTES: -
 ROUTE_FOR: -
-EDGE: ext:standard-skipfree-first-passage | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | hitting-time theorem P(T_m = n) = (m/n) P(S_n = -m)
-EDGE: prop:1.7.iii | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | downward skip-free increments
-EDGE: prop:1.7.i | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | independent increments
-EDGE: prop:1.7.ii | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | identically distributed increments for k >= 1
-EDGE: thm:1.9.vb | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | regularly varying upward tail of index d_S/2
-EDGE: thm:1.9.vb_centered | source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt#lem7.6-proof@L5510-L5518 | centered increments
+EDGE: ext:standard-skipfree-first-passage | review/source-audit/S4.md#2.2-item2@L159-L159 | hitting-time theorem P(T_m = n) = (m/n) P(S_n = -m)
+EDGE: prop:1.7.iii | review/source-audit/S4.md#2.2-item2@L159-L159 | downward skip-free increments
+EDGE: prop:1.7.i | review/source-audit/S4.md#2.2-item2@L159-L159 | independent increments
+EDGE: prop:1.7.ii | review/source-audit/S4.md#2.2-item2@L159-L159 | identically distributed increments for k >= 1
+EDGE: thm:1.9.vb | review/source-audit/S4.md#2.2-item2@L159-L159 | regularly varying upward tail of index d_S/2
+EDGE: thm:1.9.vb_centered | review/source-audit/S4.md#2.2-item2@L159-L159 | centered increments
 EDGE: ext:standard-stable-domain-scale | review/source-audit/S4.md#2.2-item2@L159-L159 | scale passage for the walk X on [0,inf)
 TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: reviewer-E/sonnet
@@ -5482,9 +5482,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: reviewer-global-1/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global-3/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -

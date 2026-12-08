@@ -2057,14 +2057,13 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: ext:dlqg1-tauberian, lem:6.11#step-one-plus-nu-glue
+DEPS: lem:6.11#step-one-plus-nu-glue
 ROUTES: -
 ROUTE_FOR: lem:6.11
-EDGE: ext:dlqg1-tauberian | source/paper.txt#lem6.11@L4203-L4214 | DLQG1 Laplace-Tauberian chain (Karamata and monotone-density pieces, tendsto_tail_laplace_of_pgf_defect)
-EDGE: lem:6.11#step-one-plus-nu-glue | source/paper.txt#lem6.11@L4203-L4214 | derive the tail-sum Laplace expansion from the 1+nu expansion before applying the chain
-TOPOLOGY_STATUS: REVIEWED
+EDGE: lem:6.11#step-one-plus-nu-glue | source/paper.txt#lem6.11@L4203-L4214 | glue from the 1+nu Laplace expansion to the tail asymptotic through the DLQG1 chain
+TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: extractor-D/sonnet
-REVIEWER: reviewer-D/sonnet
+REVIEWER: -
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2827,22 +2826,23 @@ CONTRACT_ID: D.lem_6_11_step_one_plus_nu_glue
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: X non-negative integer-valued; nu in (0,1); E[e^{-yX}]=1-mu1 y+C y^{1+nu}+o(y^{1+nu})
 SOURCE_QUANTIFIERS: C, mu1, nu given
-SOURCE_CONCLUSION: Laplace transform of T_2(x)=int_x^inf P(X>u)du is mu1-related with C y^{nu} leading term, enabling Karamata and monotone-density theorem to yield P(X>R)=(C nu/Gamma(1-nu)) R^{-nu-1}+o(R^{-nu-1})
+SOURCE_CONCLUSION: from E e^{-yX} = 1 - mu1 y + C y^{1+nu} + o(y^{1+nu}): E X = mu1 and int_0^inf (1-e^{-yx}) P(X>x) dx = C y^nu + o(y^nu), i.e. the Laplace expansion of T_2(x) = int_x^inf P(X>u) du (non-increasing) in the form consumed by the DLQG1 Laplace-Tauberian chain; and from the chain's tail asymptotic for T_2 the monotone-density passage to P(X>R) = (C nu/Gamma(1-nu)) R^{-nu-1} + o(R^{-nu-1}) as R -> infinity
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: -
+DEPS: ext:dlqg1-tauberian
 ROUTES: -
 ROUTE_FOR: -
+EDGE: ext:dlqg1-tauberian | review/source-audit/S3.md#G11@L179-L179 | the chain (Karamata and monotone density pieces) is applied to T_2 between the two halves of the glue
 TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: reviewer-global-2/sonnet
 REVIEWER: -
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: SOURCE_GAP: S3 G11/Q1: not a source step (paper cites a Tauberian theorem); needed by AUTO-3/AUTO-5.
+NOTE: SOURCE_GAP: S3 G11/Q1: not a source step (paper cites a Tauberian theorem); needed by AUTO-3/AUTO-5. reviewer-global-3: the node now depends on the leaf, since its conclusion (the full tail asymptotic) cannot hold without the Tauberian input.
 
 
 ## Coverage

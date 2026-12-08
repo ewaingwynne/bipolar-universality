@@ -1264,15 +1264,16 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: ext:bgw26a-thm2.5, ext:kmsw19-thm2, def:FacesIn
+DEPS: ext:bgw26a-thm2.5, ext:kmsw19-thm2, def:FacesIn, def:3.3
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:bgw26a-thm2.5 | source/paper.txt#lem-3.5-bij@L1526-L1535 | the J = I case; each face step creates exactly one face of the corresponding type and a (1,-1) step none, so the bijection restricts
 EDGE: ext:kmsw19-thm2 | source/paper.txt#lem-3.5-bij@L1526-L1526 | original [KMSW19, Theorem 2]
 EDGE: def:FacesIn | source/paper.txt#lem-3.5-bij@L1533-L1534 | faces from J
-TOPOLOGY_STATUS: REVIEWED
+EDGE: def:3.3 | source/paper.txt#lem-3.5-bij@L1526-L1528 | the KMSW procedure that restricts to the bijection
+TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: reviewer-A/sonnet
+REVIEWER: -
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1293,7 +1294,7 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: lem:3.5#j-bijection, ext:bgw26a-cor2.6, eq:1.6, def:weightRepJ, def:1.3
+DEPS: lem:3.5#j-bijection, ext:bgw26a-cor2.6, eq:1.6, def:weightRepJ, def:1.3, def:3.3
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:3.5#j-bijection | source/paper.txt#lem-3.5-law@L1536-L1539 | the conditioned walk is uniform-weighted over J-walks, which biject with J-face maps
@@ -1301,9 +1302,10 @@ EDGE: ext:bgw26a-cor2.6 | source/paper.txt#lem-3.5-law@L1536-L1550 | the J = I c
 EDGE: eq:1.6 | source/paper.txt#lem-3.5-law@L1536-L1538 | step law and nu(1,-1)^{n-1-#faces} * prod omega factors
 EDGE: def:weightRepJ | source/paper.txt#lem-3.5-law@L1540-L1546 | the weight in (3.5)
 EDGE: def:1.3 | source/paper.txt#lem-3.5-law@L1547-L1550 | identification with the Omega-weighted map law (1.2) conditioned on J-faces
-TOPOLOGY_STATUS: REVIEWED
+EDGE: def:3.3 | source/paper.txt#lem-3.5-law@L1538-L1540 | the image M_n of Z under the KMSW procedure
+TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: extractor-A/sonnet
-REVIEWER: reviewer-A/sonnet
+REVIEWER: -
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4325,9 +4327,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: reviewer-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global-3/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4352,9 +4354,9 @@ DEPS: def:1.1
 ROUTES: -
 ROUTE_FOR: -
 EDGE: def:1.1 | source/paper.txt#def-1.2@L150-L151 | directed planar map
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: reviewer-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global-3/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4381,9 +4383,9 @@ ROUTE_FOR: -
 EDGE: thm:1.9.vb#eq1.18 | source/paper.txt#rem-2.4@L1130-L1132 | 'as we will see in Section 6.3': the relation is derived in the proof of (1.18)
 EDGE: prop:2.3 | source/paper.txt#rem-2.4@L1130-L1131 | the constant c_s of Prop 2.3
 EDGE: def:dS | source/paper.txt#rem-2.4@L1131-L1132 | d_S in the Gamma factor and in the coefficient
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: reviewer-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global-3/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4469,18 +4471,18 @@ KIND: definition
 SOURCE: source/paper.txt#definition_1.1@L140-L140
 DISPOSITION: NODE def:1.1
 REASON: Definition 1.1 is the node def:1.1 (directed planar map, acyclic and bipolar orientation)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global-3/sonnet
 
 ITEM: inv:definition:1.2
 KIND: definition
 SOURCE: source/paper.txt#definition_1.2@L150-L150
 DISPOSITION: NODE def:1.2
 REASON: Definition 1.2 is the node def:1.2 (LDP, SDP, XDP)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global-3/sonnet
 
 ITEM: inv:cite:L163:BG25
 KIND: citation
@@ -5567,9 +5569,9 @@ KIND: claim
 SOURCE: source/paper.txt#remark_2.2@L1091-L1091
 DISPOSITION: NODE thm:1.9.va#eq1.14
 REASON: ERRATA R2 keeps Remark 2.2 in the graph; its relation c_L = c_ell/Gamma(1-d_L/2) is the conclusion of thm:1.9.va#eq1.14 (paper L3381 "as claimed in Remark 2.2"). A separate rem:2.2 node would feed no frozen root, which the graph invariants forbid (AUTO-15)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: orchestrator/opus-5.5/session-87d54917
-REVIEWER: -
+REVIEWER: reviewer-global-3/sonnet
 
 ITEM: inv:heading:L1100
 KIND: heading
@@ -5630,9 +5632,9 @@ KIND: claim
 SOURCE: source/paper.txt#remark_2.4@L1130-L1130
 DISPOSITION: NODE rem:2.4
 REASON: Remark 2.4 stays a graph node by ERRATA R2; it records c_S = c_s (d_S/2-1)/Gamma(2-d_S/2), derived in thm:1.9.vb#eq1.18
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global-3/sonnet
 
 ITEM: inv:heading:L1137
 KIND: heading

@@ -83,18 +83,18 @@ KIND: definition
 SOURCE: source/paper.txt#definition_1.1@L140-L140
 DISPOSITION: NODE def:1.1
 REASON: Definition 1.1 is the node def:1.1 (directed planar map, acyclic and bipolar orientation)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global-3/sonnet
 
 ITEM: inv:definition:1.2
 KIND: definition
 SOURCE: source/paper.txt#definition_1.2@L150-L150
 DISPOSITION: NODE def:1.2
 REASON: Definition 1.2 is the node def:1.2 (LDP, SDP, XDP)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global-3/sonnet
 
 ITEM: inv:cite:L163:BG25
 KIND: citation
@@ -1181,9 +1181,9 @@ KIND: claim
 SOURCE: source/paper.txt#remark_2.2@L1091-L1091
 DISPOSITION: NODE thm:1.9.va#eq1.14
 REASON: ERRATA R2 keeps Remark 2.2 in the graph; its relation c_L = c_ell/Gamma(1-d_L/2) is the conclusion of thm:1.9.va#eq1.14 (paper L3381 "as claimed in Remark 2.2"). A separate rem:2.2 node would feed no frozen root, which the graph invariants forbid (AUTO-15)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: orchestrator/opus-5.5/session-87d54917
-REVIEWER: -
+REVIEWER: reviewer-global-3/sonnet
 
 ITEM: inv:heading:L1100
 KIND: heading
@@ -1244,9 +1244,9 @@ KIND: claim
 SOURCE: source/paper.txt#remark_2.4@L1130-L1130
 DISPOSITION: NODE rem:2.4
 REASON: Remark 2.4 stays a graph node by ERRATA R2; it records c_S = c_s (d_S/2-1)/Gamma(2-d_S/2), derived in thm:1.9.vb#eq1.18
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: reviewer-A/sonnet
-REVIEWER: -
+REVIEWER: reviewer-global-3/sonnet
 
 ITEM: inv:heading:L1137
 KIND: heading
@@ -2655,11 +2655,11 @@ REVIEWER: reviewer-B/sonnet
 ITEM: inv:proposition:4.6
 KIND: proposition
 SOURCE: source/paper.txt#proposition_4_6@L1875-L1903
-DISPOSITION: NODE prop:4.6, prop:4.6#route-paper, prop:4.6#route-x, prop:4.6#route-x-locality
-REASON: Prop 4.6: frozen anchor with the paper route and the AUTO-10 Route X
-COVERAGE_STATUS: REVIEWED
-EXTRACTOR: extractor-B/sonnet
-REVIEWER: reviewer-B/sonnet
+DISPOSITION: NODE prop:4.6, prop:4.6#route-paper, prop:4.6#route-x, prop:4.6#route-x-locality, prop:4.6#route-x-entry-formula, prop:4.6#route-x-law-of-A
+REASON: Prop 4.6: frozen anchor with the paper route and the AUTO-10 Route X (locality, entry formula and law-of-A steps)
+COVERAGE_STATUS: PROPOSED
+EXTRACTOR: reviewer-global-3/sonnet
+REVIEWER: -
 
 ITEM: inv:eq:4.9
 KIND: display
