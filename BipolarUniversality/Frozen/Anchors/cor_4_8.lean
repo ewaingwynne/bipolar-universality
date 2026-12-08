@@ -47,7 +47,7 @@ theorem cor_4_8 (W : Weights) (xdp : XDPKind) (X : (ℤ → Step) → ℤ → �
       (W.lawZ.prod W.lawZ).map
         (fun p : (ℤ → Step) × (ℤ → Step) => -(Y p.1 (i + 1 - k)) + X p.2 (j + 1)) :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact BipolarUniversality.Internal.cor_4_8 W xdp X hX hBX Y hY hBY k i j hk hki hν
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

@@ -56,7 +56,7 @@ theorem prop_4_6 (W : Weights) (xdp : XDPKind) (X : (ℤ → Step) → ℤ → �
     IdentDistrib (fun ξ => Y₁ ξ 0 - Y₁ ξ 1) (fun ξ => Y ξ 0 - Y ξ 1)
       (cond W.lawZ (EEvent k i j)) W.lawZ :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact BipolarUniversality.Internal.prop_4_6 W xdp X hX hBX Y hY hBY Y₁ hY₁ hBZ k i j hk hki hν
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 
