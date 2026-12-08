@@ -40,4 +40,4 @@ FCLT), D-D (§7 port from DLQG1, est. 13–20k lines), §8. Author items queue: 
 - 2026-12-08: Lemma 5.3 proved (Fable, `Internal/Lemma53/`: the window bound gives path length ≤ τ′, so UR is not needed); sealed Prop 2.1 (38/48 theorem anchors sealed).
 - 2026-12-08: Lemma 6.3 proved (map side via busemann cut vertices, SLLN on truncations, ratio argument); sealed Prop 2.3 (39/48 theorem anchors sealed).
 - 2026-12-08: sealed Thm 1.9 (va) (Lemma 5.9 via DLQG1 Karamata, AUTO-17) and Thm 1.6 LDP (conditional helper + `thm_1_9_va`) (41/48 theorem anchors sealed).
-  Running: Thm 1.9 (vb) (brief S6-C, Sonnet).
+  Running: Thm 1.9 (vb) (brief S6-C, Sonnet); §7 wave 1 cell basics + walk estimates (brief S7-Z1T, Sonnet). §7 plan: section7-design.md §4.1 (~16k lines, waves 1–6).
