@@ -16,7 +16,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L879-884"
       },
       "contract": {
@@ -45,7 +45,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L886-894"
       },
       "contract": {
@@ -79,7 +79,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L886-894"
       },
       "contract": {
@@ -117,7 +117,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L886-894"
       },
       "contract": {
@@ -159,7 +159,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L886-894"
       },
       "contract": {
@@ -205,7 +205,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L896-899"
       },
       "contract": {
@@ -255,7 +255,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L939-942"
       },
       "contract": {
@@ -301,7 +301,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L1700-1712"
       },
       "contract": {
@@ -330,7 +330,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L1714-1718"
       },
       "contract": {
@@ -364,7 +364,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L1526-1553"
       },
       "contract": {
@@ -393,7 +393,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L650-651"
       },
       "contract": {
@@ -422,7 +422,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L647-648"
       },
       "contract": {
@@ -451,7 +451,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L653-654"
       },
       "contract": {
@@ -480,7 +480,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L638-642"
       },
       "contract": {
@@ -509,7 +509,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L408-424"
       },
       "contract": {
@@ -538,7 +538,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L408-424"
       },
       "contract": {
@@ -567,7 +567,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L408-424"
       },
       "contract": {
@@ -605,7 +605,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L416-419"
       },
       "contract": {
@@ -647,7 +647,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L577-580"
       },
       "contract": {
@@ -676,7 +676,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L420-424"
       },
       "contract": {
@@ -718,7 +718,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L638-642"
       },
       "contract": {
@@ -747,7 +747,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L540-541"
       },
       "contract": {
@@ -776,7 +776,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L4739-4746"
       },
       "contract": {
@@ -805,7 +805,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L614-631"
       },
       "contract": {
@@ -834,7 +834,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L408-424"
       },
       "contract": {
@@ -863,7 +863,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L1066-1075"
       },
       "contract": {
@@ -892,7 +892,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L1066-1075"
       },
       "contract": {
@@ -921,7 +921,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L406-410"
       },
       "contract": {
@@ -950,7 +950,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L406-410"
       },
       "contract": {
@@ -979,7 +979,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L614-631"
       },
       "contract": {
@@ -1013,7 +1013,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L914-931"
       },
       "contract": {
@@ -1051,7 +1051,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L917-931"
       },
       "contract": {
@@ -1089,7 +1089,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L5058-5062"
       },
       "contract": {
@@ -1118,7 +1118,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L284-290"
       },
       "contract": {
@@ -1147,7 +1147,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L3004-L3010"
       },
       "contract": {
@@ -1176,7 +1176,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L3004-L3010"
       },
       "contract": {
@@ -1205,7 +1205,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L896-899"
       },
       "contract": {
@@ -1259,7 +1259,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L711-712"
       },
       "contract": {
@@ -1288,7 +1288,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L540-560"
       },
       "contract": {
@@ -1322,7 +1322,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L4739-4755"
       },
       "contract": {
@@ -1356,7 +1356,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L1066-1075"
       },
       "contract": {
@@ -1390,7 +1390,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L1066-1075"
       },
       "contract": {
@@ -1424,7 +1424,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L544-558"
       },
       "contract": {
@@ -1458,7 +1458,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L556-564"
       },
       "contract": {
@@ -1496,7 +1496,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L540-560"
       },
       "contract": {
@@ -1542,7 +1542,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L936-942"
       },
       "contract": {
@@ -1571,7 +1571,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L284-290"
       },
       "contract": {
@@ -1600,7 +1600,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L406-410"
       },
       "contract": {
@@ -1634,7 +1634,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L406-410"
       },
       "contract": {
@@ -1668,7 +1668,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L4722-4728"
       },
       "contract": {
@@ -1697,7 +1697,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L4745-4752"
       },
       "contract": {
@@ -1735,7 +1735,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L4752-4757"
       },
       "contract": {
@@ -1777,7 +1777,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L4739-4757"
       },
       "contract": {
@@ -1827,7 +1827,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L1540-1553"
       },
       "contract": {
@@ -1856,7 +1856,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L567-580"
       },
       "contract": {
@@ -1931,7 +1931,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L632-637"
       },
       "contract": {
@@ -1990,7 +1990,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L644-654"
       },
       "contract": {
@@ -2069,7 +2069,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L2316-2336"
       },
       "contract": {
@@ -2124,7 +2124,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L4783-4797"
       },
       "contract": {
@@ -2203,7 +2203,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L540-564"
       },
       "contract": {
@@ -2262,7 +2262,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L556-564"
       },
       "contract": {
@@ -2313,7 +2313,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L4739-4764"
       },
       "contract": {
@@ -2376,7 +2376,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L4752-4764"
       },
       "contract": {
@@ -2431,7 +2431,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L691-712"
       },
       "contract": {
@@ -2474,7 +2474,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L713-728"
       },
       "contract": {
@@ -2517,7 +2517,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L795-815"
       },
       "contract": {
@@ -2560,7 +2560,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L816-877"
       },
       "contract": {
@@ -2603,7 +2603,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L729-748"
       },
       "contract": {
@@ -2646,7 +2646,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L749-777"
       },
       "contract": {
@@ -2689,7 +2689,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L664-690"
       },
       "contract": {
@@ -2732,7 +2732,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L1526-1553"
       },
       "contract": {
@@ -2779,7 +2779,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L4646-4674"
       },
       "contract": {
@@ -2817,7 +2817,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L5034-5037"
       },
       "contract": {
@@ -2884,7 +2884,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L5058-5066"
       },
       "contract": {
@@ -2971,7 +2971,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L911-942"
       },
       "contract": {
@@ -3062,7 +3062,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L389-403"
       },
       "contract": {
@@ -3100,7 +3100,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L434-447"
       },
       "contract": {
@@ -3138,7 +3138,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L434-447"
       },
       "contract": {
@@ -3176,7 +3176,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L434-447"
       },
       "contract": {
@@ -3214,7 +3214,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L434-447"
       },
       "contract": {
@@ -3252,7 +3252,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L1081-1090"
       },
       "contract": {
@@ -3319,7 +3319,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L1120-1129"
       },
       "contract": {
@@ -3386,7 +3386,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L1615-1676"
       },
       "contract": {
@@ -3424,7 +3424,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L1615-1676"
       },
       "contract": {
@@ -3462,7 +3462,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L1615-1676"
       },
       "contract": {
@@ -3500,7 +3500,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L1615-1676"
       },
       "contract": {
@@ -3538,7 +3538,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L1615-1676"
       },
       "contract": {
@@ -3576,7 +3576,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L1615-1676"
       },
       "contract": {
@@ -3614,7 +3614,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L1615-1676"
       },
       "contract": {
@@ -3652,7 +3652,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L1615-1676"
       },
       "contract": {
@@ -3690,7 +3690,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L1677-1696"
       },
       "contract": {
@@ -3745,7 +3745,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L1677-1696"
       },
       "contract": {
@@ -3800,7 +3800,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L1719-1722"
       },
       "contract": {
@@ -3855,7 +3855,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L1875-1906"
       },
       "contract": {
@@ -3910,7 +3910,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L1907-1911"
       },
       "contract": {
@@ -3948,7 +3948,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L3004-L3028"
       },
       "contract": {
@@ -3995,7 +3995,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L3004-L3028"
       },
       "contract": {
@@ -4042,7 +4042,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L406-424"
       },
       "contract": {
@@ -4133,7 +4133,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L406-424"
       },
       "contract": {
@@ -4224,7 +4224,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L473-513"
       },
       "contract": {
@@ -4275,7 +4275,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L473-513"
       },
       "contract": {
@@ -4326,7 +4326,7 @@
         "approval_version": "1"
       },
       "source": {
-        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "revision": "paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49",
         "range": "paper.txt:L509-513"
       },
       "contract": {

@@ -30,6 +30,9 @@ Rulings (`R-n`) are author decisions. `AUTO-n` are orchestrator decisions under 
 - **AUTO-13 (2026-12-07, M2).** Re-export anchors (Props 1.5, 1.7, 4.2, 4.7) and Prop 5.7 (a)/(b) are sealed at freeze
   with `by exact` providers; the Lemma 5.1/6.1 infrastructure (`Infrastructure/CharFun`) is stated for an abstract pmf
   on ℤ × ℤ, with the `Weights.nu` wrapper left to the §5/§6 packets.
+- **AUTO-14 (2026-12-07, M3).** Metadata correction: `frozen-anchor-manifest.json` recorded `source.revision` as the companion
+  paper's transcript hash (a stale constant in `tools/manifest_add.py`). All 102 entries now carry this paper's
+  `paper.txt sha256:692e4fe4…4a52d49`; no file, statement, ABI or hash of a Lean file changed (checker passes).
 
 ## AUTO decisions
 

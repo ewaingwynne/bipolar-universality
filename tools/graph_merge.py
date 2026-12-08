@@ -19,7 +19,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 PACKETS = ROOT / "graph" / "packets"
-CORPUS = "source/paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0"
+CORPUS = "source/paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49"
 
 
 def section(text: str, name: str) -> str:
@@ -65,7 +65,7 @@ def main() -> None:
         if gen:
             db = db.replace("<!-- BEGIN PROOF DEPGRAPH GENERATED -->\n<!-- END PROOF DEPGRAPH GENERATED -->", gen.group(0))
     existing.write_text(db, encoding="utf-8")
-    cov = (f"# Proof-source coverage manifest — Busemann functions for directed distances in bipolar-oriented planar maps\n\nCORPUS: {corpus}\n\n"
+    cov = (f"# Proof-source coverage manifest — Universality of directed distances in bipolar-oriented planar maps\n\nCORPUS: {corpus}\n\n"
            "Every theorem-like source unit, definition, reused display, citation, and candidate "
            "substantive proof paragraph receives exactly one disposition.\n\n## Inventory\n\n"
            + "\n\n".join(items) + "\n")
