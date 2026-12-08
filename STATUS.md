@@ -28,3 +28,6 @@ FCLT), D-D (§7 port from DLQG1, est. 13–20k lines), §8. Author items queue: 
   tag `depgraph-v1` (675 nodes, 780 coverage items). Proved: StableFCLT P5 (Gamma phase); Thm 1.6 conditional on the
   Thm 1.9 conclusions (seal = one `exact`); Prop 4.5 SEALED; Route X P0 (stage at τ), P2 (locality), P3 (entry formula).
   ERRATA AUTO-15 (Remark 2.2 coverage), AUTO-16 (skip-free route for Cor 1.13). Running: Route X P4, §8 Lemmas 8.1/8.2.
+- 2026-12-07 (cont.): sealed Lemmas 8.1, 8.2, Prop 1.14, Lemma 3.5, the seven §1.4 examples (29/48 theorem anchors sealed).
+  Route X P4 (B, C, A identification) and P6 (law of A, walk-level independence of E and Zhat; no planar decoder) landed.
+  Running: Prop 4.6 + Cor 4.8 (P5+P9); Lemma 7.1 + Defs 1.10/7.2 well-definedness.
