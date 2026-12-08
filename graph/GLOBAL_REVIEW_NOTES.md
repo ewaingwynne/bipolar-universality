@@ -11,3 +11,11 @@ Appended after each slice review is applied. The global reviewer checks every re
 - `rem:2.4` gained its source consumer: `thm:1.9.vb#step1-notation` (slice D) now depends on it (L4432–L4434
   "as in Remark 2.4"). The slice D reviewer sees this edge.
 - reviewer-A: Slices B–E nodes using LDP/SDP vocabulary may need a `def:1.2` edge (global pass).
+
+## After slice B review (reviewer-B/sonnet)
+- Route X record range corrected from `funceq-design.md` L5–L20 to L5–L27 (steps 8–10, the first-step analysis and the
+  divided forms, are at L23–L27; reviewer-B was limited to L5–L20 and could not validate F3/F4).
+- `prop:4.3.ldp#route-x`, `prop:4.3.sdp#route-x`: orchestrator answer to F3/F4 — DEPS kept (first-step analysis with
+  M_{1,inf}, Prop 4.5/4.6 laws, independence of Y and X on Z>=0, choice of r), locators re-pointed to record L23–L27, NOTE
+  explains that the case bridges are proved directly (packet P7) instead of via `eq:4.21`, `eq:4.22`,
+  `prop:4.3#case1-Eless`. Not reviewed in final form.
