@@ -103,3 +103,7 @@ silently in the formal statements; the items below change a displayed formula):
   skip-free downward first-passage argument for the walk with the heavy tails of Thm 1.9(vb) (source audit S4 §2.2 item 2,
   gap G7) — beside the paper's continuum route. A re-route that keeps the statement; graph node `cor:1.13#route-skipfree`.
   (Earlier graph notes mislabelled this as "S4 T5" / "AUTO-10".)
+- **AUTO-17 (2026-12-08).** DLQG1's compiled Tauberian modules `DirectedDistances.Tauberian.*` (those with a built
+  olean in the dependency; closures DLQG1-only per `tools/closure/clos.py`, e.g. `TauberianPower` 31 modules) and
+  `DirectedDistances.PaperProofs.AppendixA.TauberianAboveOne` are added to the allowed DLQG1 imports, for Lemmas 5.9
+  and 6.11. Unbuilt DLQG1 modules stay forbidden (building them would write into `.lake/packages/`).
