@@ -1,0 +1,4371 @@
+{
+  "schema_version": 1,
+  "manifest_state": "AUTHOR_APPROVED",
+  "seal_limits": {
+    "max_body_lines": 3,
+    "max_body_bytes": 240
+  },
+  "anchors": [
+    {
+      "id": "def.DiagWeights.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L879-884"
+      },
+      "contract": {
+        "id": "paper.DiagWeights",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/DiagWeights.lean",
+      "export": "BipolarUniversality.DiagWeights",
+      "split_policy": {
+        "source_group": "paper.DiagWeights",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "039b70ade4c5a75b052187ad8aecf3117704ca29531138404cb640fb5cabc1c4",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "74894a34cf5b66d0779054a5fcdb7cb5879841227ec5c947cd21c8f5b5bf0074"
+    },
+    {
+      "id": "def.DiagWeights_c.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L886-894"
+      },
+      "contract": {
+        "id": "paper.DiagWeights_c",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/DiagWeights_c.lean",
+      "export": "BipolarUniversality.DiagWeights.c",
+      "split_policy": {
+        "source_group": "paper.DiagWeights_c",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "fd771ae68d931d51428d5794a442f6337d656b20ac043beba14767887c93312c",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights.lean",
+          "sha256": "74894a34cf5b66d0779054a5fcdb7cb5879841227ec5c947cd21c8f5b5bf0074"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "8de8f7240d6da1d67d05c221d19a879718763620d17c3546796d5e14d45e69cf"
+    },
+    {
+      "id": "def.DiagWeights_nuMass.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L886-894"
+      },
+      "contract": {
+        "id": "paper.DiagWeights_nuMass",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/DiagWeights_nuMass.lean",
+      "export": "BipolarUniversality.DiagWeights.nuMass",
+      "split_policy": {
+        "source_group": "paper.DiagWeights_nuMass",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "bfea6023a5208bf4204f42ce6d16fdeffcca80092b71b372a93a0e1d03467c8e",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights.lean",
+          "sha256": "74894a34cf5b66d0779054a5fcdb7cb5879841227ec5c947cd21c8f5b5bf0074"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights_c.lean",
+          "sha256": "8de8f7240d6da1d67d05c221d19a879718763620d17c3546796d5e14d45e69cf"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "a0eefd76594e40db8746347712d2884e4be492b267c538a5cc240e98466ce82b"
+    },
+    {
+      "id": "def.DiagWeights_nu.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L886-894"
+      },
+      "contract": {
+        "id": "paper.DiagWeights_nu",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/DiagWeights_nu.lean",
+      "export": "BipolarUniversality.DiagWeights.nu",
+      "split_policy": {
+        "source_group": "paper.DiagWeights_nu",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "48dfe552ae93c2bcc641737ca6265aefbe86b5c3983c7243ffb096fe05292fbf",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights.lean",
+          "sha256": "74894a34cf5b66d0779054a5fcdb7cb5879841227ec5c947cd21c8f5b5bf0074"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights_c.lean",
+          "sha256": "8de8f7240d6da1d67d05c221d19a879718763620d17c3546796d5e14d45e69cf"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights_nuMass.lean",
+          "sha256": "a0eefd76594e40db8746347712d2884e4be492b267c538a5cc240e98466ce82b"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "fd6a2c5fa89146ec22d9ae63e8642113de5b39c9a831c1cb168a5d58eded73f2"
+    },
+    {
+      "id": "def.instIsProbabilityMeasureDiagNu.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L886-894"
+      },
+      "contract": {
+        "id": "paper.instIsProbabilityMeasureDiagNu",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/instIsProbabilityMeasureDiagNu.lean",
+      "export": "BipolarUniversality.instIsProbabilityMeasureDiagNu",
+      "split_policy": {
+        "source_group": "paper.instIsProbabilityMeasureDiagNu",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "7c4c6d8d9e9b7a9e10896f90d3d7645d0fa484ea26c3daef8382f2316d6010a8",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights.lean",
+          "sha256": "74894a34cf5b66d0779054a5fcdb7cb5879841227ec5c947cd21c8f5b5bf0074"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights_c.lean",
+          "sha256": "8de8f7240d6da1d67d05c221d19a879718763620d17c3546796d5e14d45e69cf"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights_nu.lean",
+          "sha256": "fd6a2c5fa89146ec22d9ae63e8642113de5b39c9a831c1cb168a5d58eded73f2"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights_nuMass.lean",
+          "sha256": "a0eefd76594e40db8746347712d2884e4be492b267c538a5cc240e98466ce82b"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "5ebbc1bd90044622bd4fe690aa4b23d06576f883e44c71f08c60a637ac102f7f"
+    },
+    {
+      "id": "def.DiagWeights_lawZ.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L896-899"
+      },
+      "contract": {
+        "id": "paper.DiagWeights_lawZ",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/DiagWeights_lawZ.lean",
+      "export": "BipolarUniversality.DiagWeights.lawZ",
+      "split_policy": {
+        "source_group": "paper.DiagWeights_lawZ",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "54dd3199eb805a81a4bdf94a8ccc7016340d1493f43c159471f2f601335c684d",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights.lean",
+          "sha256": "74894a34cf5b66d0779054a5fcdb7cb5879841227ec5c947cd21c8f5b5bf0074"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights_c.lean",
+          "sha256": "8de8f7240d6da1d67d05c221d19a879718763620d17c3546796d5e14d45e69cf"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights_nu.lean",
+          "sha256": "fd6a2c5fa89146ec22d9ae63e8642113de5b39c9a831c1cb168a5d58eded73f2"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights_nuMass.lean",
+          "sha256": "a0eefd76594e40db8746347712d2884e4be492b267c538a5cc240e98466ce82b"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/instIsProbabilityMeasureDiagNu.lean",
+          "sha256": "5ebbc1bd90044622bd4fe690aa4b23d06576f883e44c71f08c60a637ac102f7f"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "fbd38e504d80a0aaf830de03f4009fce79a68c8e2a7cf193fead383b09f81d7b"
+    },
+    {
+      "id": "def.DiagWeights_sigmaL.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L939-942"
+      },
+      "contract": {
+        "id": "paper.DiagWeights_sigmaL",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/DiagWeights_sigmaL.lean",
+      "export": "BipolarUniversality.DiagWeights.sigmaL",
+      "split_policy": {
+        "source_group": "paper.DiagWeights_sigmaL",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "c4c02f52622f7dc6de388650c01c4788ace68648580abb03de3857591bc9db0e",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights.lean",
+          "sha256": "74894a34cf5b66d0779054a5fcdb7cb5879841227ec5c947cd21c8f5b5bf0074"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights_c.lean",
+          "sha256": "8de8f7240d6da1d67d05c221d19a879718763620d17c3546796d5e14d45e69cf"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights_nu.lean",
+          "sha256": "fd6a2c5fa89146ec22d9ae63e8642113de5b39c9a831c1cb168a5d58eded73f2"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights_nuMass.lean",
+          "sha256": "a0eefd76594e40db8746347712d2884e4be492b267c538a5cc240e98466ce82b"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "6947af44d4d3e219d62dd2199946d766db8dea61817192911959772ad4073de0"
+    },
+    {
+      "id": "def.tauNeg.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L1700-1712"
+      },
+      "contract": {
+        "id": "paper.tauNeg",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/tauNeg.lean",
+      "export": "BipolarUniversality.tauNeg",
+      "split_policy": {
+        "source_group": "paper.tauNeg",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "391ef2ec8c348fd628f4c23b8dfe984d6db2d1d55ecf1842f6d8f054a768e104",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "a9f1d93af36f296d7dc88d4debb0d8229573c666949bf4ca5b4cd6d3186b904f"
+    },
+    {
+      "id": "def.EEvent.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L1714-1718"
+      },
+      "contract": {
+        "id": "paper.EEvent",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/EEvent.lean",
+      "export": "BipolarUniversality.EEvent",
+      "split_policy": {
+        "source_group": "paper.EEvent",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "8e0287119e4446d83a10d4900552670f512a6efbe239674c457c3d8c8f8b7710",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/tauNeg.lean",
+          "sha256": "a9f1d93af36f296d7dc88d4debb0d8229573c666949bf4ca5b4cd6d3186b904f"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "eb3bd8f75892bd7a39c931d8bf4902a204996a289fc9a158a68674bbf96f5f28"
+    },
+    {
+      "id": "def.FacesIn.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L1526-1553"
+      },
+      "contract": {
+        "id": "paper.FacesIn",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/FacesIn.lean",
+      "export": "BipolarUniversality.FacesIn",
+      "split_policy": {
+        "source_group": "paper.FacesIn",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "893b7e014fd4915942f2c6e514c6f05fd0bce64d5331b9690277c17680aad17e",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "fb1d2cb82869369b4aa7897b4601996fb819fe3e2f53d4137ef028eb5f3712e6"
+    },
+    {
+      "id": "def.HasInEdge.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L650-651"
+      },
+      "contract": {
+        "id": "paper.HasInEdge",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/HasInEdge.lean",
+      "export": "BipolarUniversality.HasInEdge",
+      "split_policy": {
+        "source_group": "paper.HasInEdge",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "a318f556812d924f6ed3c3228ba3290873e87f657a607b63a5a0d6fdfbd208fd",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "13bd74572c31ce7a1e8e5714ef76ac43c4f047caf3fa3713132b4213d5b5c83b"
+    },
+    {
+      "id": "def.HasOutEdge.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L647-648"
+      },
+      "contract": {
+        "id": "paper.HasOutEdge",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/HasOutEdge.lean",
+      "export": "BipolarUniversality.HasOutEdge",
+      "split_policy": {
+        "source_group": "paper.HasOutEdge",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "a865e086c835543820f877ba15c48fdcb9f09ea1e968f757d416684471c7615b",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "0d0442c3583b0e5528fb4f4304ab15bdc6f0106a02988d033c3c465658372a63"
+    },
+    {
+      "id": "def.IsLRHeadVtx.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L653-654"
+      },
+      "contract": {
+        "id": "paper.IsLRHeadVtx",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/IsLRHeadVtx.lean",
+      "export": "BipolarUniversality.IsLRHeadVtx",
+      "split_policy": {
+        "source_group": "paper.IsLRHeadVtx",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "0d12a0f6dd178a47b6305e68a46504155afd03bb50e548390f5036ab2c49ff79",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "bfc49a03339570dc3a6453b6d3f76ca9a0d39cfa360b8ddb606f61074dc0dd96"
+    },
+    {
+      "id": "def.IsLowerBdyVtx.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L638-642"
+      },
+      "contract": {
+        "id": "paper.IsLowerBdyVtx",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/IsLowerBdyVtx.lean",
+      "export": "BipolarUniversality.IsLowerBdyVtx",
+      "split_policy": {
+        "source_group": "paper.IsLowerBdyVtx",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "02a1df21f79d5fda462dff764ec77b485fa2221812d597411c0e5d198a23f4a9",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "2978959353bc6e6f5fa7fa984c70446693d434be11b46118ea517001e82e99f5"
+    },
+    {
+      "id": "def.stableExponent.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L408-424"
+      },
+      "contract": {
+        "id": "paper.stableExponent",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/stableExponent.lean",
+      "export": "BipolarUniversality.stableExponent",
+      "split_policy": {
+        "source_group": "paper.stableExponent",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "08524624b6c3dfb38eb4be6f4730c0571532cf0c4d9e8da67a06fc54562d39fd",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "6a7965780bbb77f2af938ca2d4e1ab7b4edb485239aba806f37f14379200d5d9"
+    },
+    {
+      "id": "def.LevyPartitionLaw.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L408-424"
+      },
+      "contract": {
+        "id": "paper.LevyPartitionLaw",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/LevyPartitionLaw.lean",
+      "export": "BipolarUniversality.LevyPartitionLaw",
+      "split_policy": {
+        "source_group": "paper.LevyPartitionLaw",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "1a819d4c6d7b2cafc9317a60396cc756553e2dd9d88621d281dd867cacafedaf",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "bb512722ea340f211d6d65d50e8129be6ac3715d58be3fe6a09a9f7945f9a0b1"
+    },
+    {
+      "id": "def.IsStrictStableLaw.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L408-424"
+      },
+      "contract": {
+        "id": "paper.IsStrictStableLaw",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/IsStrictStableLaw.lean",
+      "export": "BipolarUniversality.IsStrictStableLaw",
+      "split_policy": {
+        "source_group": "paper.IsStrictStableLaw",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "787f87dc6311daea75cf9598daecb1b4633763044d464136604ad5f57a3314c5",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/LevyPartitionLaw.lean",
+          "sha256": "bb512722ea340f211d6d65d50e8129be6ac3715d58be3fe6a09a9f7945f9a0b1"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/stableExponent.lean",
+          "sha256": "6a7965780bbb77f2af938ca2d4e1ab7b4edb485239aba806f37f14379200d5d9"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "9a4408a86da5e857bab53e225e558b16f45f6a84752ed1b95f069ecfe1ff8584"
+    },
+    {
+      "id": "def.IsNegStableSubordinatorLaw.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L416-419"
+      },
+      "contract": {
+        "id": "paper.IsNegStableSubordinatorLaw",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/IsNegStableSubordinatorLaw.lean",
+      "export": "BipolarUniversality.IsNegStableSubordinatorLaw",
+      "split_policy": {
+        "source_group": "paper.IsNegStableSubordinatorLaw",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "08d230251eaec3ae910aa7721444571ef56139b9a7735920c79137b458379b40",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/IsStrictStableLaw.lean",
+          "sha256": "9a4408a86da5e857bab53e225e558b16f45f6a84752ed1b95f069ecfe1ff8584"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/LevyPartitionLaw.lean",
+          "sha256": "bb512722ea340f211d6d65d50e8129be6ac3715d58be3fe6a09a9f7945f9a0b1"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/stableExponent.lean",
+          "sha256": "6a7965780bbb77f2af938ca2d4e1ab7b4edb485239aba806f37f14379200d5d9"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "506ccbc33f36c652831ae286fc14fb47355e6cdd60d705ff8312a2c2de46c5db"
+    },
+    {
+      "id": "def.IsRightBdyVtx.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L577-580"
+      },
+      "contract": {
+        "id": "paper.IsRightBdyVtx",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/IsRightBdyVtx.lean",
+      "export": "BipolarUniversality.IsRightBdyVtx",
+      "split_policy": {
+        "source_group": "paper.IsRightBdyVtx",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "39f584e819d0699749166fcce055cf7e1fc055c3fba5b38234c070e164f5cc0f",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "a75ae9e0a771036b139826afa8d99585d435f8a27b64e2496fa6e0af87f76451"
+    },
+    {
+      "id": "def.IsSpectrallyPositiveStableLaw.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L420-424"
+      },
+      "contract": {
+        "id": "paper.IsSpectrallyPositiveStableLaw",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/IsSpectrallyPositiveStableLaw.lean",
+      "export": "BipolarUniversality.IsSpectrallyPositiveStableLaw",
+      "split_policy": {
+        "source_group": "paper.IsSpectrallyPositiveStableLaw",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "75f67573ca304f21bf915beff470d90508054a2b0b4fb8b275aefd93d90c90de",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/IsStrictStableLaw.lean",
+          "sha256": "9a4408a86da5e857bab53e225e558b16f45f6a84752ed1b95f069ecfe1ff8584"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/LevyPartitionLaw.lean",
+          "sha256": "bb512722ea340f211d6d65d50e8129be6ac3715d58be3fe6a09a9f7945f9a0b1"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/stableExponent.lean",
+          "sha256": "6a7965780bbb77f2af938ca2d4e1ab7b4edb485239aba806f37f14379200d5d9"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "14a7354959cc41f8e601495ed6e1e6dc879705e8bec9f21eb2ef032ffcb78498"
+    },
+    {
+      "id": "def.IsUpperBdyVtx.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L638-642"
+      },
+      "contract": {
+        "id": "paper.IsUpperBdyVtx",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/IsUpperBdyVtx.lean",
+      "export": "BipolarUniversality.IsUpperBdyVtx",
+      "split_policy": {
+        "source_group": "paper.IsUpperBdyVtx",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "13e3b2fea8ed718bad83c047d9d1e2d167bf065db380907bcb126083cb56f692",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "192e73099e165730e8ba9d49ae7826bd8f3e2b0454853f97f5c5c68f0bffe351"
+    },
+    {
+      "id": "def.MRight.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L540-541"
+      },
+      "contract": {
+        "id": "paper.MRight",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/MRight.lean",
+      "export": "BipolarUniversality.MRight",
+      "split_policy": {
+        "source_group": "paper.MRight",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "05a52b620d5e1c76f662c7479d1bc9922002dabfb2d1f08f02554acb0854ef37",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "f1bdf31feee9847a23788f92b2c732136f58b5b91aef2450ec444a0b18abcce9"
+    },
+    {
+      "id": "def.MRightMarked.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L4739-4746"
+      },
+      "contract": {
+        "id": "paper.MRightMarked",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/MRightMarked.lean",
+      "export": "BipolarUniversality.MRightMarked",
+      "split_policy": {
+        "source_group": "paper.MRightMarked",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "d92cc0a6334dc819de317be1207b2e5a98339c463ee9df2f8b5333b4e4e20d0e",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "dae5f040b15642979f7cb2a7472ea5c06199576db15166768ed53984756cc803"
+    },
+    {
+      "id": "def.StageVtx.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L614-631"
+      },
+      "contract": {
+        "id": "paper.StageVtx",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/StageVtx.lean",
+      "export": "BipolarUniversality.StageVtx",
+      "split_policy": {
+        "source_group": "paper.StageVtx",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "a156f78b428e8d870df6a3cade9c7c90df402495b86720bd78f90717ebfbf324",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "57cc58c8a63b352940338ff96b21440a2e6e8e74fa3ee8415aa0903043c027a9"
+    },
+    {
+      "id": "def.busemannScalingPath.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L408-424"
+      },
+      "contract": {
+        "id": "paper.busemannScalingPath",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/busemannScalingPath.lean",
+      "export": "BipolarUniversality.busemannScalingPath",
+      "split_policy": {
+        "source_group": "paper.busemannScalingPath",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "dd99afd87498f45da2299255558d7d3cdc5a1fa641f28d118951c8b981ca9e42",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "c74c83d5343af0ecfd643b89a8dd831b1d4502849f53e2a4419c98291ca3a9df"
+    },
+    {
+      "id": "def.charFunG.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L1066-1075"
+      },
+      "contract": {
+        "id": "paper.charFunG",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/charFunG.lean",
+      "export": "BipolarUniversality.charFunG",
+      "split_policy": {
+        "source_group": "paper.charFunG",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "bbe7c2533c7e72b0f12f426ac9f1e3c6b7b08e95e00e4a4116671ca03c867e8a",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "15c48835cc6079ae8e11cd357906b4f6f3dca56997ca9a229a69d50e93795dc0"
+    },
+    {
+      "id": "def.charFunH.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L1066-1075"
+      },
+      "contract": {
+        "id": "paper.charFunH",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/charFunH.lean",
+      "export": "BipolarUniversality.charFunH",
+      "split_policy": {
+        "source_group": "paper.charFunH",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "1fa6a2eb79f459820576253d1b94f71a1f2f6ab603f4a8da7021304aa1e5ae2a",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "667241bf1c93222e57de63de72daa370834f8e503833f1f2942e62ed9de67f76"
+    },
+    {
+      "id": "def.dL.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L406-410"
+      },
+      "contract": {
+        "id": "paper.dL",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/dL.lean",
+      "export": "BipolarUniversality.dL",
+      "split_policy": {
+        "source_group": "paper.dL",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "8c2d209a040badaf65893d8346ec522b809ae5e258d0317dc2730db461d7c290",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "4959d7521be72f1fad0e1abcd2afc8e219d61ac777267b64ac4ff13f2225ae06"
+    },
+    {
+      "id": "def.dS.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L406-410"
+      },
+      "contract": {
+        "id": "paper.dS",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/dS.lean",
+      "export": "BipolarUniversality.dS",
+      "split_policy": {
+        "source_group": "paper.dS",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "86143b122da40f8d991feb15d2844b110bddf7876f334a95c62ebb7cf30d22e6",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "2d0bcf7616ccb172bd7c31680fef4ecb1f3c3c708818e3f3b9ab126cebfcf982"
+    },
+    {
+      "id": "def.instQuiverStageVtx.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L614-631"
+      },
+      "contract": {
+        "id": "paper.instQuiverStageVtx",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/instQuiverStageVtx.lean",
+      "export": "BipolarUniversality.instQuiverStageVtx",
+      "split_policy": {
+        "source_group": "paper.instQuiverStageVtx",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "167d664525d8f7a321ac6e93d1d232dbb2cb12b8e442b8826111593b4dd1f120",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/StageVtx.lean",
+          "sha256": "57cc58c8a63b352940338ff96b21440a2e6e8e74fa3ee8415aa0903043c027a9"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "79197c3ade13ea124a94a8e339e9b63be3287a9e798ca455c69df7724ccc8c9d"
+    },
+    {
+      "id": "def.diamL.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L914-931"
+      },
+      "contract": {
+        "id": "paper.diamL",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/diamL.lean",
+      "export": "BipolarUniversality.diamL",
+      "split_policy": {
+        "source_group": "paper.diamL",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "5b3ca0e82e68e59a86c3292f9cc628b875c45101168fa8cf6c76dccf340224ee",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/StageVtx.lean",
+          "sha256": "57cc58c8a63b352940338ff96b21440a2e6e8e74fa3ee8415aa0903043c027a9"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/instQuiverStageVtx.lean",
+          "sha256": "79197c3ade13ea124a94a8e339e9b63be3287a9e798ca455c69df7724ccc8c9d"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "3cce764763dd82252da9f770deef1dae2c3052770433c0ff1443e853f4a6be01"
+    },
+    {
+      "id": "def.diamS.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L917-931"
+      },
+      "contract": {
+        "id": "paper.diamS",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/diamS.lean",
+      "export": "BipolarUniversality.diamS",
+      "split_policy": {
+        "source_group": "paper.diamS",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "5a3b552228ecbc3623a2bd8b16b1dfafa8180821acef1b7b80d2c05a1be635f2",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/StageVtx.lean",
+          "sha256": "57cc58c8a63b352940338ff96b21440a2e6e8e74fa3ee8415aa0903043c027a9"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/instQuiverStageVtx.lean",
+          "sha256": "79197c3ade13ea124a94a8e339e9b63be3287a9e798ca455c69df7724ccc8c9d"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "0b2a7c51d5ad1707ec28073263a2637b55ffbf21db1ed4fa5b51fc79adfb3c0e"
+    },
+    {
+      "id": "def.drawupMax.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L5058-5062"
+      },
+      "contract": {
+        "id": "paper.drawupMax",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/drawupMax.lean",
+      "export": "BipolarUniversality.drawupMax",
+      "split_policy": {
+        "source_group": "paper.drawupMax",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "cfc8ed05ff60eb9bdf782b7a24837ae0b79dd3cd0467a3216b74c89ddc48db52",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "4d2290dc10b95b17ba852acc333c18d957ef52c0159dacc830b504cbd4620850"
+    },
+    {
+      "id": "def.gammaOf.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L284-290"
+      },
+      "contract": {
+        "id": "paper.gammaOf",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/gammaOf.lean",
+      "export": "BipolarUniversality.gammaOf",
+      "split_policy": {
+        "source_group": "paper.gammaOf",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "3170b93006acb729c4190e6175f5c1bb22e55a02670edbf06d53405c393a7378",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "465657c67777bbbab64dfd5a97be83c26a595e396a29407a62dc4682382cbd5b"
+    },
+    {
+      "id": "def.halfDiskOpen.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L3004-L3010"
+      },
+      "contract": {
+        "id": "paper.halfDiskOpen",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/halfDiskOpen.lean",
+      "export": "BipolarUniversality.halfDiskOpen",
+      "split_policy": {
+        "source_group": "paper.halfDiskOpen",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "dc514c3748aec8db01e26244c5b564eac9d1769668b7dd896b0adbd063631951",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "905eb4b793062e75c39c27417cb57e1fac5cd373c1b0fc3fbd6b0ca6fe5dc7b6"
+    },
+    {
+      "id": "def.halfDiskPunctured.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L3004-L3010"
+      },
+      "contract": {
+        "id": "paper.halfDiskPunctured",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/halfDiskPunctured.lean",
+      "export": "BipolarUniversality.halfDiskPunctured",
+      "split_policy": {
+        "source_group": "paper.halfDiskPunctured",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "0d9b1806321cbc253370effd9909ff4c7b0ba76435c8b8786fadea492ef246db",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "32db2226ed1ac659eedd28911468f7ba1518a2bb0f5a46ef27156ff688797412"
+    },
+    {
+      "id": "def.instIsProbabilityMeasureDiagLawZ.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L896-899"
+      },
+      "contract": {
+        "id": "paper.instIsProbabilityMeasureDiagLawZ",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/instIsProbabilityMeasureDiagLawZ.lean",
+      "export": "BipolarUniversality.instIsProbabilityMeasureDiagLawZ",
+      "split_policy": {
+        "source_group": "paper.instIsProbabilityMeasureDiagLawZ",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "86e3eaf981d02e831d3cdc0f2c1d703a366bc0e46b08355adadad42d5ef8685f",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights.lean",
+          "sha256": "74894a34cf5b66d0779054a5fcdb7cb5879841227ec5c947cd21c8f5b5bf0074"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights_c.lean",
+          "sha256": "8de8f7240d6da1d67d05c221d19a879718763620d17c3546796d5e14d45e69cf"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights_lawZ.lean",
+          "sha256": "fbd38e504d80a0aaf830de03f4009fce79a68c8e2a7cf193fead383b09f81d7b"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights_nu.lean",
+          "sha256": "fd6a2c5fa89146ec22d9ae63e8642113de5b39c9a831c1cb168a5d58eded73f2"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights_nuMass.lean",
+          "sha256": "a0eefd76594e40db8746347712d2884e4be492b267c538a5cc240e98466ce82b"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/instIsProbabilityMeasureDiagNu.lean",
+          "sha256": "5ebbc1bd90044622bd4fe690aa4b23d06576f883e44c71f08c60a637ac102f7f"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "a5da443e1e8d3262a5c327249c8a9f98d1024304bec07037feb5bc7c59baae49"
+    },
+    {
+      "id": "def.instIsProbabilityMeasureLawZ.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L711-712"
+      },
+      "contract": {
+        "id": "paper.instIsProbabilityMeasureLawZ",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/instIsProbabilityMeasureLawZ.lean",
+      "export": "BipolarUniversality.instIsProbabilityMeasureLawZ",
+      "split_policy": {
+        "source_group": "paper.instIsProbabilityMeasureLawZ",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "c8d4f2def05b71b54cfb9be8409f8e095a028c6ef6b36490982345c587fc78b6",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "823e3f9ad0f41c101d42bd04741f2c3e86c7502f18af26084a1d9823b4561fb1"
+    },
+    {
+      "id": "def.instMeasurableSpaceMRight.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L540-560"
+      },
+      "contract": {
+        "id": "paper.instMeasurableSpaceMRight",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/instMeasurableSpaceMRight.lean",
+      "export": "BipolarUniversality.instMeasurableSpaceMRight",
+      "split_policy": {
+        "source_group": "paper.instMeasurableSpaceMRight",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "9df9f1bfae7377f3c9c3013a6f65367d90e8360aedbc5112f87f14dbcf3fd2d6",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/MRight.lean",
+          "sha256": "f1bdf31feee9847a23788f92b2c732136f58b5b91aef2450ec444a0b18abcce9"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "d174316658d59d9575bb54f88b2b839a3a49053056df90876aed9dd18d90ce1a"
+    },
+    {
+      "id": "def.instMeasurableSpaceMRightMarked.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L4739-4755"
+      },
+      "contract": {
+        "id": "paper.instMeasurableSpaceMRightMarked",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/instMeasurableSpaceMRightMarked.lean",
+      "export": "BipolarUniversality.instMeasurableSpaceMRightMarked",
+      "split_policy": {
+        "source_group": "paper.instMeasurableSpaceMRightMarked",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "5241c9a8f83eb53cf4714ff134f4d83180cf0fcdcba8b9b3d3e81a0b38c3c0d2",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/MRightMarked.lean",
+          "sha256": "dae5f040b15642979f7cb2a7472ea5c06199576db15166768ed53984756cc803"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "58e86d2bade9d4ffc5fd779886efeb8f2322390d96dab1521596d2d45a03ca51"
+    },
+    {
+      "id": "def.laplacePhi.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L1066-1075"
+      },
+      "contract": {
+        "id": "paper.laplacePhi",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/laplacePhi.lean",
+      "export": "BipolarUniversality.laplacePhi",
+      "split_policy": {
+        "source_group": "paper.laplacePhi",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "366828e0d34b088317a0fec71833a7274e3ade3dc3f6a376de9d0ee8eaf9a65e",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/charFunH.lean",
+          "sha256": "667241bf1c93222e57de63de72daa370834f8e503833f1f2942e62ed9de67f76"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "a4ef7d0b29b6d79d999c612578fe89f6bd9a19775eaa2b8ed650247212c4fe62"
+    },
+    {
+      "id": "def.laplacePsi.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L1066-1075"
+      },
+      "contract": {
+        "id": "paper.laplacePsi",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/laplacePsi.lean",
+      "export": "BipolarUniversality.laplacePsi",
+      "split_policy": {
+        "source_group": "paper.laplacePsi",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "a5485029c54d033c286b3eef005ddcfa11856bf243ded4e7e6c84a95bafb0f15",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/charFunG.lean",
+          "sha256": "15c48835cc6079ae8e11cd357906b4f6f3dca56997ca9a229a69d50e93795dc0"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "7251cdfce560fdbd1616de5edf7a6913507bbae0863d1325333e94ee3b9dd4fb"
+    },
+    {
+      "id": "def.leftTiltedMass.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L544-558"
+      },
+      "contract": {
+        "id": "paper.leftTiltedMass",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/leftTiltedMass.lean",
+      "export": "BipolarUniversality.leftTiltedMass",
+      "split_policy": {
+        "source_group": "paper.leftTiltedMass",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "9d8241bc8733f55a4f58caa4fd155e76e3216caa0609f42b5b775b9a5450bb41",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/MRight.lean",
+          "sha256": "f1bdf31feee9847a23788f92b2c732136f58b5b91aef2450ec444a0b18abcce9"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "d45428704cac0c1be1c07b91d2d2a5926e0c4d5f8f65fac15fd3e75df3b4992b"
+    },
+    {
+      "id": "def.leftTiltedTotal.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L556-564"
+      },
+      "contract": {
+        "id": "paper.leftTiltedTotal",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/leftTiltedTotal.lean",
+      "export": "BipolarUniversality.leftTiltedTotal",
+      "split_policy": {
+        "source_group": "paper.leftTiltedTotal",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "792f7e3d11266d33fa0ff8ad30b22550472cf5cbb3666f5f0336ef53f2212424",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/MRight.lean",
+          "sha256": "f1bdf31feee9847a23788f92b2c732136f58b5b91aef2450ec444a0b18abcce9"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/leftTiltedMass.lean",
+          "sha256": "d45428704cac0c1be1c07b91d2d2a5926e0c4d5f8f65fac15fd3e75df3b4992b"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "606fbd9983006eed818a8f8a54b6ff37b94d947fe7794f70388969a251ccc372"
+    },
+    {
+      "id": "def.leftTiltedLaw.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L540-560"
+      },
+      "contract": {
+        "id": "paper.leftTiltedLaw",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/leftTiltedLaw.lean",
+      "export": "BipolarUniversality.leftTiltedLaw",
+      "split_policy": {
+        "source_group": "paper.leftTiltedLaw",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "2ef110720fffef6c8f521e590e16a2777e2c0cb26d189feebe9f483b1e0e55a5",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/MRight.lean",
+          "sha256": "f1bdf31feee9847a23788f92b2c732136f58b5b91aef2450ec444a0b18abcce9"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/instMeasurableSpaceMRight.lean",
+          "sha256": "d174316658d59d9575bb54f88b2b839a3a49053056df90876aed9dd18d90ce1a"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/leftTiltedMass.lean",
+          "sha256": "d45428704cac0c1be1c07b91d2d2a5926e0c4d5f8f65fac15fd3e75df3b4992b"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/leftTiltedTotal.lean",
+          "sha256": "606fbd9983006eed818a8f8a54b6ff37b94d947fe7794f70388969a251ccc372"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "ab19694d88135a8799e5d03db0e4e13dad38ba706e4f90ccfa1fa1986e46aa3f"
+    },
+    {
+      "id": "def.maxDrawup.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L936-942"
+      },
+      "contract": {
+        "id": "paper.maxDrawup",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/maxDrawup.lean",
+      "export": "BipolarUniversality.maxDrawup",
+      "split_policy": {
+        "source_group": "paper.maxDrawup",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "132cf4cc63499c80339ae056d81bf047e0e969984dc7fbc0a9855a1acadf3769",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "bec1003066c41405e6f2c503911cdabea45bddb344c103479c486c4a6224cb27"
+    },
+    {
+      "id": "def.rhoOfGamma.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L284-290"
+      },
+      "contract": {
+        "id": "paper.rhoOfGamma",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/rhoOfGamma.lean",
+      "export": "BipolarUniversality.rhoOfGamma",
+      "split_policy": {
+        "source_group": "paper.rhoOfGamma",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "17a75f3b353e12b311f38cd1590c75b6ca62dcfe0c7578a1fc9ae0a49848a6c0",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "56d585382da43905538858a9f6ab2063fffb8994c5505c62555f2e68d63edb85"
+    },
+    {
+      "id": "def.skL.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L406-410"
+      },
+      "contract": {
+        "id": "paper.skL",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/skL.lean",
+      "export": "BipolarUniversality.skL",
+      "split_policy": {
+        "source_group": "paper.skL",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "7b19ac7f332e9e8139d7e3efad9b325ccddac5e26276dfa45f75f3b9adc4fee8",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/rhoOfGamma.lean",
+          "sha256": "56d585382da43905538858a9f6ab2063fffb8994c5505c62555f2e68d63edb85"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "b0fdb6b8ef1d23b18e876d732ec6e7c2dc284c2e3f770d7cf9e8374517bda66d"
+    },
+    {
+      "id": "def.skS.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L406-410"
+      },
+      "contract": {
+        "id": "paper.skS",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/skS.lean",
+      "export": "BipolarUniversality.skS",
+      "split_policy": {
+        "source_group": "paper.skS",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "5ad994167bdfdf6b0d7eb01747f54a3459af045631130e21574dff073e82e648",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/rhoOfGamma.lean",
+          "sha256": "56d585382da43905538858a9f6ab2063fffb8994c5505c62555f2e68d63edb85"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "b6be2980164b5e8d778af6f1d9afab3e98bce5075e7b3fc102a2dd71e3a31414"
+    },
+    {
+      "id": "def.uJump.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L4722-4728"
+      },
+      "contract": {
+        "id": "paper.uJump",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/uJump.lean",
+      "export": "BipolarUniversality.uJump",
+      "split_policy": {
+        "source_group": "paper.uJump",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "82de7697f140267b23d630c397243a0cfb076198615f0948cba672263977865d",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "5578fff465687587ac14df56ab83fdac9e03218bec1c36a6f3682679cea16cbf"
+    },
+    {
+      "id": "def.uTiltedMass.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L4745-4752"
+      },
+      "contract": {
+        "id": "paper.uTiltedMass",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/uTiltedMass.lean",
+      "export": "BipolarUniversality.uTiltedMass",
+      "split_policy": {
+        "source_group": "paper.uTiltedMass",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "82f6dcf0a93f7f161e564ecdb7b10595d1afa5d9dc4a1643cb052cbafd8e6e37",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/MRightMarked.lean",
+          "sha256": "dae5f040b15642979f7cb2a7472ea5c06199576db15166768ed53984756cc803"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/uJump.lean",
+          "sha256": "5578fff465687587ac14df56ab83fdac9e03218bec1c36a6f3682679cea16cbf"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "2fb3008d88b5212b2cfb2a308a198909cc37b4008835e6a1035848b89891a33c"
+    },
+    {
+      "id": "def.uTiltedTotal.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L4752-4757"
+      },
+      "contract": {
+        "id": "paper.uTiltedTotal",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/uTiltedTotal.lean",
+      "export": "BipolarUniversality.uTiltedTotal",
+      "split_policy": {
+        "source_group": "paper.uTiltedTotal",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "514771845fdbdbac8e1912447f6d4a0a53ed753c8c2be0349bd28bf72f5e946e",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/MRightMarked.lean",
+          "sha256": "dae5f040b15642979f7cb2a7472ea5c06199576db15166768ed53984756cc803"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/uJump.lean",
+          "sha256": "5578fff465687587ac14df56ab83fdac9e03218bec1c36a6f3682679cea16cbf"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/uTiltedMass.lean",
+          "sha256": "2fb3008d88b5212b2cfb2a308a198909cc37b4008835e6a1035848b89891a33c"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "0cfae479073da7a1927acb924efc57cc906c08f9f3923e518ab03c59f4782790"
+    },
+    {
+      "id": "def.uTiltedLaw.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L4739-4757"
+      },
+      "contract": {
+        "id": "paper.uTiltedLaw",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/uTiltedLaw.lean",
+      "export": "BipolarUniversality.uTiltedLaw",
+      "split_policy": {
+        "source_group": "paper.uTiltedLaw",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "42adb2413a2e73454177f9912c5e7d2ec769cb703b1bf1e4f04739fa48ac7e62",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/MRightMarked.lean",
+          "sha256": "dae5f040b15642979f7cb2a7472ea5c06199576db15166768ed53984756cc803"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/instMeasurableSpaceMRightMarked.lean",
+          "sha256": "58e86d2bade9d4ffc5fd779886efeb8f2322390d96dab1521596d2d45a03ca51"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/uJump.lean",
+          "sha256": "5578fff465687587ac14df56ab83fdac9e03218bec1c36a6f3682679cea16cbf"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/uTiltedMass.lean",
+          "sha256": "2fb3008d88b5212b2cfb2a308a198909cc37b4008835e6a1035848b89891a33c"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/uTiltedTotal.lean",
+          "sha256": "0cfae479073da7a1927acb924efc57cc906c08f9f3923e518ab03c59f4782790"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "e2b16f17ee12f5041e5f9e875441b905d2b45cca8994743ebc3f1cb02cb805cb"
+    },
+    {
+      "id": "def.weightRepJ.v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L1540-1553"
+      },
+      "contract": {
+        "id": "paper.weightRepJ",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Defs/weightRepJ.lean",
+      "export": "BipolarUniversality.weightRepJ",
+      "split_policy": {
+        "source_group": "paper.weightRepJ",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "3e8d40da68212ea276f0fe5451f2d541101e7700e1d5c62622ebc6e4b88860b1",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "7ead130a9603d46f67065eb1c793d920f33394f4246486dca415ba8430aeb314"
+    },
+    {
+      "id": "thm.cor_1_11.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L567-580"
+      },
+      "contract": {
+        "id": "paper.cor_1_11",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/cor_1_11.lean",
+      "export": "BipolarUniversality.cor_1_11",
+      "split_policy": {
+        "source_group": "paper.cor_1_11",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "d9cb9685a0f7a0960b3b2eecb7c52961d9e56935c53a5c7f76788c6693754e55",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/IsRightBdyVtx.lean",
+          "sha256": "a75ae9e0a771036b139826afa8d99585d435f8a27b64e2496fa6e0af87f76451"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/MRight.lean",
+          "sha256": "f1bdf31feee9847a23788f92b2c732136f58b5b91aef2450ec444a0b18abcce9"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/dL.lean",
+          "sha256": "4959d7521be72f1fad0e1abcd2afc8e219d61ac777267b64ac4ff13f2225ae06"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/dS.lean",
+          "sha256": "2d0bcf7616ccb172bd7c31680fef4ecb1f3c3c708818e3f3b9ab126cebfcf982"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/gammaOf.lean",
+          "sha256": "465657c67777bbbab64dfd5a97be83c26a595e396a29407a62dc4682382cbd5b"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/instMeasurableSpaceMRight.lean",
+          "sha256": "d174316658d59d9575bb54f88b2b839a3a49053056df90876aed9dd18d90ce1a"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/leftTiltedLaw.lean",
+          "sha256": "ab19694d88135a8799e5d03db0e4e13dad38ba706e4f90ccfa1fa1986e46aa3f"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/leftTiltedMass.lean",
+          "sha256": "d45428704cac0c1be1c07b91d2d2a5926e0c4d5f8f65fac15fd3e75df3b4992b"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/leftTiltedTotal.lean",
+          "sha256": "606fbd9983006eed818a8f8a54b6ff37b94d947fe7794f70388969a251ccc372"
+        }
+      ],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.cor_1_11",
+        "export": "BipolarUniversality.Internal.cor_1_11"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "5b20c1b26c37e1ef73f0660c8fa1cdedce3b99ecdcad89d93261b2ada62e4c6e",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.cor_1_12.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L632-637"
+      },
+      "contract": {
+        "id": "paper.cor_1_12",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/cor_1_12.lean",
+      "export": "BipolarUniversality.cor_1_12",
+      "split_policy": {
+        "source_group": "paper.cor_1_12",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "1882c308dae62087daadbd369be0e02e45cfba4b0720ef9eaf67ecfeeb20d305",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/StageVtx.lean",
+          "sha256": "57cc58c8a63b352940338ff96b21440a2e6e8e74fa3ee8415aa0903043c027a9"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/dL.lean",
+          "sha256": "4959d7521be72f1fad0e1abcd2afc8e219d61ac777267b64ac4ff13f2225ae06"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/dS.lean",
+          "sha256": "2d0bcf7616ccb172bd7c31680fef4ecb1f3c3c708818e3f3b9ab126cebfcf982"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/gammaOf.lean",
+          "sha256": "465657c67777bbbab64dfd5a97be83c26a595e396a29407a62dc4682382cbd5b"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/instQuiverStageVtx.lean",
+          "sha256": "79197c3ade13ea124a94a8e339e9b63be3287a9e798ca455c69df7724ccc8c9d"
+        }
+      ],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.cor_1_12",
+        "export": "BipolarUniversality.Internal.cor_1_12"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "bba625b4a6e1f1ab54e27909301f391669770d7363a8d359efc3e1f3466fab27",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.cor_1_13.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L644-654"
+      },
+      "contract": {
+        "id": "paper.cor_1_13",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/cor_1_13.lean",
+      "export": "BipolarUniversality.cor_1_13",
+      "split_policy": {
+        "source_group": "paper.cor_1_13",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "f40574f6e47b676c9af7e726b106ef156ae0487ce04464bad628b8984cd0d698",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/HasInEdge.lean",
+          "sha256": "13bd74572c31ce7a1e8e5714ef76ac43c4f047caf3fa3713132b4213d5b5c83b"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/HasOutEdge.lean",
+          "sha256": "0d0442c3583b0e5528fb4f4304ab15bdc6f0106a02988d033c3c465658372a63"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/IsLRHeadVtx.lean",
+          "sha256": "bfc49a03339570dc3a6453b6d3f76ca9a0d39cfa360b8ddb606f61074dc0dd96"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/IsLowerBdyVtx.lean",
+          "sha256": "2978959353bc6e6f5fa7fa984c70446693d434be11b46118ea517001e82e99f5"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/IsUpperBdyVtx.lean",
+          "sha256": "192e73099e165730e8ba9d49ae7826bd8f3e2b0454853f97f5c5c68f0bffe351"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/StageVtx.lean",
+          "sha256": "57cc58c8a63b352940338ff96b21440a2e6e8e74fa3ee8415aa0903043c027a9"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/dL.lean",
+          "sha256": "4959d7521be72f1fad0e1abcd2afc8e219d61ac777267b64ac4ff13f2225ae06"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/dS.lean",
+          "sha256": "2d0bcf7616ccb172bd7c31680fef4ecb1f3c3c708818e3f3b9ab126cebfcf982"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/gammaOf.lean",
+          "sha256": "465657c67777bbbab64dfd5a97be83c26a595e396a29407a62dc4682382cbd5b"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/instQuiverStageVtx.lean",
+          "sha256": "79197c3ade13ea124a94a8e339e9b63be3287a9e798ca455c69df7724ccc8c9d"
+        }
+      ],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.cor_1_13",
+        "export": "BipolarUniversality.Internal.cor_1_13"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "a7a3fabc32f782d7ec214e3ed12a15d95308817140d981200ff6ab545d4ea83a",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.cor_4_8.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L2316-2336"
+      },
+      "contract": {
+        "id": "paper.cor_4_8",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/cor_4_8.lean",
+      "export": "BipolarUniversality.cor_4_8",
+      "split_policy": {
+        "source_group": "paper.cor_4_8",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "7c7577ed4707c5f170249cc8f8c16caebdd4c59e9e436d08bb18cbcebad67d13",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/EEvent.lean",
+          "sha256": "eb3bd8f75892bd7a39c931d8bf4902a204996a289fc9a158a68674bbf96f5f28"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/charFunG.lean",
+          "sha256": "15c48835cc6079ae8e11cd357906b4f6f3dca56997ca9a229a69d50e93795dc0"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/charFunH.lean",
+          "sha256": "667241bf1c93222e57de63de72daa370834f8e503833f1f2942e62ed9de67f76"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/tauNeg.lean",
+          "sha256": "a9f1d93af36f296d7dc88d4debb0d8229573c666949bf4ca5b4cd6d3186b904f"
+        }
+      ],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.cor_4_8",
+        "export": "BipolarUniversality.Internal.cor_4_8"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "739ac2326572a329e5f69ba545b0d7c3002399d635fbd8767fe0aa0fd0d3d0da",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.cor_7_3.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L4783-4797"
+      },
+      "contract": {
+        "id": "paper.cor_7_3",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/cor_7_3.lean",
+      "export": "BipolarUniversality.cor_7_3",
+      "split_policy": {
+        "source_group": "paper.cor_7_3",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "52785e5053579a4b555756941f1be66c8a79b5d5d78a09ea585287ef2882d094",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/IsRightBdyVtx.lean",
+          "sha256": "a75ae9e0a771036b139826afa8d99585d435f8a27b64e2496fa6e0af87f76451"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/MRightMarked.lean",
+          "sha256": "dae5f040b15642979f7cb2a7472ea5c06199576db15166768ed53984756cc803"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/dL.lean",
+          "sha256": "4959d7521be72f1fad0e1abcd2afc8e219d61ac777267b64ac4ff13f2225ae06"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/dS.lean",
+          "sha256": "2d0bcf7616ccb172bd7c31680fef4ecb1f3c3c708818e3f3b9ab126cebfcf982"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/gammaOf.lean",
+          "sha256": "465657c67777bbbab64dfd5a97be83c26a595e396a29407a62dc4682382cbd5b"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/instMeasurableSpaceMRightMarked.lean",
+          "sha256": "58e86d2bade9d4ffc5fd779886efeb8f2322390d96dab1521596d2d45a03ca51"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/uJump.lean",
+          "sha256": "5578fff465687587ac14df56ab83fdac9e03218bec1c36a6f3682679cea16cbf"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/uTiltedLaw.lean",
+          "sha256": "e2b16f17ee12f5041e5f9e875441b905d2b45cca8994743ebc3f1cb02cb805cb"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/uTiltedMass.lean",
+          "sha256": "2fb3008d88b5212b2cfb2a308a198909cc37b4008835e6a1035848b89891a33c"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/uTiltedTotal.lean",
+          "sha256": "0cfae479073da7a1927acb924efc57cc906c08f9f3923e518ab03c59f4782790"
+        }
+      ],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.cor_7_3",
+        "export": "BipolarUniversality.Internal.cor_7_3"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "be5a899d2b28a99586ec48c53aa5ff4303638af995e7bc2bbe50fdf4696c4882",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.def_1_10_prob.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L540-564"
+      },
+      "contract": {
+        "id": "paper.def_1_10_prob",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/def_1_10_prob.lean",
+      "export": "BipolarUniversality.def_1_10_prob",
+      "split_policy": {
+        "source_group": "paper.def_1_10",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "894b2e4dea2af50df2a032ee609cde9c4c39da443d7ad1dec3260ec9f6fe5eb0",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/MRight.lean",
+          "sha256": "f1bdf31feee9847a23788f92b2c732136f58b5b91aef2450ec444a0b18abcce9"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/instMeasurableSpaceMRight.lean",
+          "sha256": "d174316658d59d9575bb54f88b2b839a3a49053056df90876aed9dd18d90ce1a"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/leftTiltedLaw.lean",
+          "sha256": "ab19694d88135a8799e5d03db0e4e13dad38ba706e4f90ccfa1fa1986e46aa3f"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/leftTiltedMass.lean",
+          "sha256": "d45428704cac0c1be1c07b91d2d2a5926e0c4d5f8f65fac15fd3e75df3b4992b"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/leftTiltedTotal.lean",
+          "sha256": "606fbd9983006eed818a8f8a54b6ff37b94d947fe7794f70388969a251ccc372"
+        }
+      ],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.def_1_10_prob",
+        "export": "BipolarUniversality.Internal.def_1_10_prob"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "fce4e74d789f53e4920034a5d370a0d35f709b9d8efc3791ada9f49047f96caf",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.def_1_10_wellDefined.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L556-564"
+      },
+      "contract": {
+        "id": "paper.def_1_10_wellDefined",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/def_1_10_wellDefined.lean",
+      "export": "BipolarUniversality.def_1_10_wellDefined",
+      "split_policy": {
+        "source_group": "paper.def_1_10",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "fba270dc05362a5906ede39dc39533458aedd4264f28093abde714357dcb6e31",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/MRight.lean",
+          "sha256": "f1bdf31feee9847a23788f92b2c732136f58b5b91aef2450ec444a0b18abcce9"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/leftTiltedMass.lean",
+          "sha256": "d45428704cac0c1be1c07b91d2d2a5926e0c4d5f8f65fac15fd3e75df3b4992b"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/leftTiltedTotal.lean",
+          "sha256": "606fbd9983006eed818a8f8a54b6ff37b94d947fe7794f70388969a251ccc372"
+        }
+      ],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.def_1_10_wellDefined",
+        "export": "BipolarUniversality.Internal.def_1_10_wellDefined"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "d85e1b00c62b5544df2a12419ba47b593f67b70b3d42e35a0adcb8c4e587a4dc",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.def_7_2_prob.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L4739-4764"
+      },
+      "contract": {
+        "id": "paper.def_7_2_prob",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/def_7_2_prob.lean",
+      "export": "BipolarUniversality.def_7_2_prob",
+      "split_policy": {
+        "source_group": "paper.def_7_2",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "7609322b6f3067a70996d11918373af10daf35ee6166ccd574ebfd95ab6852da",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/MRightMarked.lean",
+          "sha256": "dae5f040b15642979f7cb2a7472ea5c06199576db15166768ed53984756cc803"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/instMeasurableSpaceMRightMarked.lean",
+          "sha256": "58e86d2bade9d4ffc5fd779886efeb8f2322390d96dab1521596d2d45a03ca51"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/uJump.lean",
+          "sha256": "5578fff465687587ac14df56ab83fdac9e03218bec1c36a6f3682679cea16cbf"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/uTiltedLaw.lean",
+          "sha256": "e2b16f17ee12f5041e5f9e875441b905d2b45cca8994743ebc3f1cb02cb805cb"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/uTiltedMass.lean",
+          "sha256": "2fb3008d88b5212b2cfb2a308a198909cc37b4008835e6a1035848b89891a33c"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/uTiltedTotal.lean",
+          "sha256": "0cfae479073da7a1927acb924efc57cc906c08f9f3923e518ab03c59f4782790"
+        }
+      ],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.def_7_2_prob",
+        "export": "BipolarUniversality.Internal.def_7_2_prob"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "2f5a5d8eb50087fbda59401a33ebb3bc77ffe3f3b8ae033322f913341d0c7851",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.def_7_2_wellDefined.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L4752-4764"
+      },
+      "contract": {
+        "id": "paper.def_7_2_wellDefined",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/def_7_2_wellDefined.lean",
+      "export": "BipolarUniversality.def_7_2_wellDefined",
+      "split_policy": {
+        "source_group": "paper.def_7_2",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "5d09a36d94c60fd7ed42589bc14ee3551450376ea5bfd655fb518ed167a65f82",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/MRightMarked.lean",
+          "sha256": "dae5f040b15642979f7cb2a7472ea5c06199576db15166768ed53984756cc803"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/uJump.lean",
+          "sha256": "5578fff465687587ac14df56ab83fdac9e03218bec1c36a6f3682679cea16cbf"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/uTiltedMass.lean",
+          "sha256": "2fb3008d88b5212b2cfb2a308a198909cc37b4008835e6a1035848b89891a33c"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/uTiltedTotal.lean",
+          "sha256": "0cfae479073da7a1927acb924efc57cc906c08f9f3923e518ab03c59f4782790"
+        }
+      ],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.def_7_2_wellDefined",
+        "export": "BipolarUniversality.Internal.def_7_2_wellDefined"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "9675592dbbceb605e7321b6063c2953918114aab03e0ec49509c81b21e4686d9",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.example_baxter.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L691-712"
+      },
+      "contract": {
+        "id": "paper.example_baxter",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/example_baxter.lean",
+      "export": "BipolarUniversality.example_baxter",
+      "split_policy": {
+        "source_group": "paper.example_baxter",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "0b6c2e587642b5d81d0cbcb20f1ccd3e5920988ebaae0cca3becaed90ebbb402",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/gammaOf.lean",
+          "sha256": "465657c67777bbbab64dfd5a97be83c26a595e396a29407a62dc4682382cbd5b"
+        }
+      ],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.example_baxter",
+        "export": "BipolarUniversality.Internal.example_baxter"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "5c7956c1d4925347c17ca10e8fddf73569ad6a16f9c5adf9c437917372961800",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.example_kangulation.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L713-728"
+      },
+      "contract": {
+        "id": "paper.example_kangulation",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/example_kangulation.lean",
+      "export": "BipolarUniversality.example_kangulation",
+      "split_policy": {
+        "source_group": "paper.example_kangulation",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "196af70e703fc2388724035a6b6b19b4fa8c3c59500a529e6575da868cf4ce36",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/gammaOf.lean",
+          "sha256": "465657c67777bbbab64dfd5a97be83c26a595e396a29407a62dc4682382cbd5b"
+        }
+      ],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.example_kangulation",
+        "export": "BipolarUniversality.Internal.example_kangulation"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "ee535ba2708c5a4d81df1f3312ce5a37c9c5011132435d14d418207db045d72f",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.example_poset_edges.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L795-815"
+      },
+      "contract": {
+        "id": "paper.example_poset_edges",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/example_poset_edges.lean",
+      "export": "BipolarUniversality.example_poset_edges",
+      "split_policy": {
+        "source_group": "paper.example_poset_edges",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "60cbaeab7890bd4ac1c981916a78277fde18b38318529af022764ca0212cf40d",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/gammaOf.lean",
+          "sha256": "465657c67777bbbab64dfd5a97be83c26a595e396a29407a62dc4682382cbd5b"
+        }
+      ],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.example_poset_edges",
+        "export": "BipolarUniversality.Internal.example_poset_edges"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "81effe8e3d277b0ccb5d4c6e8775051b2332f56357bc166b89c7ded4e5d40a8a",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.example_poset_vertices.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L816-877"
+      },
+      "contract": {
+        "id": "paper.example_poset_vertices",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/example_poset_vertices.lean",
+      "export": "BipolarUniversality.example_poset_vertices",
+      "split_policy": {
+        "source_group": "paper.example_poset_vertices",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "5bf1eead31b75e7868a34227f0699696c0b32f98887c8af6fc83711b36d136c8",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/gammaOf.lean",
+          "sha256": "465657c67777bbbab64dfd5a97be83c26a595e396a29407a62dc4682382cbd5b"
+        }
+      ],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.example_poset_vertices",
+        "export": "BipolarUniversality.Internal.example_poset_vertices"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "3a446c4efaaf28bd790f684750fef9d0ff0f161931d528840a1dcce935f67844",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.example_schnyder.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L729-748"
+      },
+      "contract": {
+        "id": "paper.example_schnyder",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/example_schnyder.lean",
+      "export": "BipolarUniversality.example_schnyder",
+      "split_policy": {
+        "source_group": "paper.example_schnyder",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "48359317950a9945060e157256308d3369499a3e7afb38a422e6f67930a37b59",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/gammaOf.lean",
+          "sha256": "465657c67777bbbab64dfd5a97be83c26a595e396a29407a62dc4682382cbd5b"
+        }
+      ],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.example_schnyder",
+        "export": "BipolarUniversality.Internal.example_schnyder"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "714902c7ccc3f25b4941a57c0c03c009f1d9e247b866c992c606bb167d8c5d70",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.example_strong_baxter.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L749-777"
+      },
+      "contract": {
+        "id": "paper.example_strong_baxter",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/example_strong_baxter.lean",
+      "export": "BipolarUniversality.example_strong_baxter",
+      "split_policy": {
+        "source_group": "paper.example_strong_baxter",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "ddeebccc2c88f9f7f3165df02aab5d704390b6188edd54a3891367733961392e",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/gammaOf.lean",
+          "sha256": "465657c67777bbbab64dfd5a97be83c26a595e396a29407a62dc4682382cbd5b"
+        }
+      ],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.example_strong_baxter",
+        "export": "BipolarUniversality.Internal.example_strong_baxter"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "fd28e7762799cbe2ba211ed33ef145668644a60ffa9b4951bf9b7d93ba9aa927",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.example_triangulation.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L664-690"
+      },
+      "contract": {
+        "id": "paper.example_triangulation",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/example_triangulation.lean",
+      "export": "BipolarUniversality.example_triangulation",
+      "split_policy": {
+        "source_group": "paper.example_triangulation",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "6e059c67e998e195fe4761b90035a7589eb27f79590ce5cbd1951d733d2010fb",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/gammaOf.lean",
+          "sha256": "465657c67777bbbab64dfd5a97be83c26a595e396a29407a62dc4682382cbd5b"
+        }
+      ],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.example_triangulation",
+        "export": "BipolarUniversality.Internal.example_triangulation"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "b2f2d6d93e31b89beb58e90bc4701abc56a765a7670183657046f4421549d062",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.lemma_3_5.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L1526-1553"
+      },
+      "contract": {
+        "id": "paper.lemma_3_5",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/lemma_3_5.lean",
+      "export": "BipolarUniversality.lemma_3_5",
+      "split_policy": {
+        "source_group": "paper.lemma_3_5",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "c44582701138bdeffe990a9576c34c2a7db6f8edc7ae5a9391679123c36df746",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/FacesIn.lean",
+          "sha256": "fb1d2cb82869369b4aa7897b4601996fb819fe3e2f53d4137ef028eb5f3712e6"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/weightRepJ.lean",
+          "sha256": "7ead130a9603d46f67065eb1c793d920f33394f4246486dca415ba8430aeb314"
+        }
+      ],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.lemma_3_5",
+        "export": "BipolarUniversality.Internal.lemma_3_5"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "eac7e672c796c39e9209a960621f7660278980964b9be15501678658020c18ce",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.lemma_7_1_integrable.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L4646-4674"
+      },
+      "contract": {
+        "id": "paper.lemma_7_1_integrable",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/lemma_7_1_integrable.lean",
+      "export": "BipolarUniversality.lemma_7_1_integrable",
+      "split_policy": {
+        "source_group": "paper.lemma_7_1_integrable",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "e115dd507b2e2160ea13ba35385a8bbca44fa5c0879e487652362033153d113c",
+      "definition_closure": [],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.lemma_7_1_integrable",
+        "export": "BipolarUniversality.Internal.lemma_7_1_integrable"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "b3f2c728257901e498a665d120522b0d0b9f7a756b0b95c7959bdd6061944d8c",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.lemma_8_1.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L5034-5037"
+      },
+      "contract": {
+        "id": "paper.lemma_8_1",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/lemma_8_1.lean",
+      "export": "BipolarUniversality.lemma_8_1",
+      "split_policy": {
+        "source_group": "paper.lemma_8_1",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "5b11f01ccb1478d12eeeeb76f4bb91baeb9fd2dedab3776698fbe9169d4414fe",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights.lean",
+          "sha256": "74894a34cf5b66d0779054a5fcdb7cb5879841227ec5c947cd21c8f5b5bf0074"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights_c.lean",
+          "sha256": "8de8f7240d6da1d67d05c221d19a879718763620d17c3546796d5e14d45e69cf"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights_lawZ.lean",
+          "sha256": "fbd38e504d80a0aaf830de03f4009fce79a68c8e2a7cf193fead383b09f81d7b"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights_nu.lean",
+          "sha256": "fd6a2c5fa89146ec22d9ae63e8642113de5b39c9a831c1cb168a5d58eded73f2"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights_nuMass.lean",
+          "sha256": "a0eefd76594e40db8746347712d2884e4be492b267c538a5cc240e98466ce82b"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/instIsProbabilityMeasureDiagLawZ.lean",
+          "sha256": "a5da443e1e8d3262a5c327249c8a9f98d1024304bec07037feb5bc7c59baae49"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/instIsProbabilityMeasureDiagNu.lean",
+          "sha256": "5ebbc1bd90044622bd4fe690aa4b23d06576f883e44c71f08c60a637ac102f7f"
+        }
+      ],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.lemma_8_1",
+        "export": "BipolarUniversality.Internal.lemma_8_1"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "d69c77516bc0e09bf2f18123921221ebfdbd8e1024440110f8c33d30545a9655",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.lemma_8_2.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L5058-5066"
+      },
+      "contract": {
+        "id": "paper.lemma_8_2",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/lemma_8_2.lean",
+      "export": "BipolarUniversality.lemma_8_2",
+      "split_policy": {
+        "source_group": "paper.lemma_8_2",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "65702031170a29ca1e342eddf64d3f72b064834cf1647b5a80671c16b33cabc7",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights.lean",
+          "sha256": "74894a34cf5b66d0779054a5fcdb7cb5879841227ec5c947cd21c8f5b5bf0074"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights_c.lean",
+          "sha256": "8de8f7240d6da1d67d05c221d19a879718763620d17c3546796d5e14d45e69cf"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights_lawZ.lean",
+          "sha256": "fbd38e504d80a0aaf830de03f4009fce79a68c8e2a7cf193fead383b09f81d7b"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights_nu.lean",
+          "sha256": "fd6a2c5fa89146ec22d9ae63e8642113de5b39c9a831c1cb168a5d58eded73f2"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights_nuMass.lean",
+          "sha256": "a0eefd76594e40db8746347712d2884e4be492b267c538a5cc240e98466ce82b"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/StageVtx.lean",
+          "sha256": "57cc58c8a63b352940338ff96b21440a2e6e8e74fa3ee8415aa0903043c027a9"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/diamL.lean",
+          "sha256": "3cce764763dd82252da9f770deef1dae2c3052770433c0ff1443e853f4a6be01"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/diamS.lean",
+          "sha256": "0b2a7c51d5ad1707ec28073263a2637b55ffbf21db1ed4fa5b51fc79adfb3c0e"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/drawupMax.lean",
+          "sha256": "4d2290dc10b95b17ba852acc333c18d957ef52c0159dacc830b504cbd4620850"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/instIsProbabilityMeasureDiagLawZ.lean",
+          "sha256": "a5da443e1e8d3262a5c327249c8a9f98d1024304bec07037feb5bc7c59baae49"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/instIsProbabilityMeasureDiagNu.lean",
+          "sha256": "5ebbc1bd90044622bd4fe690aa4b23d06576f883e44c71f08c60a637ac102f7f"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/instQuiverStageVtx.lean",
+          "sha256": "79197c3ade13ea124a94a8e339e9b63be3287a9e798ca455c69df7724ccc8c9d"
+        }
+      ],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.lemma_8_2",
+        "export": "BipolarUniversality.Internal.lemma_8_2"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "4bf9e5768e70844dc081f6d46b7b5b39ad348c523d4df8eb82404aca49b22ede",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.prop_1_14.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L911-942"
+      },
+      "contract": {
+        "id": "paper.prop_1_14",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/prop_1_14.lean",
+      "export": "BipolarUniversality.prop_1_14",
+      "split_policy": {
+        "source_group": "paper.prop_1_14",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "28b90422464a7e8d3fd155415639668708dada813c369ac0906bcc575e909c75",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights.lean",
+          "sha256": "74894a34cf5b66d0779054a5fcdb7cb5879841227ec5c947cd21c8f5b5bf0074"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights_c.lean",
+          "sha256": "8de8f7240d6da1d67d05c221d19a879718763620d17c3546796d5e14d45e69cf"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights_lawZ.lean",
+          "sha256": "fbd38e504d80a0aaf830de03f4009fce79a68c8e2a7cf193fead383b09f81d7b"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights_nu.lean",
+          "sha256": "fd6a2c5fa89146ec22d9ae63e8642113de5b39c9a831c1cb168a5d58eded73f2"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights_nuMass.lean",
+          "sha256": "a0eefd76594e40db8746347712d2884e4be492b267c538a5cc240e98466ce82b"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/DiagWeights_sigmaL.lean",
+          "sha256": "6947af44d4d3e219d62dd2199946d766db8dea61817192911959772ad4073de0"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/StageVtx.lean",
+          "sha256": "57cc58c8a63b352940338ff96b21440a2e6e8e74fa3ee8415aa0903043c027a9"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/diamL.lean",
+          "sha256": "3cce764763dd82252da9f770deef1dae2c3052770433c0ff1443e853f4a6be01"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/diamS.lean",
+          "sha256": "0b2a7c51d5ad1707ec28073263a2637b55ffbf21db1ed4fa5b51fc79adfb3c0e"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/instIsProbabilityMeasureDiagLawZ.lean",
+          "sha256": "a5da443e1e8d3262a5c327249c8a9f98d1024304bec07037feb5bc7c59baae49"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/instIsProbabilityMeasureDiagNu.lean",
+          "sha256": "5ebbc1bd90044622bd4fe690aa4b23d06576f883e44c71f08c60a637ac102f7f"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/instQuiverStageVtx.lean",
+          "sha256": "79197c3ade13ea124a94a8e339e9b63be3287a9e798ca455c69df7724ccc8c9d"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/maxDrawup.lean",
+          "sha256": "bec1003066c41405e6f2c503911cdabea45bddb344c103479c486c4a6224cb27"
+        }
+      ],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.prop_1_14",
+        "export": "BipolarUniversality.Internal.prop_1_14"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "8da9863b3330a8f9f8de1f29e0d8a95120f9ebc391800752182e8702288e644b",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.prop_1_5.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L389-403"
+      },
+      "contract": {
+        "id": "paper.prop_1_5",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/prop_1_5.lean",
+      "export": "BipolarUniversality.prop_1_5",
+      "split_policy": {
+        "source_group": "paper.prop_1_5",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "dee93ec6e4b02e030f366d50d23ee9d1e222fa23f52a1b0cc5094e8a7d141afa",
+      "definition_closure": [],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.prop_1_5",
+        "export": "BipolarUniversality.Internal.prop_1_5"
+      },
+      "state": "SEALED",
+      "prefix_sha256": "02a9fccae6ad9767d6ce117f992458247e52089b208069f85450d759cf7dea08",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.prop_1_7_i.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L434-447"
+      },
+      "contract": {
+        "id": "paper.prop_1_7_i",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/prop_1_7_i.lean",
+      "export": "BipolarUniversality.prop_1_7_i",
+      "split_policy": {
+        "source_group": "paper.prop_1_7",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "822bac13baf4cd419e8cd6314a4f1393d1034ac1885e818c3e1fa5aa9e65cd5a",
+      "definition_closure": [],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.prop_1_7_i",
+        "export": "BipolarUniversality.Internal.prop_1_7_i"
+      },
+      "state": "SEALED",
+      "prefix_sha256": "fd7d3c85329a489b91c111ede7f20ecd64f1e7d9d58211b06e72238f170c0841",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.prop_1_7_ii.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L434-447"
+      },
+      "contract": {
+        "id": "paper.prop_1_7_ii",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/prop_1_7_ii.lean",
+      "export": "BipolarUniversality.prop_1_7_ii",
+      "split_policy": {
+        "source_group": "paper.prop_1_7",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "c959167ddb679bb616128734931cd80f240f59129f8481d564ad59857d0d60df",
+      "definition_closure": [],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.prop_1_7_ii",
+        "export": "BipolarUniversality.Internal.prop_1_7_ii"
+      },
+      "state": "SEALED",
+      "prefix_sha256": "4ef4d8309d2a919d24994ae74413d5109aeac42b9a0d161b7ec374fab306541c",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.prop_1_7_iii.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L434-447"
+      },
+      "contract": {
+        "id": "paper.prop_1_7_iii",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/prop_1_7_iii.lean",
+      "export": "BipolarUniversality.prop_1_7_iii",
+      "split_policy": {
+        "source_group": "paper.prop_1_7",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "f27a4eed09ce6655b92a88b61585b8c8eb9b31ede1d5cae92d364d98a7af866e",
+      "definition_closure": [],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.prop_1_7_iii",
+        "export": "BipolarUniversality.Internal.prop_1_7_iii"
+      },
+      "state": "SEALED",
+      "prefix_sha256": "3fbee8d02ac24b0624f5630738b6629cab59217ba691b94297a60e385143294a",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.prop_1_7_iv.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L434-447"
+      },
+      "contract": {
+        "id": "paper.prop_1_7_iv",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/prop_1_7_iv.lean",
+      "export": "BipolarUniversality.prop_1_7_iv",
+      "split_policy": {
+        "source_group": "paper.prop_1_7",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "6063575f476b007fb4fcef38be6db97b4c0153057e160b485687055ed940a518",
+      "definition_closure": [],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.prop_1_7_iv",
+        "export": "BipolarUniversality.Internal.prop_1_7_iv"
+      },
+      "state": "SEALED",
+      "prefix_sha256": "b0a26f520a003abecabd253b9aeab86f796f2e07a1e30e31a379ec3a8917c20c",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.prop_2_1.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L1081-1090"
+      },
+      "contract": {
+        "id": "paper.prop_2_1",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/prop_2_1.lean",
+      "export": "BipolarUniversality.prop_2_1",
+      "split_policy": {
+        "source_group": "paper.prop_2_1",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "60a07e81cd2154f22ec684c160a0168f5da258fe1c6daa0387c0a494beb8268e",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/charFunG.lean",
+          "sha256": "15c48835cc6079ae8e11cd357906b4f6f3dca56997ca9a229a69d50e93795dc0"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/charFunH.lean",
+          "sha256": "667241bf1c93222e57de63de72daa370834f8e503833f1f2942e62ed9de67f76"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/dL.lean",
+          "sha256": "4959d7521be72f1fad0e1abcd2afc8e219d61ac777267b64ac4ff13f2225ae06"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/dS.lean",
+          "sha256": "2d0bcf7616ccb172bd7c31680fef4ecb1f3c3c708818e3f3b9ab126cebfcf982"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/gammaOf.lean",
+          "sha256": "465657c67777bbbab64dfd5a97be83c26a595e396a29407a62dc4682382cbd5b"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/laplacePhi.lean",
+          "sha256": "a4ef7d0b29b6d79d999c612578fe89f6bd9a19775eaa2b8ed650247212c4fe62"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/laplacePsi.lean",
+          "sha256": "7251cdfce560fdbd1616de5edf7a6913507bbae0863d1325333e94ee3b9dd4fb"
+        }
+      ],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.prop_2_1",
+        "export": "BipolarUniversality.Internal.prop_2_1"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "a6ae19fcb3da5017943bd210fdeaec4807993fd7679a24b7cab94d7de7d5d0b4",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.prop_2_3.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L1120-1129"
+      },
+      "contract": {
+        "id": "paper.prop_2_3",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/prop_2_3.lean",
+      "export": "BipolarUniversality.prop_2_3",
+      "split_policy": {
+        "source_group": "paper.prop_2_3",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "2ce174d425d7d8473dfe4bcbeba79431d78ecc4397989e20bbbfa801875dff66",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/charFunG.lean",
+          "sha256": "15c48835cc6079ae8e11cd357906b4f6f3dca56997ca9a229a69d50e93795dc0"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/charFunH.lean",
+          "sha256": "667241bf1c93222e57de63de72daa370834f8e503833f1f2942e62ed9de67f76"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/dL.lean",
+          "sha256": "4959d7521be72f1fad0e1abcd2afc8e219d61ac777267b64ac4ff13f2225ae06"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/dS.lean",
+          "sha256": "2d0bcf7616ccb172bd7c31680fef4ecb1f3c3c708818e3f3b9ab126cebfcf982"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/gammaOf.lean",
+          "sha256": "465657c67777bbbab64dfd5a97be83c26a595e396a29407a62dc4682382cbd5b"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/laplacePhi.lean",
+          "sha256": "a4ef7d0b29b6d79d999c612578fe89f6bd9a19775eaa2b8ed650247212c4fe62"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/laplacePsi.lean",
+          "sha256": "7251cdfce560fdbd1616de5edf7a6913507bbae0863d1325333e94ee3b9dd4fb"
+        }
+      ],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.prop_2_3",
+        "export": "BipolarUniversality.Internal.prop_2_3"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "141d50ab5c3f9330444bb4db2fdbdafa37cf20c9035a884c2824378cfd1cfd6a",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.prop_4_2_exists_y.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L1615-1676"
+      },
+      "contract": {
+        "id": "paper.prop_4_2_exists_y",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/prop_4_2_exists_y.lean",
+      "export": "BipolarUniversality.prop_4_2_exists_y",
+      "split_policy": {
+        "source_group": "paper.prop_4_2",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "be68cd8c4d1ae5a95a54af8e56ce8445b1421a48c70deb2bccae217d94ccf57e",
+      "definition_closure": [],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.prop_4_2_exists_y",
+        "export": "BipolarUniversality.Internal.prop_4_2_exists_y"
+      },
+      "state": "SEALED",
+      "prefix_sha256": "3c05e2c24a76f4d427946368521caeb4ae8aff887682dc89fc5a104241ebbdbe",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.prop_4_2_exists_z.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L1615-1676"
+      },
+      "contract": {
+        "id": "paper.prop_4_2_exists_z",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/prop_4_2_exists_z.lean",
+      "export": "BipolarUniversality.prop_4_2_exists_z",
+      "split_policy": {
+        "source_group": "paper.prop_4_2",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "95b16fa554a4e9521cf8f45b32988ed1ceb79fe5a485c1646fb8ae8e45bbeef2",
+      "definition_closure": [],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.prop_4_2_exists_z",
+        "export": "BipolarUniversality.Internal.prop_4_2_exists_z"
+      },
+      "state": "SEALED",
+      "prefix_sha256": "bc6da5efc648d73e6192f528b228052071190801323b86924400b7d0c608d7d4",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.prop_4_2_i.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L1615-1676"
+      },
+      "contract": {
+        "id": "paper.prop_4_2_i",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/prop_4_2_i.lean",
+      "export": "BipolarUniversality.prop_4_2_i",
+      "split_policy": {
+        "source_group": "paper.prop_4_2",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "a13c11ee5813377e9d444cb98a8359de1d18bc5aa9a88a1b5fd31e3f7f37b9c4",
+      "definition_closure": [],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.prop_4_2_i",
+        "export": "BipolarUniversality.Internal.prop_4_2_i"
+      },
+      "state": "SEALED",
+      "prefix_sha256": "54eaae725e56944e58f5bce92da4097989c919213c381884c8f25ef7008fa17c",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.prop_4_2_ii.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L1615-1676"
+      },
+      "contract": {
+        "id": "paper.prop_4_2_ii",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/prop_4_2_ii.lean",
+      "export": "BipolarUniversality.prop_4_2_ii",
+      "split_policy": {
+        "source_group": "paper.prop_4_2",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "47bfffc721fedbf55fc25e3a49c5727e7465bb39a0191c5626761b5baf6830d8",
+      "definition_closure": [],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.prop_4_2_ii",
+        "export": "BipolarUniversality.Internal.prop_4_2_ii"
+      },
+      "state": "SEALED",
+      "prefix_sha256": "a0f6274797b8482a41718dc399eaf728de9cd1918ff4a69a144fc285e4dd555e",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.prop_4_2_iii.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L1615-1676"
+      },
+      "contract": {
+        "id": "paper.prop_4_2_iii",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/prop_4_2_iii.lean",
+      "export": "BipolarUniversality.prop_4_2_iii",
+      "split_policy": {
+        "source_group": "paper.prop_4_2",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "ba87d45798f8beccf021e7f993347a3e2472b49b343d785ef43c557dd80320d0",
+      "definition_closure": [],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.prop_4_2_iii",
+        "export": "BipolarUniversality.Internal.prop_4_2_iii"
+      },
+      "state": "SEALED",
+      "prefix_sha256": "0a43d7e4bacf395a5829fd8dc369b66aae04b1ceb75bc337f5ad6d1b8558249b",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.prop_4_2_iv.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L1615-1676"
+      },
+      "contract": {
+        "id": "paper.prop_4_2_iv",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/prop_4_2_iv.lean",
+      "export": "BipolarUniversality.prop_4_2_iv",
+      "split_policy": {
+        "source_group": "paper.prop_4_2",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "0062880979d7a71210f0808d9baa3637ba6563211c4a9c16551e4db70b89eac7",
+      "definition_closure": [],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.prop_4_2_iv",
+        "export": "BipolarUniversality.Internal.prop_4_2_iv"
+      },
+      "state": "SEALED",
+      "prefix_sha256": "fe83ae6e3be402db56759508547d9e39b0d0026efa9d3daa752a81923f11fe24",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.prop_4_2_law_z.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L1615-1676"
+      },
+      "contract": {
+        "id": "paper.prop_4_2_law_z",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/prop_4_2_law_z.lean",
+      "export": "BipolarUniversality.prop_4_2_law_z",
+      "split_policy": {
+        "source_group": "paper.prop_4_2",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "54ca531748bc67b9f84384ec5da21edadeb7bd392b6d1de2c4d176f714714029",
+      "definition_closure": [],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.prop_4_2_law_z",
+        "export": "BipolarUniversality.Internal.prop_4_2_law_z"
+      },
+      "state": "SEALED",
+      "prefix_sha256": "1eed5fa70295d31bc3a065e6b1493f1e02655c1b381786a41a5ea945e89fd10b",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.prop_4_2_v.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L1615-1676"
+      },
+      "contract": {
+        "id": "paper.prop_4_2_v",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/prop_4_2_v.lean",
+      "export": "BipolarUniversality.prop_4_2_v",
+      "split_policy": {
+        "source_group": "paper.prop_4_2",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "163bce3d92df4dcd0547caf56eb00e320488bbc9a9f22511b0455337c986d5ee",
+      "definition_closure": [],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.prop_4_2_v",
+        "export": "BipolarUniversality.Internal.prop_4_2_v"
+      },
+      "state": "SEALED",
+      "prefix_sha256": "1f05961c2b863af490bd70813a86140af334f1fed6db05e7ab9d02c5ba735a97",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.prop_4_3_ldp.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L1677-1696"
+      },
+      "contract": {
+        "id": "paper.prop_4_3_ldp",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/prop_4_3_ldp.lean",
+      "export": "BipolarUniversality.prop_4_3_ldp",
+      "split_policy": {
+        "source_group": "paper.prop_4_3",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "1ded04e0a67d35ed9a91e44f83c256f43b1f1a0e575e6e6b3b86dd2035326cc5",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/EEvent.lean",
+          "sha256": "eb3bd8f75892bd7a39c931d8bf4902a204996a289fc9a158a68674bbf96f5f28"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/charFunG.lean",
+          "sha256": "15c48835cc6079ae8e11cd357906b4f6f3dca56997ca9a229a69d50e93795dc0"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/charFunH.lean",
+          "sha256": "667241bf1c93222e57de63de72daa370834f8e503833f1f2942e62ed9de67f76"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/tauNeg.lean",
+          "sha256": "a9f1d93af36f296d7dc88d4debb0d8229573c666949bf4ca5b4cd6d3186b904f"
+        }
+      ],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.prop_4_3_ldp",
+        "export": "BipolarUniversality.Internal.prop_4_3_ldp"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "d0d5fe27669bf8ece41e8d60fc24d30f9f1d9a9bba2523bc32fa2b2da1f21329",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.prop_4_3_sdp.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L1677-1696"
+      },
+      "contract": {
+        "id": "paper.prop_4_3_sdp",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/prop_4_3_sdp.lean",
+      "export": "BipolarUniversality.prop_4_3_sdp",
+      "split_policy": {
+        "source_group": "paper.prop_4_3",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "8d67bd4ea9b397c8e00380c882ee8edcb7d1ba9c0f17b3588b25830ecfa939ed",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/EEvent.lean",
+          "sha256": "eb3bd8f75892bd7a39c931d8bf4902a204996a289fc9a158a68674bbf96f5f28"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/charFunG.lean",
+          "sha256": "15c48835cc6079ae8e11cd357906b4f6f3dca56997ca9a229a69d50e93795dc0"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/charFunH.lean",
+          "sha256": "667241bf1c93222e57de63de72daa370834f8e503833f1f2942e62ed9de67f76"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/tauNeg.lean",
+          "sha256": "a9f1d93af36f296d7dc88d4debb0d8229573c666949bf4ca5b4cd6d3186b904f"
+        }
+      ],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.prop_4_3_sdp",
+        "export": "BipolarUniversality.Internal.prop_4_3_sdp"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "696297c611e5ba3af1024dfd94bfd656c740895a6562e731f9baea01157ab3b7",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.prop_4_5.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L1719-1722"
+      },
+      "contract": {
+        "id": "paper.prop_4_5",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/prop_4_5.lean",
+      "export": "BipolarUniversality.prop_4_5",
+      "split_policy": {
+        "source_group": "paper.prop_4_5",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "b99ff30824dbbb389f5963d7d6097479c78d90e601fc84ba6ed47bf69cdf1b49",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/EEvent.lean",
+          "sha256": "eb3bd8f75892bd7a39c931d8bf4902a204996a289fc9a158a68674bbf96f5f28"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/charFunG.lean",
+          "sha256": "15c48835cc6079ae8e11cd357906b4f6f3dca56997ca9a229a69d50e93795dc0"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/charFunH.lean",
+          "sha256": "667241bf1c93222e57de63de72daa370834f8e503833f1f2942e62ed9de67f76"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/tauNeg.lean",
+          "sha256": "a9f1d93af36f296d7dc88d4debb0d8229573c666949bf4ca5b4cd6d3186b904f"
+        }
+      ],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.prop_4_5",
+        "export": "BipolarUniversality.Internal.prop_4_5"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "ebc0e314080b592338c08fa7ef9cd9608618cf45ca29abce01b55e7ed693877c",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.prop_4_6.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L1875-1906"
+      },
+      "contract": {
+        "id": "paper.prop_4_6",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/prop_4_6.lean",
+      "export": "BipolarUniversality.prop_4_6",
+      "split_policy": {
+        "source_group": "paper.prop_4_6",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "85d12c7b5599ff3d9c8ec7db2b6f2b58acc1d32862276d9de88255313d5d96c9",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/EEvent.lean",
+          "sha256": "eb3bd8f75892bd7a39c931d8bf4902a204996a289fc9a158a68674bbf96f5f28"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/charFunG.lean",
+          "sha256": "15c48835cc6079ae8e11cd357906b4f6f3dca56997ca9a229a69d50e93795dc0"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/charFunH.lean",
+          "sha256": "667241bf1c93222e57de63de72daa370834f8e503833f1f2942e62ed9de67f76"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/tauNeg.lean",
+          "sha256": "a9f1d93af36f296d7dc88d4debb0d8229573c666949bf4ca5b4cd6d3186b904f"
+        }
+      ],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.prop_4_6",
+        "export": "BipolarUniversality.Internal.prop_4_6"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "eb4f9aea78c615cf71352219ce0e11d9c121a65e131ddbe7dccceb9368aa5723",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.prop_4_7.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L1907-1911"
+      },
+      "contract": {
+        "id": "paper.prop_4_7",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/prop_4_7.lean",
+      "export": "BipolarUniversality.prop_4_7",
+      "split_policy": {
+        "source_group": "paper.prop_4_7",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "381b3af3c6e9c33df375b9cad6a3fcb49c99090f496a47fc3cae9f594ba5574f",
+      "definition_closure": [],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.prop_4_7",
+        "export": "BipolarUniversality.Internal.prop_4_7"
+      },
+      "state": "SEALED",
+      "prefix_sha256": "f81580ac860574bccdd227429004cdc29fe5310d325de61b74ecf6c70c96080d",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.prop_5_7_extension.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L3004-L3028"
+      },
+      "contract": {
+        "id": "paper.prop_5_7_extension",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/prop_5_7_extension.lean",
+      "export": "BipolarUniversality.prop_5_7_extension",
+      "split_policy": {
+        "source_group": "paper.prop_5_7",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "3e8ca7c9a207f78a21143a05e3c850a86820959232a8bddfd66056d30aa2f635",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/halfDiskOpen.lean",
+          "sha256": "905eb4b793062e75c39c27417cb57e1fac5cd373c1b0fc3fbd6b0ca6fe5dc7b6"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/halfDiskPunctured.lean",
+          "sha256": "32db2226ed1ac659eedd28911468f7ba1518a2bb0f5a46ef27156ff688797412"
+        }
+      ],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.prop_5_7_extension",
+        "export": "BipolarUniversality.Internal.prop_5_7_extension"
+      },
+      "state": "SEALED",
+      "prefix_sha256": "b6f8e596c467af46f8771a68cf3d00bbdb97b3c931632261ce6ddefb3fda7082",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.prop_5_7_gradient.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L3004-L3028"
+      },
+      "contract": {
+        "id": "paper.prop_5_7_gradient",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/prop_5_7_gradient.lean",
+      "export": "BipolarUniversality.prop_5_7_gradient",
+      "split_policy": {
+        "source_group": "paper.prop_5_7",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "062344dac5ee29b616c3f81721f23c575bc5e0d487b462c9cb907bbe8abbfeb4",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/halfDiskOpen.lean",
+          "sha256": "905eb4b793062e75c39c27417cb57e1fac5cd373c1b0fc3fbd6b0ca6fe5dc7b6"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/halfDiskPunctured.lean",
+          "sha256": "32db2226ed1ac659eedd28911468f7ba1518a2bb0f5a46ef27156ff688797412"
+        }
+      ],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.prop_5_7_gradient",
+        "export": "BipolarUniversality.Internal.prop_5_7_gradient"
+      },
+      "state": "SEALED",
+      "prefix_sha256": "f47cb8f82fa4dd388e5c5cff7f34424b472dbdbd8bb3531dc3ff605d32e84254",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.thm_1_6_ldp.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L406-424"
+      },
+      "contract": {
+        "id": "paper.thm_1_6_ldp",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/thm_1_6_ldp.lean",
+      "export": "BipolarUniversality.thm_1_6_ldp",
+      "split_policy": {
+        "source_group": "paper.thm_1_6",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "659e05d8b820603e3f1a086451176ac3eaa62134b915a33dc27fbd73f5ab9ca8",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/IsNegStableSubordinatorLaw.lean",
+          "sha256": "506ccbc33f36c652831ae286fc14fb47355e6cdd60d705ff8312a2c2de46c5db"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/IsSpectrallyPositiveStableLaw.lean",
+          "sha256": "14a7354959cc41f8e601495ed6e1e6dc879705e8bec9f21eb2ef032ffcb78498"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/IsStrictStableLaw.lean",
+          "sha256": "9a4408a86da5e857bab53e225e558b16f45f6a84752ed1b95f069ecfe1ff8584"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/LevyPartitionLaw.lean",
+          "sha256": "bb512722ea340f211d6d65d50e8129be6ac3715d58be3fe6a09a9f7945f9a0b1"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/busemannScalingPath.lean",
+          "sha256": "c74c83d5343af0ecfd643b89a8dd831b1d4502849f53e2a4419c98291ca3a9df"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/dL.lean",
+          "sha256": "4959d7521be72f1fad0e1abcd2afc8e219d61ac777267b64ac4ff13f2225ae06"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/dS.lean",
+          "sha256": "2d0bcf7616ccb172bd7c31680fef4ecb1f3c3c708818e3f3b9ab126cebfcf982"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/gammaOf.lean",
+          "sha256": "465657c67777bbbab64dfd5a97be83c26a595e396a29407a62dc4682382cbd5b"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/instIsProbabilityMeasureLawZ.lean",
+          "sha256": "823e3f9ad0f41c101d42bd04741f2c3e86c7502f18af26084a1d9823b4561fb1"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/rhoOfGamma.lean",
+          "sha256": "56d585382da43905538858a9f6ab2063fffb8994c5505c62555f2e68d63edb85"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/skL.lean",
+          "sha256": "b0fdb6b8ef1d23b18e876d732ec6e7c2dc284c2e3f770d7cf9e8374517bda66d"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/skS.lean",
+          "sha256": "b6be2980164b5e8d778af6f1d9afab3e98bce5075e7b3fc102a2dd71e3a31414"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/stableExponent.lean",
+          "sha256": "6a7965780bbb77f2af938ca2d4e1ab7b4edb485239aba806f37f14379200d5d9"
+        }
+      ],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.thm_1_6_ldp",
+        "export": "BipolarUniversality.Internal.thm_1_6_ldp"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "3efaa6b9f54f3c5c7e97c6dea0ee272f6838cdaca32fb694bd7c0a9faebce480",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.thm_1_6_sdp.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L406-424"
+      },
+      "contract": {
+        "id": "paper.thm_1_6_sdp",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/thm_1_6_sdp.lean",
+      "export": "BipolarUniversality.thm_1_6_sdp",
+      "split_policy": {
+        "source_group": "paper.thm_1_6",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "e3a5dcd9489a51e26e220756ec903e100b1050944b09dd723782acc63f95b8f8",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/IsNegStableSubordinatorLaw.lean",
+          "sha256": "506ccbc33f36c652831ae286fc14fb47355e6cdd60d705ff8312a2c2de46c5db"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/IsSpectrallyPositiveStableLaw.lean",
+          "sha256": "14a7354959cc41f8e601495ed6e1e6dc879705e8bec9f21eb2ef032ffcb78498"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/IsStrictStableLaw.lean",
+          "sha256": "9a4408a86da5e857bab53e225e558b16f45f6a84752ed1b95f069ecfe1ff8584"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/LevyPartitionLaw.lean",
+          "sha256": "bb512722ea340f211d6d65d50e8129be6ac3715d58be3fe6a09a9f7945f9a0b1"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/busemannScalingPath.lean",
+          "sha256": "c74c83d5343af0ecfd643b89a8dd831b1d4502849f53e2a4419c98291ca3a9df"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/dL.lean",
+          "sha256": "4959d7521be72f1fad0e1abcd2afc8e219d61ac777267b64ac4ff13f2225ae06"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/dS.lean",
+          "sha256": "2d0bcf7616ccb172bd7c31680fef4ecb1f3c3c708818e3f3b9ab126cebfcf982"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/gammaOf.lean",
+          "sha256": "465657c67777bbbab64dfd5a97be83c26a595e396a29407a62dc4682382cbd5b"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/instIsProbabilityMeasureLawZ.lean",
+          "sha256": "823e3f9ad0f41c101d42bd04741f2c3e86c7502f18af26084a1d9823b4561fb1"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/rhoOfGamma.lean",
+          "sha256": "56d585382da43905538858a9f6ab2063fffb8994c5505c62555f2e68d63edb85"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/skL.lean",
+          "sha256": "b0fdb6b8ef1d23b18e876d732ec6e7c2dc284c2e3f770d7cf9e8374517bda66d"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/skS.lean",
+          "sha256": "b6be2980164b5e8d778af6f1d9afab3e98bce5075e7b3fc102a2dd71e3a31414"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/stableExponent.lean",
+          "sha256": "6a7965780bbb77f2af938ca2d4e1ab7b4edb485239aba806f37f14379200d5d9"
+        }
+      ],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.thm_1_6_sdp",
+        "export": "BipolarUniversality.Internal.thm_1_6_sdp"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "868b465addf85d9ee36b98ebc4c4f0639f8382f1b7a5c4015472947839499da4",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.thm_1_9_va.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L473-513"
+      },
+      "contract": {
+        "id": "paper.thm_1_9_va",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/thm_1_9_va.lean",
+      "export": "BipolarUniversality.thm_1_9_va",
+      "split_policy": {
+        "source_group": "paper.thm_1_9",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "c944beb5e7a86fb428d96d4d5b2a12b54d0b0257cd6bfe37f8fde06f538aa30b",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/dL.lean",
+          "sha256": "4959d7521be72f1fad0e1abcd2afc8e219d61ac777267b64ac4ff13f2225ae06"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/dS.lean",
+          "sha256": "2d0bcf7616ccb172bd7c31680fef4ecb1f3c3c708818e3f3b9ab126cebfcf982"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/gammaOf.lean",
+          "sha256": "465657c67777bbbab64dfd5a97be83c26a595e396a29407a62dc4682382cbd5b"
+        }
+      ],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.thm_1_9_va",
+        "export": "BipolarUniversality.Internal.thm_1_9_va"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "79139eef8c2a8ea05281fecbeaa0c76f296c173a1d434449527d5d240e59cb78",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.thm_1_9_vb.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L473-513"
+      },
+      "contract": {
+        "id": "paper.thm_1_9_vb",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/thm_1_9_vb.lean",
+      "export": "BipolarUniversality.thm_1_9_vb",
+      "split_policy": {
+        "source_group": "paper.thm_1_9",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "a9315b4bbd4da4a5bb39eb6810c0adfa22706cda121b232cf5139d4991acfcbc",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/dL.lean",
+          "sha256": "4959d7521be72f1fad0e1abcd2afc8e219d61ac777267b64ac4ff13f2225ae06"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/dS.lean",
+          "sha256": "2d0bcf7616ccb172bd7c31680fef4ecb1f3c3c708818e3f3b9ab126cebfcf982"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/gammaOf.lean",
+          "sha256": "465657c67777bbbab64dfd5a97be83c26a595e396a29407a62dc4682382cbd5b"
+        }
+      ],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.thm_1_9_vb",
+        "export": "BipolarUniversality.Internal.thm_1_9_vb"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "787b0b0333d7bfad8188ec3800eb79c1e1d6f38b34fefe3f7a717282ceef25fa",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "thm.thm_1_9_vb_centered.v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "Ewain Gwynne",
+        "approved_at": "2026-12-07",
+        "approval_ref": "review/approvals/M1-M2.md (probe bundle sha256 ac002e5161e0d131cffed9032c580effa13a5ebc58dacc0d98dba8977cf86029); review/approvals/M2-review-A.md; review/approvals/M2-review-B.md; ERRATA.md R4",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "paper.txt sha256:fbd4099534a932fe2a9be66c1766799c4baa519cb550ca01bf2256fe7ea526e0",
+        "range": "paper.txt:L509-513"
+      },
+      "contract": {
+        "id": "paper.thm_1_9_vb_centered",
+        "version": "1"
+      },
+      "path": "BipolarUniversality/Frozen/Anchors/thm_1_9_vb_centered.lean",
+      "export": "BipolarUniversality.thm_1_9_vb_centered",
+      "split_policy": {
+        "source_group": "paper.thm_1_9",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "ERRATA.md R1–R4, AUTO-1…AUTO-13"
+      },
+      "abi_sha256": "703e31ed8c81e4fbe341758e0d38a069decdc49d2049e48f75ec8ae692dfa453",
+      "definition_closure": [
+        {
+          "path": "BipolarUniversality/Frozen/Defs/dL.lean",
+          "sha256": "4959d7521be72f1fad0e1abcd2afc8e219d61ac777267b64ac4ff13f2225ae06"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/dS.lean",
+          "sha256": "2d0bcf7616ccb172bd7c31680fef4ecb1f3c3c708818e3f3b9ab126cebfcf982"
+        },
+        {
+          "path": "BipolarUniversality/Frozen/Defs/gammaOf.lean",
+          "sha256": "465657c67777bbbab64dfd5a97be83c26a595e396a29407a62dc4682382cbd5b"
+        }
+      ],
+      "implementation": {
+        "module": "BipolarUniversality.Internal.Anchors.thm_1_9_vb_centered",
+        "export": "BipolarUniversality.Internal.thm_1_9_vb_centered"
+      },
+      "state": "DRAFT_SORRY",
+      "prefix_sha256": "890e546ec292e5961bba54303b1f0fc71bd32f2d7c419f8ccad83976bfbfbdc2",
+      "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    }
+  ]
+}
