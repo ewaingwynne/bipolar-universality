@@ -41,4 +41,5 @@ FCLT), D-D (§7 port from DLQG1, est. 13–20k lines), §8. Author items queue: 
 - 2026-12-08: Lemma 6.3 proved (map side via busemann cut vertices, SLLN on truncations, ratio argument); sealed Prop 2.3 (39/48 theorem anchors sealed).
 - 2026-12-08: sealed Thm 1.9 (va) (Lemma 5.9 via DLQG1 Karamata, AUTO-17) and Thm 1.6 LDP (conditional helper + `thm_1_9_va`) (41/48 theorem anchors sealed).
 - 2026-12-08: sealed Thm 1.9 (vb), Thm 1.9 (vb, centered) (Lemmas 6.11, 6.12) and Thm 1.6 SDP (44/48 theorem anchors sealed; only §7 Cors 1.11, 1.12, 1.13, 7.3 remain).
-  Running: §7 wave 1 cell basics + walk estimates (brief S7-Z1T, Sonnet); §7 Busemann sup-tightness + SDP regularity (brief S7-C12, Sonnet). §7 plan: section7-design.md §4.1 (~16k lines, waves 1–6).
+- 2026-12-08: §7 wave 1 landed (cell embeddings + distance monotonicity, boundary lists/lengths, ladder/hitting tails, tightness, maximal bounds); literal "all cell vertices reachable from x₀" is false, replaced in S7-Z2.
+  Running: §7 wave 2 reachability + live index + boundary times (brief S7-Z2R, Sonnet); §7 Busemann sup-tightness + SDP regularity (brief S7-C12, Sonnet). §7 plan: section7-design.md §4.1 (~16k lines, waves 1–6).
