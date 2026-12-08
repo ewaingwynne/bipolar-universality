@@ -1972,7 +1972,7 @@
         "module": "BipolarUniversality.Internal.Anchors.cor_1_12",
         "export": "BipolarUniversality.Internal.cor_1_12"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "bba625b4a6e1f1ab54e27909301f391669770d7363a8d359efc3e1f3466fab27",
       "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
       "draft_allowlist": {
