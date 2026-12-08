@@ -2928,12 +2928,12 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: prop:5.2, eq:5.9, eq:1.10
+DEPS: prop:5.2, eq:5.9, eq:1.10#gamma-exists
 ROUTES: -
 ROUTE_FOR: -
 EDGE: prop:5.2 | source/paper.txt#use-site@L3345-L3346 | theta = arg(lambda) with lambda in {lambda_+,lambda_-}
 EDGE: eq:5.9 | source/paper.txt#use-site@L3345-L3350 | theta_pm = +-arccos(rho)
-EDGE: eq:1.10 | source/paper.txt#use-site@L3347-L3350 | rho=-cos(gamma^2 pi/4)
+EDGE: eq:1.10#gamma-exists | source/paper.txt#use-site@L3347-L3350 | rho=-cos(gamma^2 pi/4)
 TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: extractor-C/sonnet
 REVIEWER: -
@@ -2987,14 +2987,14 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: prop:2.1#eps-delta-asymptotics, prop:2.1#exclude-theta-minus, prop:2.1#theta-value, eq:1.13, eq:2.1, eq:5.18#GH-extension
+DEPS: prop:2.1#eps-delta-asymptotics, prop:2.1#exclude-theta-minus, prop:2.1#theta-value, def:dL, def:laplacePsi, eq:5.18#GH-extension
 ROUTES: -
 ROUTE_FOR: -
 EDGE: prop:2.1#eps-delta-asymptotics | source/paper.txt#use-site@L3324-L3343 | (5.39),(5.40) give Psi=1-eps(iy) and Phi=1-delta(iy) asymptotics
 EDGE: prop:2.1#exclude-theta-minus | source/paper.txt#use-site@L3351-L3353 | only theta=theta_+ is admissible
 EDGE: prop:2.1#theta-value | source/paper.txt#use-site@L3345-L3350 | theta_+/pi=1-gamma^2/4=d_L/2
-EDGE: eq:1.13 | source/paper.txt#use-site@L3345-L3350 | d_L=2-gamma^2/2 so d_L/2=1-gamma^2/4
-EDGE: eq:2.1 | source/paper.txt#use-site@L3304-L3305 | Psi(y)=G(iy), Phi(y)=H(iy)
+EDGE: def:dL | source/paper.txt#use-site@L3345-L3350 | d_L=2-gamma^2/2 so d_L/2=1-gamma^2/4
+EDGE: def:laplacePsi | source/paper.txt#use-site@L3304-L3305 | Psi(y)=G(iy), Phi(y)=H(iy)
 EDGE: eq:5.18#GH-extension | source/paper.txt#use-site@L3304-L3308 | Psi(y)=1-eps(iy), Phi(y)=1-delta(iy)
 TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: extractor-C/sonnet
@@ -3129,14 +3129,14 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: lem:5.9, prop:2.1, eq:1.13, prop:1.7.iii, eq:2.1
+DEPS: lem:5.9, prop:2.1, def:dL, prop:1.7.iii, def:laplacePsi
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:5.9 | source/paper.txt#use-site@L3376-L3378 | apply with Z=-(X(1)-X(0)), C=c_ell, nu=d_L/2
 EDGE: prop:2.1 | source/paper.txt#use-site@L3376-L3378 | the Laplace expansion (2.2) of Psi(y)=E[e^{-yZ}]
-EDGE: eq:1.13 | source/paper.txt#use-site@L3376-L3378 | d_L=2-gamma^2/2 so nu=d_L/2 in (1/2,1) subset (0,1)
+EDGE: def:dL | source/paper.txt#use-site@L3376-L3378 | d_L=2-gamma^2/2 so nu=d_L/2 in (1/2,1) subset (0,1)
 EDGE: prop:1.7.iii | source/paper.txt#use-site@L3376-L3378 | Z=-(X(1)-X(0)) in Z>=1, non-negative integer valued
-EDGE: eq:2.1 | source/paper.txt#use-site@L3376-L3378 | Psi(y)=G(iy)=E[e^{-yZ}]
+EDGE: def:laplacePsi | source/paper.txt#use-site@L3376-L3378 | Psi(y)=G(iy)=E[e^{-yZ}]
 TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: extractor-C/sonnet
 REVIEWER: -
@@ -3160,14 +3160,14 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: lem:5.9, prop:2.1, prop:4.2.iii, thm:1.9.va#eq1.14, eq:2.1
+DEPS: lem:5.9, prop:2.1, prop:4.2.iii, thm:1.9.va#eq1.14, def:laplacePsi
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:5.9 | source/paper.txt#use-site@L3383-L3385 | apply to Z=-(Y(1)-Y(0)) with C=(sigma_R/sigma_L)c_ell, nu=d_L/2
 EDGE: prop:2.1 | source/paper.txt#use-site@L3383-L3385 | the Laplace expansion (2.3) of Phi(y)=E[e^{-yZ}]
 EDGE: prop:4.2.iii | source/paper.txt#use-site@L3383-L3385 | Y(1)-Y(0) <= -1 in the LDP case, so Z in Z>=1
 EDGE: thm:1.9.va#eq1.14 | source/paper.txt#use-site@L3383-L3385 | same constant relation c_L=c_ell/Gamma(1-d_L/2)
-EDGE: eq:2.1 | source/paper.txt#use-site@L3383-L3385 | Phi(y)=H(iy)=E[e^{-yZ}]
+EDGE: def:laplacePsi | source/paper.txt#use-site@L3383-L3385 | Phi(y)=H(iy)=E[e^{-yZ}]
 TOPOLOGY_STATUS: PROPOSED
 EXTRACTOR: extractor-C/sonnet
 REVIEWER: -
