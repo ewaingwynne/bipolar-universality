@@ -3,9 +3,22 @@ Universality of directed distances in bipolar-oriented planar maps: a Lean forma
 -/
 module
 
+public import Mathlib
+public import BipolarUniversality.Internal.FuncEq.Prop43
+
 /-!
 # Provider for `BipolarUniversality.prop_4_3_sdp`
 
-Implementation module for the frozen anchor `BipolarUniversality/Frozen/Anchors/prop_4_3_sdp.lean`.
-Quarantined while that anchor is `DRAFT_SORRY`: only the anchor itself may import it.
+Implementation module for the frozen anchor `BipolarUniversality/Frozen/Anchors/prop_4_3_sdp.lean`: the proof
+`BipolarUniversality.FuncEq.prop_4_3_sdp_proof` (first-step decomposition of X(1) - Y(1), Props 4.5/4.6 on the east
+branch, then division by G H near 0; `Internal/FuncEq/Prop43.lean`).
 -/
+
+public section
+
+namespace BipolarUniversality.Internal
+
+theorem prop_4_3_sdp : type_of% @BipolarUniversality.FuncEq.prop_4_3_sdp_proof :=
+  @BipolarUniversality.FuncEq.prop_4_3_sdp_proof
+
+end BipolarUniversality.Internal

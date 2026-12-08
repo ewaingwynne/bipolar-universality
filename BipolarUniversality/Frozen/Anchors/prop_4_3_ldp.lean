@@ -52,7 +52,7 @@ theorem prop_4_3_ldp (W : Weights) (X : (ℤ → Step) → ℤ → ℤ) (hX : Me
         (starRingEnd ℂ (charFunG W XDPKind.ldp X (t : ℂ))) ^ st.vec.2 *
           (charFunH W XDPKind.ldp Y (t : ℂ)) ^ (-st.vec.1) = 1 :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact BipolarUniversality.Internal.prop_4_3_ldp W X hX hBX Y hY hBY
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 
