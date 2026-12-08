@@ -38,7 +38,7 @@ theorem example_baxter :
       (∀ x y : ℕ, W.nuMass (Step.face x y) = (1 / 2 : ℝ≥0∞) ^ (x + y + 3)) ∧
       W.rho = -1 / 2 ∧ gammaOf W = Real.sqrt (4 / 3) :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact BipolarUniversality.Internal.example_baxter
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

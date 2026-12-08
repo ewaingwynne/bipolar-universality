@@ -40,7 +40,7 @@ theorem example_kangulation (k : ℕ) (hk : 3 ≤ k) :
         if x + y = k - 2 then 2 / ((k : ℝ≥0∞) * ((k - 1 : ℕ) : ℝ≥0∞)) else 0) ∧
       W.rho = -1 / 2 ∧ gammaOf W = Real.sqrt (4 / 3) :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact BipolarUniversality.Internal.example_kangulation k hk
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

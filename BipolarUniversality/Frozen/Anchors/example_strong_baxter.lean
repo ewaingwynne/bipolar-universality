@@ -45,7 +45,7 @@ theorem example_strong_baxter :
         W.rho = -((1 - q) / 2) ∧
         gammaOf W = Real.sqrt (4 / Real.pi * Real.arccos ((1 - q) / 2)) :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact BipolarUniversality.Internal.example_strong_baxter
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 
