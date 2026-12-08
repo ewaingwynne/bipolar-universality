@@ -14,22 +14,17 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "source/paper.txt"
-FIRST, LAST = 80, 3479  # §1 through Appendix B; the references start at L3480
-# (slice, first line, last line); Appendix A belongs to slice B, Appendix B to slice C
-SLICES = [("A", 80, 841), ("B", 842, 1368), ("C", 1369, 2030), ("D", 2031, 2540), ("E", 2541, 3143),
-          ("B", 3144, 3345), ("C", 3346, 3479)]
-EXCLUDED_RANGES = [(80, 101, "§1.1 overview (exposition; ruling R2)"),
-                   (119, 172, "§1.1 overview, results of [BG25]/[BGW26a/b] (exposition; R2)"),
-                   (263, 287, "LQG universality heuristics, (1.10) and [DG20] (exposition; R2)"),
-                   (416, 436, "proof-idea paragraphs after Thm 1.7 (announcements; R2)"),
-                   (488, 507, "proof-idea paragraph after Prop 1.8 (announcement; R2)"),
-                   (686, 696, "Remark 2.4 second paragraph: omitted-proof claim (ruling R2)"),
-                   (943, 946, "Remark 2.12 (comparison with [BG25]; R2)"),
-                   (1534, 1539, "naming remark and unproved expectation after Def 3.1 (R2)"),
-                   (1571, 1581, "Remark 3.4 (continuum heuristics; R2)"),
-                   (2073, 2080, "Remark 4.0 (remark on assumptions; R2)"),
-                   (3292, 3301, "Remark A.2 (alternative approach; R2)")]
-
+FIRST, LAST = 104, 5764  # §1 through Appendix B; the references start at L5765
+# (slice, first line, last line); Appendix A belongs to slice C, Appendix B to slice A
+SLICES = [("A", 104, 1552), ("B", 1553, 2373), ("C", 2374, 3536), ("D", 3537, 4569), ("E", 4570, 5222),
+          ("C", 5223, 5733), ("A", 5734, 5764)]
+EXCLUDED_RANGES = [(104, 199, "§1 opening overview (exposition; ruling R2)"),
+                   (460, 468, "Remark 1.8 (comparison with [BG25]; ruling R2)"),
+                   (594, 599, "edge-count remark after Cor 1.11 (ruling R2)"),
+                   (945, 1033, "§1.6 directed γ-LQG metric, Conjectures 1.15-1.17 (ruling R2)"),
+                   (1698, 1707, "Remark 4.4 (ruling R2)"),
+                   (2350, 2357, "Remark 4.9 (ruling R2)"),
+                   (5198, 5222, "Remark 8.3 (causal maps; ruling R2)")]
 
 def slice_of(n):
     for s, a, b in SLICES:
