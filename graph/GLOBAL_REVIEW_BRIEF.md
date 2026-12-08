@@ -39,7 +39,7 @@ Do NOT read `BipolarUniversality/Internal/`, `BipolarUniversality/Infrastructure
 5. **Records no fresh agent has reviewed.** Review, with the full slice-review checklist of `graph/REVIEWER_BRIEF.md`:
    - every record whose `TOPOLOGY_STATUS`/`COVERAGE_STATUS` is `PROPOSED` (its `EXTRACTOR` is a slice reviewer
      `reviewer-<S>/sonnet` or `orchestrator/merge`);
-   - the records the orchestrator changed after their slice review, listed in `graph/GLOBAL_REVIEW_NOTES.md` (AUTO-17).
+   - the records the orchestrator changed after their slice review, listed in `graph/GLOBAL_REVIEW_NOTES.md`.
    For every route, and every re-route-only step, decide whether its DEPS prove its owner's statement as printed. A route
    that proves less than its owner, or uses an ingredient that is not a DEP, is a FAIL. The slice reviews found this defect
    three times.
