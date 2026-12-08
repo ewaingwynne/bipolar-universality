@@ -3044,7 +3044,7 @@
         "module": "BipolarUniversality.Internal.Anchors.prop_1_14",
         "export": "BipolarUniversality.Internal.prop_1_14"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "8da9863b3330a8f9f8de1f29e0d8a95120f9ebc391800752182e8702288e644b",
       "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
       "draft_allowlist": {
