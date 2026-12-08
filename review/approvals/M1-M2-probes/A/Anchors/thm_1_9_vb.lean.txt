@@ -1,0 +1,51 @@
+module
+
+public import BipolarBusemann.Frozen.Walk.Weights_lawZ
+public import BipolarBusemann.Frozen.Walk.instMeasurableSpaceStep
+public import BipolarBusemann.Frozen.Geodesic.XDPKind
+public import BipolarBusemann.Frozen.Infinite.shiftSeq
+public import BipolarBusemann.Frozen.Infinite.xk
+public import BipolarBusemann.Frozen.Infinite.yVtx
+public import BipolarBusemann.Frozen.Infinite.zVtx
+public import BipolarBusemann.Frozen.Busemann.BusemannAlong
+public import BipolarBusemann.Frozen.Busemann.BusemannExistsAlong
+public import BipolarBusemann.Frozen.Walk.Weights_nuMass
+public import BipolarBusemann.Frozen.Diffusive.Weights_rho
+public import BipolarBusemann.Frozen.Diffusive.Weights_sigmaL
+public import BipolarBusemann.Frozen.Diffusive.Weights_sigmaR
+public import BipolarUniversality.Frozen.Defs.gammaOf
+public import BipolarUniversality.Frozen.Defs.dL
+public import BipolarUniversality.Frozen.Defs.dS
+public import Mathlib
+
+/-!
+# Theorem 1.9 (vb): tail estimates for the SDP Busemann function
+
+`paper.txt:L473-513`, PDF p. 9 (Theorem 1.9 (vb), (1.18)-(1.21); AUTO-7).  Let XDP = SDP and let `𝒳` be the Busemann function of Proposition 1.5.  There is a constant `c_S > 0` such that as `k → ∞`: `P(𝒳(1) - 𝒳(0) > k) = c_S k^{-d_S/2} + o(k^{-d_S/2})` (1.18), `P(𝒳(0) - 𝒳(-1) > k) = c_S^+ k^{-d_S/2} + o(k^{-d_S/2})` (1.19), `P(𝒳(0) - 𝒳(-1) < -k) = c_S^- k^{-d_S/2} + o(k^{-d_S/2})` (1.20), where `c_S^+ = -ρ c_S σ_L σ_R / ν(1,-1)` and `c_S^- = c_S σ_L σ_R / (2 ν(1,-1))` (1.21) (substituted below).
+The last sentence of the theorem (both expectations vanish) is the separate anchor `thm_1_9_vb_centered` (no shared witness).
+-/
+
+@[expose] public section
+
+namespace BipolarUniversality
+
+open BipolarBusemann MeasureTheory Filter Asymptotics
+open scoped Topology
+
+/-- Theorem 1.9 (vb): for every measurable version `X` of the SDP Busemann function there is `c_S > 0` with (1.18)-(1.20),
+the constants `c_S^±` of (1.21) being substituted. -/
+theorem thm_1_9_vb (W : Weights) (X : (ℤ → Step) → ℤ → ℤ) (hX : Measurable X)
+    (hB : ∀ᵐ ξ ∂W.lawZ, BusemannAlong XDPKind.sdp Set.univ (Set.mem_univ 0) (shiftSeq ξ 0)
+      (xk (shiftSeq ξ 0)) (fun k => X ξ k.1)) :
+    ∃ cS : ℝ, 0 < cS ∧
+      ((fun k : ℝ => W.lawZ.real {ξ | k < ((X ξ 1 - X ξ 0 : ℤ) : ℝ)} -
+          cS * k ^ (-(dS (gammaOf W) / 2))) =o[atTop] fun k : ℝ => k ^ (-(dS (gammaOf W) / 2))) ∧
+      ((fun k : ℝ => W.lawZ.real {ξ | k < ((X ξ 0 - X ξ (-1) : ℤ) : ℝ)} -
+          (cS * (-W.rho * W.sigmaL * W.sigmaR / (W.nuMass Step.east).toReal)) * k ^ (-(dS (gammaOf W) / 2))) =o[atTop]
+        fun k : ℝ => k ^ (-(dS (gammaOf W) / 2))) ∧
+      ((fun k : ℝ => W.lawZ.real {ξ | ((X ξ 0 - X ξ (-1) : ℤ) : ℝ) < -k} -
+          (cS * (W.sigmaL * W.sigmaR / (2 * (W.nuMass Step.east).toReal))) * k ^ (-(dS (gammaOf W) / 2))) =o[atTop]
+        fun k : ℝ => k ^ (-(dS (gammaOf W) / 2))) := by
+  sorry
+
+end BipolarUniversality

@@ -1,0 +1,24 @@
+module
+
+public import Mathlib
+public import BipolarUniversality.Frozen.Defs.uTiltedLaw
+
+/-!
+# Definition 7.2 defines a probability law
+
+`paper.txt:L4739-4764`, PDF p. 75.
+-/
+
+@[expose] public section
+
+namespace BipolarUniversality
+
+open BipolarBusemann MeasureTheory ProbabilityTheory
+open scoped ENNReal NNReal
+
+/-- The law (7.7) is a probability measure on marked maps for every `r ≥ 1`. -/
+theorem def_7_2_prob (W : Weights) (r : ℕ) (hr : 1 ≤ r) :
+    IsProbabilityMeasure (uTiltedLaw W r) := by
+  sorry
+
+end BipolarUniversality

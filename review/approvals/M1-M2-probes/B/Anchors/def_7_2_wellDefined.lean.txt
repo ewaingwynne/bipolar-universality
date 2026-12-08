@@ -1,0 +1,25 @@
+module
+
+public import Mathlib
+public import BipolarUniversality.Frozen.Defs.uTiltedTotal
+
+/-!
+# Definition 7.2 is well defined
+
+`paper.txt:L4752-4764`, PDF p. 75: "`C_r > 0` is the normalizing constant" and "the above definition is well defined,
+in the sense that `C_r`, the unnormalized total mass, is finite".
+-/
+
+@[expose] public section
+
+namespace BipolarUniversality
+
+open BipolarBusemann MeasureTheory ProbabilityTheory
+open scoped ENNReal NNReal
+
+/-- Definition 7.2 is well defined: `0 < C_r < ∞` for every `r ≥ 1`. -/
+theorem def_7_2_wellDefined (W : Weights) (r : ℕ) (hr : 1 ≤ r) :
+    0 < uTiltedTotal W r ∧ uTiltedTotal W r < ⊤ := by
+  sorry
+
+end BipolarUniversality

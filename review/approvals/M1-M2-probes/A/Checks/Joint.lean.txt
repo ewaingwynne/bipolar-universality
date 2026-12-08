@@ -1,0 +1,102 @@
+module
+
+public import BipolarUniversality.Frozen.Defs.EEvent
+public import BipolarUniversality.Frozen.Defs.FacesIn
+public import BipolarUniversality.Frozen.Defs.IsNegStableSubordinatorLaw
+public import BipolarUniversality.Frozen.Defs.IsSpectrallyPositiveStableLaw
+public import BipolarUniversality.Frozen.Defs.IsStrictStableLaw
+public import BipolarUniversality.Frozen.Defs.LevyPartitionLaw
+public import BipolarUniversality.Frozen.Defs.busemannScalingPath
+public import BipolarUniversality.Frozen.Defs.charFunG
+public import BipolarUniversality.Frozen.Defs.charFunH
+public import BipolarUniversality.Frozen.Defs.dL
+public import BipolarUniversality.Frozen.Defs.dS
+public import BipolarUniversality.Frozen.Defs.gammaOf
+public import BipolarUniversality.Frozen.Defs.halfDiskOpen
+public import BipolarUniversality.Frozen.Defs.halfDiskPunctured
+public import BipolarUniversality.Frozen.Defs.instIsProbabilityMeasureLawZ
+public import BipolarUniversality.Frozen.Defs.laplacePhi
+public import BipolarUniversality.Frozen.Defs.laplacePsi
+public import BipolarUniversality.Frozen.Defs.rhoOfGamma
+public import BipolarUniversality.Frozen.Defs.skL
+public import BipolarUniversality.Frozen.Defs.skS
+public import BipolarUniversality.Frozen.Defs.stableExponent
+public import BipolarUniversality.Frozen.Defs.tauNeg
+public import BipolarUniversality.Frozen.Defs.weightRepJ
+public import BipolarUniversality.Frozen.Anchors.cor_4_8
+public import BipolarUniversality.Frozen.Anchors.example_baxter
+public import BipolarUniversality.Frozen.Anchors.example_kangulation
+public import BipolarUniversality.Frozen.Anchors.example_poset_edges
+public import BipolarUniversality.Frozen.Anchors.example_poset_vertices
+public import BipolarUniversality.Frozen.Anchors.example_schnyder
+public import BipolarUniversality.Frozen.Anchors.example_strong_baxter
+public import BipolarUniversality.Frozen.Anchors.example_triangulation
+public import BipolarUniversality.Frozen.Anchors.lemma_3_5
+public import BipolarUniversality.Frozen.Anchors.prop_1_5
+public import BipolarUniversality.Frozen.Anchors.prop_1_7_i
+public import BipolarUniversality.Frozen.Anchors.prop_1_7_ii
+public import BipolarUniversality.Frozen.Anchors.prop_1_7_iii
+public import BipolarUniversality.Frozen.Anchors.prop_1_7_iv
+public import BipolarUniversality.Frozen.Anchors.prop_2_1
+public import BipolarUniversality.Frozen.Anchors.prop_2_3
+public import BipolarUniversality.Frozen.Anchors.prop_4_2_exists_y
+public import BipolarUniversality.Frozen.Anchors.prop_4_2_exists_z
+public import BipolarUniversality.Frozen.Anchors.prop_4_2_i
+public import BipolarUniversality.Frozen.Anchors.prop_4_2_ii
+public import BipolarUniversality.Frozen.Anchors.prop_4_2_iii
+public import BipolarUniversality.Frozen.Anchors.prop_4_2_iv
+public import BipolarUniversality.Frozen.Anchors.prop_4_2_law_z
+public import BipolarUniversality.Frozen.Anchors.prop_4_2_v
+public import BipolarUniversality.Frozen.Anchors.prop_4_3_ldp
+public import BipolarUniversality.Frozen.Anchors.prop_4_3_sdp
+public import BipolarUniversality.Frozen.Anchors.prop_4_5
+public import BipolarUniversality.Frozen.Anchors.prop_4_6
+public import BipolarUniversality.Frozen.Anchors.prop_4_7
+public import BipolarUniversality.Frozen.Anchors.prop_5_7_extension
+public import BipolarUniversality.Frozen.Anchors.prop_5_7_gradient
+public import BipolarUniversality.Frozen.Anchors.thm_1_6_ldp
+public import BipolarUniversality.Frozen.Anchors.thm_1_6_sdp
+public import BipolarUniversality.Frozen.Anchors.thm_1_9_va
+public import BipolarUniversality.Frozen.Anchors.thm_1_9_vb
+public import BipolarUniversality.Frozen.Anchors.thm_1_9_vb_centered
+
+/-! Joint elaboration of all probe declarations (part A). -/
+
+public section
+
+#check @BipolarUniversality.cor_4_8
+#check @BipolarUniversality.example_baxter
+#check @BipolarUniversality.example_kangulation
+#check @BipolarUniversality.example_poset_edges
+#check @BipolarUniversality.example_poset_vertices
+#check @BipolarUniversality.example_schnyder
+#check @BipolarUniversality.example_strong_baxter
+#check @BipolarUniversality.example_triangulation
+#check @BipolarUniversality.lemma_3_5
+#check @BipolarUniversality.prop_1_5
+#check @BipolarUniversality.prop_1_7_i
+#check @BipolarUniversality.prop_1_7_ii
+#check @BipolarUniversality.prop_1_7_iii
+#check @BipolarUniversality.prop_1_7_iv
+#check @BipolarUniversality.prop_2_1
+#check @BipolarUniversality.prop_2_3
+#check @BipolarUniversality.prop_4_2_exists_y
+#check @BipolarUniversality.prop_4_2_exists_z
+#check @BipolarUniversality.prop_4_2_i
+#check @BipolarUniversality.prop_4_2_ii
+#check @BipolarUniversality.prop_4_2_iii
+#check @BipolarUniversality.prop_4_2_iv
+#check @BipolarUniversality.prop_4_2_law_z
+#check @BipolarUniversality.prop_4_2_v
+#check @BipolarUniversality.prop_4_3_ldp
+#check @BipolarUniversality.prop_4_3_sdp
+#check @BipolarUniversality.prop_4_5
+#check @BipolarUniversality.prop_4_6
+#check @BipolarUniversality.prop_4_7
+#check @BipolarUniversality.prop_5_7_extension
+#check @BipolarUniversality.prop_5_7_gradient
+#check @BipolarUniversality.thm_1_6_ldp
+#check @BipolarUniversality.thm_1_6_sdp
+#check @BipolarUniversality.thm_1_9_va
+#check @BipolarUniversality.thm_1_9_vb
+#check @BipolarUniversality.thm_1_9_vb_centered

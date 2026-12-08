@@ -1,0 +1,55 @@
+module
+
+public import BipolarUniversality.Frozen.Anchors.prop_1_5
+public import BipolarUniversality.Frozen.Anchors.prop_1_7_i
+public import BipolarUniversality.Frozen.Anchors.prop_1_7_ii
+public import BipolarUniversality.Frozen.Anchors.prop_1_7_iii
+public import BipolarUniversality.Frozen.Anchors.prop_1_7_iv
+public import BipolarUniversality.Frozen.Anchors.prop_4_2_exists_y
+public import BipolarUniversality.Frozen.Anchors.prop_4_2_i
+public import BipolarUniversality.Frozen.Anchors.prop_4_2_ii
+public import BipolarUniversality.Frozen.Anchors.prop_4_2_iii
+public import BipolarUniversality.Frozen.Anchors.prop_4_2_iv
+public import BipolarUniversality.Frozen.Anchors.prop_4_2_v
+public import BipolarUniversality.Frozen.Anchors.prop_4_2_exists_z
+public import BipolarUniversality.Frozen.Anchors.prop_4_2_law_z
+public import BipolarUniversality.Frozen.Anchors.prop_4_7
+public import BipolarBusemann.Frozen.Anchors.thm_1_6
+public import BipolarBusemann.Frozen.Anchors.thm_1_7_i
+public import BipolarBusemann.Frozen.Anchors.thm_1_7_ii
+public import BipolarBusemann.Frozen.Anchors.thm_1_7_iii
+public import BipolarBusemann.Frozen.Anchors.thm_1_7_iv
+public import BipolarBusemann.Frozen.Anchors.prop_1_8_exists_y
+public import BipolarBusemann.Frozen.Anchors.prop_1_8_i
+public import BipolarBusemann.Frozen.Anchors.prop_1_8_ii
+public import BipolarBusemann.Frozen.Anchors.prop_1_8_iii
+public import BipolarBusemann.Frozen.Anchors.prop_1_8_iv
+public import BipolarBusemann.Frozen.Anchors.prop_1_8_v
+public import BipolarBusemann.Frozen.Anchors.prop_1_8_exists_z
+public import BipolarBusemann.Frozen.Anchors.prop_1_8_law_z
+public import BipolarBusemann.Frozen.Anchors.prop_3_7
+public import BipolarBusemann.Internal.Section4.Lemma45Done2
+
+/-! Check (scratch): each re-export anchor is provable from the dependency by `exact`, i.e. the statements agree
+(the sealed proofs will be exactly these terms). -/
+
+public section
+
+open BipolarBusemann
+
+example : type_of% @BipolarUniversality.prop_1_5 := @BipolarBusemann.thm_1_6
+example : type_of% @BipolarUniversality.prop_1_7_i := @BipolarBusemann.thm_1_7_i
+example : type_of% @BipolarUniversality.prop_1_7_ii := @BipolarBusemann.thm_1_7_ii
+example : type_of% @BipolarUniversality.prop_1_7_iii := @BipolarBusemann.thm_1_7_iii
+example : type_of% @BipolarUniversality.prop_1_7_iv := @BipolarBusemann.thm_1_7_iv
+example : type_of% @BipolarUniversality.prop_4_2_exists_y := @BipolarBusemann.prop_1_8_exists_y
+example : type_of% @BipolarUniversality.prop_4_2_i := @BipolarBusemann.prop_1_8_i
+example : type_of% @BipolarUniversality.prop_4_2_ii := @BipolarBusemann.prop_1_8_ii
+example : type_of% @BipolarUniversality.prop_4_2_iii := @BipolarBusemann.prop_1_8_iii
+example : type_of% @BipolarUniversality.prop_4_2_iv := @BipolarBusemann.prop_1_8_iv
+example : type_of% @BipolarUniversality.prop_4_2_v := @BipolarBusemann.prop_1_8_v
+example : type_of% @BipolarUniversality.prop_4_2_exists_z := @BipolarBusemann.prop_1_8_exists_z
+example : type_of% @BipolarUniversality.prop_4_2_law_z := @BipolarBusemann.prop_1_8_law_z
+example : type_of% @BipolarUniversality.prop_4_7 := fun W xdp k =>
+  ⟨(BipolarBusemann.Internal.Section4.lemma45 W xdp true k).1,
+   (BipolarBusemann.Internal.Section4.lemma45 W xdp true k).2.1⟩

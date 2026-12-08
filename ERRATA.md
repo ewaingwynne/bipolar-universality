@@ -21,6 +21,15 @@ Rulings (`R-n`) are author decisions. `AUTO-n` are orchestrator decisions under 
 - **R3 (2026-12-07, Q3).** PDF only; no TeX source.
 - **Defaults (no veto):** reuse of the bipolar-busemann surface and sealed results through the Lake
   dependency; no externals; approval policy of PLAN.md §10.
+- **R4 (2026-12-07, packet M1-M2, `review/approvals/M1-M2.md`).** All defaults accepted. P1: Thm 1.6 conventions
+  (right-continuous reversal for negative times, whole-line càdlàg space with local J₁, stable laws via the
+  characteristic exponent with footnote-8 skewness, ∃ scales). P2: §7/§8 modeling (`StageVtx`, Def 3.2 boundary reading
+  with x₁ included in "right of λ₀", `DiagWeights`, Prop 1.14 form). P3: freeze every new anchor exactly as in
+  `review/approvals/M2-surface-A.md` and `M2-surface-B.md` (probe trees `.lake/probes/surface{,B}/`), plus
+  `def_7_2_prob` (AUTO companion).
+- **AUTO-13 (2026-12-07, M2).** Re-export anchors (Props 1.5, 1.7, 4.2, 4.7) and Prop 5.7 (a)/(b) are sealed at freeze
+  with `by exact` providers; the Lemma 5.1/6.1 infrastructure (`Infrastructure/CharFun`) is stated for an abstract pmf
+  on ℤ × ℤ, with the `Weights.nu` wrapper left to the §5/§6 packets.
 
 ## AUTO decisions
 
