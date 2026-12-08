@@ -38,4 +38,5 @@ FCLT), D-D (§7 port from DLQG1, est. 13–20k lines), §8. Author items queue: 
 - 2026-12-08: Lemma 5.3 reduced to one planar statement (`APathBound`, via busemann's mirror coupling `Psi` + time reversal; `lemma_5_3_bound_of_aPathBound`). Two Sonnet attempts stalled on the window lemma; escalated to Fable (brief L53c).
 - 2026-12-08: §6 analytic chain landed (`Internal/Sec6/`, `Infrastructure/Sec6Aux/`, 2k lines): `prop_2_3_of_zero_means` (Prop 2.3 from the zero means of Lemma 6.3; binders and conclusion verbatim, plus four explicit integrability/mean hypotheses).
 - 2026-12-08: Lemma 5.3 proved (Fable, `Internal/Lemma53/`: the window bound gives path length ≤ τ′, so UR is not needed); sealed Prop 2.1 (38/48 theorem anchors sealed).
-  Running: Lemma 6.3 zero means (brief S6-B, Sonnet); Thm 1.9 (va) (brief S5-B, Sonnet).
+- 2026-12-08: Lemma 6.3 proved (map side via busemann cut vertices, SLLN on truncations, ratio argument); sealed Prop 2.3 (39/48 theorem anchors sealed).
+  Running: Thm 1.9 (va) (brief S5-B, Sonnet); Thm 1.9 (vb) (brief S6-C, Sonnet).

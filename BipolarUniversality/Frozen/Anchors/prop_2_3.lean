@@ -53,7 +53,7 @@ theorem prop_2_3 (W : Weights) (X : (ℤ → Step) → ℤ → ℤ) (hX : Measur
           (1 + (((W.sigmaR / W.sigmaL) * cs * y ^ (dS (gammaOf W) / 2) : ℝ) : ℂ))) =o[𝓝[>] 0]
         fun y : ℝ => y ^ (dS (gammaOf W) / 2)) :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact BipolarUniversality.Internal.prop_2_3 W X hX hBX Y hY hBY
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 
