@@ -736,7 +736,7 @@ REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: AUTO-6: two routes (paper abstract logarithms; explicit branch). Consumers (Lemma 6.6, T1, T2, Props 6.8, 6.9) that use the bounds (A.10) of Lemma A.8 cite lem:A.8 directly, as the paper does; for the explicit branch these bounds transfer because the two logarithms differ by a constant in 2 pi i Z. Lzeta_p, Lzeta_r defined in (6.10)-(6.11).
+NOTE: AUTO-6: two routes (paper abstract logarithms; explicit branch). Consumers (Lemma 6.6, T1, T2, Props 6.8, 6.9) that use the bounds (A.10) of Lemma A.8 cite lem:A.8 directly, as the paper does. For the explicit branch the transfer of (A.10) holds because any two holomorphic logarithms of eps on the simply connected D^o differ by a constant in 2 pi i Z (affecting only Im, not Re L, and shifting Im by a fixed constant); this transfer is recorded in the consumers' EDGE text for lem:A.8 and must be discharged on the Lean side as a lemma on logarithm uniqueness up to 2 pi i Z (abstract-logarithm infrastructure).
 
 NODE: lem:6.5#arg-bookkeeping
 KIND: step
@@ -941,7 +941,7 @@ EDGE: lem:A.3 | source/paper.txt#lem6.5@L3728-L3743 | non-vanishing of eps, delt
 EDGE: lem:A.4 | source/paper.txt#lem6.5@L3728-L3743 | Re eps>=0 on the real axis, so Arg eps in (-pi/2,pi/2) for t>0
 EDGE: lem:A.1 | source/paper.txt#lem6.5@L3728-L3743 | continuity on the closed half-disc
 EDGE: eq:6.9 | source/paper.txt#lem6.5@L3728-L3743 | eps, delta as in (6.9)
-EDGE: eq:3.2 | source/paper.txt#lem6.5@L3728-L3743 | principal argument
+EDGE: eq:3.2 | source/paper.txt#lem6.5-proof@L3745-L3877 | Arg z = pi on t<0 for the principal argument, so Log z jumps by i pi and 2 Log z contributes 2 pi i; with delta this gives the 4 pi shift in m=2
 EDGE: eq:3.3 | source/paper.txt#lem6.5@L3728-L3743 | principal Log is continuous on the slit plane, so the explicit branch is continuous on D^+
 EDGE: prop:6.2 | source/paper.txt#lem6.5@L3728-L3743 | the sum Arg eps+Arg delta in (-pi,pi) equals the principal argument theta+o(a^eta) of eps/delta-bar
 TOPOLOGY_STATUS: REVIEWED
@@ -950,7 +950,7 @@ REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: AUTO-6 re-route (S3 section 2 (a)-(c): n=0, m=2; the two sides use Arg eps in (-pi/2,pi/2) and the identification with arg(eps/delta-bar) via delta=conj(delta-bar)). Modeled by top-level inputs only. Together with eq:6.10#route-explicit.
+NOTE: AUTO-6 re-route (S3 section 2 (a)-(c): n=0, m=2). The 4 pi on t<0 comes from 2 Log z in each of Leps, Ldelta (2 pi + 2 pi), while Log(eps/z^2), Log(delta/z^2) are continuous on closed D^+ because eps/z^2, delta/z^2 lie in a sector in the right half-plane up to o(1) (lem:A.8#M-region). Modeled by top-level inputs only.
 
 NODE: lem:6.5
 KIND: lemma
@@ -2057,10 +2057,11 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: ext:dlqg1-tauberian
+DEPS: ext:dlqg1-tauberian, lem:6.11#step-one-plus-nu-glue
 ROUTES: -
 ROUTE_FOR: lem:6.11
 EDGE: ext:dlqg1-tauberian | source/paper.txt#lem6.11@L4203-L4214 | DLQG1 Laplace-Tauberian chain (Karamata and monotone-density pieces, tendsto_tail_laplace_of_pgf_defect)
+EDGE: lem:6.11#step-one-plus-nu-glue | source/paper.txt#lem6.11@L4203-L4214 | derive the tail-sum Laplace expansion from the 1+nu expansion before applying the chain
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
 REVIEWER: reviewer-D/sonnet
@@ -2817,6 +2818,33 @@ LEAN_REF: -
 LEAN_NOTE: -
 NOTE: Invoked in the proof of Lemma 6.10 (paper.txt:L4082). New ext ID.
 
+NODE: lem:6.11#step-one-plus-nu-glue
+KIND: step
+TITLE: Glue from the 1+nu Laplace expansion to the tail asymptotic (T_2, Karamata, monotone density twice)
+STATEMENT_SOURCE: source/paper.txt#lem6.11@L4203-L4214
+PROOF_SOURCE: review/source-audit/S3.md#G11@L179-L179
+CONTRACT_ID: D.lem_6_11_step_one_plus_nu_glue
+CONTRACT_VERSION: 1
+SOURCE_HYPOTHESES: X non-negative integer-valued; nu in (0,1); E[e^{-yX}]=1-mu1 y+C y^{1+nu}+o(y^{1+nu})
+SOURCE_QUANTIFIERS: C, mu1, nu given
+SOURCE_CONCLUSION: Laplace transform of T_2(x)=int_x^inf P(X>u)du is mu1-related with C y^{nu} leading term, enabling Karamata and monotone-density theorem to yield P(X>R)=(C nu/Gamma(1-nu)) R^{-nu-1}+o(R^{-nu-1})
+CONSTANT_SCOPE: none
+FROZEN_FILE: -
+FROZEN_DECL: -
+FROZEN_ANCHOR_ID: -
+FROZEN_ABI_SHA256: -
+DEPS: -
+ROUTES: -
+ROUTE_FOR: -
+TOPOLOGY_STATUS: PROPOSED
+EXTRACTOR: reviewer-global-2/sonnet
+REVIEWER: -
+LEAN_STATUS: NOT_STARTED
+LEAN_REF: -
+LEAN_NOTE: -
+NOTE: SOURCE_GAP: S3 G11/Q1: not a source step (paper cites a Tauberian theorem); needed by AUTO-3/AUTO-5.
+
+
 ## Coverage
 
 ITEM: inv:heading:L3537
@@ -3326,7 +3354,7 @@ REVIEWER: reviewer-D/sonnet
 ITEM: inv:lemma:6.11
 KIND: lemma
 SOURCE: source/paper.txt#lem6.11@L4203-L4214
-DISPOSITION: NODE lem:6.11, lem:6.11#route-bgt87, lem:6.11#route-dlqg1
+DISPOSITION: NODE lem:6.11, lem:6.11#route-bgt87, lem:6.11#route-dlqg1, lem:6.11#step-one-plus-nu-glue
 REASON: statement node with the source route and the AUTO-3/AUTO-5 route
 COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet

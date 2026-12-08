@@ -32,3 +32,9 @@ Appended after each slice review is applied. The global reviewer checks every re
   `inv` of Props 4.3, 4.6 and the (7.21) item. Not reviewed in final form.
 - Part 1 skimmed the `lem:3.5` chain and some `def:7.2#*`, `cor:1.11#*`, `def:1.10.wd#*` nodes (its own report); a residual
   fresh pass covers them.
+
+## After global review part 2 (reviewer-global-2/sonnet)
+- F1–F4 applied. New SOURCE_GAP steps `lem:5.9#step-laplace-to-pgf-adapter`, `lem:6.11#step-one-plus-nu-glue` were proposed in
+  abbreviated form; the orchestrator completed the template fields (contract IDs, PROOF_SOURCE = the source-audit gap
+  locators S2 G14 / S3 G11, NOTE prefixed SOURCE_GAP) and added them to the Lemma 5.9 / 6.11 coverage items.
+- F5 (optional separate `rem:2.2` node) not applied: it would feed no root; part 2 itself judged the AUTO-15 coverage sound.

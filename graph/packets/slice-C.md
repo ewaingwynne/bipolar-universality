@@ -3107,10 +3107,11 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: ext:dlqg1-tauberian
+DEPS: ext:dlqg1-tauberian, lem:5.9#step-laplace-to-pgf-adapter
 ROUTES: -
 ROUTE_FOR: lem:5.9
 EDGE: ext:dlqg1-tauberian | source/paper.txt#use-site@L3361-L3361 | DLQG1 pgf-defect to tail chain (tendsto_tail_laplace_of_pgf_defect, tendsto_tail_power_of_boundary_expansion)
+EDGE: lem:5.9#step-laplace-to-pgf-adapter | source/paper.txt#use-site@L3361-L3361 | substitution r=1-e^{-y} converts Psi(y)=1-C y^nu(1+o(1)) into the pgf-defect form
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
 REVIEWER: reviewer-C/sonnet
@@ -4287,6 +4288,33 @@ LEAN_REF: -
 LEAN_NOTE: -
 NOTE: SDP-only tool (E[X]=0 fails in the LDP case); not used by section 5. Displays (A.9), (A.10) are the statement; (A.11)-(A.21) map to the steps. Belongs to section 6's closure.
 
+NODE: lem:5.9#step-laplace-to-pgf-adapter
+KIND: step
+TITLE: Adapter from the Laplace expansion of an integer law to the pgf-defect form (r=1-e^{-y})
+STATEMENT_SOURCE: source/paper.txt#lem5.9@L3361-L3374
+PROOF_SOURCE: review/source-audit/S2.md#G14@L460-L462
+CONTRACT_ID: C.lem_5_9_step_laplace_to_pgf_adapter
+CONTRACT_VERSION: 1
+SOURCE_HYPOTHESES: Z integer-valued, Z>=1; E[e^{-yZ}]=1-C y^nu+o(y^nu) as y down to 0; nu in (0,1)
+SOURCE_QUANTIFIERS: C>0, nu in (0,1) given
+SOURCE_CONCLUSION: E[r^Z]=1-C(1-r)^nu+o((1-r)^nu) as r up to 1 (since 1-e^{-y} ~ y)
+CONSTANT_SCOPE: none
+FROZEN_FILE: -
+FROZEN_DECL: -
+FROZEN_ANCHOR_ID: -
+FROZEN_ABI_SHA256: -
+DEPS: -
+ROUTES: -
+ROUTE_FOR: -
+TOPOLOGY_STATUS: PROPOSED
+EXTRACTOR: reviewer-global-2/sonnet
+REVIEWER: -
+LEAN_STATUS: NOT_STARTED
+LEAN_REF: -
+LEAN_NOTE: -
+NOTE: SOURCE_GAP: Not in the paper (the paper cites [Fel71]/[BGT87]); required by AUTO-3/AUTO-5 (S2 G14). Plausible but unstated, hence SOURCE_GAP.
+
+
 ## Coverage
 
 ITEM: inv:heading:L2374
@@ -4931,7 +4959,7 @@ REVIEWER: reviewer-C/sonnet
 ITEM: inv:lemma:5.9
 KIND: lemma
 SOURCE: source/paper.txt#lemma-5.9@L3361-L3374
-DISPOSITION: NODE lem:5.9, lem:5.9#route-fel71, lem:5.9#route-bgt87, lem:5.9#route-dlqg1, ext:dlqg1-tauberian
+DISPOSITION: NODE lem:5.9, lem:5.9#route-fel71, lem:5.9#route-bgt87, lem:5.9#route-dlqg1, lem:5.9#step-laplace-to-pgf-adapter, ext:dlqg1-tauberian
 REASON: statement of Lemma 5.9 with its routes (source citations and AUTO-3 DLQG1 route)
 COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet

@@ -10003,10 +10003,11 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: ext:dlqg1-tauberian
+DEPS: ext:dlqg1-tauberian, lem:5.9#step-laplace-to-pgf-adapter
 ROUTES: -
 ROUTE_FOR: lem:5.9
 EDGE: ext:dlqg1-tauberian | source/paper.txt#use-site@L3361-L3361 | DLQG1 pgf-defect to tail chain (tendsto_tail_laplace_of_pgf_defect, tendsto_tail_power_of_boundary_expansion)
+EDGE: lem:5.9#step-laplace-to-pgf-adapter | source/paper.txt#use-site@L3361-L3361 | substitution r=1-e^{-y} converts Psi(y)=1-C y^nu(1+o(1)) into the pgf-defect form
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
 REVIEWER: reviewer-C/sonnet
@@ -11183,6 +11184,32 @@ LEAN_REF: -
 LEAN_NOTE: -
 NOTE: SDP-only tool (E[X]=0 fails in the LDP case); not used by section 5. Displays (A.9), (A.10) are the statement; (A.11)-(A.21) map to the steps. Belongs to section 6's closure.
 
+NODE: lem:5.9#step-laplace-to-pgf-adapter
+KIND: step
+TITLE: Adapter from the Laplace expansion of an integer law to the pgf-defect form (r=1-e^{-y})
+STATEMENT_SOURCE: source/paper.txt#lem5.9@L3361-L3374
+PROOF_SOURCE: review/source-audit/S2.md#G14@L460-L462
+CONTRACT_ID: C.lem_5_9_step_laplace_to_pgf_adapter
+CONTRACT_VERSION: 1
+SOURCE_HYPOTHESES: Z integer-valued, Z>=1; E[e^{-yZ}]=1-C y^nu+o(y^nu) as y down to 0; nu in (0,1)
+SOURCE_QUANTIFIERS: C>0, nu in (0,1) given
+SOURCE_CONCLUSION: E[r^Z]=1-C(1-r)^nu+o((1-r)^nu) as r up to 1 (since 1-e^{-y} ~ y)
+CONSTANT_SCOPE: none
+FROZEN_FILE: -
+FROZEN_DECL: -
+FROZEN_ANCHOR_ID: -
+FROZEN_ABI_SHA256: -
+DEPS: -
+ROUTES: -
+ROUTE_FOR: -
+TOPOLOGY_STATUS: PROPOSED
+EXTRACTOR: reviewer-global-2/sonnet
+REVIEWER: -
+LEAN_STATUS: NOT_STARTED
+LEAN_REF: -
+LEAN_NOTE: -
+NOTE: SOURCE_GAP: Not in the paper (the paper cites [Fel71]/[BGT87]); required by AUTO-3/AUTO-5 (S2 G14). Plausible but unstated, hence SOURCE_GAP.
+
 NODE: eq:6.1
 KIND: display
 TITLE: Laws f, g, h and characteristic functions G, H (SDP case)
@@ -11915,7 +11942,7 @@ REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: AUTO-6: two routes (paper abstract logarithms; explicit branch). Consumers (Lemma 6.6, T1, T2, Props 6.8, 6.9) that use the bounds (A.10) of Lemma A.8 cite lem:A.8 directly, as the paper does; for the explicit branch these bounds transfer because the two logarithms differ by a constant in 2 pi i Z. Lzeta_p, Lzeta_r defined in (6.10)-(6.11).
+NOTE: AUTO-6: two routes (paper abstract logarithms; explicit branch). Consumers (Lemma 6.6, T1, T2, Props 6.8, 6.9) that use the bounds (A.10) of Lemma A.8 cite lem:A.8 directly, as the paper does. For the explicit branch the transfer of (A.10) holds because any two holomorphic logarithms of eps on the simply connected D^o differ by a constant in 2 pi i Z (affecting only Im, not Re L, and shifting Im by a fixed constant); this transfer is recorded in the consumers' EDGE text for lem:A.8 and must be discharged on the Lean side as a lemma on logarithm uniqueness up to 2 pi i Z (abstract-logarithm infrastructure).
 
 NODE: lem:6.5#arg-bookkeeping
 KIND: step
@@ -12120,7 +12147,7 @@ EDGE: lem:A.3 | source/paper.txt#lem6.5@L3728-L3743 | non-vanishing of eps, delt
 EDGE: lem:A.4 | source/paper.txt#lem6.5@L3728-L3743 | Re eps>=0 on the real axis, so Arg eps in (-pi/2,pi/2) for t>0
 EDGE: lem:A.1 | source/paper.txt#lem6.5@L3728-L3743 | continuity on the closed half-disc
 EDGE: eq:6.9 | source/paper.txt#lem6.5@L3728-L3743 | eps, delta as in (6.9)
-EDGE: eq:3.2 | source/paper.txt#lem6.5@L3728-L3743 | principal argument
+EDGE: eq:3.2 | source/paper.txt#lem6.5-proof@L3745-L3877 | Arg z = pi on t<0 for the principal argument, so Log z jumps by i pi and 2 Log z contributes 2 pi i; with delta this gives the 4 pi shift in m=2
 EDGE: eq:3.3 | source/paper.txt#lem6.5@L3728-L3743 | principal Log is continuous on the slit plane, so the explicit branch is continuous on D^+
 EDGE: prop:6.2 | source/paper.txt#lem6.5@L3728-L3743 | the sum Arg eps+Arg delta in (-pi,pi) equals the principal argument theta+o(a^eta) of eps/delta-bar
 TOPOLOGY_STATUS: REVIEWED
@@ -12129,7 +12156,7 @@ REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: AUTO-6 re-route (S3 section 2 (a)-(c): n=0, m=2; the two sides use Arg eps in (-pi/2,pi/2) and the identification with arg(eps/delta-bar) via delta=conj(delta-bar)). Modeled by top-level inputs only. Together with eq:6.10#route-explicit.
+NOTE: AUTO-6 re-route (S3 section 2 (a)-(c): n=0, m=2). The 4 pi on t<0 comes from 2 Log z in each of Leps, Ldelta (2 pi + 2 pi), while Log(eps/z^2), Log(delta/z^2) are continuous on closed D^+ because eps/z^2, delta/z^2 lie in a sector in the right half-plane up to o(1) (lem:A.8#M-region). Modeled by top-level inputs only.
 
 NODE: lem:6.5
 KIND: lemma
@@ -13236,10 +13263,11 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: ext:dlqg1-tauberian
+DEPS: ext:dlqg1-tauberian, lem:6.11#step-one-plus-nu-glue
 ROUTES: -
 ROUTE_FOR: lem:6.11
 EDGE: ext:dlqg1-tauberian | source/paper.txt#lem6.11@L4203-L4214 | DLQG1 Laplace-Tauberian chain (Karamata and monotone-density pieces, tendsto_tail_laplace_of_pgf_defect)
+EDGE: lem:6.11#step-one-plus-nu-glue | source/paper.txt#lem6.11@L4203-L4214 | derive the tail-sum Laplace expansion from the 1+nu expansion before applying the chain
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
 REVIEWER: reviewer-D/sonnet
@@ -13995,6 +14023,32 @@ LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
 NOTE: Invoked in the proof of Lemma 6.10 (paper.txt:L4082). New ext ID.
+
+NODE: lem:6.11#step-one-plus-nu-glue
+KIND: step
+TITLE: Glue from the 1+nu Laplace expansion to the tail asymptotic (T_2, Karamata, monotone density twice)
+STATEMENT_SOURCE: source/paper.txt#lem6.11@L4203-L4214
+PROOF_SOURCE: review/source-audit/S3.md#G11@L179-L179
+CONTRACT_ID: D.lem_6_11_step_one_plus_nu_glue
+CONTRACT_VERSION: 1
+SOURCE_HYPOTHESES: X non-negative integer-valued; nu in (0,1); E[e^{-yX}]=1-mu1 y+C y^{1+nu}+o(y^{1+nu})
+SOURCE_QUANTIFIERS: C, mu1, nu given
+SOURCE_CONCLUSION: Laplace transform of T_2(x)=int_x^inf P(X>u)du is mu1-related with C y^{nu} leading term, enabling Karamata and monotone-density theorem to yield P(X>R)=(C nu/Gamma(1-nu)) R^{-nu-1}+o(R^{-nu-1})
+CONSTANT_SCOPE: none
+FROZEN_FILE: -
+FROZEN_DECL: -
+FROZEN_ANCHOR_ID: -
+FROZEN_ABI_SHA256: -
+DEPS: -
+ROUTES: -
+ROUTE_FOR: -
+TOPOLOGY_STATUS: PROPOSED
+EXTRACTOR: reviewer-global-2/sonnet
+REVIEWER: -
+LEAN_STATUS: NOT_STARTED
+LEAN_REF: -
+LEAN_NOTE: -
+NOTE: SOURCE_GAP: S3 G11/Q1: not a source step (paper cites a Tauberian theorem); needed by AUTO-3/AUTO-5.
 
 NODE: ext:bgw26a-lem2.18
 KIND: external
@@ -19463,17 +19517,17 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 
 ### Dashboard
 
-* Total nodes: **671**
+* Total nodes: **673**
 * Frozen anchors: **97**
-* Versioned statement contracts: **671**
-* Total edges: **1995**
-* Root-closure nodes: **671**
-* Dependency leaves in root closure: **98**
+* Versioned statement contracts: **673**
+* Total edges: **1997**
+* Root-closure nodes: **673**
+* Dependency leaves in root closure: **100**
 * Assumption boundary leaves: **2**
 * External boundary leaves: **66**
 * Alternative routes: **23**
-* Topology review queue: **11**
-* Explicit source gaps: **117**
+* Topology review queue: **13**
+* Explicit source gaps: **119**
 * Coverage items: **780**; excluded: **176**
 
 ### Roots
@@ -19534,6 +19588,8 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `def:1.1` [PROPOSED] — Directed planar map; acyclic and bipolar orientation
 * `def:1.2` [PROPOSED] — LDP, SDP and XDP in {LDP, SDP}: longest and shortest directed path lengths
 * `ext:standard-stable-domain-scale` [PROPOSED] — Stable-domain scale estimate: for iid centered integer increments with regularly varying upper tail of index alpha in (1,2), P(min_{n<=k} S_n <= -a k^{1/alpha}) -> 1 as a -> 0 uniformly, k -> infinity (Gnedenko-Kolmogorov / Skorokhod FCLT; Feller XVII.5)
+* `lem:5.9#step-laplace-to-pgf-adapter` [PROPOSED] — Adapter from the Laplace expansion of an integer law to the pgf-defect form (r=1-e^{-y})
+* `lem:6.11#step-one-plus-nu-glue` [PROPOSED] — Glue from the 1+nu Laplace expansion to the tail asymptotic (T_2, Karamata, monotone density twice)
 * `prop:4.3#route-x-case-bridge` [PROPOSED] — Route X bridge: Busemann functions of M_{1,inf} have the laws of M_{0,inf}; case split on the first step
 * `prop:4.3#route-x-combine` [PROPOSED] — Route X assembly of the functional equation (4.5)
 * `prop:4.3.ldp#route-x` [PROPOSED] — Proposition 4.3 (LDP), AUTO-10 re-route (Route X), modelled by its top-level inputs
@@ -19639,6 +19695,8 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `ext:standard-union-bound` [REVIEWED] — Union bound (finite subadditivity of probability)
 * `ext:standard-weierstrass-holomorphic-limits` [REVIEWED] — Weierstrass theorem on locally uniform limits of holomorphic functions
 * `ext:whi02-thm4.5.1-4.5.3` [REVIEWED] — [Whi02, Theorems 4.5.1-4.5.3]: heavy-tailed functional central limit theorem
+* `lem:5.9#step-laplace-to-pgf-adapter` [PROPOSED] — Adapter from the Laplace expansion of an integer law to the pgf-defect form (r=1-e^{-y})
+* `lem:6.11#step-one-plus-nu-glue` [PROPOSED] — Glue from the 1+nu Laplace expansion to the tail asymptotic (T_2, Karamata, monotone density twice)
 * `lem:6.12#reduction` [REVIEWED] — Trivial cases and large-parameter reduction (t^alpha/m large, theta t>=1)
 * `lem:A.6#sin-bound` [REVIEWED] — sin(kt) <= k sin(t) on (0,pi) for integers k>=1
 
@@ -19799,8 +19857,10 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `lem:5.3#planarity-w` [REVIEWED] — Planarity: P_{x_0} meets beta_1^V at a first point w; segment inside E_{0,1}; w lies between x_0 and z
 * `lem:5.3#stage-map` [REVIEWED] — E'_{0,1} = non-missing edges of M'_{s,0} plus edges for the missing upper-right boundary edges
 * `lem:5.3#z-endpoint-case` [REVIEWED] — Case: z is an endpoint of an edge of E_{0,1} (claim immediate)
+* `lem:5.9#step-laplace-to-pgf-adapter` [PROPOSED] — Adapter from the Laplace expansion of an integer law to the pgf-defect form (r=1-e^{-y})
 * `lem:6.1#expansion` [REVIEWED] — Expand (6.3) with the Taylor formula (5.6) at (R,-L) and take expectations
 * `lem:6.1#remainder` [REVIEWED] — The remainder is o(a^{2+eta}) in expectation (dominated convergence over atoms of nu)
+* `lem:6.11#step-one-plus-nu-glue` [PROPOSED] — Glue from the 1+nu Laplace expansion to the tail asymptotic (T_2, Karamata, monotone density twice)
 * `lem:6.3#cut-vertices` [REVIEWED] — Infinitely many cut vertices: X(k)<0 and Y(j)<0 for infinitely many k, j
 * `lem:6.3#mean-nonpositive` [REVIEWED] — E[X(1)-X(0)] <= 0 and E[Y(1)-Y(0)] <= 0 (law of large numbers with possibly infinite mean)
 * `lem:6.7#boundary-estimate` [REVIEWED] — (6.23): abs(V1(t)), abs(U2(t)) <= C1 (abs(eps)+abs(delta-bar))^eta on (-r0,r0)\{0}

@@ -3942,7 +3942,7 @@ REVIEWER: reviewer-C/sonnet
 ITEM: inv:lemma:5.9
 KIND: lemma
 SOURCE: source/paper.txt#lemma-5.9@L3361-L3374
-DISPOSITION: NODE lem:5.9, lem:5.9#route-fel71, lem:5.9#route-bgt87, lem:5.9#route-dlqg1, ext:dlqg1-tauberian
+DISPOSITION: NODE lem:5.9, lem:5.9#route-fel71, lem:5.9#route-bgt87, lem:5.9#route-dlqg1, lem:5.9#step-laplace-to-pgf-adapter, ext:dlqg1-tauberian
 REASON: statement of Lemma 5.9 with its routes (source citations and AUTO-3 DLQG1 route)
 COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
@@ -5472,7 +5472,7 @@ REVIEWER: reviewer-D/sonnet
 ITEM: inv:lemma:6.11
 KIND: lemma
 SOURCE: source/paper.txt#lem6.11@L4203-L4214
-DISPOSITION: NODE lem:6.11, lem:6.11#route-bgt87, lem:6.11#route-dlqg1
+DISPOSITION: NODE lem:6.11, lem:6.11#route-bgt87, lem:6.11#route-dlqg1, lem:6.11#step-one-plus-nu-glue
 REASON: statement node with the source route and the AUTO-3/AUTO-5 route
 COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
