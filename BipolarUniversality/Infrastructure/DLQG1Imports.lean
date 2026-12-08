@@ -55,6 +55,7 @@ import the individual modules they need, not this file; it exists so that the M0
 whole allowed set once.
 
 AUTO-11 (2026-12-07) adds the 17 Skorokhod/stable-FCLT modules from
-`DirectedDistances.Probability` used by Theorem 1.6 (`review/plans/fclt-design.md` §3.2: union closure
+`DirectedDistances.Probability` used by Theorem 1.6 (`review/plans/fclt-design.md` §3.2:
+union closure
 63 modules, 19,294 lines, all under `Probability`, no triangulation-specific code).
 -/
