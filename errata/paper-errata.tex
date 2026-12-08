@@ -1,0 +1,390 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+
+\newcommand{\LDP}{\mathrm{LDP}}
+\newcommand{\SDP}{\mathrm{SDP}}
+\newcommand{\XDP}{\mathrm{XDP}}
+\newcommand{\diam}{\mathrm{diam}}
+\newcommand{\cL}{\mathcal{L}}
+\newcommand{\cX}{\mathcal{X}}
+\newcommand{\cY}{\mathcal{Y}}
+\newcommand{\cZ}{\mathcal{Z}}
+\newcommand{\lean}[1]{\texttt{#1}}
+\newcommand{\Mhat}{\widehat{M}}
+\newcommand{\where}[1]{\par\noindent\textit{Where:} #1\par}
+
+\setlist{itemsep=2pt,topsep=3pt}
+\setlength{\parskip}{4pt}
+\setlength{\parindent}{0pt}
+
+\title{Errata and formalization notes for\\
+\emph{Universality of directed distances}\\ \emph{in bipolar-oriented planar maps}\\
+(Borga--Gwynne--Wang)}
+\author{Compiled from the Lean~4 formalization\\
+\small repository \texttt{ewaingwynne/bipolar-universality} (private), commit \texttt{dd72690}}
+\date{8 December 2026}
+
+\begin{document}
+\maketitle
+
+\section*{About this document}
+
+This document lists every non-trivial place where the Lean formalization departs from the paper (PDF dated
+7~December 2026, 91 pages). Page numbers refer to that PDF. The items fall into four kinds:
+\begin{enumerate}[label=(\arabic*)]
+  \item \textbf{Errors in displayed formulas} in proofs (Section~\ref{sec:errors}).
+  \item \textbf{Gaps or imprecisions in proofs}, where the formalization had to supply an argument that the paper
+        omits or states incorrectly (Section~\ref{sec:gaps}).
+  \item \textbf{Readings of statements}, where the paper leaves a choice and the Lean statement fixes one
+        (Section~\ref{sec:readings}).
+  \item \textbf{Different proof routes}, where the paper's argument is fine (or nearly so) but the formal proof
+        argues differently (Section~\ref{sec:routes}).
+\end{enumerate}
+
+\textbf{Summary.} No theorem, proposition, lemma or corollary of the paper is false. All 48 formal anchors for the
+numbered results in scope (some results are split into several anchors) are proved in Lean, with no
+\texttt{sorry} and only the standard axioms. Each one is either a literal transcription of the paper's statement or
+one of the readings of Section~\ref{sec:readings}. None is weaker than the paper. Two displayed formulas in proofs
+are wrong as printed (Section~\ref{sec:errors}). The most substantive point for the authors is
+item~\ref{gap:78}: Step~1 of Lemma~7.8 uses more than the statement of Corollary~1.13 provides.
+
+Typos, and complex-conjugate bars that the text extraction of the PDF loses (the PDF is correct), are not listed.
+Items marked [BG25] are inherited from proofs that the paper imports by reference.
+
+\section{Errors in displayed formulas}\label{sec:errors}
+
+\subsection{Lemma 8.2, equation (8.2) and the boundary length (p.~79)}\label{err:82}
+The proof states that ``the length of the upper-left boundary of $M^0_{0,n+1}$ is exactly
+$\cL^0(n+1)-\min_{u\in[0,n+1]\cap\mathbb Z}\cL^0(u)$'' and uses the recursion
+\[
+\diam_{\rm L}(M^0_{0,n+1})=\max\Bigl\{\diam_{\rm L}(M^0_{0,n}),\;\cL^0(n+1)-\min_{u\in[0,n+1]\cap\mathbb Z}\cL^0(u)\Bigr\}.
+\tag{8.2}
+\]
+Both are off by one. By [BGW26a, Lemma~2.7(1)] the upper-left boundary has length
+$\cL^0(n+1)-\min_{[0,n+1]}\cL^0+1$, and the recursion consistent with (8.1) is
+\[
+\diam_{\rm L}(M^0_{0,n+1})=\max\Bigl\{\diam_{\rm L}(M^0_{0,n}),\;1+\cL^0(n+1)-\min_{u\in[0,n+1]\cap\mathbb Z}\cL^0(u)\Bigr\}.
+\]
+\textit{Example:} $n=0$ with first step $(1,-1)$. Then $M^0_{0,1}$ is the directed path $\lambda_0\lambda_1$, so
+the left side is $2$, while the printed right side is $\max\{1,1\}=1$. The corrected right side is $2=1+D_1$.
+The statement (8.1) is correct; it was also checked exhaustively on more than 130{,}000 step words.
+
+\where{\lean{lemma\_8\_2} proves (8.1) as stated, using the corrected recursion.}
+
+\subsection{Proof of Proposition 1.14, the functional (p.~80)}\label{err:114}
+The proof applies the continuous mapping theorem to
+$f\mapsto\sup_{t\in[0,1]}\bigl(f(t)-\inf_{s\in[0,1]}f(s)\bigr)$, which is the \emph{range} of $f$. The limit
+displayed after it is $\sigma^0_L\sup_t(B_t-\inf_{s\in[0,1]}B_s)$. Both should use the maximal draw-up
+\[
+f\longmapsto\sup_{t\in[0,1]}\Bigl(f(t)-\inf_{s\in[0,t]}f(s)\Bigr),
+\]
+which is the scaling limit of $D_n/\sqrt n$. The two functionals have different laws: for Brownian motion the mean
+range is $\approx1.596$ and the mean maximal draw-up is $\approx1.253$. The statement (1.26) correctly has
+$\inf_{s\in[0,t]}$.
+
+\where{\lean{prop\_1\_14} (functional \lean{maxDrawup}).}
+
+\section{Gaps and imprecisions in proofs}\label{sec:gaps}
+
+\subsection{Lemma 7.8, Step 1 needs more than the statement of Corollary 1.13 (pp.~77--78)}\label{gap:78}
+The proof says that [BG25, Step~1 of Lemma~7.13] ``is the same''. It concludes that, with high probability, some
+vertex $y$ on the left boundary of $\Mhat(r)$ between $\hat z(r)$ and $x_r$ satisfies
+$\SDP_{\Mhat(r)}(x_0,y)\le Ar^{2/d_S}$. In [BG25], Step~1 applies the cell estimate (here Corollary~1.13,
+first bullet) to a cell of the hat map. It then argues that the short path $P$ from $x_0$ ends in the part $J_r$ of
+the boundary beyond $\hat z(r)$ ``by planarity''.
+
+As stated, Corollary~1.13 (first bullet) only gives \emph{some} vertex $y$ on the upper boundary
+$\mathrm{UL}\cup\mathrm{UR}$ of $M_{0,n}$. In the present generality this vertex can be the junction vertex where
+UL and UR meet, and that vertex can lie in the part $I_r$ of the boundary \emph{before} $\hat z(r)$. In that case
+the planarity argument does not place the endpoint in $J_r$.
+
+The argument needs $y$ to be the tail of an edge $\lambda_t$ with $t>n$, i.e.\ an edge added after time $n$. The
+vertex constructed in the \emph{proof} of Corollary~1.13 (first bullet) has this property: it is the first exit of
+an SDP geodesic from the cell. The statement does not record it.
+
+\textit{Fix in the formalization.} The formalization proves a strengthened first bullet in which the witness $y$ is
+also the tail of a future edge, and uses it in Step~1. Lemma~7.8 and Corollary~1.13 are proved exactly as stated.
+
+\textit{Suggested change.} Add to the proof of Corollary~1.13, or to Step~1 of Lemma~7.8, a sentence saying that
+$y$ can be taken to be the tail of an edge of $M_{n,\infty}$.
+
+\where{\lean{cellSdpUpper1\_tail}, \lean{hat\_sdp\_step1}, \lean{lemma\_7\_8}.}
+
+\subsection{Proposition 4.6, localization of the Busemann increments (pp.~31--33)}\label{gap:46}
+The proof asserts $I_{x_0,y_J}\in\sigma(M_{II},M_V)$ and $I_{y_J,x_{-1}},I_{z_0,z_1}\in\sigma(M_{III},M_{IV})$.
+It justifies this by ``$\beta_0^V$ is the leftmost path from $x_0$ and leftmost geodesics cannot cross'' and by
+the boundary of $M_{0,\tau}$ east of $\lambda_\tau$ being the rightmost path from $x_{-1}$. This justification is
+incomplete in two ways:
+\begin{itemize}
+  \item It only shows that the leftmost geodesic from $x_0$ stays weakly to the right of $\beta_0^V$, i.e.\ in
+        $M_{II}\cup M_{IV}\cup M_V$, and similarly that the geodesic from $x_{-1}$ lies in
+        $M_{III}\cup M_{IV}\cup M_V$. Excluding $M_{IV}$ (resp.\ $M_V$) needs a separate non-crossing argument with
+        the path $P_{y_J}$.
+  \item One also needs that XDP distances computed inside the submaps equal the distances in $M_{0,\infty}$.
+\end{itemize}
+
+\textit{Formal route} (``Route X''). The formal proof does not use the five-submap decomposition. It works with the
+map $M'=M_{\tau,\infty}$ explored after $\tau$, which is encoded by the shifted walk; that walk is independent of
+$\mathcal F_\tau$ and has the same law. Let $X',Y'$ be the Busemann functions of $M'$. On $E^k_{ij}$ one has
+$x'_0=x_{-1}$ and $x'_{j+1}=y_J$. Write the increments as $A=I_{x_0,y_J}$, $B=I_{y_J,x_{-1}}$, $C=I_{z_0,z_1}$.
+\begin{itemize}
+  \item A locality lemma ([BG25, Lemma~5.2]: everything reachable from $x_{-1}$ uses only edges of time $\ge\tau$)
+        gives $B=X'(j+1)$ and $C=-Y'(1)$.
+  \item An entry formula gives
+        $A=\operatorname{opt}_{0\le s\le\ell}\bigl[c_s+X'(j+1+s)-X'(j+1)\bigr]$. Here opt is max for LDP and min
+        for SDP, and the $c_s$ are $\mathcal F_\tau$-measurable distances in the past map. The formula holds because
+        paths from $x_0$ enter the future region only through the vertices $x'_m$, $m\ge j+1$.
+\end{itemize}
+Independence then follows from the strong Markov property at $\tau$.
+
+\where{Propositions 4.3, 4.5, 4.6 and Corollary 4.8 are proved as stated (\lean{prop\_4\_6}, \lean{cor\_4\_8}).}
+
+\subsection{Lemma 6.3, the geometric sentence (p.~58)}\label{gap:63}
+\begin{enumerate}[label=(\alph*)]
+  \item {[BGW26a, Prop.~3.3]} is about cut vertices of the \emph{quadrant map}. Identifying them with common
+        vertices of $\beta^V_0$ and $\beta^R_0$ in $M_{0,\infty}$ also needs [BGW26a, Prop.~4.1].
+  \item The sentence ``the SDP geodesic from $x_k$ to $\infty$ must be a subset of the SDP geodesic from $x_0$ to
+        $\infty$'' is not a meaningful statement: geodesics to $\infty$ are not unique. What is true, and is what
+        is used, is additivity through a cut vertex. If $x_k$ ($k\ge1$) is a cut vertex, every directed path from
+        $x_0$ to a vertex $w$ beyond it passes through $x_k$. Hence
+        $\XDP(x_0,w)=\XDP(x_0,x_k)+\XDP(x_k,w)$, and so $\cX(k)=-\XDP(x_0,x_k)\le-1$.
+  \item ``The same argument shows $\mathbb E[Y]\le0$'': a cut vertex $x_k$ equals some $y_j$, $j\ge1$, and
+        $\cY(j)=\cX(k)$.
+  \item When $\mathbb E[X]=+\infty$ the law of large numbers is applied through truncation. The formal proof does
+        this explicitly.
+\end{enumerate}
+
+\subsection{Section 7: boundary vertices are indexed by live vertices; Table 1 (p.~88)}\label{gap:live}
+The vertices $x_k$ are only the boundary vertices \emph{with an outgoing edge}. [BG25]'s counts
+$\sigma^{L,R}_0$, $\sigma^{L,R}_n$ and the index identities [BG25, (7.14), (7.27)] count boundary \emph{edges}. Here
+the lower-left boundary can contain vertices with no outgoing edge, so these counts must count live vertices, for
+example $\sigma^L_0=\#\{k\ge0:\tau_{-k}\le n\}$. They are still bounded by $2\max_{[0,n]}|\cZ|+1$. This change is
+hidden in every ``same as [BG25]'' step of Corollaries 1.12 and 1.13. The formalization proves the live-vertex
+index identities.
+
+Appendix B, Table~1:
+\begin{itemize}
+  \item The row ``[BG25, Lemma~3.10] $\leftrightarrow$ [BGW26a, Lemma~2.12]'' should point to [BGW26a, Lemma~2.13].
+        Item 2.12 is a Remark, and [BG25, Lemma~3.10] includes the claim that every boundary vertex has an outgoing
+        edge, which is false here.
+  \item The row ``[BG25, Lemma~3.6] $\leftrightarrow$ [BGW26a, Lemma~2.7(1)]'' covers only the boundary lengths
+        (3.1), not the boundary-time items (i)--(iv).
+\end{itemize}
+
+\subsection{Sign slip in [BG25, (7.17) and (7.30)] (used in Corollaries 1.12 and 1.13)}\label{gap:sign}
+From the Busemann identities,
+\[
+\LDP_n(x^n_0,w)-\LDP(x_0,w)=-X_n(\sigma^R_n)+X(\sigma^R_0),
+\]
+because the bracketed term vanishes by [BG25, (7.16)]. [BG25] prints $+X_n(\sigma^R_n)-X(\sigma^R_0)$, and the last
+display of Step~3 needs the opposite difference. This is harmless, since both are bounded by
+$|X(\sigma^R_0)|+|X_n(\sigma^R_n)|$. The formal proof uses the equality.
+
+\subsection{Missing ``after shrinking $r_0$'' (Lemmas 5.4 and 6.7, pp.~47, 63)}\label{gap:shrink}
+\begin{itemize}
+  \item \textbf{Lemma~5.4.} Equation (5.22) uses $a(t)=|\varepsilon(t)|+|\delta(t)|\le C|t|^{1/2}$, but Lemma~5.3
+        bounds only $\varepsilon$. The bound for $\delta$ comes from (5.12),
+        $|\delta(t)|\le(\sigma_R/\sigma_L+o(1))|\varepsilon(t)|$, which holds only for small $|t|$.
+  \item \textbf{Lemma~6.7.} Equation (6.23) for all $t\in(-r_0,r_0)\setminus\{0\}$ follows from Lemmas 6.5--6.6
+        only near~$0$. On the rest of the interval one needs boundedness on compact subintervals, which again
+        requires shrinking $r_0$.
+\end{itemize}
+All such statements are formalized as ``there exists $r_0>0$'', with the shrinking made explicit along the chain
+Prop.~5.2 $\to$ Lemma~5.4 $\to$ Props.~5.5--5.6 and its Section~6 analogue.
+
+\subsection{Appendix A: hypotheses of Lemmas A.6--A.8 (pp.~84--85)}\label{gap:A}
+\begin{itemize}
+  \item Lemmas A.6 and A.8 assume $\mathbb E[X]=0$, which presupposes $\mathbb E|X|<\infty$. The proof of A.8 uses
+        $\sum_n n\,q(n)<\infty$, while the standing assumption controls only exponential moments of $X^-$. In the
+        application (SDP case only) integrability comes from Lemma~6.3.
+  \item For Prop.~5.6(iii), $U_2=o(1/|z|)$ needs the upper bound $|\varepsilon(z)|\le2$ on the closed half-plane as
+        well as Lemma~A.7's lower bound $|\varepsilon(z)|\ge c|z|^2$.
+  \item The hypothesis ``support not a singleton'' in Lemma~A.7 is not used.
+\end{itemize}
+
+\subsection{Proof of (1.15)--(1.16), Steps 3--4 (p.~55)}\label{gap:115}
+``Fix $a,b\in\mathbb N$'' omits $a=0$ and $b=0$, which have positive probability and are needed. Moreover,
+conditioning on $\{A=a,B=b\}$ may condition on null events. The formal proof writes
+\[
+\mathbb P(\cX(0)-\cX(-1)>k)=\sum_{a,b\ge0}\mathbb P(A=a,B=b)\,\mathbb P(S_a-T_b>k),
+\]
+using the independence in Corollary~4.8, and concludes by dominated convergence.
+
+\subsection{Lemma 7.6, the omitted Step 2 (p.~77)}\label{gap:76}
+The paper omits the estimates of [BG25, Step~2 of Lemma~7.11]. It says only that the asymptotic linearity (7.6) of
+$U$ is used ``numerous times'' in place of $U(\ell)=\ell+1$. The formal proof uses instead the explicit two-sided
+bound $c_U(x+1)\le U(x)\le x+1$ for all $x\ge0$, which suffices at every use. The restart argument is described in
+item~\ref{route:76} of Section~\ref{sec:routes}.
+
+\subsection{Lemma 8.2, the completed map $\overline M^0_{0,n+1}$ (p.~79)}\label{gap:82b}
+``$\overline M^0_{0,n+1}$ is a submap of $M^0_{-\infty,\infty}$'' needs three precisions:
+\begin{itemize}
+  \item Missing edges are unoriented (Def.~3.1). They receive the southwest-to-northeast orientation of Def.~3.3.
+  \item The completed map is in general only a homomorphic image in $M^0_{-\infty,\infty}$: the sink of
+        $\overline M$ becomes an ordinary vertex. This is all the argument uses.
+  \item The argument also uses that $\overline M$ is bipolar, which is not stated; it is needed so that every
+        vertex is reachable from the source $s$.
+\end{itemize}
+All three are proved in the formalization.
+
+\subsection{Smaller points}\label{gap:small}
+\begin{itemize}
+  \item \textbf{Footnotes on pp.~5, 10 and 75} (``we are implicitly assuming that the weights are such that
+        $\prod_{a,b}(\omega_{a,b})^{f_{a,b}(m)}>0$ for at least one $m$''). This is automatic. The formal
+        well-definedness results for Definitions~1.10 and~7.2 prove $0<\widetilde C_r<\infty$ with no extra
+        assumption.
+  \item \textbf{Lemma 5.3, Step 2a (p.~44).} The mirror step law is written $\nu'(i,-j)=\nu(j,-i)$. In the
+        coordinate convention of (1.6) it reads $\nu'(-x,y)=\nu(-y,x)$ for $x,y\ge0$ and $\nu'(1,-1)=\nu(1,-1)$,
+        with the roles of $\sigma_L$ and $\sigma_R$ exchanged.
+  \item \textbf{Lemma 3.5 (p.~26).} The version for a general admissible set $J$ is not stated in [BGW26a], which
+        treats only $J=I$. The formalization derives it.
+  \item \textbf{Def.~7.2.} The normalizing constant is $C_r=1$, since $\widehat{\mathbb P}(\hat\tau<\infty)=1$.
+        Its finiteness and positivity are proved formally.
+\end{itemize}
+
+\section{Readings of statements}\label{sec:readings}
+
+The Lean statements are literal transcriptions except for the following readings. Each was approved by the author
+(ruling R4) or is a convention with an equivalent or stronger formal content.
+
+\begin{enumerate}[label=\textbf{R\arabic*.},ref=R\arabic*,leftmargin=*]
+  \item \textbf{Quantifiers.}
+        \begin{itemize}
+          \item ``With probability tending to 1 as $A\to\infty$, uniformly in $r$ (or $n$)'' is formalized as
+                $\forall\varepsilon>0\ \exists A\ \forall r:\ \mathbb P(\cdots)\ge1-\varepsilon$, with no rate.
+          \item ``After possibly shrinking $r_0$'' is formalized as $\exists r_0>0$.
+        \end{itemize}
+
+  \item \textbf{Theorem 1.6 (p.~7).}
+        \begin{enumerate}[label=(\alph*)]
+          \item ``$X(-\cdot)|_{[0,\infty)}$ is a L\'evy process'' cannot hold literally in a space of c\`adl\`ag
+                paths, because $t\mapsto X(-t)$ is c\`agl\`ad. The formal reading: there is a c\`adl\`ag L\'evy
+                process $Z$ on $[0,\infty)$ with $X(t)=Z((-t)-)$ for $t<0$, independent of $X|_{[0,\infty)}$.
+          \item The ``local Skorokhod topology on $\mathbb R$'' is the whole-line c\`adl\`ag space with the local
+                $J_1$ metric, as in the DLQG1 formalization of [BG25].
+          \item Stable laws are specified by the characteristic exponent
+                $c|u|^\alpha(1-i\beta\tan(\pi\alpha/2)\operatorname{sgn}u)$, with skewness as in footnote~8. For
+                the reversed half this gives $\beta=-\mathrm{sk}$.
+          \item The scale constants are existentially quantified, as in the paper.
+          \item $k\to\infty$ is over the reals.
+        \end{enumerate}
+
+  \item \textbf{Busemann functions} (Props.~1.5, 1.7, 4.2, 4.7). These results come from [BGW26a] and are
+        re-exported. Statements about ``the'' Busemann function hold for \emph{every} measurable version, which is
+        stronger.
+
+  \item \textbf{Proposition 4.3.} The formal statement keeps the conjugation bars as printed in the PDF and holds
+        for $t\in(-r,r)$ for some $r>0$. It additionally concludes $G(t)\ne0$, $H(t)\ne0$ and summability of the
+        series, which are needed to make sense of the negative powers.
+
+  \item \textbf{Theorem 1.9.} In (vb), the claim $\mathbb E[\cX(0)-\cX(-1)]=\mathbb E[\cX(1)-\cX(0)]=0$ is a
+        separate anchor, which also asserts integrability.
+
+  \item \textbf{Proposition 5.7} is split into (a) continuous extension and (b) the gradient bound. Part (a) holds
+        on the full half-disc of radius $r_0$, with no shrinking.
+
+  \item \textbf{Lemmas 5.9 and 6.11} (cited Tauberian theorems) are formalized for $\mathbb N$-valued variables
+        with $k\to\infty$ over $\mathbb N$. This is the generality in which they are used, namely applied to
+        $X+1$. They are not formal anchors.
+
+  \item \textbf{Corollaries 1.11, 1.13 and 7.3.}
+        \begin{itemize}
+          \item One constant $C=C(\delta)$ serves all bullets jointly, which is the literal reading.
+          \item In Corollaries 1.11 and 7.3, $\widetilde M(r)$ is an isomorphism class, and the third bullet is
+                required for every representative.
+          \item Lower bounds on integer-valued distances are written with $\lceil\cdot\rceil$ and upper bounds
+                with $\lfloor\cdot\rfloor$. These forms are equivalent to the paper's.
+        \end{itemize}
+
+  \item \textbf{Corollary 1.13: boundaries (p.~11).} The paper defines the lower and upper boundary of $M_{0,n}$
+        by intersections with $\partial M_{0,\infty}$ and $M_{n,\infty}$, and refers to Def.~3.2 as an
+        alternative. The two definitions can differ at vertices without outgoing edges. The formalization uses
+        Def.~3.2: lower boundary $=$ vertices of $\mathrm{LL}\cup\mathrm{LR}$, upper boundary $=$ vertices of
+        $\mathrm{UL}\cup\mathrm{UR}$.
+
+        ``Lying to the right of the root edge $\lambda_0$'' is read as ``the head of an LR edge'', which includes
+        $x_1$. Excluding $x_1$ would make the third bullet fail with positive probability: for $n=1$ with a first
+        face step, LR consists of $\lambda_0$ alone.
+
+  \item \textbf{Section 8 weights and Proposition 1.14.}
+        \begin{itemize}
+          \item The $\Omega^0$ weights form a separate structure, with (1.3) and (1.4) verbatim and diagonality in
+                place of (1.5).
+          \item Proposition~1.14 is stated as convergence in law of both $\diam/\sqrt n$ to
+                $\sigma_{\cL^0}\sup_{t\le1}(B_t-\inf_{s\le t}B_s)$, where $B$ is the coordinate process under
+                Wiener measure.
+          \item $\sigma_{\cL^0}^2>0$ follows from (1.4).
+        \end{itemize}
+
+  \item \textbf{Stable-law predicate.} The predicate allows $\beta\in[-1,1]$, whereas the paper has $(-1,1)$. Every
+        use has $\beta\in(-1,1)$, or $\beta=-1$ for the subordinator, so this does not weaken any statement.
+\end{enumerate}
+
+\section{Different proof routes}\label{sec:routes}
+
+In the items below the paper's argument is not wrong (or the issue was noted above), but the formal proof argues
+differently.
+
+\begin{enumerate}[label=\textbf{P\arabic*.},ref=P\arabic*,leftmargin=*]
+  \item \textbf{Lemma 5.3.}
+        \begin{itemize}
+          \item Step~1 uses the first vertex reachable from $x_1$ instead of the first hit of $\beta^V_1$, so no
+                leftmost paths are needed.
+          \item In Step~2a the formal window bound shows that the relevant path has at most $\tau'$ edges, so the
+                term UR in (5.17) is not needed.
+          \item The mirror coupling is the one already formalized for [BGW26a].
+        \end{itemize}
+
+  \item \textbf{Section 6.2, choice of logarithm.} The explicit branch
+        $L\varepsilon(z)=2\,\mathrm{Log}\,z+\mathrm{Log}(\varepsilon(z)/z^2)$ is continuous on the closed half-disc
+        and gives $n=0$, $m=2$ directly. No abstract logarithm or winding argument is needed. Only $m-n$ and $T_1$
+        are canonical; the pair $(n,m)$ itself is not.
+
+  \item \textbf{Tauberian lemmas 5.9 and 6.11} are proved through the Laplace-transform Tauberian chain of the DLQG1
+        formalization (Karamata), not through a characteristic-function statement.
+
+  \item \textbf{Corollary 1.13, third bullet.} The regularity input [BG25, (7.21)] (a spectrally positive stable
+        process does not stay positive on any interval) is replaced by a discrete skip-free first-passage argument
+        for the walk, using the tails of Theorem~1.9(vb).
+
+  \item \label{route:76}\textbf{Lemma 7.6.} The proof restarts the hat walk at the deterministic time
+        $j_0=\lfloor(a/2)r^2\rfloor$. It then uses the Markov property of $\widehat{\mathbb P}$ at $j_0$ and a
+        Cauchy--Schwarz comparison of $\widehat{\mathbb P}_y$ with the free walk on the next $\lfloor r^2/C\rfloor$
+        steps. This comparison is the paper's Radon--Nikodym step, with the bound of item~\ref{gap:76}. Since
+        $\widehat\cL\ge0$, every record vertex of the restarted walk lies on the upper-left chain of the hat cell at
+        time $j_0$, so the drop of $\widehat\cL$ need not be controlled.
+
+  \item \textbf{Lemma 7.8, Step 2.} The proof uses no coupling.
+        \begin{itemize}
+          \item Reversal combined with an orientation-reversing reflection is an involution on marked cells that
+                preserves face weights. It maps the law (7.7) to the law in which $U(j)-U(j-1)$ is replaced by
+                $U(\ell-j)-U(\ell-j-1)$.
+          \item Combined with the renewal inequality $U(\ell)\le U(p)+U(\ell-p-1)$, this bounds the mass of bad
+                marked cells by twice the Step~1 failure mass.
+          \item The planarity step (``any two paths from $x_0$ to $y$ and from $y'$ to $x_r$ have a common
+                vertex'') is proved combinatorially, by induction over KMSW steps on the upper-boundary vertex
+                list, without the Jordan curve theorem.
+        \end{itemize}
+
+  \item \textbf{Corollary 1.11 from Corollary 7.3.} The comparison constant is $K=c_U^{-1}$ instead of $M^2$. It
+        comes from $c_U(\ell+1)\le U(\ell)$ for the numerators and from $U(\ell)\le\ell+1$, which gives
+        $C_r\le\widetilde C_r$, for the normalizations. Hence $\widetilde{\mathbb P}(S)\le
+        K\,\mathbb P(\pi^{-1}S)$, where $\pi$ forgets the mark, and Corollary~7.3 is applied with $\delta/K$.
+
+  \item \textbf{Corollary 1.13, second bullet} is deduced from the first bullet for the dual weights, through the
+        time reversal used in the paper's proof (reversed walk with step law $\tilde\nu(-x,y)=\nu(-y,x)$). This is the paper's
+        argument, made explicit.
+\end{enumerate}
+
+\section*{Not formalized (author ruling R2)}
+Conjectures 1.15--1.17, Section~1.6, Remarks 1.8, 4.4, 4.9, 6.4, 8.3, the footnotes, the remark after
+Corollary~1.11 on edge counts, and the [BGSP26] forward references in Section~1.4. Remarks 2.2, 2.4 and 3.4 are
+used, and their content is formalized where it is consumed.
+
+\end{document}
