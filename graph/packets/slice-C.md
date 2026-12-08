@@ -22,9 +22,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -48,9 +48,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -74,9 +74,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -100,9 +100,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -126,9 +126,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -152,9 +152,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -178,9 +178,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -204,9 +204,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -230,9 +230,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -256,9 +256,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -282,9 +282,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -308,9 +308,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -334,9 +334,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -360,9 +360,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -386,9 +386,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -412,9 +412,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -438,9 +438,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -464,9 +464,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -490,9 +490,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -516,9 +516,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
@@ -548,9 +548,9 @@ EDGE: prop:4.2.exists_y | source/paper.txt#use-site@L2379-L2381 | Y, Busemann fu
 EDGE: prop:4.2.iii | source/paper.txt#use-site@L2381-L2383 | h supported on Z_{<=-1} (LDP case of Prop 4.2(iii))
 EDGE: def:charFunG | source/paper.txt#use-site@L2384-L2388 | G is the characteristic function of X(1)-X(0) introduced in 2.1
 EDGE: def:charFunH | source/paper.txt#use-site@L2384-L2388 | H is the characteristic function of Y(1)-Y(0) introduced in 4.2
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -575,9 +575,9 @@ DEPS: eq:5.1
 ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:5.1 | source/paper.txt#use-site@L2389-L2394 | G,H as in (5.1)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -605,9 +605,9 @@ EDGE: lem:A.3 | source/paper.txt#use-site@L2399-L2402 | zero set of 1-Q on the r
 EDGE: prop:1.7.iv | source/paper.txt#use-site@L2399-L2400 | support of X(1) not a singleton, hypothesis of Lemma A.3 for g
 EDGE: prop:4.2.iv | source/paper.txt#use-site@L2399-L2400 | support of Y(1) not a singleton, hypothesis of Lemma A.3 for h
 EDGE: eq:5.2 | source/paper.txt#use-site@L2399-L2402 | eps-bar(t)=1-G(-t) vanishes iff 1-G at -t vanishes
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -621,9 +621,9 @@ PROOF_SOURCE: source/paper.txt#eq5.4-proof@L2404-L2414
 CONTRACT_ID: C.eq.5.4
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: standing asm:weights; LDP case; (L,R) ~ nu
-SOURCE_QUANTIFIERS: t in (-r,r)
+SOURCE_QUANTIFIERS: t in a neighbourhood (-r,r) of 0 on which Prop 4.3 holds
 SOURCE_CONCLUSION: sum_{(i,j) in I} nu(i,j) conj(G(t))^j H(t)^{-i} = 1, equivalently E[(1-eps-bar(t))^R (1-delta(t))^{-L}] = 1 with (L,R) ~ nu
-CONSTANT_SCOPE: r: the minimum of the r of Prop 4.3 and of (5.3)
+CONSTANT_SCOPE: none (the equation is Prop 4.3 on the interval where G(t), H(t) are non-zero; no dependence on the r of (5.3))
 FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
@@ -634,9 +634,9 @@ ROUTE_FOR: -
 EDGE: prop:4.3.ldp | source/paper.txt#use-site@L2404-L2408 | functional equation of Prop 4.3 (LDP) supplies the equation
 EDGE: eq:5.2 | source/paper.txt#use-site@L2409-L2414 | rewrite conj(G(t))=1-eps-bar(t), H(t)=1-delta(t)
 EDGE: eq:1.6 | source/paper.txt#use-site@L2409-L2414 | (L,R) ~ nu with nu as in (1.6), so the sum over I is the expectation
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -661,9 +661,9 @@ DEPS: ext:standard-taylor-integral-remainder
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:standard-taylor-integral-remainder | source/paper.txt#use-site@L2423-L2427 | Taylor expansion of the analytic function (1-u)^m(1-v)^n
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -689,9 +689,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:5.6 | source/paper.txt#use-site@L2428-L2438 | r_{m,n} defined by (5.6) is the Taylor remainder of phi at s=1
 EDGE: ext:standard-taylor-integral-remainder | source/paper.txt#use-site@L2428-L2438 | integral form of the Taylor remainder of order 2 and 3
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -720,9 +720,9 @@ EDGE: eq:5.6 | source/paper.txt#use-site@L2440-L2444 | apply (5.6) with (m,n)=(R
 EDGE: eq:1.7 | source/paper.txt#use-site@L2445-L2449 | E[L]=E[R]=0, E[L^2]=sigma_L^2, E[R^2]=sigma_R^2
 EDGE: eq:1.9 | source/paper.txt#use-site@L2449-L2449 | E[LR]=Cov(L,R)=rho sigma_L sigma_R
 EDGE: eq:1.8 | source/paper.txt#use-site@L2440-L2444 | finite 2+eta moments make all expectations finite
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -749,9 +749,9 @@ ROUTE_FOR: -
 EDGE: eq:5.7 | source/paper.txt#use-site@L2469-L2471 | integral remainder formulas turn derivative bounds into bounds on r
 EDGE: eq:5.2 | source/paper.txt#use-site@L2461-L2464 | abs(1-s eps-bar)=abs((1-s)+s conj(G))<=1 and abs(1-s delta)<=1 because abs(G),abs(H)<=1
 EDGE: eq:1.8 | source/paper.txt#use-site@L2473-L2475 | eta from the moment condition, reduced to (0,1); min{1,x}<=x^eta
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -778,9 +778,9 @@ ROUTE_FOR: -
 EDGE: eq:5.6 | source/paper.txt#use-site@L2482-L2487 | (1-eps-bar)^R(1-delta)^{-L} is a polynomial; after removing degree <=2 terms the remainder is O(a^3)
 EDGE: lem:A.1 | source/paper.txt#use-site@L2482-L2487 | continuity of G,H at 0 with G(0)=H(0)=1 gives a(t)->0 (used, not stated)
 EDGE: eq:5.3 | source/paper.txt#use-site@L2482-L2487 | a(t)>0 for t != 0 so the quotient is defined
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -808,9 +808,9 @@ EDGE: eq:5.6 | source/paper.txt#use-site@L2491-L2494 | second-order Taylor expan
 EDGE: lem:A.1 | source/paper.txt#use-site@L2491-L2494 | a(t)->0, so (eps-bar,delta) stays in a small bidisk where abs(1-eps-bar),abs(1-delta)>=1/2
 EDGE: eq:5.3 | source/paper.txt#use-site@L2491-L2494 | a(t)>0 so the quotient is defined
 EDGE: eq:1.6 | source/paper.txt#use-site@L2489-L2490 | (1,-1) is an atom of nu with positive mass, so no domination is needed for it
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -839,9 +839,9 @@ EDGE: lem:5.1#limit-A | source/paper.txt#use-site@L2500-L2503 | pointwise limit 
 EDGE: lem:5.1#atom-complement | source/paper.txt#use-site@L2500-L2503 | bound and limit on the atom (1,-1)
 EDGE: eq:1.8 | source/paper.txt#use-site@L2504-L2507 | C(1+abs(L)^{2+eta}+abs(R)^{2+eta}) is integrable
 EDGE: ext:standard-dominated-convergence | source/paper.txt#use-site@L2506-L2508 | dominated convergence along t -> 0 yields (5.8)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -867,9 +867,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:5.1#expectation | source/paper.txt#use-site@L2440-L2455 | expansion and expectation reduce (5.5) to (5.8)
 EDGE: eq:5.8 | source/paper.txt#use-site@L2450-L2455 | the remainder estimate (5.8) completes the proof
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -895,9 +895,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:1.9 | source/paper.txt#use-site@L2510-L2511 | rho in (-1,0) gives Im lambda != 0 and theta in the stated ranges
 EDGE: eq:1.7 | source/paper.txt#use-site@L2512-L2519 | 0<sigma_L,sigma_R<infinity
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -922,9 +922,9 @@ DEPS: eq:5.9
 ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:5.9 | source/paper.txt#use-site@L2544-L2547 | lambda_pm are the two roots of q (Vieta)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -945,15 +945,16 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: lem:5.1, eq:5.13, eq:5.3
+DEPS: lem:5.1, eq:5.4, eq:5.13, eq:5.3
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:5.1 | source/paper.txt#use-site@L2553-L2554 | o(a^{2+eta}) from (5.5) gives xi_n -> 0
 EDGE: eq:5.13 | source/paper.txt#use-site@L2553-L2558 | the left side of (5.5) divided out equals q(zeta)delta^2
 EDGE: eq:5.3 | source/paper.txt#use-site@L2548-L2552 | delta(t_n) != 0 so zeta=eps-bar/delta is defined
-TOPOLOGY_STATUS: PROPOSED
+EDGE: eq:5.4 | source/paper.txt#use-site@L2553-L2554 | discharges the premise of Lemma 5.1 that the equation (5.4) holds near 0, so that (5.5) gives xi_n -> 0
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -979,9 +980,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:5.14 | source/paper.txt#use-site@L2563-L2572 | divide (5.14) by eps-bar(t_n)^2 and take absolute values; left side tends to sigma_R^2/2>0 while the right side tends to 0
 EDGE: eq:5.3 | source/paper.txt#use-site@L2560-L2563 | eps-bar(t_n) != 0 for the division
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1009,9 +1010,9 @@ EDGE: eq:5.14 | source/paper.txt#use-site@L2577-L2582 | divide (5.14) by delta(t
 EDGE: prop:5.2#bounded | source/paper.txt#use-site@L2586-L2587 | boundedness of zeta so the right side of (5.15) tends to 0
 EDGE: eq:5.13 | source/paper.txt#use-site@L2586-L2587 | q(mu)=0 iff mu in {lambda_+,lambda_-}
 EDGE: lem:A.1 | source/paper.txt#use-site@L2586-L2587 | a(t_n) -> 0 by continuity of G,H at 0 (used, not stated)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1039,9 +1040,9 @@ EDGE: prop:5.2#bounded | source/paper.txt#use-site@L2588-L2593 | contradiction w
 EDGE: prop:5.2#limit-roots | source/paper.txt#use-site@L2594-L2598 | every limit point of zeta lies in {lambda_+,lambda_-} subset U_+ union U_-
 EDGE: eq:5.3 | source/paper.txt#use-site@L2599-L2599 | delta does not vanish on (0,r) so zeta is continuous
 EDGE: lem:A.1 | source/paper.txt#use-site@L2599-L2599 | continuity of eps-bar and delta on the real line
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1068,9 +1069,9 @@ ROUTE_FOR: -
 EDGE: lem:5.1 | source/paper.txt#use-site@L2604-L2608 | abs(q(zeta))=o(a^{2+eta}/abs(delta)^2) from (5.5)
 EDGE: prop:5.2#select-root | source/paper.txt#use-site@L2609-L2625 | zeta bounded and convergent to lambda; abs(zeta-lambda')>=c for small t
 EDGE: eq:5.13 | source/paper.txt#use-site@L2621-L2627 | factorization of q gives abs(zeta-lambda)=2 abs(q(zeta))/(sigma_R^2 abs(zeta-lambda'))
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1097,9 +1098,9 @@ ROUTE_FOR: -
 EDGE: prop:5.2#error-5.10 | source/paper.txt#use-site@L2629-L2633 | arg is C^1 near lambda, so arg(zeta)=arg(lambda)+O(abs(zeta-lambda))
 EDGE: eq:5.9 | source/paper.txt#use-site@L2629-L2630 | Im lambda != 0 and Re lambda<0 keep lambda off the branch cut
 EDGE: eq:1.9 | source/paper.txt#use-site@L2629-L2630 | rho in (-1,0) gives Im lambda != 0
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1125,9 +1126,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: prop:5.2#error-5.10 | source/paper.txt#use-site@L2634-L2640 | reverse triangle inequality abs(abs(zeta)-abs(lambda))<=abs(zeta-lambda)
 EDGE: eq:5.9 | source/paper.txt#use-site@L2634-L2640 | abs(lambda)=sigma_L/sigma_R
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1155,9 +1156,9 @@ EDGE: eq:5.2 | source/paper.txt#use-site@L2641-L2644 | real coefficients of G,H 
 EDGE: prop:5.2#error-5.10 | source/paper.txt#use-site@L2644-L2648 | first line of (5.10) transported by conjugation
 EDGE: prop:5.2#arg-5.11 | source/paper.txt#use-site@L2644-L2648 | first line of (5.11) transported (arg of conjugate is -arg)
 EDGE: prop:5.2#modulus-5.12 | source/paper.txt#use-site@L2644-L2648 | (5.12) is even in t
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1186,9 +1187,9 @@ EDGE: prop:5.2#error-5.10 | source/paper.txt#use-site@L2603-L2628 | (5.10), t do
 EDGE: prop:5.2#arg-5.11 | source/paper.txt#use-site@L2629-L2633 | (5.11), t down to 0
 EDGE: prop:5.2#modulus-5.12 | source/paper.txt#use-site@L2634-L2640 | (5.12), t down to 0
 EDGE: prop:5.2#negative-t | source/paper.txt#use-site@L2641-L2648 | remaining claims for t up to 0
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1213,9 +1214,9 @@ DEPS: ext:bgw26a-lem2.15
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:bgw26a-lem2.15 | source/paper.txt#use-site@L2688-L2690 | existence of the coalescence point of the leftmost paths beta_0^V, beta_1^V
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1240,9 +1241,9 @@ DEPS: ext:bgw26a-lem4.4
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:bgw26a-lem4.4 | source/paper.txt#use-site@L2693-L2695 | existence and coalescence of leftmost LDP geodesics
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1268,9 +1269,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:5.3#E01-region | source/paper.txt#use-site@L2696-L2700 | the region E_{0,1} bounded by beta_0^V, beta_1^V and lambda_0
 EDGE: lem:5.3#geodesics-coalesce | source/paper.txt#use-site@L2696-L2704 | P_{x_0}, P_{x_1} and their coalescence vertex z
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1296,9 +1297,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:5.3#geodesics-coalesce | source/paper.txt#use-site@L2693-L2696 | coalescence vertex z of the leftmost LDP geodesics
 EDGE: lem:5.3#E01-region | source/paper.txt#use-site@L2693-L2696 | z is an endpoint of an edge of E_{0,1}
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1326,9 +1327,9 @@ EDGE: prop:1.5 | source/paper.txt#use-site@L2705-L2708 | X(1)-X(0) as a differen
 EDGE: prop:1.7.iii | source/paper.txt#use-site@L2706-L2707 | X(1) <= -1 in the LDP case, so abs(X(1)) = -X(1)
 EDGE: lem:5.3#planarity-w | source/paper.txt#use-site@L2705-L2715 | w on P_{x_0} with the segment x_0 to w inside E_{0,1}, and w between x_0 and z
 EDGE: lem:5.3#geodesics-coalesce | source/paper.txt#use-site@L2705-L2708 | z coalescence vertex, LDP(x_0,z)=LDP(x_0,w)+LDP(w,z) along the geodesic P_{x_0}
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1356,9 +1357,9 @@ EDGE: lem:5.3#E01-region | source/paper.txt#use-site@L2685-L2691 | the set E_{0,
 EDGE: lem:5.3#z-endpoint-case | source/paper.txt#use-site@L2693-L2696 | case where z is an endpoint of an edge of E_{0,1}
 EDGE: lem:5.3#planarity-w | source/paper.txt#use-site@L2696-L2704 | case where it is not: first intersection w
 EDGE: lem:5.3#length-inequality | source/paper.txt#use-site@L2705-L2715 | the length computation concluding the bound
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1384,13 +1385,13 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:5.3#E01-region | source/paper.txt#use-site@L2720-L2728 | E_{0,1} is the set pushed forward by phi
 EDGE: ext:bgw26a-lem2.14 | source/paper.txt#use-site@L2720-L2728 | reflection phi(M_{-inf,inf}) is again an infinite weighted bipolar-oriented map
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Construction (coupling) node. Typos: stray ':=:=' in paper.txt:L2725 (S2 T6).
+NOTE: Construction (coupling) node. Typos: stray ':=:=' in paper.txt:L2725 (S2 T6). SOURCE_GAP: carrier change. E_{0,1} is defined from the leftmost paths of the one-sided map M_{0,inf} (L2685-L2689), but E'_{0,1} := phi(E_{0,1}) is taken inside phi(M_{-inf,inf}) (L2720-L2727); the source does not argue that M_{0,inf} sits inside M_{-inf,inf} with the same leftmost paths, so that the two edge sets coincide. Asserted without proof.
 
 NODE: eq:5.16
 KIND: claim
@@ -1411,9 +1412,9 @@ DEPS: lem:5.3#mirror-construction
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:5.3#mirror-construction | source/paper.txt#use-site@L2731-L2735 | phi maps E_{0,1} bijectively onto E'_{0,1}
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1440,9 +1441,9 @@ ROUTE_FOR: -
 EDGE: ext:bgw26a-lem2.14 | source/paper.txt#use-site@L2737-L2739 | phi(M) is an infinite Omega*-weighted map with dual step law nu*
 EDGE: lem:3.5 | source/paper.txt#use-site@L2737-L2739 | KMSW encoding of a bipolar-oriented map by a walk with i.i.d. increments
 EDGE: eq:1.6 | source/paper.txt#use-site@L2737-L2739 | the law nu on I whose mirror is nu'
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1469,9 +1470,9 @@ ROUTE_FOR: -
 EDGE: lem:5.3#mirror-construction | source/paper.txt#use-site@L2740-L2746 | E'_{0,1}=phi(E_{0,1}) with E_{0,1} defined by leftmost paths
 EDGE: lem:5.3#E01-region | source/paper.txt#use-site@L2740-L2746 | region E_{0,1} bounded by beta_0^V, beta_1^V and lambda_0
 EDGE: ext:bgw26a-lem2.15 | source/paper.txt#use-site@L2740-L2746 | rightmost paths in the reflected map coalesce (the same merging property for rightmost paths)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1497,9 +1498,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:5.3#mirror-law | source/paper.txt#use-site@L2747-L2751 | walk Z' with i.i.d. increments of law nu' normalized by Z'(0)=(0,0)
 EDGE: eq:1.6 | source/paper.txt#use-site@L2757-L2758 | the support I of the increments: the only positive value of the first coordinate is 1
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1528,9 +1529,9 @@ EDGE: lem:5.3#E01prime-description | source/paper.txt#use-site@L2768-L2775 | E'_
 EDGE: ext:bgw26a-lem2.8 | source/paper.txt#use-site@L2768-L2771 | L'(s)=L'(0)=min L' on [s,0] so lambda_s', lambda_0' share the initial vertex
 EDGE: def:3.3 | source/paper.txt#use-site@L2759-L2763 | KMSW procedure applied to the walk window
 EDGE: def:3.1 | source/paper.txt#use-site@L2772-L2775 | planar map with missing edges: non-missing versus missing edges
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1557,9 +1558,9 @@ ROUTE_FOR: -
 EDGE: lem:5.3#stage-map | source/paper.txt#use-site@L2776-L2780 | the map M'_{s,0} and its active edges
 EDGE: lem:5.3#walk-setup | source/paper.txt#use-site@L2776-L2789 | s=1-tau'_-, so [s,0] contains tau'_- indices; R'(0)=0
 EDGE: ext:bgw26a-lem2.7 | source/paper.txt#use-site@L2782-L2787 | upper-right boundary length formula (1)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1585,9 +1586,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:5.3#stage-map | source/paper.txt#use-site@L2772-L2775 | E'_{0,1} is non-missing edges of M'_{s,0} plus edges for missing UR edges
 EDGE: lem:5.3#UR-count | source/paper.txt#use-site@L2776-L2791 | tau'_- non-missing edges and UR_- missing ones
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1615,9 +1616,9 @@ EDGE: lem:5.3#mirror-law | source/paper.txt#use-site@L2792-L2806 | increments of
 EDGE: lem:5.3#walk-setup | source/paper.txt#use-site@L2807-L2818 | definition of tau'_- and the relation with the time-reversed walk
 EDGE: eq:1.7 | source/paper.txt#use-site@L2808-L2810 | centered with finite variance (marginals of nu' are the swapped marginals of nu)
 EDGE: eq:1.8 | source/paper.txt#use-site@L2808-L2810 | 2+eta moments of the increments
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1644,9 +1645,9 @@ ROUTE_FOR: -
 EDGE: lem:5.3#reversed-walk | source/paper.txt#use-site@L2819-L2822 | tau'_- is the first strict descending ladder time of -Lhat, centered with finite variance
 EDGE: ext:fel71-xii.7-thm1a | source/paper.txt#use-site@L2819-L2822 | standard estimate for the first strict descending ladder time
 EDGE: ext:fel71-xviii.5-thm1 | source/paper.txt#use-site@L2847-L2849 | verifies the hypotheses of XII.7 Thm 1a (footnote 18)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1673,9 +1674,9 @@ ROUTE_FOR: -
 EDGE: lem:5.3#reversed-walk | source/paper.txt#use-site@L2823-L2843 | UR_- <= max abs(Rhat) and Rhat a centered walk with finite variance
 EDGE: ext:standard-doob-maximal-inequality | source/paper.txt#use-site@L2829-L2843 | Doob L^2 maximal inequality for the martingale Rhat
 EDGE: eq:1.7 | source/paper.txt#use-site@L2838-L2843 | finite variance E[Rhat(m)^2]=m Var
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1701,9 +1702,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:5.3#ladder-tail | source/paper.txt#use-site@L2823-L2828 | first term O(n^{-1/2})
 EDGE: lem:5.3#doob | source/paper.txt#use-site@L2829-L2846 | second term O(1/n)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1730,9 +1731,9 @@ ROUTE_FOR: -
 EDGE: eq:5.16 | source/paper.txt#use-site@L2845-L2848 | N = N'
 EDGE: eq:5.17 | source/paper.txt#use-site@L2845-L2848 | N' <= tau'_- + UR_-
 EDGE: lem:5.3#tail-sum | source/paper.txt#use-site@L2845-L2848 | tail of tau'_- + UR_-
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1758,9 +1759,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:5.3#bound-X1 | source/paper.txt#use-site@L2685-L2691 | abs(X(1)) <= #E_{0,1}, so {X(1)<=-n} subset {#E_{0,1}>=n}
 EDGE: lem:5.3#tail-E01 | source/paper.txt#use-site@L2716-L2719 | tail bound for #E_{0,1}
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1788,9 +1789,9 @@ EDGE: lem:A.2 | source/paper.txt#use-site@L2680-L2684 | apply with alpha=1/2 to 
 EDGE: lem:5.3#tail-X1 | source/paper.txt#use-site@L2677-L2679 | supplies the hypothesis P(-X(1)>=n)<=C'n^{-1/2} of Lemma A.2
 EDGE: prop:1.7.iii | source/paper.txt#use-site@L2680-L2684 | -X(1) in Z>=1, so P(-X(1) in Z>=-1)=1
 EDGE: eq:5.1 | source/paper.txt#use-site@L2680-L2684 | law of -X(1) is q(n)=g(-n) and Q(t)=G(t)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1815,9 +1816,9 @@ DEPS: lem:5.3#reduction
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:5.3#reduction | source/paper.txt#use-site@L2677-L2684 | Lemma A.2 applied to the tail bound gives the claim
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1844,9 +1845,9 @@ ROUTE_FOR: -
 EDGE: lem:A.1 | source/paper.txt#use-site@L2869-L2874 | Lemma A.1 with xi_0 arbitrary because g,h live on Z_{<=-1}, dictionary q(n)=g(-n)
 EDGE: eq:5.1 | source/paper.txt#use-site@L2856-L2862 | G,H as sums over k<=-1
 EDGE: eq:5.2 | source/paper.txt#use-site@L2874-L2874 | eps-bar(t) = conj(eps(t)) relates the barred and unbarred defects
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1870,9 +1871,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1903,9 +1904,9 @@ EDGE: eq:5.18#GH-extension | source/paper.txt#use-site@L2898-L2903 | eps,delta h
 EDGE: def:5.3.1 | source/paper.txt#use-site@L2898-L2903 | the domains D^o and D^+
 EDGE: eq:5.3 | source/paper.txt#use-site@L2898-L2900 | nonvanishing of eps,delta on (-r,r) minus {0}
 EDGE: eq:3.3 | source/paper.txt#use-site@L2900-L2902 | principal logarithm Log holomorphic off (-inf,0]
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1933,9 +1934,9 @@ EDGE: eq:5.18#regularity | source/paper.txt#use-site@L2889-L2903 | Log eps, Log 
 EDGE: prop:5.2 | source/paper.txt#use-site@L2897-L2897 | theta = arg(lambda) with lambda from Prop 5.2
 EDGE: def:5.3.1 | source/paper.txt#use-site@L2889-L2891 | domain D^+
 EDGE: eq:3.3 | source/paper.txt#use-site@L2889-L2893 | principal Log of eps, delta, -iz
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1962,9 +1963,9 @@ ROUTE_FOR: -
 EDGE: eq:5.18#regularity | source/paper.txt#use-site@L2894-L2903 | Log eps, Log delta well defined on D^+
 EDGE: def:5.3.1 | source/paper.txt#use-site@L2894-L2896 | domain D^+
 EDGE: eq:1.7 | source/paper.txt#use-site@L2894-L2896 | 0<sigma_L,sigma_R<infinity so log(sigma_L/sigma_R) is defined
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -1991,9 +1992,9 @@ ROUTE_FOR: -
 EDGE: eq:5.18 | source/paper.txt#use-site@L2904-L2906 | T1 = U1 + i V1
 EDGE: eq:5.19 | source/paper.txt#use-site@L2904-L2906 | T2 = U2 + i V2
 EDGE: eq:5.18#regularity | source/paper.txt#use-site@L2904-L2906 | holomorphic on D^o and continuous on D^+, so real and imaginary parts are harmonic on D^o and continuous on D^+
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2021,9 +2022,9 @@ EDGE: eq:5.18 | source/paper.txt#use-site@L2907-L2918 | T1(t) = Log eps(t)+Log d
 EDGE: eq:5.19 | source/paper.txt#use-site@L2919-L2927 | T2(t), real part gives U2
 EDGE: eq:5.18#regularity | source/paper.txt#use-site@L2907-L2927 | values on the real axis are limits of the continuous extension to D^+
 EDGE: eq:3.2 | source/paper.txt#use-site@L2915-L2918 | principal arg: arg(-it)=-sgn(t)pi/2
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2044,15 +2045,16 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: lem:A.4, prop:5.2, eq:5.20#boundary-values
+DEPS: lem:A.4, prop:5.2, eq:5.20#boundary-values, eq:5.18#GH-extension
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:A.4 | source/paper.txt#use-site@L2939-L2941 | Re eps(t)>=0, so arg eps(t) in [-pi/2,pi/2]; same for delta
 EDGE: prop:5.2 | source/paper.txt#use-site@L2943-L2948 | (5.11): arg(eps-bar/delta) = +-arg(lambda) + o(a^eta), stays near -theta sgn(t) strictly inside (-pi,pi)
 EDGE: eq:5.20#boundary-values | source/paper.txt#use-site@L2939-L2948 | V1(t)=arg eps+arg delta+theta sgn t
-TOPOLOGY_STATUS: PROPOSED
+EDGE: eq:5.18#GH-extension | source/paper.txt#use-site@L2941-L2943 | eps-bar(t)=conj(eps(t)), so arg eps + arg delta == -arg(eps-bar/delta) mod 2 pi
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2078,9 +2080,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: prop:5.2 | source/paper.txt#use-site@L2948-L2949 | (5.12): abs(eps-bar)/abs(delta) = sigma_L/sigma_R + o(a^eta), logarithm Lipschitz near sigma_L/sigma_R
 EDGE: eq:5.20#boundary-values | source/paper.txt#use-site@L2948-L2949 | U2(t)=log(abs(eps)/abs(delta))-log(sigma_L/sigma_R)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2106,9 +2108,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:5.3 | source/paper.txt#use-site@L2949-L2951 | abs(eps(t)) <= C sqrt(abs(t))
 EDGE: prop:5.2 | source/paper.txt#use-site@L2949-L2951 | (5.12) gives abs(delta)<=C abs(eps) for abs(t)<r_0 after shrinking
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2135,9 +2137,9 @@ ROUTE_FOR: -
 EDGE: lem:5.4#arg-sum | source/paper.txt#use-site@L2939-L2948 | bound on V1 in (5.21)
 EDGE: lem:5.4#U2-bound | source/paper.txt#use-site@L2948-L2949 | bound on U2 in (5.21)
 EDGE: lem:5.4#a-le-sqrt-t | source/paper.txt#use-site@L2949-L2951 | (5.22) from (5.21)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2164,9 +2166,9 @@ ROUTE_FOR: -
 EDGE: lem:5.4 | source/paper.txt#use-site@L2952-L2954 | (5.22) forces the limits to be 0
 EDGE: eq:5.20 | source/paper.txt#use-site@L2955-L2958 | continuity of V1,U2 on (-r_0,r_0) minus {0} from their continuous extension to D^+
 EDGE: eq:5.20#boundary-values | source/paper.txt#use-site@L2952-L2958 | boundary values V1(t),U2(t) on the real axis
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2187,20 +2189,18 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: eq:5.1, eq:5.18#GH-extension, prop:1.7.iv, prop:4.2.iv
+DEPS: eq:5.1, eq:5.18#GH-extension
 ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:5.1 | source/paper.txt#use-site@L2959-L2962 | g,h are laws on Z_{<=-1}
 EDGE: eq:5.18#GH-extension | source/paper.txt#use-site@L2959-L2962 | eps(iy)=1-G(iy)
-EDGE: prop:1.7.iv | source/paper.txt#use-site@L2959-L2961 | support of g not a singleton (paper's quoted justification; not needed, S2 P8)
-EDGE: prop:4.2.iv | source/paper.txt#use-site@L2959-L2961 | support of h not a singleton (paper's quoted justification; not needed, S2 P8)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: S2 P8: positivity holds for every law on Z_{<=-1} since every term e^{yk}<1; the non-singleton hypothesis cited in the paper is not needed. Kept as in the source.
+NOTE: S2 P8: positivity holds for every law on Z_{<=-1} since every term e^{yk}<1; the paper cites the non-singleton supports (Props 1.7(iv), 4.2(iv)) but the argument does not use them, so no edge is recorded.
 
 NODE: eq:5.24
 KIND: claim
@@ -2222,9 +2222,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:5.18 | source/paper.txt#use-site@L2965-L2972 | T1(iy)=Log eps(iy)+Log delta(iy)-(2theta/pi)Log(-i(iy)) with -i(iy)=y
 EDGE: eq:5.24#imag-axis-positive | source/paper.txt#use-site@L2965-L2967 | Log eps(iy), Log delta(iy) are real logarithms
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2250,9 +2250,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:5.19 | source/paper.txt#use-site@L2975-L2983 | T2(iy)=Log eps(iy)-Log delta(iy)-log(sigma_L/sigma_R)
 EDGE: eq:5.24#imag-axis-positive | source/paper.txt#use-site@L2975-L2983 | eps(iy), delta(iy)>0
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2276,9 +2276,9 @@ FROZEN_ABI_SHA256: dc514c3748aec8db01e26244c5b564eac9d1769668b7dd896b0adbd063631
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2302,9 +2302,9 @@ FROZEN_ABI_SHA256: 0d9b1806321cbc253370effd9909ff4c7b0ba76435c8b8786fadea492ef24
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2329,9 +2329,9 @@ DEPS: ext:standard-poisson-halfplane
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:standard-poisson-halfplane | source/paper.txt#use-site@L3047-L3056 | Poisson integral of a bounded continuous function: harmonic, continuous up to the boundary with the prescribed boundary values
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2359,9 +2359,9 @@ EDGE: prop:5.7#poisson-extension | source/paper.txt#use-site@L3059-L3069 | S=H o
 EDGE: ext:standard-schwarz-reflection-harmonic | source/paper.txt#use-site@L3070-L3076 | Schwarz reflection across (-r_1,r_1) where R vanishes
 EDGE: def:halfDiskOpen | source/paper.txt#use-site@L3059-L3063 | S harmonic on D^o by assumption (i)
 EDGE: def:halfDiskPunctured | source/paper.txt#use-site@L3059-L3063 | S continuous on D^+ by assumption (i)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2388,9 +2388,9 @@ ROUTE_FOR: -
 EDGE: prop:5.7#reflection-remainder | source/paper.txt#use-site@L3089-L3140 | harmonicity of the odd reflection and (5.31)
 EDGE: ext:abr01-thm9.17 | source/paper.txt#use-site@L3089-L3099 | Laurent type expansion (5.32) of a harmonic function on each annulus s<r<r_1
 EDGE: prop:5.7#poisson-extension | source/paper.txt#use-site@L3085-L3090 | S=R+H, with H continuous on the closed half-plane (5.29)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2416,9 +2416,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: prop:5.7#laurent-removable | source/paper.txt#use-site@L3141-L3146 | R harmonic on the whole disc B_{r_1}(0) and continuous on its closure
 EDGE: ext:abr01-thm2.4-cor2.5 | source/paper.txt#use-site@L3147-L3160 | interior gradient estimate from Cauchy estimates on discs B(z0,r_1/4)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2443,9 +2443,9 @@ DEPS: prop:5.7#poisson-extension
 ROUTES: -
 ROUTE_FOR: -
 EDGE: prop:5.7#poisson-extension | source/paper.txt#use-site@L3175-L3199 | the Poisson integral H and the bounded S~
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2471,9 +2471,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: prop:5.7#gradient-poisson-integral | source/paper.txt#use-site@L3200-L3231 | (5.36) reduces the gradient to the integral of abs(S~)/(t^2+y^2)
 EDGE: prop:5.7#poisson-extension | source/paper.txt#use-site@L3200-L3204 | S~ bounded and equal to S on (-r_1,r_1)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2499,9 +2499,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: prop:5.7#gradient-remainder | source/paper.txt#use-site@L3232-L3236 | grad R bounded uniformly for abs(z)<r_1/2
 EDGE: prop:5.7#gradient-poisson-power | source/paper.txt#use-site@L3232-L3236 | abs(grad H(iy))<=C y^{xi-1}
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2530,9 +2530,9 @@ EDGE: def:halfDiskPunctured | source/paper.txt#use-site@L3004-L3008 | D^+ in the
 EDGE: prop:5.7#poisson-extension | source/paper.txt#use-site@L3033-L3058 | S = H + R with H the Poisson extension continuous on the closed half-plane
 EDGE: prop:5.7#reflection-remainder | source/paper.txt#use-site@L3059-L3086 | harmonic reflected remainder R with R=o(abs(z)^{-1})
 EDGE: prop:5.7#laurent-removable | source/paper.txt#use-site@L3085-L3140 | R extends harmonically across 0, so S=R+H extends continuously
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2563,9 +2563,9 @@ EDGE: prop:5.7#laurent-removable | source/paper.txt#use-site@L3085-L3140 | R har
 EDGE: prop:5.7#gradient-remainder | source/paper.txt#use-site@L3141-L3174 | gradient of R bounded for abs(z)<r_1/2
 EDGE: prop:5.7#gradient-poisson-power | source/paper.txt#use-site@L3175-L3231 | gradient of H(iy) bounded by C y^{xi-1} under (iv)
 EDGE: prop:5.7#gradient-combination | source/paper.txt#use-site@L3232-L3237 | sum of the two gradient bounds gives (5.26)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2586,14 +2586,15 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: eq:5.18, eq:5.20
+DEPS: eq:5.18, eq:5.20, eq:5.23
 ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:5.18 | source/paper.txt#use-site@L3246-L3251 | V1 = Im T1 = arg eps + arg delta - (2theta/pi) arg(-iz)
 EDGE: eq:5.20 | source/paper.txt#use-site@L3246-L3252 | V1 continuous on D^+
-TOPOLOGY_STATUS: PROPOSED
+EDGE: eq:5.23 | source/paper.txt#use-site@L3250-L3252 | V1 bounded on D^+ thanks to item (ii): bounded continuous on (-r_0,r_0)
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2621,9 +2622,9 @@ EDGE: eq:5.20 | source/paper.txt#use-site@L3241-L3243 | (i) harmonic on D^o, con
 EDGE: eq:5.23 | source/paper.txt#use-site@L3244-L3245 | (ii) continuity and boundedness on (-r_0,r_0)
 EDGE: prop:5.5#V1-bounded | source/paper.txt#use-site@L3246-L3252 | (iii) V1 bounded implies o(abs(z)^{-1})
 EDGE: lem:5.4 | source/paper.txt#use-site@L3253-L3256 | (iv) bound (5.22) with xi=eta/2
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2651,9 +2652,9 @@ EDGE: prop:5.7.a | source/paper.txt#use-site@L3239-L3258 | continuous extension 
 EDGE: prop:5.7.b | source/paper.txt#use-site@L3239-L3258 | gradient bound (5.26) with xi=eta/2
 EDGE: prop:5.5#apply-5.7 | source/paper.txt#use-site@L3239-L3258 | hypotheses (i)-(iv) of Prop 5.7 discharged for V1
 EDGE: def:5.3.1 | source/paper.txt#use-site@L2989-L2992 | domain D^+ of the statement
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2674,14 +2675,17 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: lem:A.7, eq:5.19
+DEPS: lem:A.7, eq:5.19, prop:1.7.iv, prop:4.2.iv, eq:5.18#GH-extension
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:A.7 | source/paper.txt#use-site@L3262-L3269 | lower bound abs(eps(z))>=c abs(z)^2 and the same for delta (q(0)=0<1)
 EDGE: eq:5.19 | source/paper.txt#use-site@L3262-L3266 | U2 = Re T2 = log abs(eps) - log abs(delta) - log(sigma_L/sigma_R)
-TOPOLOGY_STATUS: PROPOSED
+EDGE: prop:1.7.iv | source/paper.txt#use-site@L3268-L3272 | support of g not a singleton: hypothesis of Lemma A.7 for eps (q(n)=g(-n))
+EDGE: prop:4.2.iv | source/paper.txt#use-site@L3268-L3272 | support of h not a singleton: hypothesis of Lemma A.7 for delta (q(n)=h(-n))
+EDGE: eq:5.18#GH-extension | source/paper.txt#use-site@L3268-L3272 | abs(G(z)),abs(H(z))<=1 on the closed half-plane (SOURCE_GAP upper bound abs(eps),abs(delta)<=2)
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2708,9 +2712,9 @@ ROUTE_FOR: -
 EDGE: eq:5.20 | source/paper.txt#use-site@L3260-L3262 | (i) harmonic on D^o, continuous on D^+
 EDGE: eq:5.23 | source/paper.txt#use-site@L3262-L3262 | (ii) continuity and boundedness on (-r_0,r_0)
 EDGE: prop:5.6#U2-growth | source/paper.txt#use-site@L3262-L3269 | (iii) growth bound
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2737,9 +2741,9 @@ ROUTE_FOR: -
 EDGE: prop:5.7.a | source/paper.txt#use-site@L3260-L3275 | first conclusion of Prop 5.7
 EDGE: prop:5.6#apply-5.7 | source/paper.txt#use-site@L3260-L3275 | hypotheses (i)-(iii) discharged for U2
 EDGE: def:5.3.1 | source/paper.txt#use-site@L2996-L2999 | domain D^+ of the statement
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2765,9 +2769,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:5.20 | source/paper.txt#use-site@L3282-L3285 | T1 holomorphic on D^o, real and imaginary parts U1,V1 harmonic conjugates
 EDGE: prop:5.5 | source/paper.txt#use-site@L3286-L3290 | gradient bound for V1 on the imaginary axis
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2792,9 +2796,9 @@ DEPS: lem:5.8#cauchy-riemann-gradient
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:5.8#cauchy-riemann-gradient | source/paper.txt#use-site@L3291-L3300 | integrate the bound abs(grad U1(iy)) <= C y^{eta/2-1} along the vertical segment
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2820,9 +2824,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: prop:5.6 | source/paper.txt#use-site@L3302-L3302 | continuous extension of U2 to 0 gives a common limit along the imaginary axis
 EDGE: eq:5.23 | source/paper.txt#use-site@L3302-L3302 | the value of the extension at 0 is lim_{t->0} U2(t)=0
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2848,9 +2852,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:5.8#cauchy-limit | source/paper.txt#use-site@L3291-L3301 | existence of the finite limit c_1
 EDGE: lem:5.8#U2-limit | source/paper.txt#use-site@L3302-L3303 | the limit of U2
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2877,9 +2881,9 @@ ROUTE_FOR: -
 EDGE: lem:5.8 | source/paper.txt#use-site@L3316-L3323 | limits of U1(iy), U2(iy)
 EDGE: eq:5.24 | source/paper.txt#use-site@L3309-L3313 | U1(iy)=log(abs(eps delta))-(2theta/pi)log y (5.37)
 EDGE: eq:5.25 | source/paper.txt#use-site@L3309-L3315 | U2(iy)=log(abs(eps)/abs(delta))-log(sigma_L/sigma_R) (5.38)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2905,10 +2909,10 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: prop:2.1#log-limits | source/paper.txt#use-site@L3324-L3332 | exponentiate the two logarithmic limits: abs(eps delta)=e^{c_1}y^{2theta/pi}(1+o(1)) and abs(eps)/abs(delta)=(sigma_L/sigma_R)(1+o(1))
 EDGE: eq:5.24#imag-axis-positive | source/paper.txt#use-site@L3333-L3338 | eps(iy),delta(iy) real and non-negative, so abs() can be dropped and the square root taken
-EDGE: eq:3.1 | source/paper.txt#eq-3.1@L1343-L1354 | square-root convention used for the roots in the imaginary-axis asymptotics
-TOPOLOGY_STATUS: PROPOSED
+EDGE: eq:3.1 | source/paper.txt#use-site@L3336-L3343 | square roots of the positive reals in (5.39),(5.40) (convention (3.1))
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2935,9 +2939,9 @@ ROUTE_FOR: -
 EDGE: prop:5.2 | source/paper.txt#use-site@L3345-L3346 | theta = arg(lambda) with lambda in {lambda_+,lambda_-}
 EDGE: eq:5.9 | source/paper.txt#use-site@L3345-L3350 | theta_pm = +-arccos(rho)
 EDGE: eq:1.10#gamma-exists | source/paper.txt#use-site@L3347-L3350 | rho=-cos(gamma^2 pi/4)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2965,9 +2969,9 @@ EDGE: prop:2.1#eps-delta-asymptotics | source/paper.txt#use-site@L3351-L3352 | e
 EDGE: prop:2.1#theta-value | source/paper.txt#use-site@L3351-L3352 | theta_-/pi=-(1-gamma^2/4)<0
 EDGE: lem:A.1 | source/paper.txt#use-site@L3351-L3352 | continuity of G on the closed half-plane up to the origin, Psi(y)=G(iy)
 EDGE: eq:5.18#GH-extension | source/paper.txt#use-site@L3351-L3352 | Psi(y)=G(iy)=1-eps(iy)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -2997,9 +3001,9 @@ EDGE: prop:2.1#theta-value | source/paper.txt#use-site@L3345-L3350 | theta_+/pi=
 EDGE: def:dL | source/paper.txt#use-site@L3345-L3350 | d_L=2-gamma^2/2 so d_L/2=1-gamma^2/4
 EDGE: def:laplacePsi | source/paper.txt#use-site@L3304-L3305 | Psi(y)=G(iy), Phi(y)=H(iy)
 EDGE: eq:5.18#GH-extension | source/paper.txt#use-site@L3304-L3308 | Psi(y)=1-eps(iy), Phi(y)=1-delta(iy)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3026,9 +3030,9 @@ ROUTE_FOR: -
 EDGE: lem:5.9#route-fel71 | source/paper.txt#use-site@L3361-L3361 | source route: [Fel71, Example (c), Page 447]
 EDGE: lem:5.9#route-bgt87 | source/paper.txt#use-site@L3361-L3361 | source route (alternative citation): [BGT87, Corollary 8.1.7]
 EDGE: lem:5.9#route-dlqg1 | source/paper.txt#use-site@L3361-L3361 | AUTO-3/AUTO-5 route through the DLQG1 Laplace-Tauberian chain
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3053,9 +3057,9 @@ DEPS: ext:fel71-example-c-p447
 ROUTES: -
 ROUTE_FOR: lem:5.9
 EDGE: ext:fel71-example-c-p447 | source/paper.txt#use-site@L3361-L3361 | the cited Tauberian example gives the tail asymptotics
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3080,9 +3084,9 @@ DEPS: ext:bgt87-cor8.1.7
 ROUTES: -
 ROUTE_FOR: lem:5.9
 EDGE: ext:bgt87-cor8.1.7 | source/paper.txt#use-site@L3361-L3361 | the cited Tauberian corollary gives the tail asymptotics
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3107,9 +3111,9 @@ DEPS: ext:dlqg1-tauberian
 ROUTES: -
 ROUTE_FOR: lem:5.9
 EDGE: ext:dlqg1-tauberian | source/paper.txt#use-site@L3361-L3361 | DLQG1 pgf-defect to tail chain (tendsto_tail_laplace_of_pgf_defect, tendsto_tail_power_of_boundary_expansion)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3138,9 +3142,9 @@ EDGE: prop:2.1 | source/paper.txt#use-site@L3376-L3378 | the Laplace expansion (
 EDGE: def:dL | source/paper.txt#use-site@L3376-L3378 | d_L=2-gamma^2/2 so nu=d_L/2 in (1/2,1) subset (0,1)
 EDGE: prop:1.7.iii | source/paper.txt#use-site@L3376-L3378 | Z=-(X(1)-X(0)) in Z>=1, non-negative integer valued
 EDGE: def:laplacePsi | source/paper.txt#use-site@L3376-L3378 | Psi(y)=G(iy)=E[e^{-yZ}]
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3169,9 +3173,9 @@ EDGE: prop:2.1 | source/paper.txt#use-site@L3383-L3385 | the Laplace expansion (
 EDGE: prop:4.2.iii | source/paper.txt#use-site@L3383-L3385 | Y(1)-Y(0) <= -1 in the LDP case, so Z in Z>=1
 EDGE: thm:1.9.va#eq1.14 | source/paper.txt#use-site@L3383-L3385 | same constant relation c_L=c_ell/Gamma(1-d_L/2)
 EDGE: def:laplacePsi | source/paper.txt#use-site@L3383-L3385 | Phi(y)=H(iy)=E[e^{-yZ}]
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3186,13 +3190,13 @@ CONTRACT_ID: C.thm.1.9.va.step1-notation
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: notation of Cor 4.8: Y', X' independent copies of Y, X
 SOURCE_QUANTIFIERS: a,b in N0, k -> infinity
-SOURCE_CONCLUSION: Y_r := -(Y'(r)-Y'(r-1)) in Z>=1, X_r := -(X'(r)-X'(r-1)) in Z>=1; P_Y(t)=P(Y_1>t), P_X(t)=P(X_1>t) with P_Y(k)=(sigma_R/sigma_L)c_L k^{-d_L/2}+o, P_X(k)=c_L k^{-d_L/2}+o; S_a=sum_{r<=a}Y_r, T_b=sum_{s<=b}X_s, S_0=T_0=0
+SOURCE_CONCLUSION: Y_r := -(Y'(r)-Y'(r-1)) in Z>=1, X_r := -(X'(r)-X'(r-1)) in Z>=1, the families (Y_r) and (X_s) independent (Y', X' mutually independent copies, Cor 4.8); P_Y(t)=P(Y_1>t), P_X(t)=P(X_1>t) with P_Y(k)=(sigma_R/sigma_L)c_L k^{-d_L/2}+o(k^{-d_L/2}), P_X(k)=c_L k^{-d_L/2}+o(k^{-d_L/2}); S_a=sum_{r<=a}Y_r, T_b=sum_{s<=b}X_s, S_0=T_0=0
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: cor:4.8, thm:1.9.va#eq1.14, eq:5.41, prop:4.2.i, prop:4.2.ii, prop:4.2.iii, prop:1.7.i, prop:1.7.ii, prop:1.7.iii, prop:4.2.v
+DEPS: cor:4.8, thm:1.9.va#eq1.14, eq:5.41, prop:4.2.i, prop:4.2.ii, prop:4.2.iii, prop:1.7.i, prop:1.7.ii, prop:1.7.iii
 ROUTES: -
 ROUTE_FOR: -
 EDGE: cor:4.8 | source/paper.txt#use-site@L3393-L3394 | the copies Y',X' and the pair (A,B) of Cor 4.8
@@ -3204,10 +3208,9 @@ EDGE: prop:4.2.iii | source/paper.txt#use-site@L3395-L3396 | Y_r in Z>=1
 EDGE: prop:1.7.i | source/paper.txt#use-site@L3395-L3396 | X has independent increments on k>=1
 EDGE: prop:1.7.ii | source/paper.txt#use-site@L3395-L3396 | X has stationary increments on k>=1, so the X_s are i.i.d.
 EDGE: prop:1.7.iii | source/paper.txt#use-site@L3395-L3396 | X_s in Z>=1
-EDGE: prop:4.2.v | source/paper.txt#use-site@L3403-L3409 | Y independent of X restricted to [0,infinity), so (Y_r) and (X_s) are independent
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3232,9 +3235,9 @@ DEPS: thm:1.9.va#step1-notation
 ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.9.va#step1-notation | source/paper.txt#use-site@L3415-L3419 | Y_r i.i.d. in Z>=1 with tail P_Y
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3255,13 +3258,14 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: thm:1.9.va#step1-notation
+DEPS: thm:1.9.va#step1-notation, def:dL
 ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.9.va#step1-notation | source/paper.txt#use-site@L3420-L3434 | i.i.d. Y_r and the asymptotics of P_Y, including P_Y(t)=O(t^{-d_L/2})
-TOPOLOGY_STATUS: PROPOSED
+EDGE: def:dL | source/paper.txt#use-site@L3428-L3433 | d_L/2 in (1/2,1): P_Y(t)=O(t^{-d_L/2}) gives a second term O(k^{-2 d_L/2})=o(k^{-d_L/2}), and (1-eps)^{-d_L/2} -> 1
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3288,9 +3292,9 @@ ROUTE_FOR: -
 EDGE: thm:1.9.va#step2-lower | source/paper.txt#use-site@L3415-L3419 | lower bound for S_a
 EDGE: thm:1.9.va#step2-upper | source/paper.txt#use-site@L3420-L3436 | upper bound for S_a
 EDGE: thm:1.9.va#step1-notation | source/paper.txt#use-site@L3414-L3415 | the second relation (T_b with X_s, tail P_X) is the same argument
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3317,9 +3321,9 @@ ROUTE_FOR: -
 EDGE: cor:4.8 | source/paper.txt#use-site@L3437-L3441 | conditional on the events E^k_ij and (A,B), X(0)-X(-1) =d -Y'(A)+X'(B) with (Y',X') independent of (A,B)
 EDGE: prop:4.5 | source/paper.txt#use-site@L3447-L3451 | P(E^k_ij)=nu(-i,j)/nu(1,-1)
 EDGE: def:EEvent | source/paper.txt#use-site@L3447-L3450 | E^k_ij as in (4.8)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3340,14 +3344,16 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: thm:1.9.va#step3-mixture, eq:5.42
+DEPS: thm:1.9.va#step3-mixture, eq:5.42, thm:1.9.va#step1-notation, cor:4.8
 ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.9.va#step3-mixture | source/paper.txt#use-site@L3453-L3455 | P(. given A=a,B=b)=P(S_a-T_b>k)
 EDGE: eq:5.42 | source/paper.txt#use-site@L3454-L3470 | upper bound P(S_a-T_b>k)<=P(S_a>k) since T_b>=0; lower bound P(S_a>(1+epsilon)k)P(T_b<=epsilon k) with P(T_b<=epsilon k)->1 and (5.42)
-TOPOLOGY_STATUS: PROPOSED
+EDGE: thm:1.9.va#step1-notation | source/paper.txt#use-site@L3460-L3464 | (Y_r) and (X_s) independent by construction of Y', X' (Cor 4.8), used for P(S_a>(1+eps)k, T_b<=eps k)=P(S_a>(1+eps)k)P(T_b<=eps k)
+EDGE: cor:4.8 | source/paper.txt#use-site@L3460-L3464 | Y' and X' are mutually independent copies of Y and X
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3368,15 +3374,16 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: thm:1.9.va#step3-mixture, eq:5.42, eq:5.45
+DEPS: thm:1.9.va#step3-mixture, eq:5.42, eq:5.45, thm:1.9.va#step1-notation
 ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.9.va#step3-mixture | source/paper.txt#use-site@L3472-L3474 | P(. given A=a,B=b)=P(S_a-T_b<-k)=P(T_b-S_a>k)
 EDGE: eq:5.42 | source/paper.txt#use-site@L3472-L3475 | same argument with S_a and T_b exchanged, using (5.42) for T_b
 EDGE: eq:5.45 | source/paper.txt#use-site@L3472-L3475 | the argument of (5.45) with roles exchanged
-TOPOLOGY_STATUS: PROPOSED
+EDGE: thm:1.9.va#step1-notation | source/paper.txt#use-site@L3472-L3475 | independence of (Y_r) and (X_s) in the argument of (5.45) with the roles of S_a and T_b exchanged
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3397,13 +3404,14 @@ FROZEN_FILE: -
 FROZEN_DECL: -
 FROZEN_ANCHOR_ID: -
 FROZEN_ABI_SHA256: -
-DEPS: thm:1.9.va#step1-notation
+DEPS: thm:1.9.va#step1-notation, def:dL
 ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.9.va#step1-notation | source/paper.txt#use-site@L3482-L3507 | i.i.d. Y_r (X_s) with tail P(Y_1>k)=O(k^{-d_L/2}), d_L/2 in (0,1)
-TOPOLOGY_STATUS: PROPOSED
+EDGE: def:dL | source/paper.txt#use-site@L3502-L3505 | d_L/2 in (0,1) gives E[Y_1 1{Y_1<=k}]=O(k^{1-d_L/2}) and the bound C a k^{-d_L/2}
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3432,9 +3440,9 @@ EDGE: cor:4.8 | source/paper.txt#use-site@L3513-L3516 | definitions of A and B
 EDGE: eq:1.7 | source/paper.txt#use-site@L3513-L3516 | E[L]=0, E[L^2]=sigma_L^2
 EDGE: eq:1.9 | source/paper.txt#use-site@L3513-L3516 | E[LR]=rho sigma_L sigma_R
 EDGE: eq:1.6 | source/paper.txt#use-site@L3513-L3516 | the law nu and its atom nu(1,-1)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3464,9 +3472,9 @@ EDGE: thm:1.9.va#step4-uniform-bound | source/paper.txt#use-site@L3508-L3516 | d
 EDGE: thm:1.9.va#step4-moments-AB | source/paper.txt#use-site@L3514-L3535 | integrability of A,B and the values of E[A],E[B]
 EDGE: thm:1.9.va#step3-mixture | source/paper.txt#use-site@L3523-L3530 | the unconditional probability is the mixture sum_{a,b}P(A=a,B=b)P(. given a,b)
 EDGE: ext:standard-dominated-convergence | source/paper.txt#use-site@L3523-L3530 | dominated convergence for the countable mixture
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3492,9 +3500,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: thm:1.9.va#eq1.14 | source/paper.txt#use-site@L3376-L3381 | (1.14) with c_L=c_ell/Gamma(1-d_L/2)>0
 EDGE: thm:1.9.va#step4-dominated | source/paper.txt#use-site@L3392-L3535 | (1.15)-(1.16) with the constants (1.17)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3518,9 +3526,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3545,9 +3553,9 @@ DEPS: eq:A.1
 ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:A.1 | source/paper.txt#use-site@L5242-L5290 | Q(z)=sum q(k)e^{izk} and E[e^{xi_0 X^-}]<infinity with xi<xi_0
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3573,9 +3581,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:A.1#uniform-bound | source/paper.txt#use-site@L5242-L5290 | absolute and uniform convergence
 EDGE: ext:standard-weierstrass-holomorphic-limits | source/paper.txt#use-site@L5282-L5290 | Weierstrass theorem: locally uniform limit of entire terms is holomorphic
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3600,9 +3608,9 @@ DEPS: eq:A.1
 ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:A.1 | source/paper.txt#use-site@L5306-L5340 | Q(t)=sum q(k)e^{ikt} for real t
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3627,9 +3635,9 @@ DEPS: lem:A.2#bound
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:A.2#bound | source/paper.txt#use-site@L5303-L5305 | the case t>0
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3655,9 +3663,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:A.2#bound | source/paper.txt#use-site@L5306-L5340 | estimate for 0<t<1/2
 EDGE: lem:A.2#negative-t | source/paper.txt#use-site@L5303-L5305 | estimate for -1/2<t<0 and the reduction to abs(t)<1/2
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3682,9 +3690,9 @@ DEPS: eq:A.1
 ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:A.1 | source/paper.txt#use-site@L5356-L5367 | Q(t)=sum q(k)e^{itk}
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3709,9 +3717,9 @@ DEPS: lem:A.3#triangle-equality
 ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:A.3#triangle-equality | source/paper.txt#use-site@L5368-L5384 | t a in 2 pi Z for all a in A
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3737,9 +3745,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:A.3#triangle-equality | source/paper.txt#use-site@L5356-L5367 | equality case of the triangle inequality
 EDGE: lem:A.3#gcd | source/paper.txt#use-site@L5368-L5384 | gcd/subgroup argument
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3764,9 +3772,9 @@ DEPS: eq:A.1
 ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:A.1 | source/paper.txt#use-site@L5389-L5403 | Re eps(t)=1-sum q(k)cos(kt)=sum q(k)(1-cos kt)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3791,9 +3799,9 @@ DEPS: eq:A.1
 ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:A.1 | source/paper.txt#use-site@L5416-L5433 | Q(z)=sum_{k>=0}q(k)e^{izk}; abs(Q(z))<=q(0)+e^{-y}sum_{k>=1}q(k)<1
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3817,9 +3825,9 @@ FROZEN_ABI_SHA256: -
 DEPS: -
 ROUTES: -
 ROUTE_FOR: -
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3845,9 +3853,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:A.6#sin-bound | source/paper.txt#use-site@L5446-L5451 | each summand k sin t - sin kt is nonnegative
 EDGE: eq:A.1 | source/paper.txt#use-site@L5439-L5445 | Im eps(t)=-sum q(k) sin(kt)
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3873,9 +3881,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:A.4 | source/paper.txt#use-site@L5439-L5440 | Re eps(t)>=0
 EDGE: lem:A.6#imag-part | source/paper.txt#use-site@L5440-L5451 | Im eps(t)>=0
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3900,9 +3908,9 @@ DEPS: eq:A.1
 ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:A.1 | source/paper.txt#use-site@L5466-L5492 | eps(z)=sum_{k>=1}q(k)(1-e^{izk})
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3929,9 +3937,9 @@ ROUTE_FOR: -
 EDGE: lem:A.3 | source/paper.txt#use-site@L5460-L5463 | eps(t)!=0 on the real axis near 0 (t != 0)
 EDGE: lem:A.5 | source/paper.txt#use-site@L5460-L5463 | Re eps(z)>0 for Im z>0, so eps != 0 in the open half-disc
 EDGE: lem:A.7#lower-bound-estimate | source/paper.txt#use-site@L5464-L5492 | the quantitative bound
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3956,9 +3964,9 @@ DEPS: eq:A.1
 ROUTES: -
 ROUTE_FOR: -
 EDGE: eq:A.1 | source/paper.txt#use-site@L5519-L5534 | q and the exponential moment of X^-
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -3983,9 +3991,9 @@ DEPS: ext:standard-minimum-principle-harmonic
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:standard-minimum-principle-harmonic | source/paper.txt#use-site@L5565-L5570 | minimum principle for the harmonic function Re K_n on the unit disc
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4012,9 +4020,9 @@ ROUTE_FOR: -
 EDGE: lem:A.8#moment-setup | source/paper.txt#use-site@L5598-L5600 | convergence of the defining series by (A.11),(A.12)
 EDGE: lem:A.8#Kn-positivity | source/paper.txt#use-site@L5598-L5601 | Re K_n>=0 gives Re A>=0 and the formula K_m(1)=m^2/2
 EDGE: eq:A.1 | source/paper.txt#use-site@L5602-L5611 | X non-constant and E[X]=0 give P(X<0)>0
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4041,9 +4049,9 @@ ROUTE_FOR: -
 EDGE: lem:A.8#moment-setup | source/paper.txt#use-site@L5623-L5636 | the centering mu=sum n q(n)=sum m q(-m) cancels the (u-1/u) terms
 EDGE: lem:A.8#AB-functions | source/paper.txt#use-site@L5614-L5636 | definitions of A and B
 EDGE: lem:A.8#Kn-positivity | source/paper.txt#use-site@L5614-L5622 | definition and algebra of K_n
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4070,9 +4078,9 @@ ROUTE_FOR: -
 EDGE: lem:A.8#AB-functions | source/paper.txt#use-site@L5637-L5648 | (A.14) and (A.15) give Re M>=c
 EDGE: lem:A.8#factorization | source/paper.txt#use-site@L5637-L5641 | M=A+B(1/u) as in (A.16)
 EDGE: eq:3.3 | source/paper.txt#use-site@L5649-L5653 | principal Log is holomorphic where Re>0, with abs(arg)<=pi/2 there
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4098,9 +4106,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:A.8#factorization | source/paper.txt#use-site@L5654-L5662 | (A.16) evaluated at u=e^{iz}
 EDGE: lem:A.8#M-region | source/paper.txt#use-site@L5654-L5668 | e^{iz} lies in U and M(e^{iz}) != 0
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4125,9 +4133,9 @@ DEPS: ext:sch14-prop1.21
 ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:sch14-prop1.21 | source/paper.txt#use-site@L5670-L5672 | holomorphic logarithm of a non-vanishing holomorphic function on a disc
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4155,9 +4163,9 @@ EDGE: lem:A.8#epsilon-formula | source/paper.txt#use-site@L5673-L5677 | eps(z)=4
 EDGE: lem:A.8#phi-log | source/paper.txt#use-site@L5673-L5677 | L_phi with e^{L_phi}=phi
 EDGE: lem:A.8#M-region | source/paper.txt#use-site@L5673-L5677 | Log M(e^{iz}) holomorphic
 EDGE: eq:3.3 | source/paper.txt#use-site@L5673-L5677 | Log z principal logarithm, holomorphic on H+
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4184,9 +4192,9 @@ ROUTE_FOR: -
 EDGE: lem:A.8#M-region | source/paper.txt#use-site@L5678-L5684 | Re M(e^{iz})>=c so abs(M)>=c
 EDGE: lem:A.8#phi-log | source/paper.txt#use-site@L5678-L5684 | abs(phi)>=c on abs(z)<r
 EDGE: lem:A.8#epsilon-formula | source/paper.txt#use-site@L5678-L5684 | eps=4 sin^2(z/2)M(e^{iz})
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4212,9 +4220,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:A.8#moment-setup | source/paper.txt#use-site@L5705-L5707 | (A.11) and (A.12) bound sum n q(n) and sum m R^m q(-m)
 EDGE: eq:A.1 | source/paper.txt#use-site@L5686-L5704 | eps(z)=1-psi(e^{iz})
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4243,9 +4251,9 @@ EDGE: lem:A.8#upper-bound | source/paper.txt#use-site@L5719-L5724 | (A.21)
 EDGE: lem:A.8#log-definition | source/paper.txt#use-site@L5725-L5733 | Im L_eps=2 arg z+Im L_phi+Im Log M(e^{iz}) by (A.19)
 EDGE: lem:A.8#M-region | source/paper.txt#use-site@L5728-L5731 | abs(Im Log M)<=pi/2 by (A.18)
 EDGE: lem:A.8#phi-log | source/paper.txt#use-site@L5728-L5731 | L_phi holomorphic hence bounded near 0
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4271,9 +4279,9 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: lem:A.8#log-definition | source/paper.txt#use-site@L5673-L5677 | L_eps defined by (A.19) with e^{L_eps}=eps
 EDGE: lem:A.8#re-im-bounds | source/paper.txt#use-site@L5713-L5733 | bounds (A.10) and boundedness of Im L_eps
-TOPOLOGY_STATUS: PROPOSED
+TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
@@ -4286,1665 +4294,1665 @@ KIND: heading
 SOURCE: source/paper.txt#heading-L2374@L2374-L2374
 DISPOSITION: EXCLUDED
 REASON: section heading (5, LDP case); content covered by the nodes of 5.1-5.4
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.1
 KIND: display
 SOURCE: source/paper.txt#eq-5.1@L2386-L2386
 DISPOSITION: NODE eq:5.1
 REASON: display represented by eq:5.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.2
 KIND: display
 SOURCE: source/paper.txt#eq-5.2@L2392-L2392
 DISPOSITION: NODE eq:5.2
 REASON: display represented by eq:5.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.3
 KIND: display
 SOURCE: source/paper.txt#eq-5.3@L2402-L2402
 DISPOSITION: NODE eq:5.3
 REASON: display represented by eq:5.3
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.4
 KIND: display
 SOURCE: source/paper.txt#eq-5.4@L2412-L2412
 DISPOSITION: NODE eq:5.4
 REASON: display represented by eq:5.4
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:heading:L2416
 KIND: heading
 SOURCE: source/paper.txt#heading-L2416@L2416-L2416
 DISPOSITION: EXCLUDED
 REASON: subsection heading 5.1; content covered by lem:5.1 and prop:5.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:lemma:5.1
 KIND: lemma
 SOURCE: source/paper.txt#lemma-5.1@L2417-L2508
 DISPOSITION: NODE lem:5.1
 REASON: statement and proof closure of Lemma 5.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.5
 KIND: display
 SOURCE: source/paper.txt#eq-5.5@L2420-L2420
 DISPOSITION: NODE lem:5.1
 REASON: display (5.5) is the conclusion of Lemma 5.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L2423
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L2423@L2423-L2508
 DISPOSITION: NODE lem:5.1#expectation, lem:5.1#bound-A, lem:5.1#limit-A, lem:5.1#atom-complement, eq:5.8, eq:5.6, eq:5.7, ext:standard-taylor-integral-remainder, ext:standard-dominated-convergence
 REASON: proof of Lemma 5.1 split into Taylor expansion (5.6)-(5.7), expectation identity, the three remainder estimates and dominated convergence
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.6
 KIND: display
 SOURCE: source/paper.txt#eq-5.6@L2426-L2426
 DISPOSITION: NODE eq:5.6
 REASON: display represented by eq:5.6
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.7
 KIND: display
 SOURCE: source/paper.txt#eq-5.7@L2436-L2436
 DISPOSITION: NODE eq:5.7
 REASON: display represented by eq:5.7
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.8
 KIND: display
 SOURCE: source/paper.txt#eq-5.8@L2452-L2452
 DISPOSITION: NODE eq:5.8
 REASON: display represented by eq:5.8
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proposition:5.2
 KIND: proposition
 SOURCE: source/paper.txt#proposition-5.2@L2510-L2648
 DISPOSITION: NODE prop:5.2
 REASON: statement and proof closure of Proposition 5.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.9
 KIND: display
 SOURCE: source/paper.txt#eq-5.9@L2512-L2512
 DISPOSITION: NODE eq:5.9
 REASON: display represented by eq:5.9
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.10
 KIND: display
 SOURCE: source/paper.txt#eq-5.10@L2525-L2525
 DISPOSITION: NODE prop:5.2, prop:5.2#error-5.10, prop:5.2#negative-t
 REASON: display (5.10) is the first conclusion of Prop 5.2 (t down to 0 by the error-term step, t up to 0 by conjugation)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.11
 KIND: display
 SOURCE: source/paper.txt#eq-5.11@L2536-L2536
 DISPOSITION: NODE prop:5.2, prop:5.2#arg-5.11, prop:5.2#negative-t
 REASON: display (5.11) is the argument conclusion of Prop 5.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.12
 KIND: display
 SOURCE: source/paper.txt#eq-5.12@L2541-L2541
 DISPOSITION: NODE prop:5.2, prop:5.2#modulus-5.12, prop:5.2#negative-t
 REASON: display (5.12) is the modulus conclusion of Prop 5.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L2544
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L2544@L2544-L2648
 DISPOSITION: NODE prop:5.2#bounded, prop:5.2#limit-roots, prop:5.2#select-root, prop:5.2#error-5.10, prop:5.2#arg-5.11, prop:5.2#modulus-5.12, prop:5.2#negative-t, eq:5.13, eq:5.14
 REASON: proof of Prop 5.2 split into boundedness, limit points, root selection by connectedness, error term, argument, modulus and negative t
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.13
 KIND: display
 SOURCE: source/paper.txt#eq-5.13@L2546-L2546
 DISPOSITION: NODE eq:5.13
 REASON: display represented by eq:5.13
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.14
 KIND: display
 SOURCE: source/paper.txt#eq-5.14@L2557-L2557
 DISPOSITION: NODE eq:5.14
 REASON: display represented by eq:5.14
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.15
 KIND: display
 SOURCE: source/paper.txt#eq-5.15@L2582-L2582
 DISPOSITION: NODE prop:5.2#limit-roots
 REASON: display (5.15) is the limit-point estimate inside prop:5.2#limit-roots
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:heading:L2650
 KIND: heading
 SOURCE: source/paper.txt#heading-L2650@L2650-L2650
 DISPOSITION: EXCLUDED
 REASON: subsection heading 5.2; content covered by lem:5.3
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:lemma:5.3
 KIND: lemma
 SOURCE: source/paper.txt#lemma-5.3@L2652-L2850
 DISPOSITION: NODE lem:5.3
 REASON: statement and proof closure of Lemma 5.3
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:figure:7
 KIND: proof-region
 SOURCE: source/paper.txt#figure-7@L2672-L2672
 DISPOSITION: EXCLUDED
 REASON: figure with the two regions E_{0,1} and E'_{0,1} for Lemma 5.3; the regions are defined in the text of the proof (lem:5.3#E01-region, lem:5.3#mirror-construction), no proof content only shown in the figure
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L2677
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L2677@L2677-L2850
 DISPOSITION: NODE lem:5.3#reduction, lem:5.3#E01-region, lem:5.3#geodesics-coalesce, lem:5.3#planarity-w, lem:5.3#z-endpoint-case, lem:5.3#length-inequality, lem:5.3#bound-X1, lem:5.3#mirror-construction, lem:5.3#mirror-law, lem:5.3#E01prime-description, lem:5.3#walk-setup, lem:5.3#stage-map, lem:5.3#UR-count, lem:5.3#reversed-walk, lem:5.3#ladder-tail, lem:5.3#doob, lem:5.3#tail-sum, lem:5.3#tail-E01, lem:5.3#tail-X1, ext:standard-doob-maximal-inequality
 REASON: proof of Lemma 5.3: reduction to a tail bound, Step 1 (planar bound |X(1)|<=#E_{0,1}), Step 2a (mirror coupling and (5.17)), Step 2b (ladder and Doob tails)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:cite:L2689:BGW26a
 KIND: citation
 SOURCE: source/paper.txt#cite-L2689-BGW26a@L2689-L2689
 DISPOSITION: NODE ext:bgw26a-lem2.15
 REASON: citation of [BGW26a, Lemma 2.15] used to obtain the coalescence point of beta_0^V, beta_1^V
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:cite:L2693:BGW26a
 KIND: citation
 SOURCE: source/paper.txt#cite-L2693-BGW26a@L2693-L2693
 DISPOSITION: NODE ext:bgw26a-lem4.4
 REASON: citation of [BGW26a, Lemma 4.4] used for coalescence of leftmost LDP geodesics
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.16
 KIND: display
 SOURCE: source/paper.txt#eq-5.16@L2735-L2735
 DISPOSITION: NODE eq:5.16
 REASON: display represented by eq:5.16
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:lemma:2.14
 KIND: lemma
 SOURCE: source/paper.txt#lemma-2.14@L2751-L2751
 DISPOSITION: NODE ext:bgw26a-lem2.14
 REASON: mechanical-inventory fragment 'Lemma 2.14]' is the citation [BGW26a, Lemma 2.14]; external leaf (reflection symmetry and encoding of the reflected map)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:cite:L2772:BGW26a
 KIND: citation
 SOURCE: source/paper.txt#cite-L2772-BGW26a@L2772-L2772
 DISPOSITION: NODE ext:bgw26a-lem2.8
 REASON: citation of [BGW26a, Lemma 2.8] (active edges share the initial vertex)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:cite:L2782:BGW26a
 KIND: citation
 SOURCE: source/paper.txt#cite-L2782-BGW26a@L2782-L2782
 DISPOSITION: NODE ext:bgw26a-lem2.7
 REASON: citation of [BGW26a, Lemma 2.7 (1)] (boundary-length formula)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.17
 KIND: display
 SOURCE: source/paper.txt#eq-5.17@L2790-L2790
 DISPOSITION: NODE eq:5.17
 REASON: display represented by eq:5.17
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:cite:L2820:Fel71
 KIND: citation
 SOURCE: source/paper.txt#cite-L2820-Fel71@L2820-L2820
 DISPOSITION: NODE ext:fel71-xii.7-thm1a
 REASON: citation of [Fel71, XII.7, Thm 1a] (ladder epoch tail)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:cite:L2849:Fel71
 KIND: citation
 SOURCE: source/paper.txt#cite-L2849-Fel71@L2849-L2849
 DISPOSITION: NODE ext:fel71-xviii.5-thm1
 REASON: citation of [Fel71, XVIII.5, Thm 1] (footnote 18: verifies hypotheses of XII.7 Thm 1a)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:heading:L2854
 KIND: heading
 SOURCE: source/paper.txt#heading-L2854@L2854-L2854
 DISPOSITION: EXCLUDED
 REASON: subsection heading 5.3; content covered by the nodes of 5.3
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.18
 KIND: display
 SOURCE: source/paper.txt#eq-5.18@L2891-L2891
 DISPOSITION: NODE eq:5.18
 REASON: display represented by eq:5.18
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.19
 KIND: display
 SOURCE: source/paper.txt#eq-5.19@L2894-L2894
 DISPOSITION: NODE eq:5.19
 REASON: display represented by eq:5.19
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.20
 KIND: display
 SOURCE: source/paper.txt#eq-5.20@L2904-L2904
 DISPOSITION: NODE eq:5.20
 REASON: display represented by eq:5.20
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:lemma:5.4
 KIND: lemma
 SOURCE: source/paper.txt#lemma-5.4@L2930-L2951
 DISPOSITION: NODE lem:5.4
 REASON: statement and proof closure of Lemma 5.4
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.21
 KIND: display
 SOURCE: source/paper.txt#eq-5.21@L2933-L2933
 DISPOSITION: NODE lem:5.4, lem:5.4#arg-sum, lem:5.4#U2-bound
 REASON: display (5.21) is the first conclusion of Lemma 5.4
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.22
 KIND: display
 SOURCE: source/paper.txt#eq-5.22@L2936-L2936
 DISPOSITION: NODE lem:5.4, lem:5.4#a-le-sqrt-t
 REASON: display (5.22) is the second conclusion of Lemma 5.4
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L2939
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L2939@L2939-L2951
 DISPOSITION: NODE lem:5.4#arg-sum, lem:5.4#U2-bound, lem:5.4#a-le-sqrt-t
 REASON: proof of Lemma 5.4 split into the argument bound, the modulus bound and (5.22) via Lemma 5.3
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.23
 KIND: display
 SOURCE: source/paper.txt#eq-5.23@L2954-L2954
 DISPOSITION: NODE eq:5.23
 REASON: display represented by eq:5.23
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.24
 KIND: display
 SOURCE: source/paper.txt#eq-5.24@L2970-L2970
 DISPOSITION: NODE eq:5.24
 REASON: display represented by eq:5.24
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.25
 KIND: display
 SOURCE: source/paper.txt#eq-5.25@L2981-L2981
 DISPOSITION: NODE eq:5.25
 REASON: display represented by eq:5.25
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proposition:5.5
 KIND: proposition
 SOURCE: source/paper.txt#proposition-5.5@L2989-L2994
 DISPOSITION: NODE prop:5.5
 REASON: statement and proof closure of Proposition 5.5
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proposition:5.6
 KIND: proposition
 SOURCE: source/paper.txt#proposition-5.6@L2996-L3002
 DISPOSITION: NODE prop:5.6
 REASON: statement and proof closure of Proposition 5.6
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proposition:5.7
 KIND: proposition
 SOURCE: source/paper.txt#proposition-5.7@L3004-L3028
 DISPOSITION: NODE prop:5.7.a, prop:5.7.b, def:halfDiskOpen, def:halfDiskPunctured
 REASON: Prop 5.7 is frozen as two anchors (AUTO-2: extension and gradient bound), with the two frozen domain definitions
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.26
 KIND: display
 SOURCE: source/paper.txt#eq-5.26@L3024-L3024
 DISPOSITION: NODE prop:5.7.b
 REASON: display represented by prop:5.7.b
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L3026
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L3026@L3026-L3237
 DISPOSITION: NODE prop:5.7#poisson-extension, prop:5.7#reflection-remainder, prop:5.7#laurent-removable, prop:5.7#gradient-remainder, prop:5.7#gradient-poisson-integral, prop:5.7#gradient-poisson-power, prop:5.7#gradient-combination, ext:abr01-thm2.4-cor2.5, ext:standard-poisson-halfplane, ext:standard-schwarz-reflection-harmonic
 REASON: proof of Prop 5.7 split into Poisson extension, reflected remainder, Laurent argument, gradient of R, gradient of the Poisson part, combination
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.27
 KIND: display
 SOURCE: source/paper.txt#eq-5.27@L3036-L3036
 DISPOSITION: NODE prop:5.7#poisson-extension
 REASON: display (5.27) (bounded continuous extension) inside prop:5.7#poisson-extension
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.28
 KIND: display
 SOURCE: source/paper.txt#eq-5.28@L3048-L3048
 DISPOSITION: NODE prop:5.7#poisson-extension
 REASON: display (5.28) (Poisson integral) inside prop:5.7#poisson-extension
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.29
 KIND: display
 SOURCE: source/paper.txt#eq-5.29@L3052-L3052
 DISPOSITION: NODE prop:5.7#poisson-extension
 REASON: display (5.29) (boundary limits) inside prop:5.7#poisson-extension
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.30
 KIND: display
 SOURCE: source/paper.txt#eq-5.30@L3057-L3057
 DISPOSITION: NODE prop:5.7#poisson-extension
 REASON: display (5.30) (H=S on the segment) inside prop:5.7#poisson-extension
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.31
 KIND: display
 SOURCE: source/paper.txt#eq-5.31@L3083-L3083
 DISPOSITION: NODE prop:5.7#reflection-remainder
 REASON: display (5.31) (R=o(1/|z|)) inside prop:5.7#reflection-remainder
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:cite:L3089:ABR01
 KIND: citation
 SOURCE: source/paper.txt#cite-L3089-ABR01@L3089-L3089
 DISPOSITION: NODE ext:abr01-thm9.17
 REASON: citation of [ABR01, Thm 9.17] (annulus expansion of harmonic functions)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.32
 KIND: display
 SOURCE: source/paper.txt#eq-5.32@L3091-L3091
 DISPOSITION: NODE prop:5.7#laurent-removable
 REASON: display (5.32) (annulus expansion) inside prop:5.7#laurent-removable
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.33
 KIND: display
 SOURCE: source/paper.txt#eq-5.33@L3144-L3144
 DISPOSITION: NODE prop:5.7#gradient-remainder
 REASON: display (5.33) (boundedness of R) inside prop:5.7#gradient-remainder
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.34
 KIND: display
 SOURCE: source/paper.txt#eq-5.34@L3159-L3159
 DISPOSITION: NODE prop:5.7#gradient-remainder
 REASON: display (5.34) (interior gradient estimate for R) inside prop:5.7#gradient-remainder
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.35
 KIND: display
 SOURCE: source/paper.txt#eq-5.35@L3178-L3178
 DISPOSITION: NODE prop:5.7#gradient-poisson-integral
 REASON: display (5.35) (Poisson integral at x+iy) inside prop:5.7#gradient-poisson-integral
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.36
 KIND: display
 SOURCE: source/paper.txt#eq-5.36@L3196-L3196
 DISPOSITION: NODE prop:5.7#gradient-poisson-integral
 REASON: display (5.36) (gradient bound by the integral of |S~|/(t^2+y^2)) inside prop:5.7#gradient-poisson-integral
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L3239
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L3239@L3239-L3258
 DISPOSITION: NODE prop:5.5#V1-bounded, prop:5.5#apply-5.7
 REASON: proof of Prop 5.5: discharge of the hypotheses of Prop 5.7 for V1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L3260
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L3260@L3260-L3275
 DISPOSITION: NODE prop:5.6#U2-growth, prop:5.6#apply-5.7
 REASON: proof of Prop 5.6: discharge of the hypotheses of Prop 5.7 (first part) for U2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:lemma:5.8
 KIND: lemma
 SOURCE: source/paper.txt#lemma-5.8@L3277-L3280
 DISPOSITION: NODE lem:5.8
 REASON: statement and proof closure of Lemma 5.8
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L3282
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L3282@L3282-L3303
 DISPOSITION: NODE lem:5.8#cauchy-riemann-gradient, lem:5.8#cauchy-limit, lem:5.8#U2-limit
 REASON: proof of Lemma 5.8: Cauchy-Riemann gradient, Cauchy criterion, limit of U2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L3309
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L3309@L3309-L3353
 DISPOSITION: NODE prop:2.1#log-limits, prop:2.1#eps-delta-asymptotics, prop:2.1#theta-value, prop:2.1#exclude-theta-minus, prop:2.1#proof
 REASON: proof of Prop 2.1: logarithmic limits, exponentiation, value of theta, exclusion of theta_-, conclusion
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.37
 KIND: display
 SOURCE: source/paper.txt#eq-5.37@L3311-L3311
 DISPOSITION: NODE prop:2.1#log-limits
 REASON: display (5.37) restates (5.24); inside prop:2.1#log-limits
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.38
 KIND: display
 SOURCE: source/paper.txt#eq-5.38@L3314-L3314
 DISPOSITION: NODE prop:2.1#log-limits
 REASON: display (5.38) restates (5.25); inside prop:2.1#log-limits
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.39
 KIND: display
 SOURCE: source/paper.txt#eq-5.39@L3339-L3339
 DISPOSITION: NODE prop:2.1#eps-delta-asymptotics
 REASON: display (5.39) (asymptotics of eps(iy))
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.40
 KIND: display
 SOURCE: source/paper.txt#eq-5.40@L3343-L3343
 DISPOSITION: NODE prop:2.1#eps-delta-asymptotics
 REASON: display (5.40) (asymptotics of delta(iy))
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:heading:L3355
 KIND: heading
 SOURCE: source/paper.txt#heading-L3355@L3355-L3355
 DISPOSITION: EXCLUDED
 REASON: subsection heading 5.4; content covered by lem:5.9 and thm:1.9.va#proof
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:lemma:5.9
 KIND: lemma
 SOURCE: source/paper.txt#lemma-5.9@L3361-L3374
 DISPOSITION: NODE lem:5.9, lem:5.9#route-fel71, lem:5.9#route-bgt87, lem:5.9#route-dlqg1, ext:dlqg1-tauberian
 REASON: statement of Lemma 5.9 with its routes (source citations and AUTO-3 DLQG1 route)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:cite:L3361:Fel71
 KIND: citation
 SOURCE: source/paper.txt#cite-L3361-Fel71@L3361-L3361
 DISPOSITION: NODE ext:fel71-example-c-p447
 REASON: citation [Fel71, Example (c), p. 447]: source route for Lemma 5.9
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:cite:L3361:BGT87
 KIND: citation
 SOURCE: source/paper.txt#cite-L3361-BGT87@L3361-L3361
 DISPOSITION: NODE ext:bgt87-cor8.1.7
 REASON: citation [BGT87, Cor 8.1.7]: alternative source route for Lemma 5.9
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L3376
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L3376@L3376-L3381
 DISPOSITION: NODE thm:1.9.va#eq1.14
 REASON: proof of (1.14): Lemma 5.9 applied with (2.2), and the relation c_L=c_ell/Gamma(1-d_L/2)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.41
 KIND: display
 SOURCE: source/paper.txt#eq-5.41@L3385-L3385
 DISPOSITION: NODE eq:5.41
 REASON: display represented by eq:5.41
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L3392
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L3392@L3392-L3535
 DISPOSITION: NODE thm:1.9.va#step1-notation, thm:1.9.va#step2-lower, thm:1.9.va#step2-upper, eq:5.42, thm:1.9.va#step3-mixture, eq:5.45, thm:1.9.va#step3-left, thm:1.9.va#step4-uniform-bound, thm:1.9.va#step4-moments-AB, thm:1.9.va#step4-dominated, thm:1.9.va#proof
 REASON: proof of (1.15)-(1.16): four steps (notation, one-big-jump asymptotics, conditional tails, unconditional limit by dominated convergence) and the assembly
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.42
 KIND: display
 SOURCE: source/paper.txt#eq-5.42@L3413-L3413
 DISPOSITION: NODE eq:5.42
 REASON: display represented by eq:5.42
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.43
 KIND: display
 SOURCE: source/paper.txt#eq-5.43@L3430-L3430
 DISPOSITION: NODE thm:1.9.va#step2-upper
 REASON: display (5.43) (limsup bound for S_a) inside thm:1.9.va#step2-upper
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.44
 KIND: display
 SOURCE: source/paper.txt#eq-5.44@L3440-L3440
 DISPOSITION: NODE thm:1.9.va#step3-mixture
 REASON: display (5.44) (conditional representation) is thm:1.9.va#step3-mixture
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.45
 KIND: display
 SOURCE: source/paper.txt#eq-5.45@L3470-L3470
 DISPOSITION: NODE eq:5.45
 REASON: display represented by eq:5.45
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.46
 KIND: display
 SOURCE: source/paper.txt#eq-5.46@L3480-L3480
 DISPOSITION: NODE thm:1.9.va#step4-uniform-bound
 REASON: display (5.46) (uniform tail bound) is thm:1.9.va#step4-uniform-bound
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.1
 KIND: display
 SOURCE: source/paper.txt#eq-A.1@L5233-L5233
 DISPOSITION: NODE eq:A.1
 REASON: display represented by eq:A.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:lemma:A.1
 KIND: lemma
 SOURCE: source/paper.txt#lemma-A.1@L5237-L5241
 DISPOSITION: NODE lem:A.1, ext:standard-weierstrass-holomorphic-limits
 REASON: statement and proof closure of Lemma A.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L5242
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L5242@L5242-L5290
 DISPOSITION: NODE lem:A.1#uniform-bound, lem:A.1
 REASON: proof of Lemma A.1: uniform tail estimate and Weierstrass theorem
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:lemma:A.2
 KIND: lemma
 SOURCE: source/paper.txt#lemma-A.2@L5292-L5302
 DISPOSITION: NODE lem:A.2
 REASON: statement and proof closure of Lemma A.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.2
 KIND: display
 SOURCE: source/paper.txt#eq-A.2@L5294-L5294
 DISPOSITION: NODE lem:A.2
 REASON: display (A.2) is the tail hypothesis of Lemma A.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.3
 KIND: display
 SOURCE: source/paper.txt#eq-A.3@L5301-L5301
 DISPOSITION: NODE lem:A.2
 REASON: display (A.3) is the conclusion of Lemma A.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L5303
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L5303@L5303-L5341
 DISPOSITION: NODE lem:A.2#bound, lem:A.2#negative-t
 REASON: proof of Lemma A.2: estimate for t in (0,1/2) and the symmetric case
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.4
 KIND: display
 SOURCE: source/paper.txt#eq-A.4@L5306-L5306
 DISPOSITION: NODE lem:A.2#bound
 REASON: display (A.4) (tail sums S_n) inside lem:A.2#bound
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.5
 KIND: display
 SOURCE: source/paper.txt#eq-A.5@L5314-L5314
 DISPOSITION: NODE lem:A.2#bound
 REASON: display (A.5) (splitting of the sum at 1/(2t)) inside lem:A.2#bound
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.6
 KIND: display
 SOURCE: source/paper.txt#eq-A.6@L5339-L5339
 DISPOSITION: NODE lem:A.2#bound
 REASON: display (A.6) (final bound C'' t^alpha) inside lem:A.2#bound
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:lemma:A.3
 KIND: lemma
 SOURCE: source/paper.txt#lemma-A.3@L5343-L5355
 DISPOSITION: NODE lem:A.3
 REASON: statement and proof closure of Lemma A.3
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L5356
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L5356@L5356-L5384
 DISPOSITION: NODE lem:A.3#triangle-equality, lem:A.3#gcd
 REASON: proof of Lemma A.3: equality in the triangle inequality, then the gcd argument
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:lemma:A.4
 KIND: lemma
 SOURCE: source/paper.txt#lemma-A.4@L5386-L5388
 DISPOSITION: NODE lem:A.4
 REASON: statement and proof closure of Lemma A.4
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L5389
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L5389@L5389-L5403
 DISPOSITION: NODE lem:A.4
 REASON: proof of Lemma A.4 is the one-line computation inside lem:A.4
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:lemma:A.5
 KIND: lemma
 SOURCE: source/paper.txt#lemma-A.5@L5405-L5415
 DISPOSITION: NODE lem:A.5
 REASON: statement and proof closure of Lemma A.5
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L5416
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L5416@L5416-L5433
 DISPOSITION: NODE lem:A.5
 REASON: proof of Lemma A.5 is the strict triangle inequality inside lem:A.5
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:lemma:A.6
 KIND: lemma
 SOURCE: source/paper.txt#lemma-A.6@L5435-L5438
 DISPOSITION: NODE lem:A.6
 REASON: statement and proof closure of Lemma A.6
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L5439
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L5439@L5439-L5451
 DISPOSITION: NODE lem:A.6#imag-part, lem:A.6#sin-bound
 REASON: proof of Lemma A.6: imaginary part identity (A.7) and the sin(kt)<=k sin t bound
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.7
 KIND: display
 SOURCE: source/paper.txt#eq-A.7@L5444-L5444
 DISPOSITION: NODE lem:A.6#imag-part
 REASON: display (A.7) (imaginary part of eps) is lem:A.6#imag-part
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:lemma:A.7
 KIND: lemma
 SOURCE: source/paper.txt#lemma-A.7@L5453-L5459
 DISPOSITION: NODE lem:A.7
 REASON: statement and proof closure of Lemma A.7
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.8
 KIND: display
 SOURCE: source/paper.txt#eq-A.8@L5457-L5457
 DISPOSITION: NODE lem:A.7
 REASON: display (A.8) is the conclusion of Lemma A.7
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L5460
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L5460@L5460-L5492
 DISPOSITION: NODE lem:A.7#lower-bound-estimate, lem:A.7
 REASON: proof of Lemma A.7: non-vanishing from A.3, A.5 and the quantitative real-part bound
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:lemma:A.8
 KIND: lemma
 SOURCE: source/paper.txt#lemma-A.8@L5494-L5508
 DISPOSITION: NODE lem:A.8
 REASON: statement and proof closure of Lemma A.8
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.9
 KIND: display
 SOURCE: source/paper.txt#eq-A.9@L5497-L5497
 DISPOSITION: NODE lem:A.8
 REASON: display (A.9) (the half-disc D^o) is part of the statement of Lemma A.8
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.10
 KIND: display
 SOURCE: source/paper.txt#eq-A.10@L5507-L5507
 DISPOSITION: NODE lem:A.8, lem:A.8#re-im-bounds
 REASON: display (A.10) is the conclusion of Lemma A.8, proved in lem:A.8#re-im-bounds
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L5509
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L5509@L5509-L5733
 DISPOSITION: NODE lem:A.8#moment-setup, lem:A.8#Kn-positivity, lem:A.8#AB-functions, lem:A.8#factorization, lem:A.8#M-region, lem:A.8#epsilon-formula, lem:A.8#phi-log, lem:A.8#log-definition, lem:A.8#lower-bound, lem:A.8#upper-bound, lem:A.8#re-im-bounds, ext:standard-minimum-principle-harmonic
 REASON: proof of Lemma A.8 split into moment setup, K_n positivity, A and B, factorization, the region U, the formula for eps, L_phi, the definition of L_eps and the bounds
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.11
 KIND: display
 SOURCE: source/paper.txt#eq-A.11@L5523-L5523
 DISPOSITION: NODE lem:A.8#moment-setup
 REASON: display (A.11) inside lem:A.8#moment-setup
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.12
 KIND: display
 SOURCE: source/paper.txt#eq-A.12@L5530-L5530
 DISPOSITION: NODE lem:A.8#moment-setup
 REASON: display (A.12) inside lem:A.8#moment-setup
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.13
 KIND: display
 SOURCE: source/paper.txt#eq-A.13@L5569-L5569
 DISPOSITION: NODE lem:A.8#Kn-positivity
 REASON: display (A.13) inside lem:A.8#Kn-positivity
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.14
 KIND: display
 SOURCE: source/paper.txt#eq-A.14@L5600-L5600
 DISPOSITION: NODE lem:A.8#AB-functions
 REASON: display (A.14) inside lem:A.8#AB-functions
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.15
 KIND: display
 SOURCE: source/paper.txt#eq-A.15@L5612-L5612
 DISPOSITION: NODE lem:A.8#AB-functions
 REASON: display (A.15) inside lem:A.8#AB-functions
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.16
 KIND: display
 SOURCE: source/paper.txt#eq-A.16@L5625-L5625
 DISPOSITION: NODE lem:A.8#factorization
 REASON: display (A.16) is lem:A.8#factorization
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.17
 KIND: display
 SOURCE: source/paper.txt#eq-A.17@L5644-L5644
 DISPOSITION: NODE lem:A.8#M-region
 REASON: display (A.17) inside lem:A.8#M-region
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.18
 KIND: display
 SOURCE: source/paper.txt#eq-A.18@L5652-L5652
 DISPOSITION: NODE lem:A.8#M-region
 REASON: display (A.18) inside lem:A.8#M-region
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:cite:L5671:Sch14
 KIND: citation
 SOURCE: source/paper.txt#cite-L5671-Sch14@L5671-L5671
 DISPOSITION: NODE ext:sch14-prop1.21
 REASON: citation of [Sch14, Prop 1.21] (holomorphic logarithm of phi)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.19
 KIND: display
 SOURCE: source/paper.txt#eq-A.19@L5673-L5673
 DISPOSITION: NODE lem:A.8#log-definition
 REASON: display (A.19) is lem:A.8#log-definition
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.20
 KIND: display
 SOURCE: source/paper.txt#eq-A.20@L5683-L5683
 DISPOSITION: NODE lem:A.8#lower-bound
 REASON: display (A.20) is lem:A.8#lower-bound
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.21
 KIND: display
 SOURCE: source/paper.txt#eq-A.21@L5711-L5711
 DISPOSITION: NODE lem:A.8#upper-bound
 REASON: display (A.21) is lem:A.8#upper-bound
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2440:expectation-identity
 KIND: proof-region
 SOURCE: source/paper.txt#L2440-expectation-identity@L2440-L2455
 DISPOSITION: NODE lem:5.1#expectation
 REASON: expectation identity in the proof of Lemma 5.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2456:remainder-bound-A
 KIND: proof-region
 SOURCE: source/paper.txt#L2456-remainder-bound-A@L2456-L2481
 DISPOSITION: NODE lem:5.1#bound-A
 REASON: remainder bound on A in the proof of Lemma 5.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2482:remainder-limit-A
 KIND: proof-region
 SOURCE: source/paper.txt#L2482-remainder-limit-A@L2482-L2488
 DISPOSITION: NODE lem:5.1#limit-A
 REASON: pointwise limit on A in the proof of Lemma 5.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2489:remainder-atom-complement
 KIND: proof-region
 SOURCE: source/paper.txt#L2489-remainder-atom-complement@L2489-L2499
 DISPOSITION: NODE lem:5.1#atom-complement
 REASON: the atom (1,-1) in the proof of Lemma 5.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2500:dominated-convergence
 KIND: proof-region
 SOURCE: source/paper.txt#L2500-dominated-convergence@L2500-L2508
 DISPOSITION: NODE eq:5.8
 REASON: dominated convergence closing the proof of Lemma 5.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2559:ratio-bounded
 KIND: proof-region
 SOURCE: source/paper.txt#L2559-ratio-bounded@L2559-L2576
 DISPOSITION: NODE prop:5.2#bounded
 REASON: boundedness of eps-bar/delta in the proof of Prop 5.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2577:limit-points
 KIND: proof-region
 SOURCE: source/paper.txt#L2577-limit-points@L2577-L2587
 DISPOSITION: NODE prop:5.2#limit-roots
 REASON: limit points are roots in the proof of Prop 5.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2588:root-selection
 KIND: proof-region
 SOURCE: source/paper.txt#L2588-root-selection@L2588-L2602
 DISPOSITION: NODE prop:5.2#select-root
 REASON: connectedness argument selecting lambda
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2603:error-term
 KIND: proof-region
 SOURCE: source/paper.txt#L2603-error-term@L2603-L2628
 DISPOSITION: NODE prop:5.2#error-5.10
 REASON: error term o(a^eta) in the proof of Prop 5.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2629:arg-and-modulus
 KIND: proof-region
 SOURCE: source/paper.txt#L2629-arg-and-modulus@L2629-L2640
 DISPOSITION: NODE prop:5.2#arg-5.11, prop:5.2#modulus-5.12
 REASON: argument and modulus asymptotics in the proof of Prop 5.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2641:negative-t
 KIND: proof-region
 SOURCE: source/paper.txt#L2641-negative-t@L2641-L2648
 DISPOSITION: NODE prop:5.2#negative-t
 REASON: negative t by conjugation in the proof of Prop 5.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2677:reduction-to-tail
 KIND: proof-region
 SOURCE: source/paper.txt#L2677-reduction-to-tail@L2677-L2684
 DISPOSITION: NODE lem:5.3#reduction
 REASON: reduction of Lemma 5.3 to the tail bound via Lemma A.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2685:step1-region
 KIND: proof-region
 SOURCE: source/paper.txt#L2685-step1-region@L2685-L2691
 DISPOSITION: NODE lem:5.3#E01-region, lem:5.3#bound-X1
 REASON: construction of E_{0,1} and the claim abs(X(1))<=#E_{0,1} (Step 1)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2692:step1-geodesics-planarity
 KIND: proof-region
 SOURCE: source/paper.txt#L2692-step1-geodesics-planarity@L2692-L2704
 DISPOSITION: NODE lem:5.3#geodesics-coalesce, lem:5.3#planarity-w, lem:5.3#z-endpoint-case
 REASON: geodesics, planarity and the case split in Step 1 of Lemma 5.3 (SOURCE_GAP S2 G1)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2705:step1-length-inequality
 KIND: proof-region
 SOURCE: source/paper.txt#L2705-step1-length-inequality@L2705-L2715
 DISPOSITION: NODE lem:5.3#length-inequality
 REASON: length computation concluding Step 1 of Lemma 5.3
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2716:step2-tail-E01
 KIND: proof-region
 SOURCE: source/paper.txt#L2716-step2-tail-E01@L2716-L2719
 DISPOSITION: NODE lem:5.3#tail-E01
 REASON: Step 2 target: P(#E_{0,1}>=n)<=C' n^{-1/2}
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2720:step2a-mirror-construction
 KIND: proof-region
 SOURCE: source/paper.txt#L2720-step2a-mirror-construction@L2720-L2736
 DISPOSITION: NODE lem:5.3#mirror-construction, eq:5.16
 REASON: mirror map and coupling (5.16) in Step 2a of Lemma 5.3
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2737:step2a-mirror-law
 KIND: proof-region
 SOURCE: source/paper.txt#L2737-step2a-mirror-law@L2737-L2739
 DISPOSITION: NODE lem:5.3#mirror-law
 REASON: KMSW encoding of the mirror map with law nu' (Step 2a of Lemma 5.3)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2740:step2a-region-description
 KIND: proof-region
 SOURCE: source/paper.txt#L2740-step2a-region-description@L2740-L2746
 DISPOSITION: NODE lem:5.3#E01prime-description
 REASON: left/right exchange and the description of E'_{0,1} (SOURCE_GAP S2 G2)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2747:step2a-walk-setup
 KIND: proof-region
 SOURCE: source/paper.txt#L2747-step2a-walk-setup@L2747-L2758
 DISPOSITION: NODE lem:5.3#walk-setup
 REASON: backward ladder time and L'(s)=L'(0)=0 in Step 2a
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2759:step2a-stage-map
 KIND: proof-region
 SOURCE: source/paper.txt#L2759-step2a-stage-map@L2759-L2775
 DISPOSITION: NODE lem:5.3#stage-map
 REASON: finite map M'_{s,0} and description of E'_{0,1} (SOURCE_GAP S2 G3)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2776:step2a-UR-count
 KIND: proof-region
 SOURCE: source/paper.txt#L2776-step2a-UR-count@L2776-L2789
 DISPOSITION: NODE lem:5.3#UR-count
 REASON: boundary-length count UR_- in Step 2a
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2792:step2b-reversed-walk
 KIND: proof-region
 SOURCE: source/paper.txt#L2792-step2b-reversed-walk@L2792-L2818
 DISPOSITION: NODE lem:5.3#reversed-walk
 REASON: time-reversed walk in Step 2b of Lemma 5.3
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2819:step2b-ladder-tail
 KIND: proof-region
 SOURCE: source/paper.txt#L2819-step2b-ladder-tail@L2819-L2822
 DISPOSITION: NODE lem:5.3#ladder-tail
 REASON: ladder-time tail via [Fel71] in Step 2b
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2823:step2b-sum-and-doob
 KIND: proof-region
 SOURCE: source/paper.txt#L2823-step2b-sum-and-doob@L2823-L2843
 DISPOSITION: NODE lem:5.3#tail-sum, lem:5.3#doob
 REASON: union split and Doob maximal inequality in Step 2b
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2845:step2b-conclusion
 KIND: proof-region
 SOURCE: source/paper.txt#L2845-step2b-conclusion@L2845-L2848
 DISPOSITION: NODE lem:5.3#tail-E01, lem:5.3#tail-X1
 REASON: conclusion of Step 2b: N=N'<=tau'+UR and the tail bound for X(1)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2856:GH-extension
 KIND: proof-region
 SOURCE: source/paper.txt#L2856-GH-extension@L2855-L2878
 DISPOSITION: NODE eq:5.18#GH-extension
 REASON: extension of G,H to the closed half-plane via Lemma A.1 (unlabeled claim at the start of 5.3)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2880:domains-D
 KIND: definition
 SOURCE: source/paper.txt#L2880-domains-D@L2880-L2888
 DISPOSITION: NODE def:5.3.1
 REASON: definition of D^o and D^+ (unlabeled)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2898:T-regularity
 KIND: proof-region
 SOURCE: source/paper.txt#L2898-T-regularity@L2898-L2903
 DISPOSITION: NODE eq:5.18#regularity
 REASON: regularity of Log eps, Log delta, T1, T2 (unlabeled claim)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2907:boundary-values
 KIND: proof-region
 SOURCE: source/paper.txt#L2907-boundary-values@L2907-L2927
 DISPOSITION: NODE eq:5.20#boundary-values
 REASON: boundary values of V1 and U2 on the real axis (unlabeled display and text)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2952:limits-and-extension
 KIND: proof-region
 SOURCE: source/paper.txt#L2952-limits-and-extension@L2952-L2958
 DISPOSITION: NODE eq:5.23
 REASON: limits of V1,U2 at 0 and continuity on the real segment (text around (5.23))
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2959:imag-axis-positivity
 KIND: proof-region
 SOURCE: source/paper.txt#L2959-imag-axis-positivity@L2959-L2967
 DISPOSITION: NODE eq:5.24#imag-axis-positive
 REASON: positivity of eps(iy), delta(iy) (unlabeled claim)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3033:step1-poisson
 KIND: proof-region
 SOURCE: source/paper.txt#L3033-step1-poisson@L3033-L3058
 DISPOSITION: NODE prop:5.7#poisson-extension
 REASON: Step 1 of the proof of Prop 5.7
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3059:step2-reflection
 KIND: proof-region
 SOURCE: source/paper.txt#L3059-step2-reflection@L3059-L3084
 DISPOSITION: NODE prop:5.7#reflection-remainder
 REASON: Step 2 (decomposition, reflection) of Prop 5.7
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3085:step2-laurent
 KIND: proof-region
 SOURCE: source/paper.txt#L3085-step2-laurent@L3085-L3140
 DISPOSITION: NODE prop:5.7#laurent-removable
 REASON: Laurent expansion and removable singularity in Prop 5.7
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3141:step2-gradient-R
 KIND: proof-region
 SOURCE: source/paper.txt#L3141-step2-gradient-R@L3141-L3174
 DISPOSITION: NODE prop:5.7#gradient-remainder
 REASON: boundedness and interior gradient estimate for R in Prop 5.7
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3175:step3-gradient-H-integral
 KIND: proof-region
 SOURCE: source/paper.txt#L3175-step3-gradient-H-integral@L3175-L3199
 DISPOSITION: NODE prop:5.7#gradient-poisson-integral
 REASON: Step 3, differentiation under the integral
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3200:step3-power-estimate
 KIND: proof-region
 SOURCE: source/paper.txt#L3200-step3-power-estimate@L3200-L3231
 DISPOSITION: NODE prop:5.7#gradient-poisson-power
 REASON: Step 3, power estimate with the scaling t=ys
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3232:step4-combination
 KIND: proof-region
 SOURCE: source/paper.txt#L3232-step4-combination@L3232-L3237
 DISPOSITION: NODE prop:5.7#gradient-combination
 REASON: Step 4 of Prop 5.7: gradient bound for S
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3324:exponentiate
 KIND: proof-region
 SOURCE: source/paper.txt#L3324-exponentiate@L3324-L3343
 DISPOSITION: NODE prop:2.1#eps-delta-asymptotics
 REASON: exponentiation step in the proof of Prop 2.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3345:theta-value
 KIND: proof-region
 SOURCE: source/paper.txt#L3345-theta-value@L3345-L3350
 DISPOSITION: NODE prop:2.1#theta-value
 REASON: value of theta_pm in the proof of Prop 2.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3351:exclude-theta-minus
 KIND: proof-region
 SOURCE: source/paper.txt#L3351-exclude-theta-minus@L3351-L3353
 DISPOSITION: NODE prop:2.1#exclude-theta-minus
 REASON: exclusion of theta_- in the proof of Prop 2.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3355:section-intro
 KIND: proof-region
 SOURCE: source/paper.txt#L3355-section-intro@L3355-L3359
 DISPOSITION: NODE thm:1.9.va#proof
 REASON: statement of the aim of 5.4: proof of the estimates of Thm 1.9 (va), the assembly node
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3377:cL-relation
 KIND: proof-region
 SOURCE: source/paper.txt#L3377-cL-relation@L3377-L3381
 DISPOSITION: NODE thm:1.9.va#eq1.14
 REASON: relation c_L = c_ell/Gamma(1-d_L/2) claimed in Remark 2.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3393:step1-notation
 KIND: proof-region
 SOURCE: source/paper.txt#L3393-step1-notation@L3393-L3410
 DISPOSITION: NODE thm:1.9.va#step1-notation
 REASON: Step 1 of the proof of (1.15)-(1.16)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3411:step2-sums
 KIND: proof-region
 SOURCE: source/paper.txt#L3411-step2-sums@L3411-L3436
 DISPOSITION: NODE eq:5.42, thm:1.9.va#step2-lower, thm:1.9.va#step2-upper
 REASON: Step 2 of the proof of (1.15)-(1.16)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3437:step3-conditional
 KIND: proof-region
 SOURCE: source/paper.txt#L3437-step3-conditional@L3437-L3475
 DISPOSITION: NODE thm:1.9.va#step3-mixture, eq:5.45, thm:1.9.va#step3-left
 REASON: Step 3 of the proof of (1.15)-(1.16)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3476:step4-uniform
 KIND: proof-region
 SOURCE: source/paper.txt#L3476-step4-uniform@L3476-L3507
 DISPOSITION: NODE thm:1.9.va#step4-uniform-bound
 REASON: first half of Step 4 of the proof of (1.15)-(1.16)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3513:step4-moments-AB
 KIND: proof-region
 SOURCE: source/paper.txt#L3513-step4-moments-AB@L3513-L3516
 DISPOSITION: NODE thm:1.9.va#step4-moments-AB
 REASON: values of E[A], E[B] (direct computation, SOURCE_GAP S2 G11)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3517:step4-dominated
 KIND: proof-region
 SOURCE: source/paper.txt#L3517-step4-dominated@L3517-L3535
 DISPOSITION: NODE thm:1.9.va#step4-dominated
 REASON: dominated convergence in Step 4
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L5304:A2-negative-t
 KIND: proof-region
 SOURCE: source/paper.txt#L5304-A2-negative-t@L5304-L5305
 DISPOSITION: NODE lem:A.2#negative-t
 REASON: the case t<0 'treated similarly' in Lemma A.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L5321:A2-summation-by-parts
 KIND: proof-region
 SOURCE: source/paper.txt#L5321-A2-summation-by-parts@L5321-L5340
 DISPOSITION: NODE lem:A.2#bound
 REASON: summation by parts in Lemma A.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L5368:A3-gcd
 KIND: proof-region
 SOURCE: source/paper.txt#L5368-A3-gcd@L5368-L5384
 DISPOSITION: NODE lem:A.3#gcd
 REASON: gcd argument in Lemma A.3
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L5446:A6-sin-bound
 KIND: proof-region
 SOURCE: source/paper.txt#L5446-A6-sin-bound@L5446-L5452
 DISPOSITION: NODE lem:A.6#sin-bound
 REASON: sin(kt)<=k sin t via Chebyshev bounds (SOURCE_GAP S2 G12)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L5466:A7-lower-bound
 KIND: proof-region
 SOURCE: source/paper.txt#L5466-A7-lower-bound@L5466-L5492
 DISPOSITION: NODE lem:A.7#lower-bound-estimate
 REASON: quantitative bound in Lemma A.7
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L5519:A8-moments
 KIND: proof-region
 SOURCE: source/paper.txt#L5519-A8-moments@L5519-L5534
 DISPOSITION: NODE lem:A.8#moment-setup
 REASON: moment setup in Lemma A.8
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L5535:A8-Kn
 KIND: proof-region
 SOURCE: source/paper.txt#L5535-A8-Kn@L5535-L5572
 DISPOSITION: NODE lem:A.8#Kn-positivity
 REASON: K_n positivity in Lemma A.8
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L5585:A8-AB
 KIND: proof-region
 SOURCE: source/paper.txt#L5585-A8-AB@L5585-L5613
 DISPOSITION: NODE lem:A.8#AB-functions
 REASON: functions A and B in Lemma A.8
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L5614:A8-factorization
 KIND: proof-region
 SOURCE: source/paper.txt#L5614-A8-factorization@L5614-L5636
 DISPOSITION: NODE lem:A.8#factorization
 REASON: factorization (A.16) in Lemma A.8
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L5637:A8-M-region
 KIND: proof-region
 SOURCE: source/paper.txt#L5637-A8-M-region@L5637-L5653
 DISPOSITION: NODE lem:A.8#M-region
 REASON: region U and logarithm of M in Lemma A.8
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L5654:A8-epsilon-formula
 KIND: proof-region
 SOURCE: source/paper.txt#L5654-A8-epsilon-formula@L5654-L5668
 DISPOSITION: NODE lem:A.8#epsilon-formula
 REASON: eps = 4 sin^2(z/2) M(e^{iz}) in Lemma A.8
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L5666:A8-phi-log
 KIND: proof-region
 SOURCE: source/paper.txt#L5666-A8-phi-log@L5666-L5672
 DISPOSITION: NODE lem:A.8#phi-log
 REASON: holomorphic logarithm of phi in Lemma A.8
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L5678:A8-lower-bound
 KIND: proof-region
 SOURCE: source/paper.txt#L5678-A8-lower-bound@L5678-L5685
 DISPOSITION: NODE lem:A.8#lower-bound
 REASON: lower bound (A.20) in Lemma A.8
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L5686:A8-upper-bound
 KIND: proof-region
 SOURCE: source/paper.txt#L5686-A8-upper-bound@L5686-L5712
 DISPOSITION: NODE lem:A.8#upper-bound
 REASON: upper bound (A.21) in Lemma A.8
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L5713:A8-re-im-bounds
 KIND: proof-region
 SOURCE: source/paper.txt#L5713-A8-re-im-bounds@L5713-L5733
 DISPOSITION: NODE lem:A.8#re-im-bounds
 REASON: real and imaginary part bounds in Lemma A.8
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ## Report
 

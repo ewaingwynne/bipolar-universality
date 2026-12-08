@@ -3305,1665 +3305,1665 @@ KIND: heading
 SOURCE: source/paper.txt#heading-L2374@L2374-L2374
 DISPOSITION: EXCLUDED
 REASON: section heading (5, LDP case); content covered by the nodes of 5.1-5.4
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.1
 KIND: display
 SOURCE: source/paper.txt#eq-5.1@L2386-L2386
 DISPOSITION: NODE eq:5.1
 REASON: display represented by eq:5.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.2
 KIND: display
 SOURCE: source/paper.txt#eq-5.2@L2392-L2392
 DISPOSITION: NODE eq:5.2
 REASON: display represented by eq:5.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.3
 KIND: display
 SOURCE: source/paper.txt#eq-5.3@L2402-L2402
 DISPOSITION: NODE eq:5.3
 REASON: display represented by eq:5.3
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.4
 KIND: display
 SOURCE: source/paper.txt#eq-5.4@L2412-L2412
 DISPOSITION: NODE eq:5.4
 REASON: display represented by eq:5.4
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:heading:L2416
 KIND: heading
 SOURCE: source/paper.txt#heading-L2416@L2416-L2416
 DISPOSITION: EXCLUDED
 REASON: subsection heading 5.1; content covered by lem:5.1 and prop:5.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:lemma:5.1
 KIND: lemma
 SOURCE: source/paper.txt#lemma-5.1@L2417-L2508
 DISPOSITION: NODE lem:5.1
 REASON: statement and proof closure of Lemma 5.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.5
 KIND: display
 SOURCE: source/paper.txt#eq-5.5@L2420-L2420
 DISPOSITION: NODE lem:5.1
 REASON: display (5.5) is the conclusion of Lemma 5.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L2423
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L2423@L2423-L2508
 DISPOSITION: NODE lem:5.1#expectation, lem:5.1#bound-A, lem:5.1#limit-A, lem:5.1#atom-complement, eq:5.8, eq:5.6, eq:5.7, ext:standard-taylor-integral-remainder, ext:standard-dominated-convergence
 REASON: proof of Lemma 5.1 split into Taylor expansion (5.6)-(5.7), expectation identity, the three remainder estimates and dominated convergence
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.6
 KIND: display
 SOURCE: source/paper.txt#eq-5.6@L2426-L2426
 DISPOSITION: NODE eq:5.6
 REASON: display represented by eq:5.6
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.7
 KIND: display
 SOURCE: source/paper.txt#eq-5.7@L2436-L2436
 DISPOSITION: NODE eq:5.7
 REASON: display represented by eq:5.7
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.8
 KIND: display
 SOURCE: source/paper.txt#eq-5.8@L2452-L2452
 DISPOSITION: NODE eq:5.8
 REASON: display represented by eq:5.8
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proposition:5.2
 KIND: proposition
 SOURCE: source/paper.txt#proposition-5.2@L2510-L2648
 DISPOSITION: NODE prop:5.2
 REASON: statement and proof closure of Proposition 5.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.9
 KIND: display
 SOURCE: source/paper.txt#eq-5.9@L2512-L2512
 DISPOSITION: NODE eq:5.9
 REASON: display represented by eq:5.9
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.10
 KIND: display
 SOURCE: source/paper.txt#eq-5.10@L2525-L2525
 DISPOSITION: NODE prop:5.2, prop:5.2#error-5.10, prop:5.2#negative-t
 REASON: display (5.10) is the first conclusion of Prop 5.2 (t down to 0 by the error-term step, t up to 0 by conjugation)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.11
 KIND: display
 SOURCE: source/paper.txt#eq-5.11@L2536-L2536
 DISPOSITION: NODE prop:5.2, prop:5.2#arg-5.11, prop:5.2#negative-t
 REASON: display (5.11) is the argument conclusion of Prop 5.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.12
 KIND: display
 SOURCE: source/paper.txt#eq-5.12@L2541-L2541
 DISPOSITION: NODE prop:5.2, prop:5.2#modulus-5.12, prop:5.2#negative-t
 REASON: display (5.12) is the modulus conclusion of Prop 5.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L2544
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L2544@L2544-L2648
 DISPOSITION: NODE prop:5.2#bounded, prop:5.2#limit-roots, prop:5.2#select-root, prop:5.2#error-5.10, prop:5.2#arg-5.11, prop:5.2#modulus-5.12, prop:5.2#negative-t, eq:5.13, eq:5.14
 REASON: proof of Prop 5.2 split into boundedness, limit points, root selection by connectedness, error term, argument, modulus and negative t
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.13
 KIND: display
 SOURCE: source/paper.txt#eq-5.13@L2546-L2546
 DISPOSITION: NODE eq:5.13
 REASON: display represented by eq:5.13
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.14
 KIND: display
 SOURCE: source/paper.txt#eq-5.14@L2557-L2557
 DISPOSITION: NODE eq:5.14
 REASON: display represented by eq:5.14
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.15
 KIND: display
 SOURCE: source/paper.txt#eq-5.15@L2582-L2582
 DISPOSITION: NODE prop:5.2#limit-roots
 REASON: display (5.15) is the limit-point estimate inside prop:5.2#limit-roots
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:heading:L2650
 KIND: heading
 SOURCE: source/paper.txt#heading-L2650@L2650-L2650
 DISPOSITION: EXCLUDED
 REASON: subsection heading 5.2; content covered by lem:5.3
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:lemma:5.3
 KIND: lemma
 SOURCE: source/paper.txt#lemma-5.3@L2652-L2850
 DISPOSITION: NODE lem:5.3
 REASON: statement and proof closure of Lemma 5.3
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:figure:7
 KIND: proof-region
 SOURCE: source/paper.txt#figure-7@L2672-L2672
 DISPOSITION: EXCLUDED
 REASON: figure with the two regions E_{0,1} and E'_{0,1} for Lemma 5.3; the regions are defined in the text of the proof (lem:5.3#E01-region, lem:5.3#mirror-construction), no proof content only shown in the figure
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L2677
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L2677@L2677-L2850
 DISPOSITION: NODE lem:5.3#reduction, lem:5.3#E01-region, lem:5.3#geodesics-coalesce, lem:5.3#planarity-w, lem:5.3#z-endpoint-case, lem:5.3#length-inequality, lem:5.3#bound-X1, lem:5.3#mirror-construction, lem:5.3#mirror-law, lem:5.3#E01prime-description, lem:5.3#walk-setup, lem:5.3#stage-map, lem:5.3#UR-count, lem:5.3#reversed-walk, lem:5.3#ladder-tail, lem:5.3#doob, lem:5.3#tail-sum, lem:5.3#tail-E01, lem:5.3#tail-X1, ext:standard-doob-maximal-inequality
 REASON: proof of Lemma 5.3: reduction to a tail bound, Step 1 (planar bound |X(1)|<=#E_{0,1}), Step 2a (mirror coupling and (5.17)), Step 2b (ladder and Doob tails)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:cite:L2689:BGW26a
 KIND: citation
 SOURCE: source/paper.txt#cite-L2689-BGW26a@L2689-L2689
 DISPOSITION: NODE ext:bgw26a-lem2.15
 REASON: citation of [BGW26a, Lemma 2.15] used to obtain the coalescence point of beta_0^V, beta_1^V
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:cite:L2693:BGW26a
 KIND: citation
 SOURCE: source/paper.txt#cite-L2693-BGW26a@L2693-L2693
 DISPOSITION: NODE ext:bgw26a-lem4.4
 REASON: citation of [BGW26a, Lemma 4.4] used for coalescence of leftmost LDP geodesics
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.16
 KIND: display
 SOURCE: source/paper.txt#eq-5.16@L2735-L2735
 DISPOSITION: NODE eq:5.16
 REASON: display represented by eq:5.16
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:lemma:2.14
 KIND: lemma
 SOURCE: source/paper.txt#lemma-2.14@L2751-L2751
 DISPOSITION: NODE ext:bgw26a-lem2.14
 REASON: mechanical-inventory fragment 'Lemma 2.14]' is the citation [BGW26a, Lemma 2.14]; external leaf (reflection symmetry and encoding of the reflected map)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:cite:L2772:BGW26a
 KIND: citation
 SOURCE: source/paper.txt#cite-L2772-BGW26a@L2772-L2772
 DISPOSITION: NODE ext:bgw26a-lem2.8
 REASON: citation of [BGW26a, Lemma 2.8] (active edges share the initial vertex)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:cite:L2782:BGW26a
 KIND: citation
 SOURCE: source/paper.txt#cite-L2782-BGW26a@L2782-L2782
 DISPOSITION: NODE ext:bgw26a-lem2.7
 REASON: citation of [BGW26a, Lemma 2.7 (1)] (boundary-length formula)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.17
 KIND: display
 SOURCE: source/paper.txt#eq-5.17@L2790-L2790
 DISPOSITION: NODE eq:5.17
 REASON: display represented by eq:5.17
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:cite:L2820:Fel71
 KIND: citation
 SOURCE: source/paper.txt#cite-L2820-Fel71@L2820-L2820
 DISPOSITION: NODE ext:fel71-xii.7-thm1a
 REASON: citation of [Fel71, XII.7, Thm 1a] (ladder epoch tail)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:cite:L2849:Fel71
 KIND: citation
 SOURCE: source/paper.txt#cite-L2849-Fel71@L2849-L2849
 DISPOSITION: NODE ext:fel71-xviii.5-thm1
 REASON: citation of [Fel71, XVIII.5, Thm 1] (footnote 18: verifies hypotheses of XII.7 Thm 1a)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:heading:L2854
 KIND: heading
 SOURCE: source/paper.txt#heading-L2854@L2854-L2854
 DISPOSITION: EXCLUDED
 REASON: subsection heading 5.3; content covered by the nodes of 5.3
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.18
 KIND: display
 SOURCE: source/paper.txt#eq-5.18@L2891-L2891
 DISPOSITION: NODE eq:5.18
 REASON: display represented by eq:5.18
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.19
 KIND: display
 SOURCE: source/paper.txt#eq-5.19@L2894-L2894
 DISPOSITION: NODE eq:5.19
 REASON: display represented by eq:5.19
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.20
 KIND: display
 SOURCE: source/paper.txt#eq-5.20@L2904-L2904
 DISPOSITION: NODE eq:5.20
 REASON: display represented by eq:5.20
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:lemma:5.4
 KIND: lemma
 SOURCE: source/paper.txt#lemma-5.4@L2930-L2951
 DISPOSITION: NODE lem:5.4
 REASON: statement and proof closure of Lemma 5.4
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.21
 KIND: display
 SOURCE: source/paper.txt#eq-5.21@L2933-L2933
 DISPOSITION: NODE lem:5.4, lem:5.4#arg-sum, lem:5.4#U2-bound
 REASON: display (5.21) is the first conclusion of Lemma 5.4
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.22
 KIND: display
 SOURCE: source/paper.txt#eq-5.22@L2936-L2936
 DISPOSITION: NODE lem:5.4, lem:5.4#a-le-sqrt-t
 REASON: display (5.22) is the second conclusion of Lemma 5.4
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L2939
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L2939@L2939-L2951
 DISPOSITION: NODE lem:5.4#arg-sum, lem:5.4#U2-bound, lem:5.4#a-le-sqrt-t
 REASON: proof of Lemma 5.4 split into the argument bound, the modulus bound and (5.22) via Lemma 5.3
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.23
 KIND: display
 SOURCE: source/paper.txt#eq-5.23@L2954-L2954
 DISPOSITION: NODE eq:5.23
 REASON: display represented by eq:5.23
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.24
 KIND: display
 SOURCE: source/paper.txt#eq-5.24@L2970-L2970
 DISPOSITION: NODE eq:5.24
 REASON: display represented by eq:5.24
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.25
 KIND: display
 SOURCE: source/paper.txt#eq-5.25@L2981-L2981
 DISPOSITION: NODE eq:5.25
 REASON: display represented by eq:5.25
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proposition:5.5
 KIND: proposition
 SOURCE: source/paper.txt#proposition-5.5@L2989-L2994
 DISPOSITION: NODE prop:5.5
 REASON: statement and proof closure of Proposition 5.5
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proposition:5.6
 KIND: proposition
 SOURCE: source/paper.txt#proposition-5.6@L2996-L3002
 DISPOSITION: NODE prop:5.6
 REASON: statement and proof closure of Proposition 5.6
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proposition:5.7
 KIND: proposition
 SOURCE: source/paper.txt#proposition-5.7@L3004-L3028
 DISPOSITION: NODE prop:5.7.a, prop:5.7.b, def:halfDiskOpen, def:halfDiskPunctured
 REASON: Prop 5.7 is frozen as two anchors (AUTO-2: extension and gradient bound), with the two frozen domain definitions
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.26
 KIND: display
 SOURCE: source/paper.txt#eq-5.26@L3024-L3024
 DISPOSITION: NODE prop:5.7.b
 REASON: display represented by prop:5.7.b
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L3026
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L3026@L3026-L3237
 DISPOSITION: NODE prop:5.7#poisson-extension, prop:5.7#reflection-remainder, prop:5.7#laurent-removable, prop:5.7#gradient-remainder, prop:5.7#gradient-poisson-integral, prop:5.7#gradient-poisson-power, prop:5.7#gradient-combination, ext:abr01-thm2.4-cor2.5, ext:standard-poisson-halfplane, ext:standard-schwarz-reflection-harmonic
 REASON: proof of Prop 5.7 split into Poisson extension, reflected remainder, Laurent argument, gradient of R, gradient of the Poisson part, combination
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.27
 KIND: display
 SOURCE: source/paper.txt#eq-5.27@L3036-L3036
 DISPOSITION: NODE prop:5.7#poisson-extension
 REASON: display (5.27) (bounded continuous extension) inside prop:5.7#poisson-extension
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.28
 KIND: display
 SOURCE: source/paper.txt#eq-5.28@L3048-L3048
 DISPOSITION: NODE prop:5.7#poisson-extension
 REASON: display (5.28) (Poisson integral) inside prop:5.7#poisson-extension
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.29
 KIND: display
 SOURCE: source/paper.txt#eq-5.29@L3052-L3052
 DISPOSITION: NODE prop:5.7#poisson-extension
 REASON: display (5.29) (boundary limits) inside prop:5.7#poisson-extension
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.30
 KIND: display
 SOURCE: source/paper.txt#eq-5.30@L3057-L3057
 DISPOSITION: NODE prop:5.7#poisson-extension
 REASON: display (5.30) (H=S on the segment) inside prop:5.7#poisson-extension
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.31
 KIND: display
 SOURCE: source/paper.txt#eq-5.31@L3083-L3083
 DISPOSITION: NODE prop:5.7#reflection-remainder
 REASON: display (5.31) (R=o(1/|z|)) inside prop:5.7#reflection-remainder
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:cite:L3089:ABR01
 KIND: citation
 SOURCE: source/paper.txt#cite-L3089-ABR01@L3089-L3089
 DISPOSITION: NODE ext:abr01-thm9.17
 REASON: citation of [ABR01, Thm 9.17] (annulus expansion of harmonic functions)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.32
 KIND: display
 SOURCE: source/paper.txt#eq-5.32@L3091-L3091
 DISPOSITION: NODE prop:5.7#laurent-removable
 REASON: display (5.32) (annulus expansion) inside prop:5.7#laurent-removable
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.33
 KIND: display
 SOURCE: source/paper.txt#eq-5.33@L3144-L3144
 DISPOSITION: NODE prop:5.7#gradient-remainder
 REASON: display (5.33) (boundedness of R) inside prop:5.7#gradient-remainder
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.34
 KIND: display
 SOURCE: source/paper.txt#eq-5.34@L3159-L3159
 DISPOSITION: NODE prop:5.7#gradient-remainder
 REASON: display (5.34) (interior gradient estimate for R) inside prop:5.7#gradient-remainder
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.35
 KIND: display
 SOURCE: source/paper.txt#eq-5.35@L3178-L3178
 DISPOSITION: NODE prop:5.7#gradient-poisson-integral
 REASON: display (5.35) (Poisson integral at x+iy) inside prop:5.7#gradient-poisson-integral
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.36
 KIND: display
 SOURCE: source/paper.txt#eq-5.36@L3196-L3196
 DISPOSITION: NODE prop:5.7#gradient-poisson-integral
 REASON: display (5.36) (gradient bound by the integral of |S~|/(t^2+y^2)) inside prop:5.7#gradient-poisson-integral
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L3239
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L3239@L3239-L3258
 DISPOSITION: NODE prop:5.5#V1-bounded, prop:5.5#apply-5.7
 REASON: proof of Prop 5.5: discharge of the hypotheses of Prop 5.7 for V1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L3260
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L3260@L3260-L3275
 DISPOSITION: NODE prop:5.6#U2-growth, prop:5.6#apply-5.7
 REASON: proof of Prop 5.6: discharge of the hypotheses of Prop 5.7 (first part) for U2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:lemma:5.8
 KIND: lemma
 SOURCE: source/paper.txt#lemma-5.8@L3277-L3280
 DISPOSITION: NODE lem:5.8
 REASON: statement and proof closure of Lemma 5.8
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L3282
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L3282@L3282-L3303
 DISPOSITION: NODE lem:5.8#cauchy-riemann-gradient, lem:5.8#cauchy-limit, lem:5.8#U2-limit
 REASON: proof of Lemma 5.8: Cauchy-Riemann gradient, Cauchy criterion, limit of U2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L3309
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L3309@L3309-L3353
 DISPOSITION: NODE prop:2.1#log-limits, prop:2.1#eps-delta-asymptotics, prop:2.1#theta-value, prop:2.1#exclude-theta-minus, prop:2.1#proof
 REASON: proof of Prop 2.1: logarithmic limits, exponentiation, value of theta, exclusion of theta_-, conclusion
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.37
 KIND: display
 SOURCE: source/paper.txt#eq-5.37@L3311-L3311
 DISPOSITION: NODE prop:2.1#log-limits
 REASON: display (5.37) restates (5.24); inside prop:2.1#log-limits
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.38
 KIND: display
 SOURCE: source/paper.txt#eq-5.38@L3314-L3314
 DISPOSITION: NODE prop:2.1#log-limits
 REASON: display (5.38) restates (5.25); inside prop:2.1#log-limits
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.39
 KIND: display
 SOURCE: source/paper.txt#eq-5.39@L3339-L3339
 DISPOSITION: NODE prop:2.1#eps-delta-asymptotics
 REASON: display (5.39) (asymptotics of eps(iy))
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.40
 KIND: display
 SOURCE: source/paper.txt#eq-5.40@L3343-L3343
 DISPOSITION: NODE prop:2.1#eps-delta-asymptotics
 REASON: display (5.40) (asymptotics of delta(iy))
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:heading:L3355
 KIND: heading
 SOURCE: source/paper.txt#heading-L3355@L3355-L3355
 DISPOSITION: EXCLUDED
 REASON: subsection heading 5.4; content covered by lem:5.9 and thm:1.9.va#proof
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:lemma:5.9
 KIND: lemma
 SOURCE: source/paper.txt#lemma-5.9@L3361-L3374
 DISPOSITION: NODE lem:5.9, lem:5.9#route-fel71, lem:5.9#route-bgt87, lem:5.9#route-dlqg1, ext:dlqg1-tauberian
 REASON: statement of Lemma 5.9 with its routes (source citations and AUTO-3 DLQG1 route)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:cite:L3361:Fel71
 KIND: citation
 SOURCE: source/paper.txt#cite-L3361-Fel71@L3361-L3361
 DISPOSITION: NODE ext:fel71-example-c-p447
 REASON: citation [Fel71, Example (c), p. 447]: source route for Lemma 5.9
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:cite:L3361:BGT87
 KIND: citation
 SOURCE: source/paper.txt#cite-L3361-BGT87@L3361-L3361
 DISPOSITION: NODE ext:bgt87-cor8.1.7
 REASON: citation [BGT87, Cor 8.1.7]: alternative source route for Lemma 5.9
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L3376
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L3376@L3376-L3381
 DISPOSITION: NODE thm:1.9.va#eq1.14
 REASON: proof of (1.14): Lemma 5.9 applied with (2.2), and the relation c_L=c_ell/Gamma(1-d_L/2)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.41
 KIND: display
 SOURCE: source/paper.txt#eq-5.41@L3385-L3385
 DISPOSITION: NODE eq:5.41
 REASON: display represented by eq:5.41
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L3392
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L3392@L3392-L3535
 DISPOSITION: NODE thm:1.9.va#step1-notation, thm:1.9.va#step2-lower, thm:1.9.va#step2-upper, eq:5.42, thm:1.9.va#step3-mixture, eq:5.45, thm:1.9.va#step3-left, thm:1.9.va#step4-uniform-bound, thm:1.9.va#step4-moments-AB, thm:1.9.va#step4-dominated, thm:1.9.va#proof
 REASON: proof of (1.15)-(1.16): four steps (notation, one-big-jump asymptotics, conditional tails, unconditional limit by dominated convergence) and the assembly
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.42
 KIND: display
 SOURCE: source/paper.txt#eq-5.42@L3413-L3413
 DISPOSITION: NODE eq:5.42
 REASON: display represented by eq:5.42
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.43
 KIND: display
 SOURCE: source/paper.txt#eq-5.43@L3430-L3430
 DISPOSITION: NODE thm:1.9.va#step2-upper
 REASON: display (5.43) (limsup bound for S_a) inside thm:1.9.va#step2-upper
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.44
 KIND: display
 SOURCE: source/paper.txt#eq-5.44@L3440-L3440
 DISPOSITION: NODE thm:1.9.va#step3-mixture
 REASON: display (5.44) (conditional representation) is thm:1.9.va#step3-mixture
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.45
 KIND: display
 SOURCE: source/paper.txt#eq-5.45@L3470-L3470
 DISPOSITION: NODE eq:5.45
 REASON: display represented by eq:5.45
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:5.46
 KIND: display
 SOURCE: source/paper.txt#eq-5.46@L3480-L3480
 DISPOSITION: NODE thm:1.9.va#step4-uniform-bound
 REASON: display (5.46) (uniform tail bound) is thm:1.9.va#step4-uniform-bound
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.1
 KIND: display
 SOURCE: source/paper.txt#eq-A.1@L5233-L5233
 DISPOSITION: NODE eq:A.1
 REASON: display represented by eq:A.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:lemma:A.1
 KIND: lemma
 SOURCE: source/paper.txt#lemma-A.1@L5237-L5241
 DISPOSITION: NODE lem:A.1, ext:standard-weierstrass-holomorphic-limits
 REASON: statement and proof closure of Lemma A.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L5242
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L5242@L5242-L5290
 DISPOSITION: NODE lem:A.1#uniform-bound, lem:A.1
 REASON: proof of Lemma A.1: uniform tail estimate and Weierstrass theorem
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:lemma:A.2
 KIND: lemma
 SOURCE: source/paper.txt#lemma-A.2@L5292-L5302
 DISPOSITION: NODE lem:A.2
 REASON: statement and proof closure of Lemma A.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.2
 KIND: display
 SOURCE: source/paper.txt#eq-A.2@L5294-L5294
 DISPOSITION: NODE lem:A.2
 REASON: display (A.2) is the tail hypothesis of Lemma A.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.3
 KIND: display
 SOURCE: source/paper.txt#eq-A.3@L5301-L5301
 DISPOSITION: NODE lem:A.2
 REASON: display (A.3) is the conclusion of Lemma A.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L5303
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L5303@L5303-L5341
 DISPOSITION: NODE lem:A.2#bound, lem:A.2#negative-t
 REASON: proof of Lemma A.2: estimate for t in (0,1/2) and the symmetric case
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.4
 KIND: display
 SOURCE: source/paper.txt#eq-A.4@L5306-L5306
 DISPOSITION: NODE lem:A.2#bound
 REASON: display (A.4) (tail sums S_n) inside lem:A.2#bound
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.5
 KIND: display
 SOURCE: source/paper.txt#eq-A.5@L5314-L5314
 DISPOSITION: NODE lem:A.2#bound
 REASON: display (A.5) (splitting of the sum at 1/(2t)) inside lem:A.2#bound
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.6
 KIND: display
 SOURCE: source/paper.txt#eq-A.6@L5339-L5339
 DISPOSITION: NODE lem:A.2#bound
 REASON: display (A.6) (final bound C'' t^alpha) inside lem:A.2#bound
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:lemma:A.3
 KIND: lemma
 SOURCE: source/paper.txt#lemma-A.3@L5343-L5355
 DISPOSITION: NODE lem:A.3
 REASON: statement and proof closure of Lemma A.3
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L5356
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L5356@L5356-L5384
 DISPOSITION: NODE lem:A.3#triangle-equality, lem:A.3#gcd
 REASON: proof of Lemma A.3: equality in the triangle inequality, then the gcd argument
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:lemma:A.4
 KIND: lemma
 SOURCE: source/paper.txt#lemma-A.4@L5386-L5388
 DISPOSITION: NODE lem:A.4
 REASON: statement and proof closure of Lemma A.4
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L5389
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L5389@L5389-L5403
 DISPOSITION: NODE lem:A.4
 REASON: proof of Lemma A.4 is the one-line computation inside lem:A.4
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:lemma:A.5
 KIND: lemma
 SOURCE: source/paper.txt#lemma-A.5@L5405-L5415
 DISPOSITION: NODE lem:A.5
 REASON: statement and proof closure of Lemma A.5
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L5416
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L5416@L5416-L5433
 DISPOSITION: NODE lem:A.5
 REASON: proof of Lemma A.5 is the strict triangle inequality inside lem:A.5
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:lemma:A.6
 KIND: lemma
 SOURCE: source/paper.txt#lemma-A.6@L5435-L5438
 DISPOSITION: NODE lem:A.6
 REASON: statement and proof closure of Lemma A.6
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L5439
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L5439@L5439-L5451
 DISPOSITION: NODE lem:A.6#imag-part, lem:A.6#sin-bound
 REASON: proof of Lemma A.6: imaginary part identity (A.7) and the sin(kt)<=k sin t bound
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.7
 KIND: display
 SOURCE: source/paper.txt#eq-A.7@L5444-L5444
 DISPOSITION: NODE lem:A.6#imag-part
 REASON: display (A.7) (imaginary part of eps) is lem:A.6#imag-part
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:lemma:A.7
 KIND: lemma
 SOURCE: source/paper.txt#lemma-A.7@L5453-L5459
 DISPOSITION: NODE lem:A.7
 REASON: statement and proof closure of Lemma A.7
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.8
 KIND: display
 SOURCE: source/paper.txt#eq-A.8@L5457-L5457
 DISPOSITION: NODE lem:A.7
 REASON: display (A.8) is the conclusion of Lemma A.7
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L5460
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L5460@L5460-L5492
 DISPOSITION: NODE lem:A.7#lower-bound-estimate, lem:A.7
 REASON: proof of Lemma A.7: non-vanishing from A.3, A.5 and the quantitative real-part bound
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:lemma:A.8
 KIND: lemma
 SOURCE: source/paper.txt#lemma-A.8@L5494-L5508
 DISPOSITION: NODE lem:A.8
 REASON: statement and proof closure of Lemma A.8
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.9
 KIND: display
 SOURCE: source/paper.txt#eq-A.9@L5497-L5497
 DISPOSITION: NODE lem:A.8
 REASON: display (A.9) (the half-disc D^o) is part of the statement of Lemma A.8
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.10
 KIND: display
 SOURCE: source/paper.txt#eq-A.10@L5507-L5507
 DISPOSITION: NODE lem:A.8, lem:A.8#re-im-bounds
 REASON: display (A.10) is the conclusion of Lemma A.8, proved in lem:A.8#re-im-bounds
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:proof:L5509
 KIND: proof-region
 SOURCE: source/paper.txt#proof-L5509@L5509-L5733
 DISPOSITION: NODE lem:A.8#moment-setup, lem:A.8#Kn-positivity, lem:A.8#AB-functions, lem:A.8#factorization, lem:A.8#M-region, lem:A.8#epsilon-formula, lem:A.8#phi-log, lem:A.8#log-definition, lem:A.8#lower-bound, lem:A.8#upper-bound, lem:A.8#re-im-bounds, ext:standard-minimum-principle-harmonic
 REASON: proof of Lemma A.8 split into moment setup, K_n positivity, A and B, factorization, the region U, the formula for eps, L_phi, the definition of L_eps and the bounds
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.11
 KIND: display
 SOURCE: source/paper.txt#eq-A.11@L5523-L5523
 DISPOSITION: NODE lem:A.8#moment-setup
 REASON: display (A.11) inside lem:A.8#moment-setup
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.12
 KIND: display
 SOURCE: source/paper.txt#eq-A.12@L5530-L5530
 DISPOSITION: NODE lem:A.8#moment-setup
 REASON: display (A.12) inside lem:A.8#moment-setup
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.13
 KIND: display
 SOURCE: source/paper.txt#eq-A.13@L5569-L5569
 DISPOSITION: NODE lem:A.8#Kn-positivity
 REASON: display (A.13) inside lem:A.8#Kn-positivity
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.14
 KIND: display
 SOURCE: source/paper.txt#eq-A.14@L5600-L5600
 DISPOSITION: NODE lem:A.8#AB-functions
 REASON: display (A.14) inside lem:A.8#AB-functions
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.15
 KIND: display
 SOURCE: source/paper.txt#eq-A.15@L5612-L5612
 DISPOSITION: NODE lem:A.8#AB-functions
 REASON: display (A.15) inside lem:A.8#AB-functions
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.16
 KIND: display
 SOURCE: source/paper.txt#eq-A.16@L5625-L5625
 DISPOSITION: NODE lem:A.8#factorization
 REASON: display (A.16) is lem:A.8#factorization
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.17
 KIND: display
 SOURCE: source/paper.txt#eq-A.17@L5644-L5644
 DISPOSITION: NODE lem:A.8#M-region
 REASON: display (A.17) inside lem:A.8#M-region
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.18
 KIND: display
 SOURCE: source/paper.txt#eq-A.18@L5652-L5652
 DISPOSITION: NODE lem:A.8#M-region
 REASON: display (A.18) inside lem:A.8#M-region
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:cite:L5671:Sch14
 KIND: citation
 SOURCE: source/paper.txt#cite-L5671-Sch14@L5671-L5671
 DISPOSITION: NODE ext:sch14-prop1.21
 REASON: citation of [Sch14, Prop 1.21] (holomorphic logarithm of phi)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.19
 KIND: display
 SOURCE: source/paper.txt#eq-A.19@L5673-L5673
 DISPOSITION: NODE lem:A.8#log-definition
 REASON: display (A.19) is lem:A.8#log-definition
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.20
 KIND: display
 SOURCE: source/paper.txt#eq-A.20@L5683-L5683
 DISPOSITION: NODE lem:A.8#lower-bound
 REASON: display (A.20) is lem:A.8#lower-bound
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:eq:A.21
 KIND: display
 SOURCE: source/paper.txt#eq-A.21@L5711-L5711
 DISPOSITION: NODE lem:A.8#upper-bound
 REASON: display (A.21) is lem:A.8#upper-bound
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2440:expectation-identity
 KIND: proof-region
 SOURCE: source/paper.txt#L2440-expectation-identity@L2440-L2455
 DISPOSITION: NODE lem:5.1#expectation
 REASON: expectation identity in the proof of Lemma 5.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2456:remainder-bound-A
 KIND: proof-region
 SOURCE: source/paper.txt#L2456-remainder-bound-A@L2456-L2481
 DISPOSITION: NODE lem:5.1#bound-A
 REASON: remainder bound on A in the proof of Lemma 5.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2482:remainder-limit-A
 KIND: proof-region
 SOURCE: source/paper.txt#L2482-remainder-limit-A@L2482-L2488
 DISPOSITION: NODE lem:5.1#limit-A
 REASON: pointwise limit on A in the proof of Lemma 5.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2489:remainder-atom-complement
 KIND: proof-region
 SOURCE: source/paper.txt#L2489-remainder-atom-complement@L2489-L2499
 DISPOSITION: NODE lem:5.1#atom-complement
 REASON: the atom (1,-1) in the proof of Lemma 5.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2500:dominated-convergence
 KIND: proof-region
 SOURCE: source/paper.txt#L2500-dominated-convergence@L2500-L2508
 DISPOSITION: NODE eq:5.8
 REASON: dominated convergence closing the proof of Lemma 5.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2559:ratio-bounded
 KIND: proof-region
 SOURCE: source/paper.txt#L2559-ratio-bounded@L2559-L2576
 DISPOSITION: NODE prop:5.2#bounded
 REASON: boundedness of eps-bar/delta in the proof of Prop 5.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2577:limit-points
 KIND: proof-region
 SOURCE: source/paper.txt#L2577-limit-points@L2577-L2587
 DISPOSITION: NODE prop:5.2#limit-roots
 REASON: limit points are roots in the proof of Prop 5.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2588:root-selection
 KIND: proof-region
 SOURCE: source/paper.txt#L2588-root-selection@L2588-L2602
 DISPOSITION: NODE prop:5.2#select-root
 REASON: connectedness argument selecting lambda
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2603:error-term
 KIND: proof-region
 SOURCE: source/paper.txt#L2603-error-term@L2603-L2628
 DISPOSITION: NODE prop:5.2#error-5.10
 REASON: error term o(a^eta) in the proof of Prop 5.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2629:arg-and-modulus
 KIND: proof-region
 SOURCE: source/paper.txt#L2629-arg-and-modulus@L2629-L2640
 DISPOSITION: NODE prop:5.2#arg-5.11, prop:5.2#modulus-5.12
 REASON: argument and modulus asymptotics in the proof of Prop 5.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2641:negative-t
 KIND: proof-region
 SOURCE: source/paper.txt#L2641-negative-t@L2641-L2648
 DISPOSITION: NODE prop:5.2#negative-t
 REASON: negative t by conjugation in the proof of Prop 5.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2677:reduction-to-tail
 KIND: proof-region
 SOURCE: source/paper.txt#L2677-reduction-to-tail@L2677-L2684
 DISPOSITION: NODE lem:5.3#reduction
 REASON: reduction of Lemma 5.3 to the tail bound via Lemma A.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2685:step1-region
 KIND: proof-region
 SOURCE: source/paper.txt#L2685-step1-region@L2685-L2691
 DISPOSITION: NODE lem:5.3#E01-region, lem:5.3#bound-X1
 REASON: construction of E_{0,1} and the claim abs(X(1))<=#E_{0,1} (Step 1)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2692:step1-geodesics-planarity
 KIND: proof-region
 SOURCE: source/paper.txt#L2692-step1-geodesics-planarity@L2692-L2704
 DISPOSITION: NODE lem:5.3#geodesics-coalesce, lem:5.3#planarity-w, lem:5.3#z-endpoint-case
 REASON: geodesics, planarity and the case split in Step 1 of Lemma 5.3 (SOURCE_GAP S2 G1)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2705:step1-length-inequality
 KIND: proof-region
 SOURCE: source/paper.txt#L2705-step1-length-inequality@L2705-L2715
 DISPOSITION: NODE lem:5.3#length-inequality
 REASON: length computation concluding Step 1 of Lemma 5.3
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2716:step2-tail-E01
 KIND: proof-region
 SOURCE: source/paper.txt#L2716-step2-tail-E01@L2716-L2719
 DISPOSITION: NODE lem:5.3#tail-E01
 REASON: Step 2 target: P(#E_{0,1}>=n)<=C' n^{-1/2}
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2720:step2a-mirror-construction
 KIND: proof-region
 SOURCE: source/paper.txt#L2720-step2a-mirror-construction@L2720-L2736
 DISPOSITION: NODE lem:5.3#mirror-construction, eq:5.16
 REASON: mirror map and coupling (5.16) in Step 2a of Lemma 5.3
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2737:step2a-mirror-law
 KIND: proof-region
 SOURCE: source/paper.txt#L2737-step2a-mirror-law@L2737-L2739
 DISPOSITION: NODE lem:5.3#mirror-law
 REASON: KMSW encoding of the mirror map with law nu' (Step 2a of Lemma 5.3)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2740:step2a-region-description
 KIND: proof-region
 SOURCE: source/paper.txt#L2740-step2a-region-description@L2740-L2746
 DISPOSITION: NODE lem:5.3#E01prime-description
 REASON: left/right exchange and the description of E'_{0,1} (SOURCE_GAP S2 G2)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2747:step2a-walk-setup
 KIND: proof-region
 SOURCE: source/paper.txt#L2747-step2a-walk-setup@L2747-L2758
 DISPOSITION: NODE lem:5.3#walk-setup
 REASON: backward ladder time and L'(s)=L'(0)=0 in Step 2a
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2759:step2a-stage-map
 KIND: proof-region
 SOURCE: source/paper.txt#L2759-step2a-stage-map@L2759-L2775
 DISPOSITION: NODE lem:5.3#stage-map
 REASON: finite map M'_{s,0} and description of E'_{0,1} (SOURCE_GAP S2 G3)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2776:step2a-UR-count
 KIND: proof-region
 SOURCE: source/paper.txt#L2776-step2a-UR-count@L2776-L2789
 DISPOSITION: NODE lem:5.3#UR-count
 REASON: boundary-length count UR_- in Step 2a
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2792:step2b-reversed-walk
 KIND: proof-region
 SOURCE: source/paper.txt#L2792-step2b-reversed-walk@L2792-L2818
 DISPOSITION: NODE lem:5.3#reversed-walk
 REASON: time-reversed walk in Step 2b of Lemma 5.3
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2819:step2b-ladder-tail
 KIND: proof-region
 SOURCE: source/paper.txt#L2819-step2b-ladder-tail@L2819-L2822
 DISPOSITION: NODE lem:5.3#ladder-tail
 REASON: ladder-time tail via [Fel71] in Step 2b
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2823:step2b-sum-and-doob
 KIND: proof-region
 SOURCE: source/paper.txt#L2823-step2b-sum-and-doob@L2823-L2843
 DISPOSITION: NODE lem:5.3#tail-sum, lem:5.3#doob
 REASON: union split and Doob maximal inequality in Step 2b
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2845:step2b-conclusion
 KIND: proof-region
 SOURCE: source/paper.txt#L2845-step2b-conclusion@L2845-L2848
 DISPOSITION: NODE lem:5.3#tail-E01, lem:5.3#tail-X1
 REASON: conclusion of Step 2b: N=N'<=tau'+UR and the tail bound for X(1)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2856:GH-extension
 KIND: proof-region
 SOURCE: source/paper.txt#L2856-GH-extension@L2855-L2878
 DISPOSITION: NODE eq:5.18#GH-extension
 REASON: extension of G,H to the closed half-plane via Lemma A.1 (unlabeled claim at the start of 5.3)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2880:domains-D
 KIND: definition
 SOURCE: source/paper.txt#L2880-domains-D@L2880-L2888
 DISPOSITION: NODE def:5.3.1
 REASON: definition of D^o and D^+ (unlabeled)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2898:T-regularity
 KIND: proof-region
 SOURCE: source/paper.txt#L2898-T-regularity@L2898-L2903
 DISPOSITION: NODE eq:5.18#regularity
 REASON: regularity of Log eps, Log delta, T1, T2 (unlabeled claim)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2907:boundary-values
 KIND: proof-region
 SOURCE: source/paper.txt#L2907-boundary-values@L2907-L2927
 DISPOSITION: NODE eq:5.20#boundary-values
 REASON: boundary values of V1 and U2 on the real axis (unlabeled display and text)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2952:limits-and-extension
 KIND: proof-region
 SOURCE: source/paper.txt#L2952-limits-and-extension@L2952-L2958
 DISPOSITION: NODE eq:5.23
 REASON: limits of V1,U2 at 0 and continuity on the real segment (text around (5.23))
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L2959:imag-axis-positivity
 KIND: proof-region
 SOURCE: source/paper.txt#L2959-imag-axis-positivity@L2959-L2967
 DISPOSITION: NODE eq:5.24#imag-axis-positive
 REASON: positivity of eps(iy), delta(iy) (unlabeled claim)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3033:step1-poisson
 KIND: proof-region
 SOURCE: source/paper.txt#L3033-step1-poisson@L3033-L3058
 DISPOSITION: NODE prop:5.7#poisson-extension
 REASON: Step 1 of the proof of Prop 5.7
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3059:step2-reflection
 KIND: proof-region
 SOURCE: source/paper.txt#L3059-step2-reflection@L3059-L3084
 DISPOSITION: NODE prop:5.7#reflection-remainder
 REASON: Step 2 (decomposition, reflection) of Prop 5.7
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3085:step2-laurent
 KIND: proof-region
 SOURCE: source/paper.txt#L3085-step2-laurent@L3085-L3140
 DISPOSITION: NODE prop:5.7#laurent-removable
 REASON: Laurent expansion and removable singularity in Prop 5.7
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3141:step2-gradient-R
 KIND: proof-region
 SOURCE: source/paper.txt#L3141-step2-gradient-R@L3141-L3174
 DISPOSITION: NODE prop:5.7#gradient-remainder
 REASON: boundedness and interior gradient estimate for R in Prop 5.7
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3175:step3-gradient-H-integral
 KIND: proof-region
 SOURCE: source/paper.txt#L3175-step3-gradient-H-integral@L3175-L3199
 DISPOSITION: NODE prop:5.7#gradient-poisson-integral
 REASON: Step 3, differentiation under the integral
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3200:step3-power-estimate
 KIND: proof-region
 SOURCE: source/paper.txt#L3200-step3-power-estimate@L3200-L3231
 DISPOSITION: NODE prop:5.7#gradient-poisson-power
 REASON: Step 3, power estimate with the scaling t=ys
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3232:step4-combination
 KIND: proof-region
 SOURCE: source/paper.txt#L3232-step4-combination@L3232-L3237
 DISPOSITION: NODE prop:5.7#gradient-combination
 REASON: Step 4 of Prop 5.7: gradient bound for S
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3324:exponentiate
 KIND: proof-region
 SOURCE: source/paper.txt#L3324-exponentiate@L3324-L3343
 DISPOSITION: NODE prop:2.1#eps-delta-asymptotics
 REASON: exponentiation step in the proof of Prop 2.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3345:theta-value
 KIND: proof-region
 SOURCE: source/paper.txt#L3345-theta-value@L3345-L3350
 DISPOSITION: NODE prop:2.1#theta-value
 REASON: value of theta_pm in the proof of Prop 2.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3351:exclude-theta-minus
 KIND: proof-region
 SOURCE: source/paper.txt#L3351-exclude-theta-minus@L3351-L3353
 DISPOSITION: NODE prop:2.1#exclude-theta-minus
 REASON: exclusion of theta_- in the proof of Prop 2.1
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3355:section-intro
 KIND: proof-region
 SOURCE: source/paper.txt#L3355-section-intro@L3355-L3359
 DISPOSITION: NODE thm:1.9.va#proof
 REASON: statement of the aim of 5.4: proof of the estimates of Thm 1.9 (va), the assembly node
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3377:cL-relation
 KIND: proof-region
 SOURCE: source/paper.txt#L3377-cL-relation@L3377-L3381
 DISPOSITION: NODE thm:1.9.va#eq1.14
 REASON: relation c_L = c_ell/Gamma(1-d_L/2) claimed in Remark 2.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3393:step1-notation
 KIND: proof-region
 SOURCE: source/paper.txt#L3393-step1-notation@L3393-L3410
 DISPOSITION: NODE thm:1.9.va#step1-notation
 REASON: Step 1 of the proof of (1.15)-(1.16)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3411:step2-sums
 KIND: proof-region
 SOURCE: source/paper.txt#L3411-step2-sums@L3411-L3436
 DISPOSITION: NODE eq:5.42, thm:1.9.va#step2-lower, thm:1.9.va#step2-upper
 REASON: Step 2 of the proof of (1.15)-(1.16)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3437:step3-conditional
 KIND: proof-region
 SOURCE: source/paper.txt#L3437-step3-conditional@L3437-L3475
 DISPOSITION: NODE thm:1.9.va#step3-mixture, eq:5.45, thm:1.9.va#step3-left
 REASON: Step 3 of the proof of (1.15)-(1.16)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3476:step4-uniform
 KIND: proof-region
 SOURCE: source/paper.txt#L3476-step4-uniform@L3476-L3507
 DISPOSITION: NODE thm:1.9.va#step4-uniform-bound
 REASON: first half of Step 4 of the proof of (1.15)-(1.16)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3513:step4-moments-AB
 KIND: proof-region
 SOURCE: source/paper.txt#L3513-step4-moments-AB@L3513-L3516
 DISPOSITION: NODE thm:1.9.va#step4-moments-AB
 REASON: values of E[A], E[B] (direct computation, SOURCE_GAP S2 G11)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L3517:step4-dominated
 KIND: proof-region
 SOURCE: source/paper.txt#L3517-step4-dominated@L3517-L3535
 DISPOSITION: NODE thm:1.9.va#step4-dominated
 REASON: dominated convergence in Step 4
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L5304:A2-negative-t
 KIND: proof-region
 SOURCE: source/paper.txt#L5304-A2-negative-t@L5304-L5305
 DISPOSITION: NODE lem:A.2#negative-t
 REASON: the case t<0 'treated similarly' in Lemma A.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L5321:A2-summation-by-parts
 KIND: proof-region
 SOURCE: source/paper.txt#L5321-A2-summation-by-parts@L5321-L5340
 DISPOSITION: NODE lem:A.2#bound
 REASON: summation by parts in Lemma A.2
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L5368:A3-gcd
 KIND: proof-region
 SOURCE: source/paper.txt#L5368-A3-gcd@L5368-L5384
 DISPOSITION: NODE lem:A.3#gcd
 REASON: gcd argument in Lemma A.3
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L5446:A6-sin-bound
 KIND: proof-region
 SOURCE: source/paper.txt#L5446-A6-sin-bound@L5446-L5452
 DISPOSITION: NODE lem:A.6#sin-bound
 REASON: sin(kt)<=k sin t via Chebyshev bounds (SOURCE_GAP S2 G12)
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L5466:A7-lower-bound
 KIND: proof-region
 SOURCE: source/paper.txt#L5466-A7-lower-bound@L5466-L5492
 DISPOSITION: NODE lem:A.7#lower-bound-estimate
 REASON: quantitative bound in Lemma A.7
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L5519:A8-moments
 KIND: proof-region
 SOURCE: source/paper.txt#L5519-A8-moments@L5519-L5534
 DISPOSITION: NODE lem:A.8#moment-setup
 REASON: moment setup in Lemma A.8
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L5535:A8-Kn
 KIND: proof-region
 SOURCE: source/paper.txt#L5535-A8-Kn@L5535-L5572
 DISPOSITION: NODE lem:A.8#Kn-positivity
 REASON: K_n positivity in Lemma A.8
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L5585:A8-AB
 KIND: proof-region
 SOURCE: source/paper.txt#L5585-A8-AB@L5585-L5613
 DISPOSITION: NODE lem:A.8#AB-functions
 REASON: functions A and B in Lemma A.8
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L5614:A8-factorization
 KIND: proof-region
 SOURCE: source/paper.txt#L5614-A8-factorization@L5614-L5636
 DISPOSITION: NODE lem:A.8#factorization
 REASON: factorization (A.16) in Lemma A.8
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L5637:A8-M-region
 KIND: proof-region
 SOURCE: source/paper.txt#L5637-A8-M-region@L5637-L5653
 DISPOSITION: NODE lem:A.8#M-region
 REASON: region U and logarithm of M in Lemma A.8
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L5654:A8-epsilon-formula
 KIND: proof-region
 SOURCE: source/paper.txt#L5654-A8-epsilon-formula@L5654-L5668
 DISPOSITION: NODE lem:A.8#epsilon-formula
 REASON: eps = 4 sin^2(z/2) M(e^{iz}) in Lemma A.8
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L5666:A8-phi-log
 KIND: proof-region
 SOURCE: source/paper.txt#L5666-A8-phi-log@L5666-L5672
 DISPOSITION: NODE lem:A.8#phi-log
 REASON: holomorphic logarithm of phi in Lemma A.8
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L5678:A8-lower-bound
 KIND: proof-region
 SOURCE: source/paper.txt#L5678-A8-lower-bound@L5678-L5685
 DISPOSITION: NODE lem:A.8#lower-bound
 REASON: lower bound (A.20) in Lemma A.8
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L5686:A8-upper-bound
 KIND: proof-region
 SOURCE: source/paper.txt#L5686-A8-upper-bound@L5686-L5712
 DISPOSITION: NODE lem:A.8#upper-bound
 REASON: upper bound (A.21) in Lemma A.8
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:L5713:A8-re-im-bounds
 KIND: proof-region
 SOURCE: source/paper.txt#L5713-A8-re-im-bounds@L5713-L5733
 DISPOSITION: NODE lem:A.8#re-im-bounds
 REASON: real and imaginary part bounds in Lemma A.8
-COVERAGE_STATUS: PROPOSED
+COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-C/sonnet
-REVIEWER: -
+REVIEWER: reviewer-C/sonnet
 
 ITEM: inv:heading:L3537
 KIND: heading
