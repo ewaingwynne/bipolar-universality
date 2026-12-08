@@ -3,9 +3,22 @@ Universality of directed distances in bipolar-oriented planar maps: a Lean forma
 -/
 module
 
+public import Mathlib
+public import BipolarUniversality.Internal.Sec8.Lemma82
+
 /-!
 # Provider for `BipolarUniversality.lemma_8_2`
 
-Implementation module for the frozen anchor `BipolarUniversality/Frozen/Anchors/lemma_8_2.lean`.
-Quarantined while that anchor is `DRAFT_SORRY`: only the anchor itself may import it.
+Implementation module for the frozen anchor `BipolarUniversality/Frozen/Anchors/lemma_8_2.lean`: the proof
+`BipolarUniversality.Sec8.lemma_8_2_proof` (`Internal/Sec8/`: heights on the diagonal KMSW maps, every edge raises the
+height by one).
 -/
+
+public section
+
+namespace BipolarUniversality.Internal
+
+theorem lemma_8_2 : type_of% @BipolarUniversality.Sec8.lemma_8_2_proof :=
+  @BipolarUniversality.Sec8.lemma_8_2_proof
+
+end BipolarUniversality.Internal

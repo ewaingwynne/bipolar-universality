@@ -29,7 +29,7 @@ open scoped ENNReal NNReal
 theorem lemma_8_1 (D : DiagWeights) :
     ∀ᵐ ξ ∂D.lawZ, ∀ (x y : Vtx ξ) (p q : Quiver.Path x y), p.length = q.length :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact BipolarUniversality.Internal.lemma_8_1 D
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 

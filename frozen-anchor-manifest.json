@@ -2866,7 +2866,7 @@
         "module": "BipolarUniversality.Internal.Anchors.lemma_8_1",
         "export": "BipolarUniversality.Internal.lemma_8_1"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "d69c77516bc0e09bf2f18123921221ebfdbd8e1024440110f8c33d30545a9655",
       "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
       "draft_allowlist": {
@@ -2953,7 +2953,7 @@
         "module": "BipolarUniversality.Internal.Anchors.lemma_8_2",
         "export": "BipolarUniversality.Internal.lemma_8_2"
       },
-      "state": "DRAFT_SORRY",
+      "state": "SEALED",
       "prefix_sha256": "4bf9e5768e70844dc081f6d46b7b5b39ad348c523d4df8eb82404aca49b22ede",
       "suffix_sha256": "737c3b211ac9447b28a886722deda1a5a8373a15b06061f4909317f2efd12f5d",
       "draft_allowlist": {

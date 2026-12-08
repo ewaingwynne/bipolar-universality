@@ -32,7 +32,7 @@ theorem lemma_8_2 (D : DiagWeights) :
       diamL (stage ξ 0 n) = (((1 + drawupMax ξ n).toNat : ℕ∞) : WithBot ℕ∞) ∧
       diamS (stage ξ 0 n) = ((1 + drawupMax ξ n).toNat : ℕ∞) :=
 -- FROZEN_ANCHOR_PROOF_BEGIN
-  by sorry
+  by exact BipolarUniversality.Internal.lemma_8_2 D
 -- FROZEN_ANCHOR_PROOF_END
 -- FROZEN_ANCHOR_SUFFIX_BEGIN
 
