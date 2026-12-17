@@ -1143,13 +1143,13 @@ NOTE: SOURCE_GAP: S1 G4 (largest gap of section 4, size L): the written argument
 NODE: prop:4.6#geo-xm1
 KIND: claim
 TITLE: Leftmost infinite XDP geodesic from x_{-1}=z_0 lies in M_III union M_IV
-STATEMENT_SOURCE: source/paper.txt#prop-4.6-proof@L1984-L1990
-PROOF_SOURCE: source/paper.txt#prop-4.6-proof@L1984-L1990
+STATEMENT_SOURCE: source/paper.txt#prop-4.6-proof@L1985-L1992
+PROOF_SOURCE: source/paper.txt#prop-4.6-proof@L1985-L1992
 CONTRACT_ID: B.prop_4_6_geo_xm1
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: on E^k_ij
 SOURCE_QUANTIFIERS: none
-SOURCE_CONCLUSION: the leftmost infinite XDP geodesic from x_{-1} = z_0 to infinity in M_{0,inf} is contained in M_III union M_IV, because (i) the boundary of M_{0,tau} east of lambda_tau is the rightmost path from x_{-1} and (ii) beta_{-1}^V is the leftmost directed path from x_{-1}
+SOURCE_CONCLUSION: the leftmost infinite XDP geodesic from x_{-1} = z_0 to infinity in M_{0,inf} is contained in M_III union M_IV, because (i) the boundary of M_{0,tau} east of lambda_tau is the rightmost path from x_{-1}, (ii) beta_{-1}^V is the leftmost directed path from x_{-1}, and (iii) leftmost XDP geodesics do not cross
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
 FROZEN_DECL: -
@@ -1158,10 +1158,10 @@ FROZEN_ABI_SHA256: -
 DEPS: prop:4.6#submaps, def:1.1#paths, def:4.1#paths-yz, ext:bgw26a-lem4.4, ext:standard-strong-markov
 ROUTES: -
 ROUTE_FOR: -
-EDGE: prop:4.6#submaps | source/paper.txt#prop-4.6-proof@L1984-L1990 | the submaps M_III, M_IV
+EDGE: prop:4.6#submaps | source/paper.txt#prop-4.6-proof@L1985-L1992 | the submaps M_III, M_IV
 EDGE: def:1.1#paths | source/paper.txt#prop-4.6-proof@L1986-L1990 | beta_0^R rightmost path from x_1 in M_{-inf,inf}; leftmost/rightmost path conventions
 EDGE: def:4.1#paths-yz | source/paper.txt#prop-4.6-proof@L1989-L1990 | beta_{-1}^V leftmost directed path from x_{-1}
-EDGE: ext:bgw26a-lem4.4 | source/paper.txt#prop-4.6-proof@L1984-L1985 | leftmost XDP geodesic from x_{-1}
+EDGE: ext:bgw26a-lem4.4 | source/paper.txt#prop-4.6-proof@L1985-L1992 | leftmost XDP geodesic from x_{-1}
 EDGE: ext:standard-strong-markov | source/paper.txt#prop-4.6-proof@L1987-L1989 | M_{tau,inf} =d M_{0,inf}: the boundary of M_{0,tau} east of lambda_tau is the image of beta_0^R
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
@@ -1169,7 +1169,7 @@ REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: SOURCE_GAP: S1 G4: gives only M_III union M_IV union M_V; non-crossing with P_{y_J} is needed (x_{-1} is west of y_J). Figure 5 right-hand side (dark blue path) is cited in the text.
+NOTE: The proof now invokes non-crossing at L1992. Apply it to P_{y_J} to exclude M_V (x_{-1} is west of y_J). The formal proof uses Route X (AUTO-10).
 
 NODE: prop:4.6#geo-z1
 KIND: claim

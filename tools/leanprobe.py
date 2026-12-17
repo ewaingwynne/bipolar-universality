@@ -43,7 +43,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 PROBES = ROOT / ".lake" / "probes"
 ENV = dict(os.environ)
-ENV["PATH"] = f"{Path.home()}/.elan/bin:{Path.home()}/.local/bin:" + ENV.get("PATH", "")
+ENV["PATH"] = os.pathsep.join((str(Path.home() / ".elan/bin"), str(Path.home() / ".local/bin"), ENV.get("PATH", "")))
 STANDARD_AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 
 ABI_PROBE = r"""import {module}

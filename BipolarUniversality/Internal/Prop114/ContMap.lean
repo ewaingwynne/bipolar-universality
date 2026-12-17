@@ -8,7 +8,7 @@ public import BipolarUniversality.Internal.Prop114.Drawup
 
 `Gfun f = DU (fun t => (f t).1)` is continuous for the compact-open topology (it is `2`-Lipschitz
 for the sup norm on `[0,1]`).  This is the continuous mapping step of the proof of Proposition 1.14
-(erratum E-2: the functional is the maximal drawup, with `inf` over `[0,t]`).
+(arXiv:2612.18916v1, p. 80, maximal drawup with `inf` over `[0,t]`).
 -/
 
 @[expose] public section

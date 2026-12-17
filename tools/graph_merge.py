@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Assemble DEPGRAPH.md and DEPGRAPH_COVERAGE.md from slice packets (orchestrator only).
 
-Usage: python3 -I tools/graph_merge.py [--lint-only]
+Usage: python3 -I tools/graph_merge.py [--check | --write-dashboard]
 
 Inputs:  graph/DEPGRAPH.header.md, graph/packets/*.md (each with `## Nodes` and/or
          `## Coverage` sections; other sections are ignored).
@@ -19,7 +19,6 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 PACKETS = ROOT / "graph" / "packets"
-CORPUS = "source/paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49"
 
 
 def section(text: str, name: str) -> str:
@@ -64,17 +63,17 @@ def main() -> None:
         gen = re.search(r"(?s)<!-- BEGIN PROOF DEPGRAPH GENERATED -->.*<!-- END PROOF DEPGRAPH GENERATED -->", old)
         if gen:
             db = db.replace("<!-- BEGIN PROOF DEPGRAPH GENERATED -->\n<!-- END PROOF DEPGRAPH GENERATED -->", gen.group(0))
-    existing.write_text(db, encoding="utf-8")
+    existing.write_text(db, encoding="utf-8", newline="\n")
     cov = (f"# Proof-source coverage manifest — Universality of directed distances in bipolar-oriented planar maps\n\nCORPUS: {corpus}\n\n"
            "Every theorem-like source unit, definition, reused display, citation, and candidate "
            "substantive proof paragraph receives exactly one disposition.\n\n## Inventory\n\n"
            + "\n\n".join(items) + "\n")
-    (ROOT / "DEPGRAPH_COVERAGE.md").write_text(cov, encoding="utf-8")
+    (ROOT / "DEPGRAPH_COVERAGE.md").write_text(cov, encoding="utf-8", newline="\n")
     print(f"merged {len(nodes)} nodes and {len(items)} coverage items")
     flags = sys.argv[1:]
-    cmd = [sys.executable, "-I", str(ROOT / "tools" / "proof_depgraph.py"), "--db", "DEPGRAPH.md",
+    cmd = [sys.executable, "-I", "-X", "utf8", str(ROOT / "tools" / "proof_depgraph.py"), "--db", "DEPGRAPH.md",
            "--manifest", "DEPGRAPH_COVERAGE.md", "--source-root", "."] + (flags or ["--report"])
-    result = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
+    result = subprocess.run(cmd, cwd=ROOT, capture_output=True, encoding="utf-8")
     sys.stdout.write(result.stdout[-6000:])
     sys.stderr.write(result.stderr[-6000:])
     sys.exit(result.returncode)

@@ -16,7 +16,7 @@ For diagonal steps, in the quiver of present edges of the stage `stage ξ 0 n`:
   `i ≤ j ≤ n`, because heads of present edges are sinks at their birth time (`time_mono`), so its length
   is at most `1 + D_n` (`path_len_le`);
 * the upper-left boundary of the stage `t` attaining the maximal drawup is a directed path of length
-  exactly `1 + D_n` (`exists_long_path`; Lemma 2.7(1) of [BGW26a], with the `+1` of erratum E-1).
+  exactly `1 + D_n` (`exists_long_path`; Lemma 2.7(1) of [BGW26a], with the `+1` in (8.2) of arXiv:2612.18916v1).
 -/
 
 @[expose] public section

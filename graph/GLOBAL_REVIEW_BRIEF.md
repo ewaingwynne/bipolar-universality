@@ -1,7 +1,7 @@
 # Global root-closure review brief
 
 You are the fresh global reviewer, `reviewer-global/sonnet`, for the proof dependency graph of Borga–Gwynne–Wang, *Universality of directed distances in bipolar-oriented planar maps*
-(PDF dated 7 Dec 2026, `source/universality.pdf`; no arXiv number). You did not extract or review any slice. Follow
+([arXiv:2612.18916v1](https://arxiv.org/abs/2612.18916v1), `source/universality.pdf`). You did not extract or review any slice. Follow
 `~/.claude/skills/build-proof-dependency-graph/references/agent-packets.md` §3 (Global root-closure review)
 exactly. `graph/EXTRACTION_SPEC.md` is binding: roots, rulings, conventions, external IDs, step threshold,
 exclusions, the frozen-anchor table, and slice ownership.

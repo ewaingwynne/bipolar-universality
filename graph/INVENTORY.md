@@ -264,7 +264,7 @@ are pre-marked; figures are EXCLUDED unless a proof depends on content only show
 | `inv:eq:5.18` | display | L2891-L2891 | C | 5.18 |
 | `inv:eq:5.19` | display | L2894-L2894 | C | 5.19 |
 | `inv:eq:5.20` | display | L2904-L2904 | C | 5.20 |
-| `inv:lemma:5.4` | lemma | L2930-L2930 | C | Lemma 5.4. There exists a constant C1 > 0 such that |
+| `inv:lemma:5.4` | lemma | L2930-L2930 | C | Lemma 5.4. After possibly shrinking r0 , there exists a constant C1 > 0 such that |
 | `inv:eq:5.21` | display | L2933-L2933 | C | 5.21 |
 | `inv:eq:5.22` | display | L2936-L2936 | C | 5.22 |
 | `inv:proof:L2939` | proof-region | L2939-L2939 | C | Proof. Lemma A.4 implies that for sufficiently small t, arg ε(t) and arg δ(t) both lie in  |
@@ -344,7 +344,7 @@ are pre-marked; figures are EXCLUDED unless a proof depends on content only show
 | `inv:eq:6.20` | display | L3939-L3939 | D | 6.20 |
 | `inv:eq:6.21` | display | L3943-L3943 | D | 6.21 |
 | `inv:eq:6.22` | display | L3949-L3949 | D | 6.22 |
-| `inv:lemma:6.7` | lemma | L3972-L3972 | D | Lemma 6.7. There exists a constant C1 > 0 such that |
+| `inv:lemma:6.7` | lemma | L3972-L3972 | D | Lemma 6.7. After possibly shrinking r0 , there exists a constant C1 > 0 such that |
 | `inv:eq:6.23` | display | L3974-L3974 | D | 6.23 |
 | `inv:eq:6.24` | display | L3976-L3976 | D | 6.24 |
 | `inv:proof:L3978` | proof-region | L3978-L3978 | D | Proof. The bounds in (6.23) immediately follow from Lemma 6.5 and Lemma 6.6. Then the boun |
@@ -532,7 +532,7 @@ are pre-marked; figures are EXCLUDED unless a proof depends on content only show
 | `inv:cite:L5750:BG25` | citation | L5750-L5750 | A | [BG25, Proposition 3.9] |
 | `inv:cite:L5750:BGW26a` | citation | L5750-L5750 | A | [BGW26a, Proposition 2.11] |
 | `inv:cite:L5751:BG25` | citation | L5751-L5751 | A | [BG25, Lemma 3.10] |
-| `inv:cite:L5751:BGW26a` | citation | L5751-L5751 | A | [BGW26a, Lemma 2.12] |
+| `inv:cite:L5751:BGW26a` | citation | L5751-L5751 | A | [BGW26a, Lemma 2.13] |
 | `inv:cite:L5752:BG25` | citation | L5752-L5752 | A | [BG25, Lemma 3.11] |
 | `inv:cite:L5753:BG25` | citation | L5753-L5753 | A | [BG25, Definition 4.1] |
 | `inv:cite:L5753:BGW26a` | citation | L5753-L5753 | A | [BGW26a, Definition 3.1] |

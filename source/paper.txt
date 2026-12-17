@@ -2,7 +2,7 @@
 
                      Jacopo Borga∗          Ewain Gwynne†           Yuanzheng Wang‡
                            MIT            University of Chicago              MIT
-
+arXiv:2612.18916v1 [math.PR] 11 Dec 2026
 
 
 
@@ -95,10 +95,10 @@ used to develop the mathematical ideas, results, proofs, or to write this manusc
 changes were reviewed by the authors, who take full responsibility for the final content of the paper.
 
 
-Lean formalization. A Lean formalization of this paper is available at tobeaddedlater. The
-repository includes the supporting results needed for the proofs in the paper and a detailed corre-
-spondence between the paper and the formal statements, documenting any differences in formula-
-tion.
+Lean formalization. A Lean formalization of this paper is available at https://github.com/
+ewaingwynne/bipolar-universality. The repository includes the supporting results needed for
+the proofs in the paper and a detailed correspondence between the paper and the formal statements,
+documenting any differences in formulation.
 
 
 
@@ -651,8 +651,8 @@ true.
 • For every vertex y on the upper boundary of M0,n with an incoming non-missing edge, there
   exists a vertex x on the lower boundary of M0,n such that SDPM0,n (x, y) ≤ C n1/dS .
 
-• There exists a vertex y on the lower boundary of M0,n , lying to the right of the root edge λ0 from
-  x0 to x1 , such that SDPM0,n (x0 , y) ≥ C −1 n1/dS .
+• There exists a vertex y on the lower boundary of M0,n , lying weakly to the right of the root edge
+  λ0 from x0 to x1 , such that SDPM0,n (x0 , y) ≥ C −1 n1/dS .
   10
     To be precise, this is a map with some missing edges on the boundary following our Definition 3.1. See the precise
 definition of the KMSW procedure in Definition 3.3 for more details.
@@ -1987,9 +1987,9 @@ Now, note that
        blue path on the right-hand side of Figure 5) is the rightmost path started from x−1 (this
                                                                        d
        follows, for instance, from the fact that Mτ,∞ = M0,∞ and we know that β0R is the rightmost
-       path started from x1 in M−∞,∞ ), and (ii) β−1V is the leftmost directed path from x .
-                                                                                          −1
-
+        path started from x1 in M−∞,∞ ), (ii) β−1 V is the leftmost directed path from x , and (iii)
+                                                                                        −1
+        leftmost XDP geodesics do not cross each other.
      • The leftmost infinite XDP geodesic from z1 to ∞ in M0,∞ must be contained in MIII ∪ MIV
        for the same reasons as in the previous item.
 
@@ -2736,7 +2736,7 @@ Since φ is a bijection on edges, under this coupling we have
 
 The map M−∞,∞′       is again bipolar-oriented, so it admits a KMSW encoding, whose increment
 distribution satisfies
-                                         ν ′ (i, −j) = ν(j, −i).
+                                         ν ′ (−i, j) = ν(−j, i).
 The function φ maps leftmost directed paths to rightmost directed paths. Consequently, E0,1
                                                                                         ′ is the
 
@@ -2927,7 +2927,7 @@ Hence, for t ∈ (−r0 , r0 ) \ {0},
                                                                              
                                        U2 (t) = log(|ε(t)|/|δ(t)|) − log       .
                                                                            σR
-Lemma 5.4. There exists a constant C1 > 0 such that
+Lemma 5.4. After possibly shrinking r0 , there exists a constant C1 > 0 such that
 
   |V1 (t)| ≤ C1 (|ε(t)| + |δ(t)|)η      and    |U2 (t)| ≤ C1 (|ε(t)| + |δ(t)|)η          for all t ∈ (−r0 , r0 ) \ {0}.
                                                                                                                    (5.21)
@@ -3269,7 +3269,7 @@ Proof of Proposition 5.6. We can apply the first part of Proposition 5.7. Indeed
 
                                        U2 (z) = o(|z|−1 )         as z ∈ D+ tends to zero,
 
-        thanks to Lemma A.7.
+        thanks to Lemma A.7 and the fact that |ε(z)| ≤ 2 for all z.
 
 This concludes the proof.
 
@@ -3435,7 +3435,7 @@ Letting ε ↓ 0 gives P(Sa > k) ∼ a σσRL cL k −dL /2 , proving (5.42).
 
                                                             54
 Step 3: Conditional tail asymptotics for the Busemann increment X (0) − X (−1). Fix
-a, b ∈ N. Recalling Corollary 4.8, we have that
+a, b ∈ Z≥0 . Recalling Corollary 4.8, we have that
                                                                           d
                                 (X (0) − X (−1) | A = a, B = b) = Sa − Tb ,                                    (5.44)
 
@@ -3627,14 +3627,14 @@ Lemma 6.3. It holds that E[X (1) − X (0)] = 0 and E[Y(1) − Y(0)] = 0.
                                                           57
 Proof. Let X = X (1) − X (0) ∼ g and Y = Y(1) − Y(0) ∼ h. Since X ≥ −1 and Y ≥ −1, both
 expectations are either finite or equal to +∞. We first show that E[X] ≤ 0. Indeed, [BGW26a,
-Proposition 3.3] proves that the leftmost directed path β0V starting from x0 in M0,∞ has infinitely
-many vertices in common with the rightmost directed path β0R starting from x1 in M0,∞ (that is,
-the part of the boundary of M0,∞ to the east of λ0 ). If xk is one such common vertex, then the
-SDP geodesic from xk to ∞ must be a subset of the SDP geodesic from x0 to ∞. Hence, X (k) < 0
-(recall the description of X in Proposition 1.5). This implies that a.s. X (k) < 0 for infinitely many
-k, and so X (k) cannot go to infinity as k tends to ∞. This implies that E[X] ≤ 0. Indeed, if
-E[X] ∈ (0, +∞], then the law of large numbers would contradict that X (k) cannot go to infinity.
-The same argument shows that E[Y ] ≤ 0.
+Propositions 3.3 and 4.1] proves that the leftmost directed path β0V starting from x0 in M0,∞ has
+infinitely many vertices in common with the rightmost directed path β0R starting from x1 in M0,∞
+(that is, the part of the boundary of M0,∞ to the east of λ0 ). If xk is one such common vertex,
+then every directed path in M0,∞ from x0 to ∞ must pass through xk . Hence, X (k) < 0 (recall the
+description of X in Proposition 1.5). This implies that a.s. X (k) < 0 for infinitely many k, and so
+X (k) cannot go to infinity as k tends to ∞. This implies that E[X] ≤ 0. Indeed, if E[X] ∈ (0, +∞],
+then the law of large numbers would contradict that X (k) cannot go to infinity. The same argument
+shows that E[Y ] ≤ 0.
     We now show that E[X] = 0 and E[Y ] = 0. Set
 
                                     a := E[X]          and       b := E[Y ].
@@ -3969,7 +3969,7 @@ Hence, for t ∈ (−r0 , r0 ) \ {0},
                                                         
                          U2 (t) = Re Lζ r (t) − log        .
                                                       σR
-Lemma 6.7. There exists a constant C1 > 0 such that
+Lemma 6.7. After possibly shrinking r0 , there exists a constant C1 > 0 such that
   |V1 (t)| ≤ C1 (|ε(t)| + |δ(t)|)η    and   |U2 (t)| ≤ C1 (|ε(t)| + |δ(t)|)η           for all t ∈ (−r0 , r0 ) \ {0}.
                                                                                                                  (6.23)
 In particular,
@@ -4952,9 +4952,9 @@ in the choice of r,
 Proof. The proof is the same as [BG25, Lemma 7.13], except for the following modifications due to
 our general renewal function U .
    First, [BG25, Step 1 of proof of Lemma 7.13] is the same. It implies that with probability
-tending to 1 as A → ∞, there exists a vertex y on the left boundary of Mc(r) between zb(r) and xr
-such that SDPM b (r) (x0 , y) ≤ Ar
-                                   2/dS . We fix such y when it exists.
+tending to 1 as A → ∞, there exists a vertex y on the left boundary of Mc(r) between zb(r) and xr ,
+including the ending points, such that SDPM b (r) (x0 , y) ≤ Ar
+                                                                2/dS . We fix such y when it exists.
 
 
 
@@ -4985,10 +4985,10 @@ then the image of M     c(r), zb′ (r) has the same law as M   c(r), zb(r) . As
 1 of proof of Lemma 7.13] to the image of M        c(r), zb′ (r) implies that with probability tending to 1
                                                                 
 
-as A → ∞, there exists a vertex y ′ on the left boundary of M          c(r) between x0 and zb′ (r) such that
-SDPM  b (r) (y , xr ) ≤ Ar
-              ′            2/dS . We fix such y when it exists.
-                                                 ′
+as A → ∞, there exists a vertex y ′ on the left boundary of M          c(r) between x0 and zb′ (r),
+including the ending points, such that SDPM  b (r) (y , xr ) ≤ Ar
+                                                    ′            2/dS . We fix such y when it exists.
+                                                                                       ′
 
     We claim that one can couple the law of M            c(r), zb(r) with the law of M  c(r), zb′ (r) such that
                                                                                                  
@@ -5080,7 +5080,7 @@ prove that diamL (M0,n ), n ∈ Z≥0 satisfies the same inductive relation as D
                        0
                              ) = max diamL (M0,n
                                              0
-                                                 ) , L0 (n + 1) −                        min        L0 (u) .   (8.2)
+                                                 ) , 1 + L0 (n + 1) −                    min        L0 (u) .   (8.2)
                                                                                     u∈[0,n+1]∩ Z
    Fix n ∈ Z≥0 . Denote by y the terminal vertex of λn+1 . At time n + 1, the map M0,n+1
                                                                                    0     has
@@ -5099,12 +5099,12 @@ only one more non-missing edge λn+1 compared to M0,n . Therefore,
 
 Comparing this to (8.2), we then only need to prove that
 
-                          max         LDP(x, y) = L0 (n + 1) −                 min        L0 (u).
+                          max         LDP(x, y) = 1 + L0 (n + 1) −             min        L0 (u).
                             0
                        x∈V(M0,n+1 )                                      u∈[0,n+1]∩   Z
    Now, it follows from the KMSW procedure in Definition 3.3 that the length of the upper-left
 boundary of M0,n+1
-               0     is exactly L0 (n + 1) − minu∈[0,n+1]∩Z L0 (u); see also [BGW26a, Lemma 2.7(1)].
+               0     is exactly 1 + L0 (n + 1) − minu∈[0,n+1]∩Z L0 (u); see also [BGW26a, Lemma 2.7(1)].
 Since the upper-left boundary of M0,n+1
                                       0     is a directed path in M0,n+1
                                                                      0     by Definition 3.2, we further
@@ -5116,13 +5116,13 @@ boundary of M0,n+1
    Let P be an arbitrary directed path in M0,n+1  0     ending at y, and denote by |P | the length of
                                                            0
 P . Consider the bipolar-oriented planar map M 0,n+1 obtained by changing all the missing edges
-                                                                                0                    0
-in M0,n+1
-    0     into non-missing edges, and let s be the source of M 0,n+1 . Then M 0,n+1 is a submap of
-   0 . In addition, there is a directed path in M              0
-M0,∞                                              0,n+1 from s to x (possibly with length 0), and
+in M⁰0,n+1 into non-missing edges and orienting them from southwest to northeast.
+Then M̅⁰0,n+1 is a submap of M⁰0,∞ . In addition, let s be the source of M̅⁰0,n+1 .
+                                 0
+Then there is a directed path in M̅ 0,n+1 from s to x (possibly with length 0), and
 concatenating it with P yields a directed path in M−∞,∞
-                                                     0     from s to y with length at least |P |. So
+                                                     0     from s to y with length
+at least |P |. So
 |P | is at most LDPM 0    (s, y). Meanwhile, the upper-left boundary of M0,n+1
                                                                            0     is a directed path
                       −∞,∞
@@ -5176,7 +5176,7 @@ Proof of Proposition 1.14. By Donsker’s invariance principle,
 where B is a standard Brownian motion. The map
                                                                                       !
                                          f 7−→ sup        f (t) − inf f (s)
-                                                t∈[0,1]                s∈[0,1]
+                                                t∈[0,1]                s∈[0,t]
 
 is continuous at every continuous function with respect to the uniform topology. Hence, the con-
 tinuous mapping theorem yields
@@ -5187,7 +5187,7 @@ tinuous mapping theorem yields
                       max L (t) − min L (u)
                                      0                    0
                                                                        −→ σL0        sup        Bt − inf Bs .
-               n1/2 t∈[0,n]∩Z    u∈[0,t]∩Z                                       t∈[0,1]            s∈[0,1]
+               n1/2 t∈[0,n]∩Z    u∈[0,t]∩Z                                       t∈[0,1]            s∈[0,t]
 
 
 The claim in (1.26) then follows from Lemma 8.2.
@@ -5748,7 +5748,7 @@ counterparts in the present paper or in our companion paper [BGW26a].
                  [BG25, Definition 3.3]                             Definition 3.3
                   [BG25, Lemma 3.6]                           [BGW26a, Lemma 2.7(1)]
                 [BG25, Proposition 3.9]                     [BGW26a, Proposition 2.11]
-                  [BG25, Lemma 3.10]                           [BGW26a, Lemma 2.12]
+                  [BG25, Lemma 3.10]                              [BGW26a, Lemma 2.13]
                   [BG25, Lemma 3.11]                                 Lemma 7.1
                  [BG25, Definition 4.1]                       [BGW26a, Definition 3.1]
                   [BG25, Lemma 4.10]                           [BGW26a, Lemma 3.10]

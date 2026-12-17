@@ -138,8 +138,8 @@ def main() -> None:
     for nid, kind, sl, item, a in rows:
         md.append(f"| `{nid}` | {kind} | {sl} | {item} | `{a['id']}` | `{a['path']}` | `{a['export']}` | "
                   f"`{a['abi_sha256']}` | `{a['contract']['id']}` v{a['contract']['version']} | {a['source']['range']} |")
-    (ROOT / "graph/anchor-table.md").write_text("\n".join(md) + "\n", encoding="utf-8")
-    (ROOT / "graph/anchors.json").write_text(json.dumps([r[0] for r in rows], indent=1) + "\n", encoding="utf-8")
+    (ROOT / "graph/anchor-table.md").write_text("\n".join(md) + "\n", encoding="utf-8", newline="\n")
+    (ROOT / "graph/anchors.json").write_text(json.dumps([r[0] for r in rows], indent=1) + "\n", encoding="utf-8", newline="\n")
     print(len(THEOREMS), "theorem roots;", len(DEFINITIONS), "definition anchors")
 
 

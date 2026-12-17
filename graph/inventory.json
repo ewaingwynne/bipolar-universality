@@ -2326,7 +2326,7 @@
   "kind": "lemma",
   "start": 2930,
   "end": 2930,
-  "note": "Lemma 5.4. There exists a constant C1 > 0 such that",
+  "note": "Lemma 5.4. After possibly shrinking r0 , there exists a constant C1 > 0 such that",
   "slice": "C",
   "excluded": null
  },
@@ -3046,7 +3046,7 @@
   "kind": "lemma",
   "start": 3972,
   "end": 3972,
-  "note": "Lemma 6.7. There exists a constant C1 > 0 such that",
+  "note": "Lemma 6.7. After possibly shrinking r0 , there exists a constant C1 > 0 such that",
   "slice": "D",
   "excluded": null
  },
@@ -4738,7 +4738,7 @@
   "kind": "citation",
   "start": 5751,
   "end": 5751,
-  "note": "[BGW26a, Lemma 2.12]",
+  "note": "[BGW26a, Lemma 2.13]",
   "slice": "A",
   "excluded": null
  },

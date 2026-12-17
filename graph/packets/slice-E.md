@@ -2809,7 +2809,7 @@ CONTRACT_ID: E.bg25_lem7_13_step1_planar_crossing
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: I_r (resp. J_r) the vertices and edges along the left boundary of M^(r) between x_0 and z^(r) (resp. z^(r) and x_r); P from x_0 to the upper boundary of M_{0,n}; M^(r) subset M_{0,n}; J_r is a directed path in M^_{0,inf} from the left boundary of M^_{0,inf} to x_r
 SOURCE_QUANTIFIERS: r >= 1; A -> infinity
-SOURCE_CONCLUSION: on the good event, there is y on the left boundary of M^(r) between z^(r) and x_r (y in J_r) with SDP_{M^(r)}(x_0,y) <= A r^{2/d_S}
+SOURCE_CONCLUSION: on the good event, there is y on the left boundary of M^(r) between z^(r) and x_r (endpoints included, y in J_r) with SDP_{M^(r)}(x_0,y) <= A r^{2/d_S}
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
 FROZEN_DECL: -
@@ -2829,7 +2829,7 @@ REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: SOURCE_GAP: S4 G15 (planar separation lemma, the hardest part of Section 7): "by planarity and (7.54), the path P must intersect J_r" is asserted; it requires that J_r separates x_0 from the upper boundary of M_{0,n} inside M^_{0,inf} and that P leaves M^(r) only through the upper boundary. Paper: "[BG25, Step 1 of proof of Lemma 7.13] is the same" (L4954).
+NOTE: SOURCE_GAP: S4 G15 (planar separation lemma, the hardest part of Section 7): "by planarity and (7.54), the path P must intersect J_r" is asserted; it requires that J_r separates x_0 from the upper boundary of M_{0,n} inside M^_{0,inf} and that P leaves M^(r) only through the upper boundary. In v1 both endpoints are included (L4954–4957). The stronger future-tail witness still comes from the proof of Cor 1.13 (AUTO-18).
 
 NODE: bg25:lem7.13#step2-decoration
 KIND: definition
@@ -2892,14 +2892,14 @@ NOTE: SOURCE_GAP: S4 P10 ("correct but unstated"): edge reversal = rotation by p
 
 NODE: bg25:lem7.13#step2-y-prime
 KIND: step
-TITLE: Applying Step 1 to the image of (M^(r), zprime^(r)): with probability tending to 1 there is yprime on the left boundary between x_0 and zprime^(r) with SDP_{M^(r)}(yprime,x_r) <= A r^{2/d_S}
+TITLE: Applying Step 1 to the image of (M^(r), zprime^(r)): with probability tending to 1 there is yprime on the left boundary between x_0 and zprime^(r) (endpoints included) with SDP_{M^(r)}(yprime,x_r) <= A r^{2/d_S}
 STATEMENT_SOURCE: source/paper.txt#lem-7.8-proof@L4982-L4990
 PROOF_SOURCE: source/paper.txt#lem-7.8-proof@L4982-L4990
 CONTRACT_ID: E.bg25_lem7_13_step2_y_prime
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: event E_1(m,z) of Step 1 is a function of the pair (m,z) only; the law of the image is the law of (M^(r), z^(r))
 SOURCE_QUANTIFIERS: r >= 1; A -> infinity
-SOURCE_CONCLUSION: w.h.p. uniformly in r there is yprime on the left boundary of M^(r) between x_0 and zprime^(r) with SDP_{M^(r)}(yprime,x_r) <= A r^{2/d_S}
+SOURCE_CONCLUSION: w.h.p. uniformly in r there is yprime on the left boundary of M^(r) between x_0 and zprime^(r) (endpoints included) with SDP_{M^(r)}(yprime,x_r) <= A r^{2/d_S}
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
 FROZEN_DECL: -
@@ -5132,11 +5132,11 @@ REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: ERRATA E-1: the paper writes "exactly L^0(n+1) - min L^0(u)"; the correct length (consistent with (8.1) = 1 + D_n) carries a +1; (8.2) as printed is false at the first step (diam_L(M_1) = 2, right side max{1,1} = 1). Repair: 1 + L^0(n+1) - min in (8.2), in the displayed identity max_x LDP(x,y) = ..., and in the boundary length. Read the proof as corrected.
+NOTE: The three occurrences at L5083, L5102 and L5107 in arXiv v1 include the initial edge, consistent with (8.1) and [BGW26a, Lemma 2.7(1)] (draft E-1 resolved).
 
 NODE: lem:8.2#completion
 KIND: step
-TITLE: The completed map M-bar_{0,n+1} (missing edges made non-missing) is a bipolar-oriented map with source s; there is a directed path from s to every vertex; it embeds as a submap/image in M^0_{-inf,inf}
+TITLE: The completed map M-bar_{0,n+1} (missing edges made non-missing) is a bipolar-oriented map with source s; there is a directed path from s to every vertex; it maps into M^0_{0,inf} and hence into M^0_{-inf,inf}
 STATEMENT_SOURCE: source/paper.txt#lem-8.2-proof@L5116-L5124
 PROOF_SOURCE: source/paper.txt#lem-8.2-proof@L5116-L5124
 CONTRACT_ID: E.lem_8_2_completion
@@ -5161,7 +5161,7 @@ REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: SOURCE_GAP: S4 P12/G17: the paper asserts "the completed map is a submap of M^0_{-inf,inf}"; missing edges are unoriented in Def 3.1 so an orientation is needed; the completed map is a homomorphic image (the sink is an ordinary vertex of the infinite map); bipolarity is not stated. The paper cites neither [BGW26a, Lemma 2.13] nor def:1.1#infinite-map here.
+NOTE: L5119–5122 specifies the orientation and views the completion inside M^0_{0,inf}. For the argument it suffices that directed paths map to paths of equal length. The Lean proof uses the grading directly.
 
 NODE: lem:8.2#no-longer-path
 KIND: step
@@ -5252,7 +5252,7 @@ REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Frozen anchor. ERRATA E-1 concerns only the proof (the +1 in (8.2) and in the boundary length); the statement (8.1) = 1 + D_n is correct as printed. The frozen statement uses `.toNat` which is exact since 1 + D_n >= 1.
+NOTE: Frozen anchor. In (8.1) the second superscript n denotes the same diagonal cell M^0_{0,n} as in Prop 1.14. The conversion to Nat is exact since 1 + D_n >= 1.
 
 NODE: def:drawupMax
 KIND: definition
@@ -5338,7 +5338,7 @@ REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: ERRATA E-2 (S4 F2, unique repair): the paper prints f -> sup_t (f(t) - inf_{s in [0,1]} f(s)) (the RANGE of f) and the limit sigma_{L^0} sup_t (B_t - inf_{s in [0,1]} B_s); but D_n is the maximal DRAWUP with inf over [0,t] (as in (1.26)); the printed convergence is false (E[range] = 1.596 > E[max drawup] = 1.253). Read Phi(f) = sup_t (f(t) - inf_{s <= t} f(s)). The infimum of the step path over [0,t] equals the minimum over integer times u <= floor(nt).
+NOTE: Both infima at L5179 and L5190 in arXiv v1 are over [0,t], as in (1.26) (draft E-2 resolved). The infimum of the step path over [0,t] equals the minimum over integer times u <= floor(nt).
 
 NODE: prop:1.14#cmt
 KIND: step
@@ -5429,7 +5429,7 @@ REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Assembly node for the frozen root prop:1.14 (slice A). Remark 8.3 (causal maps) is not used: EXCLUDED, ruling R2. E-2 corrects the functional (maximal drawup, not range).
+NOTE: Assembly node for the frozen root prop:1.14 (slice A). Remark 8.3 (causal maps) is not used: EXCLUDED, ruling R2. The v1 proof uses maximal drawup (draft E-2 resolved).
 
 NODE: cor:1.13#skipfree-first-passage
 KIND: step

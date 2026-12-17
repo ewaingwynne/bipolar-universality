@@ -1,6 +1,6 @@
 # Proof-source coverage manifest — Universality of directed distances in bipolar-oriented planar maps
 
-CORPUS: source/paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49; secondary source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt (hash in source/SHA256SUMS); re-route record (PROOF_SOURCE of the AUTO-10 route-x nodes) review/plans/funceq-design.md sha256:3ad05081adf53e74f4409e73db447c7dc17e4232b363d51ac9c50d4dbbe44309
+CORPUS: source/paper.txt sha256:bf1ce6989096c3f72e9ee489f7c234c29aacf1a17796f1d8a84d805c0b8b942b (arXiv:2612.18916v1); secondary source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt (hash in source/SHA256SUMS); re-route record (PROOF_SOURCE of the AUTO-10 route-x nodes) review/plans/funceq-design.md sha256:3ad05081adf53e74f4409e73db447c7dc17e4232b363d51ac9c50d4dbbe44309
 
 Every theorem-like source unit, definition, reused display, citation, and candidate substantive proof paragraph receives exactly one disposition.
 
@@ -1693,7 +1693,7 @@ ITEM: inv:cite:L5751:BGW26a
 KIND: citation
 SOURCE: source/paper.txt#cite_L5751_BGW26a@L5751-L5751
 DISPOSITION: NODE app:B#table1, ext:bgw26a-lem2.13
-REASON: row Lemma 3.10 <-> [BGW26a, Lemma 2.12]; printed 2.12 is a Remark, read Lemma 2.13 (erratum E-3): leaf
+REASON: row Lemma 3.10 <-> [BGW26a, Lemma 2.13] in arXiv v1: leaf
 COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
 REVIEWER: reviewer-A/sonnet
@@ -5653,7 +5653,7 @@ ITEM: inv:L3629:lem63-cut-vertices
 KIND: proof-region
 SOURCE: source/paper.txt#lem6.3-cut-vertices@L3629-L3635
 DISPOSITION: NODE lem:6.3#cut-vertices, ext:bgw26a-prop3.3
-REASON: geometric half of Lemma 6.3 with the cited [BGW26a, Prop 3.3] (SOURCE_GAP S3 P2/G2)
+REASON: geometric half of Lemma 6.3 with [BGW26a, Propositions 3.3 and 4.1]
 COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
 REVIEWER: reviewer-D/sonnet
@@ -6004,7 +6004,7 @@ ITEM: inv:L3630:cite-BGW26a-prop3.3
 KIND: citation
 SOURCE: source/paper.txt#lem6.3-cut-vertices@L3630-L3630
 DISPOSITION: NODE ext:bgw26a-prop3.3
-REASON: [BGW26a, Proposition 3.3] explicitly invoked in the proof of Lemma 6.3 (not in the mechanical inventory)
+REASON: L3629–3630 cites both [BGW26a, Propositions 3.3 and 4.1]. Both are dependencies of lem:6.3#cut-vertices.
 COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
 REVIEWER: reviewer-D/sonnet

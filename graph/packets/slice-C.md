@@ -80,7 +80,7 @@ REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Paper.txt:L2751 cites it for the bi-infinite KMSW walk of the reflected map with Z'(0)=(0,0); the BGW26a statement is the reflection symmetry giving the dual weights Omega* and dual law nu*. The mirror-law formula printed in paper.txt:L2728 is a typo (S2 P11); see lem:5.3#mirror-law.
+NOTE: Paper.txt:L2751 cites it for the bi-infinite KMSW walk of the reflected map with Z'(0)=(0,0); the BGW26a statement is the reflection symmetry giving the dual weights Omega* and dual law nu*. See the mirror law in arXiv v1, L2739.
 
 NODE: ext:bgw26a-lem2.15
 KIND: external
@@ -1447,7 +1447,7 @@ REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: paper.txt:L2728 prints nu'(i,-j)=nu(j,-i): coordinates in the wrong order for the (1.6) convention (S2 P11); read as nu'(-x,y)=nu(-y,x), matching [BGW26a, (2.13)] (dual law nu*). Whether Lemma 2.14 plus Prop 2.11/Lemma 2.13 of BGW26a gives the walk encoding of the reflected map (S2 Q1) is flagged to the orchestrator.
+NOTE: L2739 gives nu'(-i,j)=nu(-j,i), matching [BGW26a, (2.13)] (dual law nu*). Whether Lemma 2.14 plus Prop 2.11/Lemma 2.13 of BGW26a gives the walk encoding of the reflected map (S2 Q1) is flagged to the orchestrator.
 
 NODE: lem:5.3#E01prime-description
 KIND: step
@@ -2689,7 +2689,7 @@ REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: SOURCE_GAP: S2 P9. The paper cites only Lemma A.7 (a lower bound); o(1/abs(z)) also needs an upper bound abs(eps(z))<=2 on closed H (abs(G)<=1 because e^{k Im z}<=1 for k<=-1), which is not stated. Unproved bridge.
+NOTE: L3272 now gives the upper bound abs(eps(z))<=2 together with Lemma A.7. For Im z>=0 and k<=-1, exp(k Im z)<=1, hence abs(G)<=1.
 
 NODE: prop:5.6#apply-5.7
 KIND: application
@@ -3309,7 +3309,7 @@ PROOF_SOURCE: source/paper.txt#va-step3-mixture@L3437-L3452
 CONTRACT_ID: C.thm.1.9.va.step3-mixture
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: A=sum_{i>=1,j>=0}sum_{k<=i}(i+1-k)1_{E^k_ij}, B=sum(j+1)1_{E^k_ij}; P(E^k_ij)=nu(-i,j)/nu(1,-1)
-SOURCE_QUANTIFIERS: a,b in N0 (the text says N, S2 P7)
+SOURCE_QUANTIFIERS: a,b in Z>=0 (L3438)
 SOURCE_CONCLUSION: (X(0)-X(-1) | A=a,B=b) =d S_a-T_b (5.44); P(X(0)-X(-1)>k | A=a,B=b)=P(S_a-T_b>k); equivalently P(X(0)-X(-1)>k)=sum_{a,b}P(A=a,B=b)P(S_a-T_b>k)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -3328,7 +3328,7 @@ REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: S2 P7: a=0 and b=0 have positive probability and are used; conditioning on null events must be avoided (use the mixture over the law of (A,B), which is independent of (Y',X')). Aggregates the conditional-law claim of Step 3.
+NOTE: L3438 now includes zero (S2 P7): a=0 and b=0 have positive probability and are used; conditioning on null events must be avoided (use the mixture over the law of (A,B), which is independent of (Y',X')). Aggregates the conditional-law claim of Step 3.
 
 NODE: eq:5.45
 KIND: claim
@@ -3944,7 +3944,7 @@ REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Display (A.8) is the conclusion. Used in Prop 5.6(iii) with q(n)=g(-n) (and h), S2 P9 for the missing upper bound.
+NOTE: Display (A.8) is the conclusion. Used in Prop 5.6(iii) with q(n)=g(-n) (and h), with the upper bound now explicit at L3272.
 
 NODE: lem:A.8#moment-setup
 KIND: step

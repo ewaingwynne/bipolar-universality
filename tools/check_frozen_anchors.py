@@ -562,7 +562,7 @@ class Guard:
     def check_import_graph(self, modules: dict[str, Path], parsed: list[tuple[dict[str, Any], Path, Path | None]]) -> None:
         project_modules, graph = self.project_module_graph()
         modules = {**project_modules, **modules}
-        definition_paths = {str(path.relative_to(self.root)) for anchor, path, _ in parsed
+        definition_paths = {path.relative_to(self.root).as_posix() for anchor, path, _ in parsed
                             if anchor.get("kind") == "definition"}
         for anchor, frozen, implementation in parsed:
             if anchor.get("kind") == "theorem" and implementation is not None:

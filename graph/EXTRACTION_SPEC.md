@@ -13,8 +13,8 @@ feed at least one root. A source result feeding no root is `EXCLUDED` in coverag
 
 ## 2. Corpus
 
-Primary: `source/paper.txt` (sha256 `692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49`), lines L104–L5764 (the
-references start at L5765). It is the `pdftotext -layout` transcript of `source/universality.pdf` — **read formulas in the PDF**
+Primary: `source/paper.txt` (sha256 `bf1ce6989096c3f72e9ee489f7c234c29aacf1a17796f1d8a84d805c0b8b942b`), lines L104–L5764 (the
+references start at L5765). It is the line-stable transcript of [arXiv:2612.18916v1](https://arxiv.org/abs/2612.18916v1), `source/universality.pdf` — **read formulas in the PDF**
 (Read tool with `pages`; the transcript garbles fractions, hats, tildes and drops complex-conjugate bars, ERRATA E-4).
 Locators: `source/paper.txt#<stable-anchor>@Lx-Ly`.
 

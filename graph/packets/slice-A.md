@@ -1195,7 +1195,7 @@ REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: busemann.txt L970-990. Row [BG25, Lemma 3.10] of Table 1 is printed as [BGW26a, Lemma 2.12] but must read Lemma 2.13 (E-3).
+NOTE: busemann.txt L970-990. Table 1 in arXiv v1 cites [BGW26a, Lemma 2.13] for [BG25, Lemma 3.10] (draft E-3 resolved).
 
 NODE: def:FacesIn
 KIND: definition
@@ -2637,14 +2637,14 @@ NOTE: Frozen anchor.
 
 NODE: def:IsLRHeadVtx
 KIND: definition
-TITLE: Lower boundary vertices to the right of the root edge
+TITLE: Lower boundary vertices weakly to the right of the root edge
 STATEMENT_SOURCE: source/paper.txt#cor-1.13@L653-L655
 PROOF_SOURCE: -
 CONTRACT_ID: paper.IsLRHeadVtx
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: M_{0,n} a KMSW stage map with root edge lambda_0 from x_0 to x_1
 SOURCE_QUANTIFIERS: v a vertex
-SOURCE_CONCLUSION: v lies on the lower boundary of M_{0,n} to the right of lambda_0, i.e. v is the head of an edge of the lower-right boundary chain (x_1 included, R4 P2)
+SOURCE_CONCLUSION: v lies on the lower boundary of M_{0,n} weakly to the right of lambda_0, i.e. v is the head of an edge of the lower-right boundary chain (x_1 included, R4 P2)
 CONSTANT_SCOPE: none
 FROZEN_FILE: BipolarUniversality/Frozen/Defs/IsLRHeadVtx.lean
 FROZEN_DECL: BipolarUniversality.IsLRHeadVtx
@@ -2705,7 +2705,7 @@ CONTRACT_ID: paper.cor_1_13
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: d_S as in (1.13); delta in (0,1); lower and upper boundaries of M_{0,n} as in Def 3.2; SDP = infinity if no path
 SOURCE_QUANTIFIERS: delta in (0,1); exists C = C(delta) > 1 (one C for the three bullets); for each n in Z_{>=1}, with probability at least 1 - delta
-SOURCE_CONCLUSION: (a) every vertex x on the lower boundary with an outgoing non-missing edge has a vertex y on the upper boundary with SDP_{M_{0,n}}(x,y) <= C n^{1/d_S}; (b) every vertex y on the upper boundary with an incoming non-missing edge has a vertex x on the lower boundary with SDP_{M_{0,n}}(x,y) <= C n^{1/d_S}; (c) there exists a vertex y on the lower boundary, to the right of the root edge lambda_0 from x_0 to x_1, with SDP_{M_{0,n}}(x_0,y) >= C^{-1} n^{1/d_S}
+SOURCE_CONCLUSION: (a) every vertex x on the lower boundary with an outgoing non-missing edge has a vertex y on the upper boundary with SDP_{M_{0,n}}(x,y) <= C n^{1/d_S}; (b) every vertex y on the upper boundary with an incoming non-missing edge has a vertex x on the lower boundary with SDP_{M_{0,n}}(x,y) <= C n^{1/d_S}; (c) there exists a vertex y on the lower boundary, weakly to the right of the root edge lambda_0 from x_0 to x_1, with SDP_{M_{0,n}}(x_0,y) >= C^{-1} n^{1/d_S}
 CONSTANT_SCOPE: C depends on delta (and Omega) only; not on n
 FROZEN_FILE: BipolarUniversality/Frozen/Anchors/cor_1_13.lean
 FROZEN_DECL: BipolarUniversality.cor_1_13
@@ -2720,7 +2720,7 @@ EDGE: def:IsLowerBdyVtx | source/paper.txt#cor-1.13@L648-L655 | lower boundary
 EDGE: def:IsUpperBdyVtx | source/paper.txt#cor-1.13@L649-L652 | upper boundary
 EDGE: def:HasOutEdge | source/paper.txt#cor-1.13@L648-L649 | outgoing non-missing edge
 EDGE: def:HasInEdge | source/paper.txt#cor-1.13@L651-L652 | incoming non-missing edge
-EDGE: def:IsLRHeadVtx | source/paper.txt#cor-1.13@L654-L655 | to the right of the root edge
+EDGE: def:IsLRHeadVtx | source/paper.txt#cor-1.13@L654-L655 | weakly to the right of the root edge
 EDGE: def:StageVtx | source/paper.txt#cor-1.13@L648-L655 | vertices of M_{0,n}
 EDGE: def:instQuiverStageVtx | source/paper.txt#cor-1.13@L649-L652 | directed paths (SDP_{M_{0,n}}) in M_{0,n}
 EDGE: def:3.3#cell-M0n | source/paper.txt#cor-1.13@L648-L655 | the map M_{0,n}
@@ -4057,7 +4057,7 @@ REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Frozen anchor. Erratum E-2: the proof of Prop 1.14 must use this functional; (1.26) states it correctly.
+NOTE: Frozen anchor. Both (1.26) and its proof in arXiv v1 use the running infimum over [0,t] (draft E-2 resolved).
 
 NODE: prop:1.14
 KIND: theorem
@@ -4090,7 +4090,7 @@ REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Frozen anchor (R4 P2 Prop 1.14 form; E-2 applies to the proof). Equality of the two ratios is Lemma 8.2. The asm:weights0 conventions rho = -1, gamma = 0 (L896-897) are not used by the statement. S1 G14 for the separate weights structure.
+NOTE: Frozen anchor (R4 P2 Prop 1.14 form; draft E-2 resolved in v1). Equality of the two ratios is Lemma 8.2. The asm:weights0 conventions rho = -1, gamma = 0 (L896-897) are not used by the statement. S1 G14 for the separate weights structure.
 
 NODE: eq:2.1#support-ldp
 KIND: step
@@ -4283,7 +4283,7 @@ CONTRACT_ID: A.app_B_table1
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: the results of [BG25, Section 7] cited in the adaptations of Cors 1.11-1.13, Def 7.2, Cor 7.3
 SOURCE_QUANTIFIERS: rows of the table
-SOURCE_CONCLUSION: [BG25, Thm 1.4] <-> Prop 1.5; Thm 1.6 <-> Thm 1.6; Thm 1.7 <-> Prop 1.7; Thm 1.8 <-> Thm 1.9; 2nd item of Def 1.10 <-> Def 7.2; Thm 1.11 <-> Cor 7.3; Thm 1.12 <-> Cor 1.12; Thm 1.13 <-> Cor 1.13; Def 3.3 <-> Def 3.3; Lemma 3.6 <-> [BGW26a, Lemma 2.7(1)]; Prop 3.9 <-> [BGW26a, Prop 2.11]; Lemma 3.10 <-> [BGW26a, Lemma 2.12 (read: Lemma 2.13)]; Lemma 3.11 <-> Lemma 7.1; Def 4.1 <-> [BGW26a, Def 3.1]; Lemma 4.10 <-> [BGW26a, Lemma 3.10]; Lemma 4.11 <-> [BGW26a, Lemma 3.11]; Prop 5.1 <-> [BGW26a, Prop 4.1]; Lemma 5.4 <-> leftmost case of [BGW26a, Lemma 4.4]; Lemma 5.13 <-> [BGW26a, Lemma 4.13]
+SOURCE_CONCLUSION: [BG25, Thm 1.4] <-> Prop 1.5; Thm 1.6 <-> Thm 1.6; Thm 1.7 <-> Prop 1.7; Thm 1.8 <-> Thm 1.9; 2nd item of Def 1.10 <-> Def 7.2; Thm 1.11 <-> Cor 7.3; Thm 1.12 <-> Cor 1.12; Thm 1.13 <-> Cor 1.13; Def 3.3 <-> Def 3.3; Lemma 3.6 <-> [BGW26a, Lemma 2.7(1)]; Prop 3.9 <-> [BGW26a, Prop 2.11]; Lemma 3.10 <-> [BGW26a, Lemma 2.13]; Lemma 3.11 <-> Lemma 7.1; Def 4.1 <-> [BGW26a, Def 3.1]; Lemma 4.10 <-> [BGW26a, Lemma 3.10]; Lemma 4.11 <-> [BGW26a, Lemma 3.11]; Prop 5.1 <-> [BGW26a, Prop 4.1]; Lemma 5.4 <-> leftmost case of [BGW26a, Lemma 4.4]; Lemma 5.13 <-> [BGW26a, Lemma 4.13]
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
 FROZEN_DECL: -
@@ -4294,7 +4294,7 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:bgw26a-lem2.7.1 | source/paper.txt#appendix-B-table1@L5749-L5749 | row Lemma 3.6
 EDGE: ext:bgw26a-prop2.11 | source/paper.txt#appendix-B-table1@L5750-L5750 | row Proposition 3.9
-EDGE: ext:bgw26a-lem2.13 | source/paper.txt#appendix-B-table1@L5751-L5751 | row Lemma 3.10 (printed Lemma 2.12; corrected to 2.13 by E-3)
+EDGE: ext:bgw26a-lem2.13 | source/paper.txt#appendix-B-table1@L5751-L5751 | row Lemma 3.10 (Lemma 2.13 in v1)
 EDGE: ext:bgw26a-def3.1 | source/paper.txt#appendix-B-table1@L5753-L5753 | row Definition 4.1
 EDGE: ext:bgw26a-lem3.10 | source/paper.txt#appendix-B-table1@L5754-L5754 | row Lemma 4.10
 EDGE: ext:bgw26a-lem3.11 | source/paper.txt#appendix-B-table1@L5755-L5755 | row Lemma 4.11
@@ -4307,7 +4307,7 @@ REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Hub node for the BG25-to-paper dictionary; consumed by slice E's bg25:<item> nodes (the orchestrator wires the edges; direction bg25 node -> app:B#table1). In-paper counterparts (Prop 1.5, Thm 1.6, ...) are deliberately not dependencies, to avoid cycles via cor:1.12#proof. Erratum E-3: row [BG25, Lemma 3.10] must point to [BGW26a, Lemma 2.13] (2.12 is a Remark); the [BG25 Section 7] index identities use live-vertex indexing.
+NOTE: Hub node for the BG25-to-paper dictionary; consumed by slice E's bg25:<item> nodes (the orchestrator wires the edges; direction bg25 node -> app:B#table1). In-paper counterparts (Prop 1.5, Thm 1.6, ...) are deliberately not dependencies, to avoid cycles via cor:1.12#proof. Table 1 in v1: row [BG25, Lemma 3.10] points to [BGW26a, Lemma 2.13] (2.12 is a Remark); the [BG25 Section 7] index identities use live-vertex indexing.
 
 NODE: def:1.1
 KIND: definition
@@ -6081,7 +6081,7 @@ ITEM: inv:cite:L5751:BGW26a
 KIND: citation
 SOURCE: source/paper.txt#cite_L5751_BGW26a@L5751-L5751
 DISPOSITION: NODE app:B#table1, ext:bgw26a-lem2.13
-REASON: row Lemma 3.10 <-> [BGW26a, Lemma 2.12]; printed 2.12 is a Remark, read Lemma 2.13 (erratum E-3): leaf
+REASON: row Lemma 3.10 <-> [BGW26a, Lemma 2.13] in arXiv v1: leaf
 COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-A/sonnet
 REVIEWER: reviewer-A/sonnet

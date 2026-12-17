@@ -26,71 +26,58 @@
 \title{Errata and formalization notes for\\
 \emph{Universality of directed distances}\\ \emph{in bipolar-oriented planar maps}\\
 (Borga--Gwynne--Wang)}
-\author{Compiled from the Lean~4 formalization\\
-\small repository \texttt{ewaingwynne/bipolar-universality} (private), commit \texttt{dd72690}}
-\date{8 December 2026}
+\author{Lean~4 formalization of \href{https://arxiv.org/abs/2612.18916v1}{arXiv:2612.18916v1}\\
+\small\href{https://github.com/ewaingwynne/bipolar-universality}{\texttt{ewaingwynne/bipolar-universality}}}
+\date{17 December 2026}
 
 \begin{document}
 \maketitle
 
-\section*{About this document}
+The formalization covers the results of the 11 December 2026 arXiv version within the scope
+described at the end of this document. All 48 theorem anchors are proved with the standard Lean
+axioms. The 54 frozen definitions and the proofs are unchanged. Page numbers refer to
+\href{https://arxiv.org/pdf/2612.18916v1}{the versioned PDF}.
+The repository's \href{https://github.com/ewaingwynne/bipolar-universality/blob/master/RESULTS.md}{result index}
+links the statements to their Lean declarations.
 
-This document lists every non-trivial place where the Lean formalization departs from the paper (PDF dated
-7~December 2026, 91 pages). Page numbers refer to that PDF. The items fall into four kinds:
-\begin{enumerate}[label=(\arabic*)]
-  \item \textbf{Errors in displayed formulas} in proofs (Section~\ref{sec:errors}).
-  \item \textbf{Gaps or imprecisions in proofs}, where the formalization had to supply an argument that the paper
-        omits or states incorrectly (Section~\ref{sec:gaps}).
-  \item \textbf{Readings of statements}, where the paper leaves a choice and the Lean statement fixes one
-        (Section~\ref{sec:readings}).
-  \item \textbf{Different proof routes}, where the paper's argument is fine (or nearly so) but the formal proof
-        argues differently (Section~\ref{sec:routes}).
-\end{enumerate}
+\section{Changes incorporated in arXiv v1}
 
-\textbf{Summary.} No theorem, proposition, lemma or corollary of the paper is false. All 48 formal anchors for the
-numbered results in scope (some results are split into several anchors) are proved in Lean, with no
-\texttt{sorry} and only the standard axioms. Each one is either a literal transcription of the paper's statement or
-one of the readings of Section~\ref{sec:readings}. None is weaker than the paper. Two displayed formulas in proofs
-are wrong as printed (Section~\ref{sec:errors}). The most substantive point for the authors is
-item~\ref{gap:78}: Step~1 of Lemma~7.8 uses more than the statement of Corollary~1.13 provides.
+The following issues arose in the 7 December draft. Version~1 incorporates these corrections.
 
-Typos, and complex-conjugate bars that the text extraction of the PDF loses (the PDF is correct), are not listed.
-Items marked [BG25] are inherited from proofs that the paper imports by reference.
+\begin{itemize}
+  \item \textbf{Corollary 1.13 and Lemma 7.8 (pp.~11, 77--78).}
+        The third bullet of the corollary includes $x_1$. Both intervals used in the lemma include
+        their endpoints. These are the conventions used in Lean.
+  \item \textbf{Proposition 4.6 and Lemma 6.3 (pp.~33, 58).}
+        The non-crossing property is explicit for the geodesic from $x_{-1}$.
+        The cut-vertex argument cites both [BGW26a, Propositions 3.3 and 4.1].
+  \item \textbf{Section 5 and Lemma 6.7 (pp.~44, 47, 52, 55, 63).}
+        The reflected law satisfies $\nu'(-i,j)=\nu(-j,i)$.
+        Lemmas 5.4 and 6.7 allow shrinking $r_0$. The proof of Proposition 5.6 uses
+        $|\varepsilon(z)|\le 2$, and the proof of Theorem~1.9(va) allows $a,b\ge 0$.
+  \item \textbf{Lemma 8.2 (p.~79).} The length in (8.2) includes the initial edge,
+        $1+\cL^0(n+1)-\min_{0\le u\le n+1}\cL^0(u)$, with integer $u$.
+        The proof specifies the orientation of the missing edges.
+        Lean proves (8.1) directly by grading the vertices and exhibiting a path of length $1+D_n$.
+  \item \textbf{Proposition 1.14 (p.~80).} The functional and the Brownian limit both use the running
+        infimum. The Lean definition \lean{maxDrawup} represents
+        \[
+        f\longmapsto\sup_{0\le t\le1}\Bigl(f(t)-\inf_{0\le s\le t} f(s)\Bigr).
+        \]
+  \item \textbf{Appendix B (p.~88).} Table~1 now pairs [BG25, Lemma~3.10] with [BGW26a, Lemma~2.13].
+\end{itemize}
 
-\section{Errors in displayed formulas}\label{sec:errors}
+\section{Readings of two formulas in v1}
 
-\subsection{Lemma 8.2, equation (8.2) and the boundary length (p.~79)}\label{err:82}
-The proof states that ``the length of the upper-left boundary of $M^0_{0,n+1}$ is exactly
-$\cL^0(n+1)-\min_{u\in[0,n+1]\cap\mathbb Z}\cL^0(u)$'' and uses the recursion
-\[
-\diam_{\rm L}(M^0_{0,n+1})=\max\Bigl\{\diam_{\rm L}(M^0_{0,n}),\;\cL^0(n+1)-\min_{u\in[0,n+1]\cap\mathbb Z}\cL^0(u)\Bigr\}.
-\tag{8.2}
-\]
-Both are off by one. By [BGW26a, Lemma~2.7(1)] the upper-left boundary has length
-$\cL^0(n+1)-\min_{[0,n+1]}\cL^0+1$, and the recursion consistent with (8.1) is
-\[
-\diam_{\rm L}(M^0_{0,n+1})=\max\Bigl\{\diam_{\rm L}(M^0_{0,n}),\;1+\cL^0(n+1)-\min_{u\in[0,n+1]\cap\mathbb Z}\cL^0(u)\Bigr\}.
-\]
-\textit{Example:} $n=0$ with first step $(1,-1)$. Then $M^0_{0,1}$ is the directed path $\lambda_0\lambda_1$, so
-the left side is $2$, while the printed right side is $\max\{1,1\}=1$. The corrected right side is $2=1+D_1$.
-The statement (8.1) is correct; it was also checked exhaustively on more than 130{,}000 step words.
+\textbf{Lemma 7.8 (p.~78).} In the sentence after the reflected joint law, the conditional probability
+of distance $j$ from the source is $(U(j)-U(j-1))/U(\ell)$ when the map has left boundary length
+$\ell$. Summing the weights gives the denominator $U(\ell)$. The subsequent distribution function
+uses this normalization. Lean works with the joint masses in (7.7).
 
-\where{\lean{lemma\_8\_2} proves (8.1) as stated, using the corrected recursion.}
+\textbf{Lemma 8.2 (p.~79).} In (8.1) the second superscript is printed as $n$.
+Both diameters concern $M^0_{0,n}$, as in Proposition~1.14.
 
-\subsection{Proof of Proposition 1.14, the functional (p.~80)}\label{err:114}
-The proof applies the continuous mapping theorem to
-$f\mapsto\sup_{t\in[0,1]}\bigl(f(t)-\inf_{s\in[0,1]}f(s)\bigr)$, which is the \emph{range} of $f$. The limit
-displayed after it is $\sigma^0_L\sup_t(B_t-\inf_{s\in[0,1]}B_s)$. Both should use the maximal draw-up
-\[
-f\longmapsto\sup_{t\in[0,1]}\Bigl(f(t)-\inf_{s\in[0,t]}f(s)\Bigr),
-\]
-which is the scaling limit of $D_n/\sqrt n$. The two functionals have different laws: for Brownian motion the mean
-range is $\approx1.596$ and the mean maximal draw-up is $\approx1.253$. The statement (1.26) correctly has
-$\inf_{s\in[0,t]}$.
-
-\where{\lean{prop\_1\_14} (functional \lean{maxDrawup}).}
-
-\section{Gaps and imprecisions in proofs}\label{sec:gaps}
+\section{Details of the proofs}\label{sec:gaps}
 
 \subsection{Lemma 7.8, Step 1 needs more than the statement of Corollary 1.13 (pp.~77--78)}\label{gap:78}
 The proof says that [BG25, Step~1 of Lemma~7.13] ``is the same''. It concludes that, with high probability, some
@@ -111,23 +98,17 @@ an SDP geodesic from the cell. The statement does not record it.
 \textit{Fix in the formalization.} The formalization proves a strengthened first bullet in which the witness $y$ is
 also the tail of a future edge, and uses it in Step~1. Lemma~7.8 and Corollary~1.13 are proved exactly as stated.
 
-\textit{Suggested change.} Add to the proof of Corollary~1.13, or to Step~1 of Lemma~7.8, a sentence saying that
-$y$ can be taken to be the tail of an edge of $M_{n,\infty}$.
+Including both endpoints of $J_r$ in v1 is consistent with this argument.
+The future-edge property still matters for a junction lying strictly before $\hat z(r)$.
 
 \where{\lean{cellSdpUpper1\_tail}, \lean{hat\_sdp\_step1}, \lean{lemma\_7\_8}.}
 
 \subsection{Proposition 4.6, localization of the Busemann increments (pp.~31--33)}\label{gap:46}
 The proof asserts $I_{x_0,y_J}\in\sigma(M_{II},M_V)$ and $I_{y_J,x_{-1}},I_{z_0,z_1}\in\sigma(M_{III},M_{IV})$.
-It justifies this by ``$\beta_0^V$ is the leftmost path from $x_0$ and leftmost geodesics cannot cross'' and by
-the boundary of $M_{0,\tau}$ east of $\lambda_\tau$ being the rightmost path from $x_{-1}$. This justification is
-incomplete in two ways:
-\begin{itemize}
-  \item It only shows that the leftmost geodesic from $x_0$ stays weakly to the right of $\beta_0^V$, i.e.\ in
-        $M_{II}\cup M_{IV}\cup M_V$, and similarly that the geodesic from $x_{-1}$ lies in
-        $M_{III}\cup M_{IV}\cup M_V$. Excluding $M_{IV}$ (resp.\ $M_V$) needs a separate non-crossing argument with
-        the path $P_{y_J}$.
-  \item One also needs that XDP distances computed inside the submaps equal the distances in $M_{0,\infty}$.
-\end{itemize}
+The v1 proof explicitly uses non-crossing for the geodesic from $x_{-1}$.
+In the submap argument one must compare with $P_{y_J}$ to exclude $M_{IV}$ for the geodesic
+from $x_0$ and $M_V$ for the geodesic from $x_{-1}$. One also needs equality of the relevant
+distances in the submaps and in $M_{0,\infty}$.
 
 \textit{Formal route} (``Route X''). The formal proof does not use the five-submap decomposition. It works with the
 map $M'=M_{\tau,\infty}$ explored after $\tau$, which is encoded by the shifted walk; that walk is independent of
@@ -145,20 +126,12 @@ Independence then follows from the strong Markov property at $\tau$.
 
 \where{Propositions 4.3, 4.5, 4.6 and Corollary 4.8 are proved as stated (\lean{prop\_4\_6}, \lean{cor\_4\_8}).}
 
-\subsection{Lemma 6.3, the geometric sentence (p.~58)}\label{gap:63}
-\begin{enumerate}[label=(\alph*)]
-  \item {[BGW26a, Prop.~3.3]} is about cut vertices of the \emph{quadrant map}. Identifying them with common
-        vertices of $\beta^V_0$ and $\beta^R_0$ in $M_{0,\infty}$ also needs [BGW26a, Prop.~4.1].
-  \item The sentence ``the SDP geodesic from $x_k$ to $\infty$ must be a subset of the SDP geodesic from $x_0$ to
-        $\infty$'' is not a meaningful statement: geodesics to $\infty$ are not unique. What is true, and is what
-        is used, is additivity through a cut vertex. If $x_k$ ($k\ge1$) is a cut vertex, every directed path from
-        $x_0$ to a vertex $w$ beyond it passes through $x_k$. Hence
-        $\XDP(x_0,w)=\XDP(x_0,x_k)+\XDP(x_k,w)$, and so $\cX(k)=-\XDP(x_0,x_k)\le-1$.
-  \item ``The same argument shows $\mathbb E[Y]\le0$'': a cut vertex $x_k$ equals some $y_j$, $j\ge1$, and
-        $\cY(j)=\cX(k)$.
-  \item When $\mathbb E[X]=+\infty$ the law of large numbers is applied through truncation. The formal proof does
-        this explicitly.
-\end{enumerate}
+\subsection{Lemma 6.3, cut vertices (p.~58)}\label{gap:63}
+By [BGW26a, Propositions 3.3 and 4.1], the two boundary paths have infinitely many common
+vertices. If $x_k$ ($k\ge 1$) is such a cut vertex, every directed path from $x_0$ to a vertex $w$
+beyond it passes through $x_k$. Additivity gives
+$\cX(k)=-\XDP(x_0,x_k)\le-1$. At the same vertex $x_k=y_j$ we have $\cY(j)=\cX(k)$.
+Lean uses truncation when applying the law of large numbers with possibly infinite mean.
 
 \subsection{Section 7: boundary vertices are indexed by live vertices; Table 1 (p.~88)}\label{gap:live}
 The vertices $x_k$ are only the boundary vertices \emph{with an outgoing edge}. [BG25]'s counts
@@ -168,14 +141,8 @@ example $\sigma^L_0=\#\{k\ge0:\tau_{-k}\le n\}$. They are still bounded by $2\ma
 hidden in every ``same as [BG25]'' step of Corollaries 1.12 and 1.13. The formalization proves the live-vertex
 index identities.
 
-Appendix B, Table~1:
-\begin{itemize}
-  \item The row ``[BG25, Lemma~3.10] $\leftrightarrow$ [BGW26a, Lemma~2.12]'' should point to [BGW26a, Lemma~2.13].
-        Item 2.12 is a Remark, and [BG25, Lemma~3.10] includes the claim that every boundary vertex has an outgoing
-        edge, which is false here.
-  \item The row ``[BG25, Lemma~3.6] $\leftrightarrow$ [BGW26a, Lemma~2.7(1)]'' covers only the boundary lengths
-        (3.1), not the boundary-time items (i)--(iv).
-\end{itemize}
+The row pairing [BG25, Lemma~3.6] with [BGW26a, Lemma~2.7(1)] covers boundary lengths.
+The boundary-time identities require their own argument.
 
 \subsection{Sign slip in [BG25, (7.17) and (7.30)] (used in Corollaries 1.12 and 1.13)}\label{gap:sign}
 From the Busemann identities,
@@ -186,31 +153,22 @@ because the bracketed term vanishes by [BG25, (7.16)]. [BG25] prints $+X_n(\sigm
 display of Step~3 needs the opposite difference. This is harmless, since both are bounded by
 $|X(\sigma^R_0)|+|X_n(\sigma^R_n)|$. The formal proof uses the equality.
 
-\subsection{Missing ``after shrinking $r_0$'' (Lemmas 5.4 and 6.7, pp.~47, 63)}\label{gap:shrink}
-\begin{itemize}
-  \item \textbf{Lemma~5.4.} Equation (5.22) uses $a(t)=|\varepsilon(t)|+|\delta(t)|\le C|t|^{1/2}$, but Lemma~5.3
-        bounds only $\varepsilon$. The bound for $\delta$ comes from (5.12),
-        $|\delta(t)|\le(\sigma_R/\sigma_L+o(1))|\varepsilon(t)|$, which holds only for small $|t|$.
-  \item \textbf{Lemma~6.7.} Equation (6.23) for all $t\in(-r_0,r_0)\setminus\{0\}$ follows from Lemmas 6.5--6.6
-        only near~$0$. On the rest of the interval one needs boundedness on compact subintervals, which again
-        requires shrinking $r_0$.
-\end{itemize}
-All such statements are formalized as ``there exists $r_0>0$'', with the shrinking made explicit along the chain
-Prop.~5.2 $\to$ Lemma~5.4 $\to$ Props.~5.5--5.6 and its Section~6 analogue.
+\subsection{Choice of radius (Lemmas 5.4 and 6.7, pp.~47, 63)}\label{gap:shrink}
+Lean makes the shrinkage explicit along the chain from Proposition~5.2 through Lemma~5.4 to
+Propositions~5.5 and 5.6, and likewise in Section~6. In particular, (5.12) controls
+$|\delta(t)|$ in terms of $|\varepsilon(t)|$ for sufficiently small $|t|$.
 
 \subsection{Appendix A: hypotheses of Lemmas A.6--A.8 (pp.~84--85)}\label{gap:A}
 \begin{itemize}
   \item Lemmas A.6 and A.8 assume $\mathbb E[X]=0$, which presupposes $\mathbb E|X|<\infty$. The proof of A.8 uses
         $\sum_n n\,q(n)<\infty$, while the standing assumption controls only exponential moments of $X^-$. In the
         application (SDP case only) integrability comes from Lemma~6.3.
-  \item For Prop.~5.6(iii), $U_2=o(1/|z|)$ needs the upper bound $|\varepsilon(z)|\le2$ on the closed half-plane as
-        well as Lemma~A.7's lower bound $|\varepsilon(z)|\ge c|z|^2$.
   \item The hypothesis ``support not a singleton'' in Lemma~A.7 is not used.
 \end{itemize}
 
 \subsection{Proof of (1.15)--(1.16), Steps 3--4 (p.~55)}\label{gap:115}
-``Fix $a,b\in\mathbb N$'' omits $a=0$ and $b=0$, which have positive probability and are needed. Moreover,
-conditioning on $\{A=a,B=b\}$ may condition on null events. The formal proof writes
+Version~1 includes $a=0$ and $b=0$. To avoid conditioning on a null event, Lean uses a mixture.
+The equality is
 \[
 \mathbb P(\cX(0)-\cX(-1)>k)=\sum_{a,b\ge0}\mathbb P(A=a,B=b)\,\mathbb P(S_a-T_b>k),
 \]
@@ -222,16 +180,10 @@ $U$ is used ``numerous times'' in place of $U(\ell)=\ell+1$. The formal proof us
 bound $c_U(x+1)\le U(x)\le x+1$ for all $x\ge0$, which suffices at every use. The restart argument is described in
 item~\ref{route:76} of Section~\ref{sec:routes}.
 
-\subsection{Lemma 8.2, the completed map $\overline M^0_{0,n+1}$ (p.~79)}\label{gap:82b}
-``$\overline M^0_{0,n+1}$ is a submap of $M^0_{-\infty,\infty}$'' needs three precisions:
-\begin{itemize}
-  \item Missing edges are unoriented (Def.~3.1). They receive the southwest-to-northeast orientation of Def.~3.3.
-  \item The completed map is in general only a homomorphic image in $M^0_{-\infty,\infty}$: the sink of
-        $\overline M$ becomes an ordinary vertex. This is all the argument uses.
-  \item The argument also uses that $\overline M$ is bipolar, which is not stated; it is needed so that every
-        vertex is reachable from the source $s$.
-\end{itemize}
-All three are proved in the formalization.
+\subsection{Lemma 8.2, the completed map (p.~79)}\label{gap:82b}
+Version~1 orients the missing edges from southwest to northeast. For the upper bound it suffices
+to preserve directed path lengths in the ambient map. The Lean proof obtains the bound directly
+from the grading, as described in Section~1.
 
 \subsection{Smaller points}\label{gap:small}
 \begin{itemize}
@@ -239,9 +191,6 @@ All three are proved in the formalization.
         $\prod_{a,b}(\omega_{a,b})^{f_{a,b}(m)}>0$ for at least one $m$''). This is automatic. The formal
         well-definedness results for Definitions~1.10 and~7.2 prove $0<\widetilde C_r<\infty$ with no extra
         assumption.
-  \item \textbf{Lemma 5.3, Step 2a (p.~44).} The mirror step law is written $\nu'(i,-j)=\nu(j,-i)$. In the
-        coordinate convention of (1.6) it reads $\nu'(-x,y)=\nu(-y,x)$ for $x,y\ge0$ and $\nu'(1,-1)=\nu(1,-1)$,
-        with the roles of $\sigma_L$ and $\sigma_R$ exchanged.
   \item \textbf{Lemma 3.5 (p.~26).} The version for a general admissible set $J$ is not stated in [BGW26a], which
         treats only $J=I$. The formalization derives it.
   \item \textbf{Def.~7.2.} The normalizing constant is $C_r=1$, since $\widehat{\mathbb P}(\hat\tau<\infty)=1$.
@@ -261,7 +210,7 @@ The Lean statements are literal transcriptions except for the following readings
           \item ``After possibly shrinking $r_0$'' is formalized as $\exists r_0>0$.
         \end{itemize}
 
-  \item \textbf{Theorem 1.6 (p.~7).}
+  \item \textbf{Theorem 1.6 (p.~8).}
         \begin{enumerate}[label=(\alph*)]
           \item ``$X(-\cdot)|_{[0,\infty)}$ is a L\'evy process'' cannot hold literally in a space of c\`adl\`ag
                 paths, because $t\mapsto X(-t)$ is c\`agl\`ad. The formal reading: there is a c\`adl\`ag L\'evy
@@ -308,7 +257,7 @@ The Lean statements are literal transcriptions except for the following readings
         Def.~3.2: lower boundary $=$ vertices of $\mathrm{LL}\cup\mathrm{LR}$, upper boundary $=$ vertices of
         $\mathrm{UL}\cup\mathrm{UR}$.
 
-        ``Lying to the right of the root edge $\lambda_0$'' is read as ``the head of an LR edge'', which includes
+        ``Lying weakly to the right of the root edge $\lambda_0$'' is read as ``the head of an LR edge'', which includes
         $x_1$. Excluding $x_1$ would make the third bullet fail with positive probability: for $n=1$ with a first
         face step, LR consists of $\lambda_0$ alone.
 
@@ -328,8 +277,7 @@ The Lean statements are literal transcriptions except for the following readings
 
 \section{Different proof routes}\label{sec:routes}
 
-In the items below the paper's argument is not wrong (or the issue was noted above), but the formal proof argues
-differently.
+The following arguments give the same conclusions by different methods.
 
 \begin{enumerate}[label=\textbf{P\arabic*.},ref=P\arabic*,leftmargin=*]
   \item \textbf{Lemma 5.3.}

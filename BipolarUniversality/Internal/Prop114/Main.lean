@@ -15,7 +15,7 @@ public import BipolarUniversality.Internal.Prop114.Compare
 
 `paper.txt:L5165-5193`.  Route: Lemma 8.2 gives `diam = 1 + D_n` almost surely; the polygonal path of
 the rescaled walk `L⁰` converges to `(σ_L B, 0)` (Donsker, via the generic planar theorem of
-`bipolar-busemann`); the maximal drawup is continuous on `C(ℝ≥0, ℝ × ℝ)` (erratum E-2); `D_n/√n` is
+`bipolar-busemann`); the maximal drawup is continuous on `C(ℝ≥0, ℝ × ℝ)` (arXiv:2612.18916v1, p. 80); `D_n/√n` is
 within `o(1)` in probability of the drawup of the polygonal path; and the `1/√n` correction is
 Slutsky.  The statement `prop_1_14_proof` is the frozen statement of `BipolarUniversality.prop_1_14`.
 -/

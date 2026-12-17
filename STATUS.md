@@ -1,5 +1,14 @@
 # STATUS
 
+## 2026-12-17 · arXiv v1
+
+The formalization targets [arXiv:2612.18916v1](https://arxiv.org/abs/2612.18916v1).
+The [comparison](review/source-audit/arxiv-v1.md) covers the 15 changed pages. All 48 theorem
+anchors and 54 definitions remain sealed. The manifest now cites the v1 transcript.
+See [RESULTS.md](RESULTS.md) for the correspondence and [ERRATA.md](ERRATA.md) for AUTO-19.
+
+## Original project ledger
+
 Phase: **M0 (setup) started 2026-12-07.** Plan accepted (R1–R3 in ERRATA.md).
 
 ```text

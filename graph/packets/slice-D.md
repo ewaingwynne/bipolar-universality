@@ -422,7 +422,7 @@ REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: SOURCE_GAP: S3 P2/P3/G2. The paper's sentence 'the SDP geodesic from x_k to infinity must be a subset of the SDP geodesic from x_0' is not literally meaningful (geodesics are not unique) and [BGW26a, Prop 3.3] alone is about the quadrant map; what is needed is Prop 3.3 + Prop 4.1 and additivity of XDP through a cut vertex, and that the cut vertices form an admissible sequence for (1.12). Modeled by its inputs.
+NOTE: L3629–3637 now cites both [BGW26a, Propositions 3.3 and 4.1]. Every directed path to infinity passes through the cut vertex. Additivity through it gives X(k)<0, with the same argument for Y(j).
 
 NODE: lem:6.3#mean-nonpositive
 KIND: step
@@ -1218,7 +1218,7 @@ REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: SOURCE_GAP: S3 P4. The paper says (6.23) 'immediately follows' from Lemmas 6.5/6.6, which are asymptotics as t->0; on r1<=abs(t)<r0 one needs V1, U2 bounded and a(t) bounded below, so r0 must be shrunk once more and C1 depends on that shrink.
+NOTE: Lemma 6.7 now allows shrinking r_0 at L3972. Choose it small enough for the estimates in Lemmas 6.5 and 6.6 (AUTO-4).
 
 NODE: lem:6.7#linear-bound
 KIND: step
@@ -3535,7 +3535,7 @@ ITEM: inv:L3629:lem63-cut-vertices
 KIND: proof-region
 SOURCE: source/paper.txt#lem6.3-cut-vertices@L3629-L3635
 DISPOSITION: NODE lem:6.3#cut-vertices, ext:bgw26a-prop3.3
-REASON: geometric half of Lemma 6.3 with the cited [BGW26a, Prop 3.3] (SOURCE_GAP S3 P2/G2)
+REASON: geometric half of Lemma 6.3 with [BGW26a, Propositions 3.3 and 4.1]
 COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
 REVIEWER: reviewer-D/sonnet
@@ -3886,7 +3886,7 @@ ITEM: inv:L3630:cite-BGW26a-prop3.3
 KIND: citation
 SOURCE: source/paper.txt#lem6.3-cut-vertices@L3630-L3630
 DISPOSITION: NODE ext:bgw26a-prop3.3
-REASON: [BGW26a, Proposition 3.3] explicitly invoked in the proof of Lemma 6.3 (not in the mechanical inventory)
+REASON: L3629–3630 cites both [BGW26a, Propositions 3.3 and 4.1]. Both are dependencies of lem:6.3#cut-vertices.
 COVERAGE_STATUS: REVIEWED
 EXTRACTOR: extractor-D/sonnet
 REVIEWER: reviewer-D/sonnet

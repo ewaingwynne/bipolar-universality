@@ -1,16 +1,17 @@
 # Universality of directed distances in bipolar-oriented planar maps — Lean formalization
 
 Formalization of Borga–Gwynne–Wang, *Universality of directed distances in bipolar-oriented planar
-maps* (91 pp., PDF dated 7 Dec 2026). Workflow: LeanAutoformalizationSkills (`lean-orchestrator`,
+maps* ([arXiv:2612.18916v1](https://arxiv.org/abs/2612.18916v1), 11 Dec 2026, 91 pp.). Workflow: LeanAutoformalizationSkills (`lean-orchestrator`,
 `build-proof-dependency-graph`, `lean-statement-audit`) in `~/.claude/skills/`. Plan: `PLAN.md`. Status
 ledger: `STATUS.md`. Author rulings and errata: `ERRATA.md`. Vendored/copied code: `PROVENANCE.md`.
 
 ## Source of truth
 
-- `source/universality.pdf` (compiled paper; result numbers follow it; authoritative for formulas) and
-  its line-addressable transcript `source/paper.txt` (`pdftotext -layout`; cite as `paper.txt:Lx-Ly`; it
+- `source/universality.pdf` (exact arXiv v1 PDF, authoritative for formulas and numbering) and
+  its line-addressable transcript `source/paper.txt` (line breaks kept stable across the v1 update, cite as `paper.txt:Lx-Ly`; it
   garbles fractions, sub/superscripts and hats — always check formulas against the PDF). Hashes:
-  `source/SHA256SUMS`.
+  `source/SHA256SUMS`. See `review/source-audit/arxiv-v1.md` for changes from the original freeze.
+  The manifest gives current ranges. Earlier audit files and sealed docstrings preserve their original citations.
 - Companion paper [BGW26a] (`source/busemann.pdf`, transcript `source/busemann.txt`), formalized in the
   dependency `bipolarbusemann`. Secondary: [BG25] arXiv 2510.26123 **v2** (`source/secondary/`), whose
   §7 our §7 adapts.
@@ -19,7 +20,7 @@ ledger: `STATUS.md`. Author rulings and errata: `ERRATA.md`. Vendored/copied cod
 ## Dependencies (read-only)
 
 - `.lake/packages/bipolarbusemann` = the sealed and audited formalization of [BGW26a]
-  (`ewaingwynne/bipolar-busemann` @ `ca90e81`, private). Reuse its frozen definitions
+  (`ewaingwynne/bipolar-busemann` @ `ca90e81`). Reuse its frozen definitions
   (`BipolarBusemann/Frozen/**`) and sealed anchors; its `Internal/` and `Infrastructure/` theorems may be
   imported too (prefer narrow imports). Never redefine an object it already defines.
 - `.lake/packages/DirectedDistances` = DLQG1 (`jacopoborga/DLQG1-bipolar-triangulations-Lean` @
@@ -56,7 +57,7 @@ export PATH="$HOME/.elan/bin:$HOME/.local/bin:$PATH"
 - `BipolarUniversality/Internal/` — providers (implementation modules) below the anchors.
 - `BipolarUniversality/Infrastructure/` — reusable, source-independent mathematics (harmonic analysis on
   the upper half-plane, abstract logarithms, characteristic functions, stable FCLT, Tauberian wrappers).
-- No root aggregator module (it would import draft anchors). `lake build` builds every module under
+- No root aggregator module. `lake build` builds every module under
   `BipolarUniversality/` via a glob.
 - Lean module project: every file is a `module`.
 
@@ -68,8 +69,8 @@ or base-formalization conventions, local errata with one unambiguous fix, conjun
 witness, mechanical companions, re-routes that keep the statement), logging `AUTO-n` in ERRATA.md. All
 remaining decisions go into **one packet per phase** (`review/approvals/<phase>.md`), asked as one
 clickable question set. Never ask the author one item at a time; never ask "start the next milestone?".
-AUTO never applies to anything weaker than the literal source. Push to the private repo after every
-milestone commit; never make it public without asking.
+AUTO never applies to anything weaker than the literal source. Push after every milestone commit.
+Never change repository visibility without asking.
 
 ## Agents
 

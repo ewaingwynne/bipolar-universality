@@ -2,15 +2,18 @@
 
 GRAPH_VERSION: 4
 ROOTS: thm:1.6.ldp, thm:1.6.sdp, prop:1.5, prop:1.7.i, prop:1.7.ii, prop:1.7.iii, prop:1.7.iv, thm:1.9.va, thm:1.9.vb, thm:1.9.vb_centered, def:1.10.wd, def:1.10.prob, cor:1.11, cor:1.12, cor:1.13, prop:1.14, ex:1.4.triangulation, ex:1.4.baxter, ex:1.4.kangulation, ex:1.4.schnyder, ex:1.4.strong_baxter, ex:1.4.poset_edges, ex:1.4.poset_vertices, prop:2.1, prop:2.3, lem:3.5, prop:4.2.exists_y, prop:4.2.exists_z, prop:4.2.i, prop:4.2.ii, prop:4.2.iii, prop:4.2.iv, prop:4.2.v, prop:4.2.law_z, prop:4.3.ldp, prop:4.3.sdp, prop:4.5, prop:4.6, prop:4.7, cor:4.8, prop:5.7.a, prop:5.7.b, lem:7.1.integrable, def:7.2.wd, def:7.2.prob, cor:7.3, lem:8.1, lem:8.2
-CORPUS: source/paper.txt sha256:692e4fe425914bf435140999ca28b4d0d6735c56a8d9fe089f3641fbb4a52d49; secondary source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt (hash in source/SHA256SUMS); re-route record (PROOF_SOURCE of the AUTO-10 route-x nodes) review/plans/funceq-design.md sha256:3ad05081adf53e74f4409e73db447c7dc17e4232b363d51ac9c50d4dbbe44309
+CORPUS: source/paper.txt sha256:bf1ce6989096c3f72e9ee489f7c234c29aacf1a17796f1d8a84d805c0b8b942b (arXiv:2612.18916v1); secondary source/secondary/bg25-arxiv-2510.26123v2/bg25-v2.txt (hash in source/SHA256SUMS); re-route record (PROOF_SOURCE of the AUTO-10 route-x nodes) review/plans/funceq-design.md sha256:3ad05081adf53e74f4409e73db447c7dc17e4232b363d51ac9c50d4dbbe44309
 CONVENTIONS: see graph/EXTRACTION_SPEC.md §3 (rulings R1-R4, AUTO-1-AUTO-14, errata E-1-E-4, source findings S1-S4)
 STANDING_ASSUMPTIONS: asm:weights, asm:weights0
 EXTERNAL_POLICY: cited results and named standard theorems explicitly invoked by a proof are KIND external leaves (graph/EXTRACTION_SPEC.md §5); companion-paper results are ext:bgw26a-* leaves; adopted re-routes are KIND route alternatives beside the source's route; routine facts below the step threshold are not nodes
 FROZEN_ANCHORS: thm:1.6.ldp, thm:1.6.sdp, prop:1.5, prop:1.7.i, prop:1.7.ii, prop:1.7.iii, prop:1.7.iv, thm:1.9.va, thm:1.9.vb, thm:1.9.vb_centered, def:1.10.wd, def:1.10.prob, cor:1.11, cor:1.12, cor:1.13, prop:1.14, ex:1.4.triangulation, ex:1.4.baxter, ex:1.4.kangulation, ex:1.4.schnyder, ex:1.4.strong_baxter, ex:1.4.poset_edges, ex:1.4.poset_vertices, prop:2.1, prop:2.3, lem:3.5, prop:4.2.exists_y, prop:4.2.exists_z, prop:4.2.i, prop:4.2.ii, prop:4.2.iii, prop:4.2.iv, prop:4.2.v, prop:4.2.law_z, prop:4.3.ldp, prop:4.3.sdp, prop:4.5, prop:4.6, prop:4.7, cor:4.8, prop:5.7.a, prop:5.7.b, lem:7.1.integrable, def:7.2.wd, def:7.2.prob, cor:7.3, lem:8.1, lem:8.2, def:rhoOfGamma, def:gammaOf, def:dL, def:dS, def:skL, def:skS, def:stableExponent, def:LevyPartitionLaw, def:IsStrictStableLaw, def:IsNegStableSubordinatorLaw, def:IsSpectrallyPositiveStableLaw, def:busemannScalingPath, def:laplacePsi, def:laplacePhi, def:FacesIn, def:weightRepJ, def:MRight, def:leftTiltedMass, def:leftTiltedTotal, def:leftTiltedLaw, def:StageVtx, def:instQuiverStageVtx, def:IsLowerBdyVtx, def:IsUpperBdyVtx, def:HasOutEdge, def:HasInEdge, def:IsLRHeadVtx, def:IsRightBdyVtx, def:DiagWeights, def:DiagWeights.c, def:DiagWeights.nuMass, def:DiagWeights.nu, def:DiagWeights.lawZ, def:DiagWeights.sigmaL, def:diamL, def:diamS, def:maxDrawup, def:charFunG, def:charFunH, def:tauNeg, def:EEvent, def:halfDiskOpen, def:halfDiskPunctured, def:drawupMax, def:MRightMarked, def:uJump, def:uTiltedMass, def:uTiltedTotal, def:uTiltedLaw
-FROZEN_MANIFEST: frozen-anchor-manifest.json | sha256:d9387e397b1212322b1c84a75104e5604b2e023d6f4d16d3c1757714a83ccee2
+FROZEN_MANIFEST: frozen-anchor-manifest.json | sha256:8928b2e2e16ff46257af2a8d10e30b90935434c651934d81752eda33625f4113
 WRITER: orchestrator/opus-5.5/session-87d54917
 GLOBAL_REVIEWER: reviewer-global-1/sonnet
 GLOBAL_REVIEW_REF: graph/reviews/global.review.md
+
+The source is [arXiv:2612.18916v1](https://arxiv.org/abs/2612.18916v1). See [the comparison](review/source-audit/arxiv-v1.md)
+for changes since the original topology review. For proof status see [RESULTS.md](RESULTS.md).
 
 The dependency direction is `NODE -> prerequisite`. `DEPS` is conjunctive. `ROUTES` lists alternative `KIND: route`
 nodes; one route is sufficient. Lean fields are initialized planning metadata and are not evaluated here. Node schema:
@@ -1206,7 +1209,7 @@ REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: busemann.txt L970-990. Row [BG25, Lemma 3.10] of Table 1 is printed as [BGW26a, Lemma 2.12] but must read Lemma 2.13 (E-3).
+NOTE: busemann.txt L970-990. Table 1 in arXiv v1 cites [BGW26a, Lemma 2.13] for [BG25, Lemma 3.10] (draft E-3 resolved).
 
 NODE: def:FacesIn
 KIND: definition
@@ -2648,14 +2651,14 @@ NOTE: Frozen anchor.
 
 NODE: def:IsLRHeadVtx
 KIND: definition
-TITLE: Lower boundary vertices to the right of the root edge
+TITLE: Lower boundary vertices weakly to the right of the root edge
 STATEMENT_SOURCE: source/paper.txt#cor-1.13@L653-L655
 PROOF_SOURCE: -
 CONTRACT_ID: paper.IsLRHeadVtx
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: M_{0,n} a KMSW stage map with root edge lambda_0 from x_0 to x_1
 SOURCE_QUANTIFIERS: v a vertex
-SOURCE_CONCLUSION: v lies on the lower boundary of M_{0,n} to the right of lambda_0, i.e. v is the head of an edge of the lower-right boundary chain (x_1 included, R4 P2)
+SOURCE_CONCLUSION: v lies on the lower boundary of M_{0,n} weakly to the right of lambda_0, i.e. v is the head of an edge of the lower-right boundary chain (x_1 included, R4 P2)
 CONSTANT_SCOPE: none
 FROZEN_FILE: BipolarUniversality/Frozen/Defs/IsLRHeadVtx.lean
 FROZEN_DECL: BipolarUniversality.IsLRHeadVtx
@@ -2716,7 +2719,7 @@ CONTRACT_ID: paper.cor_1_13
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: d_S as in (1.13); delta in (0,1); lower and upper boundaries of M_{0,n} as in Def 3.2; SDP = infinity if no path
 SOURCE_QUANTIFIERS: delta in (0,1); exists C = C(delta) > 1 (one C for the three bullets); for each n in Z_{>=1}, with probability at least 1 - delta
-SOURCE_CONCLUSION: (a) every vertex x on the lower boundary with an outgoing non-missing edge has a vertex y on the upper boundary with SDP_{M_{0,n}}(x,y) <= C n^{1/d_S}; (b) every vertex y on the upper boundary with an incoming non-missing edge has a vertex x on the lower boundary with SDP_{M_{0,n}}(x,y) <= C n^{1/d_S}; (c) there exists a vertex y on the lower boundary, to the right of the root edge lambda_0 from x_0 to x_1, with SDP_{M_{0,n}}(x_0,y) >= C^{-1} n^{1/d_S}
+SOURCE_CONCLUSION: (a) every vertex x on the lower boundary with an outgoing non-missing edge has a vertex y on the upper boundary with SDP_{M_{0,n}}(x,y) <= C n^{1/d_S}; (b) every vertex y on the upper boundary with an incoming non-missing edge has a vertex x on the lower boundary with SDP_{M_{0,n}}(x,y) <= C n^{1/d_S}; (c) there exists a vertex y on the lower boundary, weakly to the right of the root edge lambda_0 from x_0 to x_1, with SDP_{M_{0,n}}(x_0,y) >= C^{-1} n^{1/d_S}
 CONSTANT_SCOPE: C depends on delta (and Omega) only; not on n
 FROZEN_FILE: BipolarUniversality/Frozen/Anchors/cor_1_13.lean
 FROZEN_DECL: BipolarUniversality.cor_1_13
@@ -2731,7 +2734,7 @@ EDGE: def:IsLowerBdyVtx | source/paper.txt#cor-1.13@L648-L655 | lower boundary
 EDGE: def:IsUpperBdyVtx | source/paper.txt#cor-1.13@L649-L652 | upper boundary
 EDGE: def:HasOutEdge | source/paper.txt#cor-1.13@L648-L649 | outgoing non-missing edge
 EDGE: def:HasInEdge | source/paper.txt#cor-1.13@L651-L652 | incoming non-missing edge
-EDGE: def:IsLRHeadVtx | source/paper.txt#cor-1.13@L654-L655 | to the right of the root edge
+EDGE: def:IsLRHeadVtx | source/paper.txt#cor-1.13@L654-L655 | weakly to the right of the root edge
 EDGE: def:StageVtx | source/paper.txt#cor-1.13@L648-L655 | vertices of M_{0,n}
 EDGE: def:instQuiverStageVtx | source/paper.txt#cor-1.13@L649-L652 | directed paths (SDP_{M_{0,n}}) in M_{0,n}
 EDGE: def:3.3#cell-M0n | source/paper.txt#cor-1.13@L648-L655 | the map M_{0,n}
@@ -4068,7 +4071,7 @@ REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Frozen anchor. Erratum E-2: the proof of Prop 1.14 must use this functional; (1.26) states it correctly.
+NOTE: Frozen anchor. Both (1.26) and its proof in arXiv v1 use the running infimum over [0,t] (draft E-2 resolved).
 
 NODE: prop:1.14
 KIND: theorem
@@ -4101,7 +4104,7 @@ REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Frozen anchor (R4 P2 Prop 1.14 form; E-2 applies to the proof). Equality of the two ratios is Lemma 8.2. The asm:weights0 conventions rho = -1, gamma = 0 (L896-897) are not used by the statement. S1 G14 for the separate weights structure.
+NOTE: Frozen anchor (R4 P2 Prop 1.14 form; draft E-2 resolved in v1). Equality of the two ratios is Lemma 8.2. The asm:weights0 conventions rho = -1, gamma = 0 (L896-897) are not used by the statement. S1 G14 for the separate weights structure.
 
 NODE: eq:2.1#support-ldp
 KIND: step
@@ -4294,7 +4297,7 @@ CONTRACT_ID: A.app_B_table1
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: the results of [BG25, Section 7] cited in the adaptations of Cors 1.11-1.13, Def 7.2, Cor 7.3
 SOURCE_QUANTIFIERS: rows of the table
-SOURCE_CONCLUSION: [BG25, Thm 1.4] <-> Prop 1.5; Thm 1.6 <-> Thm 1.6; Thm 1.7 <-> Prop 1.7; Thm 1.8 <-> Thm 1.9; 2nd item of Def 1.10 <-> Def 7.2; Thm 1.11 <-> Cor 7.3; Thm 1.12 <-> Cor 1.12; Thm 1.13 <-> Cor 1.13; Def 3.3 <-> Def 3.3; Lemma 3.6 <-> [BGW26a, Lemma 2.7(1)]; Prop 3.9 <-> [BGW26a, Prop 2.11]; Lemma 3.10 <-> [BGW26a, Lemma 2.12 (read: Lemma 2.13)]; Lemma 3.11 <-> Lemma 7.1; Def 4.1 <-> [BGW26a, Def 3.1]; Lemma 4.10 <-> [BGW26a, Lemma 3.10]; Lemma 4.11 <-> [BGW26a, Lemma 3.11]; Prop 5.1 <-> [BGW26a, Prop 4.1]; Lemma 5.4 <-> leftmost case of [BGW26a, Lemma 4.4]; Lemma 5.13 <-> [BGW26a, Lemma 4.13]
+SOURCE_CONCLUSION: [BG25, Thm 1.4] <-> Prop 1.5; Thm 1.6 <-> Thm 1.6; Thm 1.7 <-> Prop 1.7; Thm 1.8 <-> Thm 1.9; 2nd item of Def 1.10 <-> Def 7.2; Thm 1.11 <-> Cor 7.3; Thm 1.12 <-> Cor 1.12; Thm 1.13 <-> Cor 1.13; Def 3.3 <-> Def 3.3; Lemma 3.6 <-> [BGW26a, Lemma 2.7(1)]; Prop 3.9 <-> [BGW26a, Prop 2.11]; Lemma 3.10 <-> [BGW26a, Lemma 2.13]; Lemma 3.11 <-> Lemma 7.1; Def 4.1 <-> [BGW26a, Def 3.1]; Lemma 4.10 <-> [BGW26a, Lemma 3.10]; Lemma 4.11 <-> [BGW26a, Lemma 3.11]; Prop 5.1 <-> [BGW26a, Prop 4.1]; Lemma 5.4 <-> leftmost case of [BGW26a, Lemma 4.4]; Lemma 5.13 <-> [BGW26a, Lemma 4.13]
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
 FROZEN_DECL: -
@@ -4305,7 +4308,7 @@ ROUTES: -
 ROUTE_FOR: -
 EDGE: ext:bgw26a-lem2.7.1 | source/paper.txt#appendix-B-table1@L5749-L5749 | row Lemma 3.6
 EDGE: ext:bgw26a-prop2.11 | source/paper.txt#appendix-B-table1@L5750-L5750 | row Proposition 3.9
-EDGE: ext:bgw26a-lem2.13 | source/paper.txt#appendix-B-table1@L5751-L5751 | row Lemma 3.10 (printed Lemma 2.12; corrected to 2.13 by E-3)
+EDGE: ext:bgw26a-lem2.13 | source/paper.txt#appendix-B-table1@L5751-L5751 | row Lemma 3.10 (Lemma 2.13 in v1)
 EDGE: ext:bgw26a-def3.1 | source/paper.txt#appendix-B-table1@L5753-L5753 | row Definition 4.1
 EDGE: ext:bgw26a-lem3.10 | source/paper.txt#appendix-B-table1@L5754-L5754 | row Lemma 4.10
 EDGE: ext:bgw26a-lem3.11 | source/paper.txt#appendix-B-table1@L5755-L5755 | row Lemma 4.11
@@ -4318,7 +4321,7 @@ REVIEWER: reviewer-A/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Hub node for the BG25-to-paper dictionary; consumed by slice E's bg25:<item> nodes (the orchestrator wires the edges; direction bg25 node -> app:B#table1). In-paper counterparts (Prop 1.5, Thm 1.6, ...) are deliberately not dependencies, to avoid cycles via cor:1.12#proof. Erratum E-3: row [BG25, Lemma 3.10] must point to [BGW26a, Lemma 2.13] (2.12 is a Remark); the [BG25 Section 7] index identities use live-vertex indexing.
+NOTE: Hub node for the BG25-to-paper dictionary; consumed by slice E's bg25:<item> nodes (the orchestrator wires the edges; direction bg25 node -> app:B#table1). In-paper counterparts (Prop 1.5, Thm 1.6, ...) are deliberately not dependencies, to avoid cycles via cor:1.12#proof. Table 1 in v1: row [BG25, Lemma 3.10] points to [BGW26a, Lemma 2.13] (2.12 is a Remark); the [BG25 Section 7] index identities use live-vertex indexing.
 
 NODE: def:1.1
 KIND: definition
@@ -5541,13 +5544,13 @@ NOTE: SOURCE_GAP: S1 G4 (largest gap of section 4, size L): the written argument
 NODE: prop:4.6#geo-xm1
 KIND: claim
 TITLE: Leftmost infinite XDP geodesic from x_{-1}=z_0 lies in M_III union M_IV
-STATEMENT_SOURCE: source/paper.txt#prop-4.6-proof@L1984-L1990
-PROOF_SOURCE: source/paper.txt#prop-4.6-proof@L1984-L1990
+STATEMENT_SOURCE: source/paper.txt#prop-4.6-proof@L1985-L1992
+PROOF_SOURCE: source/paper.txt#prop-4.6-proof@L1985-L1992
 CONTRACT_ID: B.prop_4_6_geo_xm1
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: on E^k_ij
 SOURCE_QUANTIFIERS: none
-SOURCE_CONCLUSION: the leftmost infinite XDP geodesic from x_{-1} = z_0 to infinity in M_{0,inf} is contained in M_III union M_IV, because (i) the boundary of M_{0,tau} east of lambda_tau is the rightmost path from x_{-1} and (ii) beta_{-1}^V is the leftmost directed path from x_{-1}
+SOURCE_CONCLUSION: the leftmost infinite XDP geodesic from x_{-1} = z_0 to infinity in M_{0,inf} is contained in M_III union M_IV, because (i) the boundary of M_{0,tau} east of lambda_tau is the rightmost path from x_{-1}, (ii) beta_{-1}^V is the leftmost directed path from x_{-1}, and (iii) leftmost XDP geodesics do not cross
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
 FROZEN_DECL: -
@@ -5556,10 +5559,10 @@ FROZEN_ABI_SHA256: -
 DEPS: prop:4.6#submaps, def:1.1#paths, def:4.1#paths-yz, ext:bgw26a-lem4.4, ext:standard-strong-markov
 ROUTES: -
 ROUTE_FOR: -
-EDGE: prop:4.6#submaps | source/paper.txt#prop-4.6-proof@L1984-L1990 | the submaps M_III, M_IV
+EDGE: prop:4.6#submaps | source/paper.txt#prop-4.6-proof@L1985-L1992 | the submaps M_III, M_IV
 EDGE: def:1.1#paths | source/paper.txt#prop-4.6-proof@L1986-L1990 | beta_0^R rightmost path from x_1 in M_{-inf,inf}; leftmost/rightmost path conventions
 EDGE: def:4.1#paths-yz | source/paper.txt#prop-4.6-proof@L1989-L1990 | beta_{-1}^V leftmost directed path from x_{-1}
-EDGE: ext:bgw26a-lem4.4 | source/paper.txt#prop-4.6-proof@L1984-L1985 | leftmost XDP geodesic from x_{-1}
+EDGE: ext:bgw26a-lem4.4 | source/paper.txt#prop-4.6-proof@L1985-L1992 | leftmost XDP geodesic from x_{-1}
 EDGE: ext:standard-strong-markov | source/paper.txt#prop-4.6-proof@L1987-L1989 | M_{tau,inf} =d M_{0,inf}: the boundary of M_{0,tau} east of lambda_tau is the image of beta_0^R
 TOPOLOGY_STATUS: REVIEWED
 EXTRACTOR: extractor-B/sonnet
@@ -5567,7 +5570,7 @@ REVIEWER: reviewer-B/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: SOURCE_GAP: S1 G4: gives only M_III union M_IV union M_V; non-crossing with P_{y_J} is needed (x_{-1} is west of y_J). Figure 5 right-hand side (dark blue path) is cited in the text.
+NOTE: The proof now invokes non-crossing at L1992. Apply it to P_{y_J} to exclude M_V (x_{-1} is west of y_J). The formal proof uses Route X (AUTO-10).
 
 NODE: prop:4.6#geo-z1
 KIND: claim
@@ -7069,7 +7072,7 @@ REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: EXTERNAL
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Paper.txt:L2751 cites it for the bi-infinite KMSW walk of the reflected map with Z'(0)=(0,0); the BGW26a statement is the reflection symmetry giving the dual weights Omega* and dual law nu*. The mirror-law formula printed in paper.txt:L2728 is a typo (S2 P11); see lem:5.3#mirror-law.
+NOTE: Paper.txt:L2751 cites it for the bi-infinite KMSW walk of the reflected map with Z'(0)=(0,0); the BGW26a statement is the reflection symmetry giving the dual weights Omega* and dual law nu*. See the mirror law in arXiv v1, L2739.
 
 NODE: ext:bgw26a-lem2.15
 KIND: external
@@ -8410,7 +8413,7 @@ REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: paper.txt:L2728 prints nu'(i,-j)=nu(j,-i): coordinates in the wrong order for the (1.6) convention (S2 P11); read as nu'(-x,y)=nu(-y,x), matching [BGW26a, (2.13)] (dual law nu*). Whether Lemma 2.14 plus Prop 2.11/Lemma 2.13 of BGW26a gives the walk encoding of the reflected map (S2 Q1) is flagged to the orchestrator.
+NOTE: L2739 gives nu'(-i,j)=nu(-j,i), matching [BGW26a, (2.13)] (dual law nu*). Whether Lemma 2.14 plus Prop 2.11/Lemma 2.13 of BGW26a gives the walk encoding of the reflected map (S2 Q1) is flagged to the orchestrator.
 
 NODE: lem:5.3#E01prime-description
 KIND: step
@@ -9652,7 +9655,7 @@ REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: SOURCE_GAP: S2 P9. The paper cites only Lemma A.7 (a lower bound); o(1/abs(z)) also needs an upper bound abs(eps(z))<=2 on closed H (abs(G)<=1 because e^{k Im z}<=1 for k<=-1), which is not stated. Unproved bridge.
+NOTE: L3272 now gives the upper bound abs(eps(z))<=2 together with Lemma A.7. For Im z>=0 and k<=-1, exp(k Im z)<=1, hence abs(G)<=1.
 
 NODE: prop:5.6#apply-5.7
 KIND: application
@@ -10272,7 +10275,7 @@ PROOF_SOURCE: source/paper.txt#va-step3-mixture@L3437-L3452
 CONTRACT_ID: C.thm.1.9.va.step3-mixture
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: A=sum_{i>=1,j>=0}sum_{k<=i}(i+1-k)1_{E^k_ij}, B=sum(j+1)1_{E^k_ij}; P(E^k_ij)=nu(-i,j)/nu(1,-1)
-SOURCE_QUANTIFIERS: a,b in N0 (the text says N, S2 P7)
+SOURCE_QUANTIFIERS: a,b in Z>=0 (L3438)
 SOURCE_CONCLUSION: (X(0)-X(-1) | A=a,B=b) =d S_a-T_b (5.44); P(X(0)-X(-1)>k | A=a,B=b)=P(S_a-T_b>k); equivalently P(X(0)-X(-1)>k)=sum_{a,b}P(A=a,B=b)P(S_a-T_b>k)
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
@@ -10291,7 +10294,7 @@ REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: S2 P7: a=0 and b=0 have positive probability and are used; conditioning on null events must be avoided (use the mixture over the law of (A,B), which is independent of (Y',X')). Aggregates the conditional-law claim of Step 3.
+NOTE: L3438 now includes zero (S2 P7): a=0 and b=0 have positive probability and are used; conditioning on null events must be avoided (use the mixture over the law of (A,B), which is independent of (Y',X')). Aggregates the conditional-law claim of Step 3.
 
 NODE: eq:5.45
 KIND: claim
@@ -10907,7 +10910,7 @@ REVIEWER: reviewer-C/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Display (A.8) is the conclusion. Used in Prop 5.6(iii) with q(n)=g(-n) (and h), S2 P9 for the missing upper bound.
+NOTE: Display (A.8) is the conclusion. Used in Prop 5.6(iii) with q(n)=g(-n) (and h), with the upper bound now explicit at L3272.
 
 NODE: lem:A.8#moment-setup
 KIND: step
@@ -11695,7 +11698,7 @@ REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: SOURCE_GAP: S3 P2/P3/G2. The paper's sentence 'the SDP geodesic from x_k to infinity must be a subset of the SDP geodesic from x_0' is not literally meaningful (geodesics are not unique) and [BGW26a, Prop 3.3] alone is about the quadrant map; what is needed is Prop 3.3 + Prop 4.1 and additivity of XDP through a cut vertex, and that the cut vertices form an admissible sequence for (1.12). Modeled by its inputs.
+NOTE: L3629–3637 now cites both [BGW26a, Propositions 3.3 and 4.1]. Every directed path to infinity passes through the cut vertex. Additivity through it gives X(k)<0, with the same argument for Y(j).
 
 NODE: lem:6.3#mean-nonpositive
 KIND: step
@@ -12491,7 +12494,7 @@ REVIEWER: reviewer-D/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: SOURCE_GAP: S3 P4. The paper says (6.23) 'immediately follows' from Lemmas 6.5/6.6, which are asymptotics as t->0; on r1<=abs(t)<r0 one needs V1, U2 bounded and a(t) bounded below, so r0 must be shrunk once more and C1 depends on that shrink.
+NOTE: Lemma 6.7 now allows shrinking r_0 at L3972. Choose it small enough for the estimates in Lemmas 6.5 and 6.6 (AUTO-4).
 
 NODE: lem:6.7#linear-bound
 KIND: step
@@ -16896,7 +16899,7 @@ CONTRACT_ID: E.bg25_lem7_13_step1_planar_crossing
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: I_r (resp. J_r) the vertices and edges along the left boundary of M^(r) between x_0 and z^(r) (resp. z^(r) and x_r); P from x_0 to the upper boundary of M_{0,n}; M^(r) subset M_{0,n}; J_r is a directed path in M^_{0,inf} from the left boundary of M^_{0,inf} to x_r
 SOURCE_QUANTIFIERS: r >= 1; A -> infinity
-SOURCE_CONCLUSION: on the good event, there is y on the left boundary of M^(r) between z^(r) and x_r (y in J_r) with SDP_{M^(r)}(x_0,y) <= A r^{2/d_S}
+SOURCE_CONCLUSION: on the good event, there is y on the left boundary of M^(r) between z^(r) and x_r (endpoints included, y in J_r) with SDP_{M^(r)}(x_0,y) <= A r^{2/d_S}
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
 FROZEN_DECL: -
@@ -16916,7 +16919,7 @@ REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: SOURCE_GAP: S4 G15 (planar separation lemma, the hardest part of Section 7): "by planarity and (7.54), the path P must intersect J_r" is asserted; it requires that J_r separates x_0 from the upper boundary of M_{0,n} inside M^_{0,inf} and that P leaves M^(r) only through the upper boundary. Paper: "[BG25, Step 1 of proof of Lemma 7.13] is the same" (L4954).
+NOTE: SOURCE_GAP: S4 G15 (planar separation lemma, the hardest part of Section 7): "by planarity and (7.54), the path P must intersect J_r" is asserted; it requires that J_r separates x_0 from the upper boundary of M_{0,n} inside M^_{0,inf} and that P leaves M^(r) only through the upper boundary. In v1 both endpoints are included (L4954–4957). The stronger future-tail witness still comes from the proof of Cor 1.13 (AUTO-18).
 
 NODE: bg25:lem7.13#step2-decoration
 KIND: definition
@@ -16979,14 +16982,14 @@ NOTE: SOURCE_GAP: S4 P10 ("correct but unstated"): edge reversal = rotation by p
 
 NODE: bg25:lem7.13#step2-y-prime
 KIND: step
-TITLE: Applying Step 1 to the image of (M^(r), zprime^(r)): with probability tending to 1 there is yprime on the left boundary between x_0 and zprime^(r) with SDP_{M^(r)}(yprime,x_r) <= A r^{2/d_S}
+TITLE: Applying Step 1 to the image of (M^(r), zprime^(r)): with probability tending to 1 there is yprime on the left boundary between x_0 and zprime^(r) (endpoints included) with SDP_{M^(r)}(yprime,x_r) <= A r^{2/d_S}
 STATEMENT_SOURCE: source/paper.txt#lem-7.8-proof@L4982-L4990
 PROOF_SOURCE: source/paper.txt#lem-7.8-proof@L4982-L4990
 CONTRACT_ID: E.bg25_lem7_13_step2_y_prime
 CONTRACT_VERSION: 1
 SOURCE_HYPOTHESES: event E_1(m,z) of Step 1 is a function of the pair (m,z) only; the law of the image is the law of (M^(r), z^(r))
 SOURCE_QUANTIFIERS: r >= 1; A -> infinity
-SOURCE_CONCLUSION: w.h.p. uniformly in r there is yprime on the left boundary of M^(r) between x_0 and zprime^(r) with SDP_{M^(r)}(yprime,x_r) <= A r^{2/d_S}
+SOURCE_CONCLUSION: w.h.p. uniformly in r there is yprime on the left boundary of M^(r) between x_0 and zprime^(r) (endpoints included) with SDP_{M^(r)}(yprime,x_r) <= A r^{2/d_S}
 CONSTANT_SCOPE: none
 FROZEN_FILE: -
 FROZEN_DECL: -
@@ -19219,11 +19222,11 @@ REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: ERRATA E-1: the paper writes "exactly L^0(n+1) - min L^0(u)"; the correct length (consistent with (8.1) = 1 + D_n) carries a +1; (8.2) as printed is false at the first step (diam_L(M_1) = 2, right side max{1,1} = 1). Repair: 1 + L^0(n+1) - min in (8.2), in the displayed identity max_x LDP(x,y) = ..., and in the boundary length. Read the proof as corrected.
+NOTE: The three occurrences at L5083, L5102 and L5107 in arXiv v1 include the initial edge, consistent with (8.1) and [BGW26a, Lemma 2.7(1)] (draft E-1 resolved).
 
 NODE: lem:8.2#completion
 KIND: step
-TITLE: The completed map M-bar_{0,n+1} (missing edges made non-missing) is a bipolar-oriented map with source s; there is a directed path from s to every vertex; it embeds as a submap/image in M^0_{-inf,inf}
+TITLE: The completed map M-bar_{0,n+1} (missing edges made non-missing) is a bipolar-oriented map with source s; there is a directed path from s to every vertex; it maps into M^0_{0,inf} and hence into M^0_{-inf,inf}
 STATEMENT_SOURCE: source/paper.txt#lem-8.2-proof@L5116-L5124
 PROOF_SOURCE: source/paper.txt#lem-8.2-proof@L5116-L5124
 CONTRACT_ID: E.lem_8_2_completion
@@ -19248,7 +19251,7 @@ REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: SOURCE_GAP: S4 P12/G17: the paper asserts "the completed map is a submap of M^0_{-inf,inf}"; missing edges are unoriented in Def 3.1 so an orientation is needed; the completed map is a homomorphic image (the sink is an ordinary vertex of the infinite map); bipolarity is not stated. The paper cites neither [BGW26a, Lemma 2.13] nor def:1.1#infinite-map here.
+NOTE: L5119–5122 specifies the orientation and views the completion inside M^0_{0,inf}. For the argument it suffices that directed paths map to paths of equal length. The Lean proof uses the grading directly.
 
 NODE: lem:8.2#no-longer-path
 KIND: step
@@ -19339,7 +19342,7 @@ REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Frozen anchor. ERRATA E-1 concerns only the proof (the +1 in (8.2) and in the boundary length); the statement (8.1) = 1 + D_n is correct as printed. The frozen statement uses `.toNat` which is exact since 1 + D_n >= 1.
+NOTE: Frozen anchor. In (8.1) the second superscript n denotes the same diagonal cell M^0_{0,n} as in Prop 1.14. The conversion to Nat is exact since 1 + D_n >= 1.
 
 NODE: def:drawupMax
 KIND: definition
@@ -19425,7 +19428,7 @@ REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: ERRATA E-2 (S4 F2, unique repair): the paper prints f -> sup_t (f(t) - inf_{s in [0,1]} f(s)) (the RANGE of f) and the limit sigma_{L^0} sup_t (B_t - inf_{s in [0,1]} B_s); but D_n is the maximal DRAWUP with inf over [0,t] (as in (1.26)); the printed convergence is false (E[range] = 1.596 > E[max drawup] = 1.253). Read Phi(f) = sup_t (f(t) - inf_{s <= t} f(s)). The infimum of the step path over [0,t] equals the minimum over integer times u <= floor(nt).
+NOTE: Both infima at L5179 and L5190 in arXiv v1 are over [0,t], as in (1.26) (draft E-2 resolved). The infimum of the step path over [0,t] equals the minimum over integer times u <= floor(nt).
 
 NODE: prop:1.14#cmt
 KIND: step
@@ -19516,7 +19519,7 @@ REVIEWER: reviewer-E/sonnet
 LEAN_STATUS: NOT_STARTED
 LEAN_REF: -
 LEAN_NOTE: -
-NOTE: Assembly node for the frozen root prop:1.14 (slice A). Remark 8.3 (causal maps) is not used: EXCLUDED, ruling R2. E-2 corrects the functional (maximal drawup, not range).
+NOTE: Assembly node for the frozen root prop:1.14 (slice A). Remark 8.3 (causal maps) is not used: EXCLUDED, ruling R2. The v1 proof uses maximal drawup (draft E-2 resolved).
 
 NODE: cor:1.13#skipfree-first-passage
 KIND: step
@@ -19595,7 +19598,7 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * External boundary leaves: **66**
 * Alternative routes: **23**
 * Topology review queue: **0**
-* Explicit source gaps: **121**
+* Explicit source gaps: **116**
 * Coverage items: **780**; excluded: **176**
 
 ### Roots
@@ -19916,13 +19919,10 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `lem:6.1#expansion` [REVIEWED] — Expand (6.3) with the Taylor formula (5.6) at (R,-L) and take expectations
 * `lem:6.1#remainder` [REVIEWED] — The remainder is o(a^{2+eta}) in expectation (dominated convergence over atoms of nu)
 * `lem:6.11#step-one-plus-nu-glue` [REVIEWED] — Glue from the 1+nu Laplace expansion to the tail asymptotic (T_2, Karamata, monotone density twice)
-* `lem:6.3#cut-vertices` [REVIEWED] — Infinitely many cut vertices: X(k)<0 and Y(j)<0 for infinitely many k, j
 * `lem:6.3#mean-nonpositive` [REVIEWED] — E[X(1)-X(0)] <= 0 and E[Y(1)-Y(0)] <= 0 (law of large numbers with possibly infinite mean)
-* `lem:6.7#boundary-estimate` [REVIEWED] — (6.23): abs(V1(t)), abs(U2(t)) <= C1 (abs(eps)+abs(delta-bar))^eta on (-r0,r0)\{0}
 * `lem:8.1#finite-induction` [REVIEWED] — Lemma 8.1 for finite maps: almost surely for every n, any two directed paths in M^0_{0,n} with the same endpoints have the same length (inductive argument on n)
 * `lem:8.1#limit` [REVIEWED] — Passage to M^0_{-inf,inf}: sending b -> infinity then a -> -infinity (Remark 3.4); two directed paths use finitely many edges, each non-missing in M^0_{a,b} for |a|,b large
 * `lem:8.1#stationarity` [REVIEWED] — By stationarity of the increments of Z^0, M^0_{a,b} has the same law as M^0_{0,b-a}; hence almost surely any two directed paths in M^0_{a,b} with the same endpoints have the same length (all a < b)
-* `lem:8.2#completion` [REVIEWED] — The completed map M-bar_{0,n+1} (missing edges made non-missing) is a bipolar-oriented map with source s; there is a directed path from s to every vertex; it embeds as a submap/image in M^0_{-inf,inf}
 * `lem:8.2#recursion-reduction` [REVIEWED] — Reduction to the recursion (8.2): diam_L(M^0_{0,n+1}) = max{diam_L(M^0_{0,n}), max_{x in V(M^0_{0,n+1})} LDP(x,y)} with y the terminal vertex of lambda_{n+1}
 * `lem:A.6#sin-bound` [REVIEWED] — sin(kt) <= k sin(t) on (0,pi) for integers k>=1
 * `prop:2.3#nm-invariance` [REVIEWED] — m-n and T1 are independent of the choice of logarithms (n,m shift together)
@@ -19933,12 +19933,10 @@ Regenerated by `proof_depgraph.py`; do not hand-edit.
 * `prop:4.6#I-measurable` [REVIEWED] — On E^k_ij: I_{x0,y} in sigma(M_II,M_V); I_{y,x-1} and I_{z0,z1} in sigma(M_III,M_IV)
 * `prop:4.6#J-index` [REVIEWED] — On E^k_ij the exit index J of beta_0^V from M_{0,tau} equals i+1-k (y_J = y_{i+1-k})
 * `prop:4.6#geo-x0` [REVIEWED] — Leftmost infinite XDP geodesic from x_0 lies in M_II union M_V
-* `prop:4.6#geo-xm1` [REVIEWED] — Leftmost infinite XDP geodesic from x_{-1}=z_0 lies in M_III union M_IV
 * `prop:4.6#geo-z1` [REVIEWED] — Leftmost infinite XDP geodesic from z_1 lies in M_III union M_IV
 * `prop:4.6#laws-yz` [REVIEWED] — Conditional law of (I_{y,x-1}, I_{z0,z1}) given E^k_ij is that of (X(j+1)-X(0), Y(0)-Y(1)) for independent copies
 * `prop:4.6#route-x-entry-formula` [REVIEWED] — Route X entry formula: A = opt over s of [c_s + X'(j+1+s) - X'(j+1)] with c_s measurable with respect to the walk up to tau
 * `prop:4.6#route-x-law-of-A` [REVIEWED] — Route X law of A: Y(J) is a function of the hat-map and 1_E an event of the dual hat-map, so A given E has the law of Y(0) - Y(i+1-k)
-* `prop:5.6#U2-growth` [REVIEWED] — U2(z)=o(abs(z)^{-1}) on D^+ via Lemma A.7
 * `prop:6.2#bounded` [REVIEWED] — The ratio eps/delta-bar is bounded along sequences t_n -> 0
 * `prop:6.2#error-arg-modulus` [REVIEWED] — Error term (6.5), argument (6.6) and modulus (6.7) as t down to 0
 * `prop:6.2#limit-roots` [REVIEWED] — Subsequential limits of eps/delta-bar are roots of the quadratic

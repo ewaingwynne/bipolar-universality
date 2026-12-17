@@ -3,13 +3,13 @@
 Status: **ACCEPTED 2026-12-07.** The author answered Q1–Q3 (§11): §1.4 examples in scope as a final
 batch (R1), default exclusions (R2), PDF only (R3); recorded in `ERRATA.md`. Everything else is an
 orchestrator default under the approval policy of §10.
-Repository: private `https://github.com/ewaingwynne/bipolar-universality`, local `~/bipolar-universality`,
+Repository: `https://github.com/ewaingwynne/bipolar-universality`, local `~/bipolar-universality`,
 default branch `master`.
 
 ## 1. Goal and pinned sources
 
 Formalize every numbered definition and result of Borga–Gwynne–Wang, *Universality of directed
-distances in bipolar-oriented planar maps* (91 pp., PDF dated 7 Dec 2026), together with the displayed
+distances in bipolar-oriented planar maps* ([arXiv:2612.18916v1](https://arxiv.org/abs/2612.18916v1), 11 Dec 2026, 91 pp.), together with the displayed
 claims its proofs use and the [BG25] passages its §7 proofs invoke as "the same as [BG25, …]". The
 release must compile with **no `sorry`, no `admit`, no custom axioms**. `#print axioms` may show only
 `propext`, `Classical.choice` and `Quot.sound`. The only hypotheses allowed are the definitions of the
@@ -18,12 +18,13 @@ premises, and author rulings.
 
 | File (`source/`, hashes in `source/SHA256SUMS`) | Role |
 |---|---|
-| `universality.pdf` (`bafb6a39…b4a9`) | compiled paper. Result numbers follow it. |
-| `paper.txt` (`pdftotext -layout`, 5910 lines) | line locators `paper.txt:Lx-Ly`. It garbles formulas, so the PDF is authoritative. |
+| `universality.pdf` (`dd00286a…487f`) | Exact [arXiv v1 PDF](https://arxiv.org/pdf/2612.18916v1). Result numbers follow it. |
+| `paper.txt` (line-stable v1 transcript, 5910 LF breaks) | line locators `paper.txt:Lx-Ly`. It garbles formulas, so the PDF is authoritative. |
 | `busemann.pdf`, `busemann.txt` (`ea31970c…fb74`) | [BGW26a], the companion paper. Byte-identical to the source pinned in `~/bipolar-busemann`. |
 | `secondary/bg25-arxiv-2510.26123v2/` | [BG25] v2: PDF, transcript, TeX. §7 of our paper says "same as [BG25, §7]" for Cor 1.11–1.13 and Lemmas 7.4–7.8. Appendix B maps the [BG25] numbers to ours. |
 
-No TeX source of this paper was supplied (Q3).
+The PDF controls under R3. See the [v1 comparison](review/source-audit/arxiv-v1.md) for the source update.
+The milestone estimates below are historical. [RESULTS.md](RESULTS.md) gives the final coverage.
 
 ## 2. Inventory (`paper.txt` lines)
 
@@ -54,7 +55,7 @@ Tauberians where DLQG1 already proves them). About 54 must be proved here.
 - **Pins:** `leanprover/lean4:v4.36.0-rc2`, Mathlib `9d581dff` (tag `v4.36.0-rc2`). These are the pins of
   DLQG1 and of `bipolar-busemann`. This is a **Lean module project**: every file starts with `module`.
 - **Lake dependency `bipolarbusemann`**: `github.com/ewaingwynne/bipolar-busemann` @ `ca90e81` (the
-  commit after tag `verified-full-build`; private). It carries the author-approved, sealed and audited
+  commit after tag `verified-full-build`). It carries the author-approved, sealed and audited
   formalization of [BGW26a]: 35 theorem anchors and 269 frozen definitions. It also brings DLQG1 and
   Mathlib transitively, with identical pins. Locally, `.lake/packages/*` are hard-link copies (`cp -al`)
   of `~/bipolar-busemann`'s already built tree. Wiring was tested on 2026-12-07: importing
@@ -209,7 +210,7 @@ instance trap of Busemann F7), not text; commits with explicit paths.
   packet per later milestone, only if something needs a ruling. While a packet is pending, work
   continues on the independent frontier.
 - Never AUTO: externals, anything weaker than the literal source, scope changes.
-- Push to the private repo after each milestone commit. Never make it public without asking.
+- Push after each milestone commit. Keep the repository visibility unchanged.
 
 ## 11. Questions for the author (answered 2026-12-07: Q1 include at the end; Q2 defaults; Q3 PDF only)
 

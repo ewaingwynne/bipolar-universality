@@ -3,6 +3,19 @@
 Rulings (`R-n`) are author decisions. `AUTO-n` are orchestrator decisions under the approval policy
 (PLAN.md §10), vetoable retroactively. `E-n` are paper errata (confirmed by a source audit).
 
+## Status in [arXiv:2612.18916v1](https://arxiv.org/abs/2612.18916v1)
+
+The dated rulings and audit findings below record the **7 December draft**. Version 1 resolves
+E-1 (the initial edge in (8.2)), E-2 (the running infimum in the proof of Proposition 1.14)
+and E-3 (the reference in Table 1). E-4 remains a limitation of PDF text extraction.
+The [v1 comparison](review/source-audit/arxiv-v1.md) records the remaining readings of (8.1)
+and the conditional mark law on p. 78.
+
+- **AUTO-19 (2026-12-17, source update).** The authors’ arXiv v1 PDF now controls under R3.
+  As in AUTO-14, the manifest update is confined to the source metadata. The endpoint in Corollary
+  1.13 is explicit in v1 and agrees with R4 P2. The proofs retain AUTO-18. No change to any
+  approved declaration, proof, contract, approval record or ABI was needed.
+
 ## Rulings
 
 - **R0 (2026-12-07, author's launch instructions).** Formalize all results of the paper; Lean must
@@ -78,7 +91,7 @@ Rulings (`R-n`) are author decisions. `AUTO-n` are orchestrator decisions under 
   the literal reading. Cor 1.11 bullet 3 is quantified over every representative. Lemmas 7.4–7.8 are graph nodes,
   not anchors.
 
-## Errata candidates
+## Findings on the December 7 draft
 
 Confirmed by the M1 source audits (`review/source-audit/S1..S4.md`; T/P items are listed there and are applied
 silently in the formal statements; the items below change a displayed formula):

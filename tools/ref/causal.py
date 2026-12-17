@@ -10,13 +10,13 @@ edges (Def 3.1).  Checks, exhaustive over all step words of length <= N over a s
  C2  Lemma 8.1 also on the completed map Mbar (missing edges made non-missing, oriented as drawn): Mbar is
      bipolar (one source s, one sink) and has the same path-length property (proof of Lemma 8.2 uses this).
  C3  Lemma 8.2: diam_L = diam_S = 1 + D_n  (diam_S = sup over pairs with SDP < infinity, x=y allowed).
- C4  length of the upper-left boundary = L(n) - min_{[0,n]} L + 1   (the proof of Lemma 8.2 says "exactly L - min",
-     citing [BGW26a, Lemma 2.7(1)], which carries the +1); recursion (8.2) is false as printed (needs 1 + ...).
+ C4  arXiv:2612.18916v1, (8.2): the upper-left boundary has length 1 + L(n) - min_{[0,n]} L.
+     The 7 December draft omitted the 1. Keep that formula as a negative control.
  C5  proof structure of Lemma 8.2: M_{n+1} has exactly one more non-missing edge, terminal vertex y of lambda_{n+1}
      has no outgoing non-missing edge, max_x LDP(x,y) = |UL(M_{n+1})|, and s = initial vertex of UL is the source of Mbar.
  C6  necessity of gamma = 0: with a face of type (a,b), a != b, Lemma 8.1 fails (explicit witness).
  C7  Donsker step: E[sup_t (B_t - inf_{s<=1} B_s)] (range) vs E[max drawup] by Monte Carlo on random walks:
-     the functional printed in the proof of Prop 1.14 (inf over s in [0,1]) is the range, not the drawup.
+     v1 uses the running infimum over [0,t] in the proof of Prop 1.14. The draft used [0,1].
 
  C8  Corollary 1.13 proof (time reversal): the KMSW map of the reversed walk
      (R(n-.)-R(n), L(n-.)-L(n)) is, as a rooted planar map with missing-edge flags, M_{0,n} with all edge orientations reversed
@@ -87,11 +87,11 @@ def drawup(Ls):
 
 
 def check_walk(steps, strict81=True, verbose=False):
-    """Run all of C1-C5 for every prefix of `steps`.  Returns the first failing check name or None."""
+    """Run all of C1-C5 for every prefix of `steps`.  Return a pass flag per check, including the draft control."""
     M = p43.Light()
     Ls = [0]
     prev_ne = 1
-    res = {"C1": True, "C2": True, "C3": True, "C4": True, "C5": True, "(8.2)printed": True}
+    res = {"C1": True, "C2": True, "C3": True, "C4": True, "C5": True, "draft (8.2)": True}
     prev_diam = None
     for n in range(0, len(steps) + 1):
         if n > 0:
@@ -122,10 +122,12 @@ def check_walk(steps, strict81=True, verbose=False):
         ul = len(M.UL)
         if ul != Ls[-1] - min(Ls) + 1:
             res["C4"] = False
-        # printed (8.2): diam(n+1) = max(diam(n), L(n+1) - min L)  -- should FAIL as soon as the first step is (1,-1)
+        # Check the v1 recursion directly, then compare with the draft.
         if prev_diam is not None:
+            if dl != max(prev_diam, 1 + Ls[-1] - min(Ls)):
+                res["C4"] = False
             if dl != max(prev_diam, Ls[-1] - min(Ls)):
-                res["(8.2)printed"] = False
+                res["draft (8.2)"] = False
         # C5
         ne = len(E)
         if n > 0:
@@ -235,8 +237,8 @@ def check_reversal(steps):
 
 def selftest():
     r = exhaustive(6, A0)
-    assert all(r.values() if False else [r[k] for k in ("C1", "C2", "C3", "C4", "C5")]), r
-    assert r["(8.2)printed"] is False   # printed recursion (8.2) is off by one
+    assert all(r[k] for k in ("C1", "C2", "C3", "C4", "C5")), r
+    assert r["draft (8.2)"] is False   # the single east step already distinguishes the two versions
     w = c6_witness()
     assert w is not None
     print("C6 witness (Lemma 8.1 fails for a != b face):", w)
