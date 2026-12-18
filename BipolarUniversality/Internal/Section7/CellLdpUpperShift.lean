@@ -8,12 +8,8 @@ public import BipolarBusemann.Frozen.Infinite.shiftSeq
 public import BipolarBusemann.Frozen.Infinite.xk
 public import BipolarBusemann.Frozen.Busemann.BusemannAlong
 
-/-!
-# Time shift of the two-sided step sequence (packet S7-E)
+/-! # CellLdpUpperShift
 
-`shiftZ n ξ = ξ(· + n)` preserves `W.lawZ`, and `shiftSeq (shiftZ n ξ) 0 = shiftSeq ξ n`.  So the map
-`M_{n,∞}` of `ξ` is the map `M_{0,∞}` of `shiftZ n ξ`, which gives the stationarity `X_n = X ∘ shiftZ n`
-of the Busemann function.
 -/
 
 public section

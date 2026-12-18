@@ -7,16 +7,8 @@ public import BipolarUniversality.Internal.FuncEq.BCLeft
 public import BipolarUniversality.Internal.FuncEq.Locality
 public import BipolarUniversality.Internal.FuncEq.YHat
 
-/-!
-# First-step analysis, part 1: eventual increments along the east boundary (packet P7)
+/-! # FirstStepBus
 
-`EvInc X ζ a b c` says that the increment `XDP(a, w_T) - XDP(b, w_T)` along the east boundary of the
-half-plane map built from `ζ` is eventually the constant `c` (both distances finite), the `qbStepAlong`
-formulation of the Busemann increment.  This part collects the algebra of `EvInc` (sum, negation,
-uniqueness), its extraction from `IsBusemann` along an admissible sequence, its transport from
-`M_{m,∞}` to `M_{0,∞}` (`evInc_transport`, from `qbStepAlong_transport`), the good event `ZGood` for the
-`z`-family, and the computation of `X(1) - Y(1)` as an increment between `x_1` and `y_1`
-(`sub_eq_of_evInc`).
 -/
 
 @[expose] public section

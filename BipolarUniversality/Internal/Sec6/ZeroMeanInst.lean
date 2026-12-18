@@ -8,18 +8,8 @@ public import BipolarUniversality.Frozen.Anchors.prop_1_7_ii
 public import BipolarUniversality.Frozen.Anchors.prop_4_2_i
 public import BipolarUniversality.Frozen.Anchors.prop_4_2_ii
 
-/-!
-# Lemma 6.3 for the SDP Busemann functions, conditional on "infinitely often negative"
+/-! # Lemma 6.3 for the SDP Busemann functions, conditional on "infinitely often negative"
 
-Source: `paper.txt:L3622-L3672` (Lemma 6.3), PDF p. 57.
-
-`zero_means_of_infinitely_neg`: for measurable versions `X` (along `{x_k}`) and `Y` (along `{y_k}`) of the SDP
-Busemann functions, if almost surely `𝒳(k) < 0` for infinitely many `k ∈ ℕ` and `𝒴(k) < 0` for infinitely
-many `k ∈ ℕ`, then the increments `𝒳(1) - 𝒳(0)` and `𝒴(1) - 𝒴(0)` are integrable with mean zero.  The
-hypotheses are exactly the conclusions of the map-side argument of the paper (via [BGW26a, Proposition 3.3]).
-The increments are i.i.d. (sealed Props 1.7 (i), (ii), 4.2 (i), (ii)), `≥ -1` (Props 1.7 (iii), 4.2 (iii)),
-so `integrable_mean_nonpos_of_infinitely_neg` gives integrability and `E ≤ 0`; the functional equation
-(`rel61_of_weights`) with `zero_means_of_rel61` forces the mean to be `0`.
 -/
 
 @[expose] public section

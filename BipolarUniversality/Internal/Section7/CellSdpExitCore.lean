@@ -7,17 +7,8 @@ public import BipolarUniversality.Internal.Section7.CellLdpUpperLower
 public import BipolarUniversality.Internal.Section7.CellLdpUpperBdy
 public import BipolarBusemann.Internal.Section4.QBusLim
 
-/-!
-# The deterministic exit bound for the SDP upper bound of Corollary 1.13 (packet S7-G)
+/-! # CellSdpExitCore
 
-`sdpExit_core_of_dict_tail`: let `x = x_l` be a live lower-boundary vertex of the cell `M_{0,n}`.  Take a shortest path
-of `M_{0,∞}` from `x` to a far east merge vertex `w_j = x_{σ^R_0 + j}` (a common target of `M_{0,∞}` and
-`M_{n,∞}`), split it by `sdpExit_decomp` at its first exit `z` (tail of the first future arrow, on the upper
-boundary by Fact A) and its last exit `c` (the suffix after `c` is a path of `M_{n,∞}`).  The Busemann identities
-along `w_j` for `X` (at `l`, `σ^R_0`) and `X_n` (at `σ^R_n` and at the boundary vertex `x^n_m` of the last exit,
-given by the dictionary hypothesis `hDict`) and the locality identity at the seam give
-`SDP_{M_{0,n}}(x, z) ≤ X(l) - X_n(m) + X_n(σ^R_n) - X(σ^R_0) ≤ 4B`.  The naive confinement of the geodesic to the
-cell is false; the last exit argument replaces it.
 -/
 
 public section

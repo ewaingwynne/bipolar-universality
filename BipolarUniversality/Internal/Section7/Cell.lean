@@ -16,29 +16,8 @@ public import BipolarBusemann.Internal.KMSW.Stage
 public import BipolarBusemann.Internal.KMSW.GeoEast
 public import BipolarBusemann.Internal.Quadrant.Persist
 
-/-!
-# Boundary vertex lists of the cell `M_{0,n}` (packet S7-Z1)
+/-! # Cell
 
-For a reachable KMSW state `s` (in particular `s = stageN ζ n = stage ξ 0 n`) the four boundary chains
-`UL, UR, LR, LL` of Definition 2.2 form the boundary cycle `a_0 --UL--> t_1 --UR--> t_2` and
-`a_0 --LL--> b --LR--> t_2` (`KState.Geo.ex`).  The vertex lists of the two boundary paths are
-
-* `lowerBdyVtxList s` (`a_0`, the heads of `LL`, then the heads of `LR`; `ssV s` is its `LL` part),
-* `upperBdyVtxList s = a_0 :: (UL ++ UR) heads`,
-* `lrHeadVtxList s = LR heads`.
-
-API.
-
-* `mem_lowerBdyVtxList_iff`, `mem_upperBdyVtxList_iff`, `mem_lrHeadVtxList_iff`: membership is exactly
-  the frozen predicates `IsLowerBdyVtx`, `IsUpperBdyVtx`, `IsLRHeadVtx` (for `Good s`).
-* `length_lowerBdyVtxList`, `length_upperBdyVtxList`: `|LL| + |LR| + 1` and `|UL| + |UR| + 1`.
-* `IsLowerBdyVtx.lt_nv`, `IsUpperBdyVtx.lt_nv`, `IsLRHeadVtx.lt_nv`: boundary vertices are vertices of the
-  cell (`< s.nv`), so they promote to `StageVtx s`.
-* `root_tail_eq_zero`, `isLowerBdyVtx_root`: `x_0 = tail (edge 0)` is vertex `0` and lies on the lower boundary.
-* `not_hasInEdge_of_mem_ssV`, `not_hasOutEdge_of_mem_urV`: Lemma 2.7 (4).
-* `stageN_boundary_lengths`, `stageN_boundary_length_le`: Lemma 2.7 (1) in walk form and the bounds
-  `|LL| ≤ K₁`, `|LR| ≤ K₂ + 1`, `|UL| ≤ 2K₁ + 1`, `|UR| ≤ 2K₂` when `|L_j| ≤ K₁`, `|R_j| ≤ K₂` for `j ≤ n`
-  (the "`σ ≤ 2 max|Z| + 1`" bound).
 -/
 
 @[expose] public section

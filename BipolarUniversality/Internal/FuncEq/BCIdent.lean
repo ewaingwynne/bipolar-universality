@@ -6,16 +6,8 @@ module
 public import BipolarUniversality.Internal.FuncEq.EntryBusemann
 public import BipolarBusemann.Internal.Section4.Prop41LawMain
 
-/-!
-# Identification of `B` with the Busemann function of `M' = M_{τ,∞}` (packet P4, part 1)
+/-! # BCIdent
 
-* `ae_busGood_shift`: almost surely, simultaneously for all shifts `m`, the one-sided walk
-  `shiftSeq ξ m` has the Busemann function `busLim` on `K = ℤ`, along the admissible east boundary.
-* `eta_shift_eq`, `east_match`: the east boundary vertex `eastVtx (shiftSeq ξ 0) T` of `M_{0,∞}` and the
-  east boundary vertex `eastVtx (shiftSeq ξ a) (T + R(a))` of `M_{a,∞}` are the same plane vertex, for `T`
-  large (deterministic, from `R`-records).
-* `Bfun`, `ae_Bfun_eq`: on `E^k_{ij}`, `B = XDP(y_J, w) - XDP(x_{-1}, w)` (Busemann sense,
-  `busAlong` along the east boundary of `M_{0,∞}`) equals `X'(j+1)`, `X' = busLim X (shiftSeq ξ τ)`.
 -/
 
 @[expose] public section

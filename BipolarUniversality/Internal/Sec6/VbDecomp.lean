@@ -5,13 +5,8 @@ public import BipolarUniversality.Internal.Sec5.Thm19vaAssembly
 import BipolarUniversality.Frozen.Anchors.cor_4_8
 import BipolarUniversality.Internal.FuncEq.LawA
 
-/-!
-# Theorem 1.9 (vb): the decomposition over the events `E^k_{ij}` (SDP case)
+/-! # Theorem 1.9 (vb): the decomposition over the events `E^k_{ij}` (SDP case)
 
-`paper.txt:L4300-L4340`.  The SDP analogue of `Sec5.lawZ_eEvent_inter` (Corollary 4.8 with `xdp = sdp`),
-and the mixture formula `lawZ{X(0) - X(-1) ∈ B} = ∑ₜ w_t (lawZ ⊗ lawZ){-Y(a_t) + X(b_t) ∈ B}`
-(`lawZ_decomp_sdp`), in `ℝ≥0∞` form and as a push-forward identity (`map_decomp_sdp`).
-Plus a general mixture lemma `integrable_sum_smul` for integrals against `Measure.sum (wᵢ • μᵢ)`.
 -/
 
 @[expose] public section

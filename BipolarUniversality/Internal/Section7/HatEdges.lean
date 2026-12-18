@@ -8,22 +8,8 @@ public import BipolarUniversality.Internal.Section7.HatPairLaw
 public import BipolarUniversality.Internal.Section7.StepWalkTails
 public import BipolarUniversality.Internal.Params.Rho
 
-/-!
-# Section 7: Lemma 7.4, the edge count (7.12) of the hat cell
+/-! # Section 7: Lemma 7.4, the edge count (7.12) of the hat cell
 
-`paper.txt:L4880-4895`.  For `μ` with `IsQuadrantLaw W 0 μ` and `r ≥ 1`, `τ̂_r^R = hatTauR r ζ = k + 1` and the
-hat map `M̂(r) = stageN ζ k` has `k + 1` present edges (`presentCount_stageN`), so (7.12) is the two-sided
-tightness `∀ ε ∃ A ∀ r, μ(A⁻¹ r² ≤ τ̂_r^R ≤ A r²) ≥ 1 - ε`.
-
-Route.  The sealed conditioned FCLT `lemma_3_11` is transferred to closed events by the portmanteau theorem
-(`HatFcltPort`):
-
-* upper tail: `{τ̂_r > ⌊A r²⌋} ⊆ {R̂ stays > -r up to ⌊A r²⌋}` (`R̂` is skip-free downwards), a closed event of the
-  rescaled walk; the limit second coordinate is `ρ A_t + sqrt (1 - ρ²) B_t ≤ sqrt (1 - ρ²) B_t` (as `ρ < 0`), and
-  `P(B ≥ -c on [0, A]) ≤ C / sqrt A` by the reflection principle (`HatBrownianTail`);
-* lower tail: `{τ̂_r ≤ ⌊a r²⌋}` is contained in the closed event "`R̂` reaches `-r`" on `[0, a]`, whose limit
-  probability tends to `0` as `a → 0` by continuity of the limit at `0` (`HatBrownianSmall`);
-* the finitely many small `r` are handled by almost sure finiteness of `τ̂_r^R` (`exists_hit_of_good`).
 -/
 
 @[expose] public section

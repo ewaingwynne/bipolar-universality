@@ -5,18 +5,8 @@ module
 
 public import BipolarUniversality.Internal.FuncEq.BCIdent
 
-/-!
-# `A` in terms of the Busemann function `X'` of `M'` (packet P4, part 2)
+/-! # BCEntry
 
-`Afun X ξ J = XDP(x_0, w) - XDP(y_J, w)` (Busemann sense along the east boundary of `M_{0,∞}`).
-`ae_Afun_entry`: a.s., on `E^k_{ij}` (with `J = i + 1 - k`):
-
-* `A + B = X(0) - X(-1) = -busLim X ζ_0 (-1)` (telescoping);
-* with `ℓ = |UR(m_{τ-1})|` and `u s` the `s`-th entry of `entryVtx ζ_0 n = urV m_{τ-1}` (so `u_0 = y_J`
-  and `c_s = XDP_{M_{0,τ-1}}(x_0, u s)` is a function of the first `τ - 1` steps), eventually in the
-  east boundary index `T`: `XDP(y_J, w_T) = N`, `XDP(x_0, w_T) = p`, `p - N = A` and
-  `XDP(x_0, w_T) = opt_{s ≤ ℓ} [c_s + (N + X'(j+1+s) - X'(j+1))]`,
-  `N + X'(j+1+s) - X'(j+1) ≥ 0`, where `X' = busLim X (shiftSeq ξ τ)`.
 -/
 
 @[expose] public section

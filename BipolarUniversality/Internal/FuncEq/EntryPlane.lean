@@ -5,18 +5,8 @@ module
 
 public import BipolarUniversality.Internal.FuncEq.EntryIdent
 
-/-!
-# The entry formula for `XDP(x_0, w)` at plane level (packet P3, part 5)
+/-! # EntryPlane
 
-Almost surely, on `E^k_{ij}` (with `n = τ - 1`, `ζ = shiftSeq ξ 0`), let `ℓ = |UR(m_{τ-1})|` (finite)
-and `u_s = (urV m_{τ-1})[s]`, `0 ≤ s ≤ ℓ`.  Then
-
-* `u_s` is the vertex `x'_{j+1+s}` of `M_{τ,∞}` (`SamePlaneVtx`), every arrow of `M_{0,∞}` leaving a
-  vertex reachable from `u_s` has time `≥ τ` (`FutureOnlyFrom`), and every directed path from `x_0` to
-  a vertex of `M_{τ,∞}` enters it through some `u_s` (`half_dist_eq_entryOpt`);
-* for every vertex `w` of `M_{0,∞}` that is a vertex `w'` of `M_{τ,∞}`
-  `XDP_{M_{0,∞}}(x_0, w) = opt_{0 ≤ s ≤ ℓ} [ c_s + XDP_{M_{τ,∞}}(x'_{j+1+s}, w') ]`,
-  `c_s = XDP_{M_{0,τ-1}}(x_0, u_s)` (distance in `PastHP ζ n`, a function of the first `n` steps).
 -/
 
 @[expose] public section

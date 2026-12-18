@@ -10,12 +10,8 @@ public import BipolarBusemann.Frozen.Maps.IsMnLR
 public import Mathlib.Algebra.BigOperators.Finprod
 public import Mathlib.Basic.NNReal.Defs
 
-/-!
-# `weightRepJ`: the weight `∏_{(x,y) ∈ 𝒥 \ {(1,-1)}} (ω_{y+1,-x+1})^{f_{y+1,-x+1}(𝔪)}` of (3.5)
+/-! # `weightRepJ`: the weight `∏_{(x,y) ∈ 𝒥 \ {(1,-1)}} (ω_{y+1,-x+1})^{f_{y+1,-x+1}(𝔪)}` of (3.5)
 
-Lemma 3.5, (3.5), `paper.txt:L1540-1553`, PDF p. 26: the product runs over the face steps `(x, y) ∈ 𝒥 \ {(1,-1)}`
-(in the notation of the lemma, `x ≤ 0` the first coordinate of the step vector, face type `(y+1, -x+1)`); with the
-frozen `Step.face x y` (the step `(-x, y)`) the factor is `ω_{y+1, x+1} ^ f_{y+1, x+1}`.
 -/
 
 @[expose] public section

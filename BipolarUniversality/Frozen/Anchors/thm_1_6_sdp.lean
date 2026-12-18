@@ -1,7 +1,7 @@
 /-
 Universality of directed distances in bipolar-oriented planar maps: a Lean formalization.
 -/
--- FROZEN_ANCHOR_PREFIX_BEGIN
+
 module
 
 public import BipolarBusemann.Frozen.Walk.Weights_lawZ
@@ -26,15 +26,8 @@ public import BipolarUniversality.Frozen.Defs.instIsProbabilityMeasureLawZ
 public import Mathlib
 import BipolarUniversality.Internal.Anchors.thm_1_6_sdp
 
-/-!
-# Theorem 1.6, SDP case: scaling limit of the Busemann function
+/-! # Theorem 1.6, SDP case: scaling limit of the Busemann function
 
-`paper.txt:L406-424`, PDF p. 8 (Theorem 1.6, second bullet; proof `paper.txt:L516-523`, PDF p. 9).  As `k → ∞` the process `{k^{-2/d_S} 𝒳(⌊kt⌋)}_{t ∈ ℝ}` converges in law, in the local Skorokhod topology on `ℝ`, to a process `X : ℝ → ℝ` such that `X|[0,∞)` is a `d_S/2`-stable Lévy process with only upward jumps and `X(-·)|[0,∞)` is a `d_S/2`-stable Lévy process with skewness `-sk_S`, independent of `X|[0,∞)`; all stable processes are strictly stable.
-Conventions fixed by this statement (see `review/approvals/M2-surface-A.md`): "the local Skorokhod topology on ℝ" is the
-DLQG1 whole-line càdlàg space `WholeLineCadlag` with its local `J₁` metric; the limit process `X` is described by the laws
-`μR` of `X|[0,∞)` and `μL` of the right-continuous reversal `s ↦ X((-s)-)` of `X|(-∞,0]` (DLQG1 `wholeLineGlueZero`), which
-are independent (product measure); stable laws are specified by the characteristic exponent (`IsStrictStableLaw`), the
-scales are existentially quantified (the paper does not name them), `k → ∞` runs over real `k`.
 -/
 
 @[expose] public section
@@ -58,10 +51,7 @@ theorem thm_1_6_sdp (W : Weights) (X : (ℤ → Step) → ℤ → ℤ) (hX : Mea
         (fun (k : ℝ) (ξ : ℤ → Step) => busemannScalingPath (dS (gammaOf W)) (X ξ) k) atTop
         wholeLineGlueZero (fun _ => W.lawZ)
         ((μR : Measure CadlagLocalZero).prod (μL : Measure CadlagLocalZero)) :=
--- FROZEN_ANCHOR_PROOF_BEGIN
+
   by exact BipolarUniversality.Internal.thm_1_6_sdp W X hX hB
--- FROZEN_ANCHOR_PROOF_END
--- FROZEN_ANCHOR_SUFFIX_BEGIN
 
 end BipolarUniversality
--- FROZEN_ANCHOR_SUFFIX_END

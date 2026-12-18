@@ -7,15 +7,8 @@ public import BipolarBusemann.Frozen.Infinite.shiftSeq
 public import BipolarUniversality.Frozen.Defs.EEvent
 public import BipolarUniversality.Internal.FuncEq.WalkVisits
 
-/-!
-# Proposition 4.5 (proof): `P(E^k_{ij}) = ν(-i, j) / ν(1, -1)`
+/-! # Proposition 4.5 (proof): `P(E^k_{ij}) = ν(-i, j) / ν(1, -1)`
 
-`paper.txt:L1719-1722`.  Proof following `paper.txt:L1723-1840`, with Steps 4-5 replaced by the
-identity `ν(east) * ∑ₙ P(L_n = a, max_{j ≤ n} L_j ≤ a) = 1` of `WalkVisits.lean`:
-1. `EEvent k i j` is the preimage under `ξ ↦ shiftSeq ξ 0` of the disjoint union over `n` of
-   `{L_m ≥ 0 (m ≤ n), L_n = i - k, ζ n = face i j}` (`mem_EEvent_iff`);
-2. independence of `ζ n` from the first `n` steps (`lawN_inter_step`);
-3. time reversal (`lawN_Bset_eq_Cset`) and the skip-free upward crossing (`tsum_lawN_Cset_mul`).
 -/
 
 @[expose] public section

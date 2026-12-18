@@ -10,18 +10,8 @@ public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
 public import BipolarUniversality.Infrastructure.StableFCLT.CutoffGlue
 public import BipolarUniversality.Infrastructure.StableFCLT.Basic
 
-/-!
-# Half-line realization on the local carrier (packet F5)
+/-! # HalfLineRealization
 
-Source-independent limit-theory infrastructure for Theorem 1.6
-(design `review/plans/FCLT-design.md`, §3.2 F5; AUTO-14).
-
-* `cutoff_marginals_projective`: the cutoff marginals `L N` are projective (uniqueness of weak
-  limits);
-* `cutoff_marginal_step`: `L (n+1)` is carried by the `stepWindow`-consistent tuples (a closed set,
-  by `continuous_stepWindow`, hit by every tuple of a genuine path);
-* `halfLine_local_fclt` (F5): there is a law `ν` on `CadlagLocal` with `ν.map (finiteCutoffWindows N)
-  = L N` for all `N`, and `halfPath α ζ k` converges in distribution to `ν`.
 -/
 
 open MeasureTheory ProbabilityTheory Filter Set Topology

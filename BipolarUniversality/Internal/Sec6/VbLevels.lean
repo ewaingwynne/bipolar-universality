@@ -13,13 +13,8 @@ import BipolarUniversality.Frozen.Anchors.prop_1_7_ii
 import BipolarUniversality.Frozen.Anchors.prop_1_7_iii
 import BipolarUniversality.Internal.Sec5.Thm19vaLevels
 
-/-!
-# Theorem 1.9 (vb), levels: tails of the centered walks
+/-! # Theorem 1.9 (vb), levels: tails of the centered walks
 
-`paper.txt:L4232-L4300`.  Abstract statement `levels_centered`: if `S` is a process with `S 0 = 0` a.s. whose
-increments are i.i.d., centered, `≥ -1` a.s. and whose upper tail is `c k^{-α}`, `α ∈ (1, 2)`, then
-`S b` has upper tail constant `b c` (non-negative shift `Σ (D_r + 1)`, `Sec5.TailLim.sum`), and
-`P(S b > k)`, `P(S b < -k)` are both `≤ C b k^{-α}` (Lemma 6.12).
 -/
 
 @[expose] public section

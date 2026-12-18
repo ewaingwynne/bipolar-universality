@@ -5,14 +5,8 @@ public import BipolarUniversality.Internal.Section7.CellLdpUpperPlane
 public import BipolarUniversality.Internal.Section7.CellEmbed
 public import BipolarBusemann.Internal.Section4.QBusLim
 
-/-!
-# Core inequality for the upper bound of Corollary 1.12 (packet S7-E)
+/-! # CellLdpUpperCore
 
-For a path `p` of the cell `M_{0,n}` from `x` to `y`, concatenation with a path from the lower boundary vertex
-`x_l` to `x` and with a path from `y` to the right boundary vertex `x^n_k` of `M_{n,∞}` gives, via the
-Busemann identities (7.15)-(7.17) for `M_{0,∞}` and `M_{n,∞}` along a common target `w_j` and the locality
-`LDP_{M_{n,∞}}(x^n_{σ^R_n}, w) = LDP_{M_{0,∞}}(x_{σ^R_0}, w)`, the bound
-`|p| ≤ X(l) - X_n(k) + X_n(σ^R_n) - X(σ^R_0)` (`cellUp_core`).
 -/
 
 public section

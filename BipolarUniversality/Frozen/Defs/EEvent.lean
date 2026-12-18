@@ -5,11 +5,8 @@ module
 
 public import BipolarUniversality.Frozen.Defs.tauNeg
 
-/-!
-# `EEvent`: the events `E^k_{ij}`
+/-! # `EEvent`: the events `E^k_{ij}`
 
-(4.8), `paper.txt:L1714-1718`, PDF p. 29: for `i ≥ k ≥ 1` and `j ≥ 0`,
-`E^k_{ij} := {𝓛(τ) = -k and 𝒵(τ) - 𝒵(τ - 1) = (-i, j)}`.
 -/
 
 @[expose] public section

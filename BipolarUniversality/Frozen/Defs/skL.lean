@@ -5,10 +5,8 @@ module
 
 public import BipolarUniversality.Frozen.Defs.rhoOfGamma
 
-/-!
-# `skL`: the LDP skewness
+/-! # `skL`: the LDP skewness
 
-(1.13), `paper.txt:L406-410`, PDF p. 8: `sk_L(γ) = (1 + 2ρ) / (1 - 2ρ)` with `ρ = -cos(γ² π / 4)` from (1.10).
 -/
 
 @[expose] public section

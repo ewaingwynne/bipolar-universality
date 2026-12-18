@@ -5,11 +5,8 @@ module
 
 public import BipolarUniversality.Frozen.Defs.IsStrictStableLaw
 
-/-!
-# `IsSpectrallyPositiveStableLaw`: an `α`-stable Lévy process with only upward jumps
+/-! # `IsSpectrallyPositiveStableLaw`: an `α`-stable Lévy process with only upward jumps
 
-Theorem 1.6, SDP case, `paper.txt:L420-424`, PDF p. 8: "`X|[0,∞)` is a `d_S/2`-stable Lévy process with only upward
-jumps".  For `α ∈ (1, 2)` the strictly stable (centered) process with only upward jumps is the one with skewness `β = 1`.
 -/
 
 @[expose] public section

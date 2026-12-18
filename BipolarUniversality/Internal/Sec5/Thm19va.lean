@@ -7,15 +7,8 @@ public import BipolarUniversality.Internal.Sec5.Thm19vaAssembly
 import BipolarUniversality.Frozen.Anchors.prop_4_2_exists_y
 import BipolarUniversality.Frozen.Defs.instIsProbabilityMeasureLawZ
 
-/-!
-# Theorem 1.9 (va): proof
+/-! # Theorem 1.9 (va): proof
 
-`thm_1_9_va_proof` has the binders and the conclusion of the (still `DRAFT_SORRY`) anchor
-`BipolarUniversality.thm_1_9_va`.  Proof (`paper.txt:L3355-3536`, §5.4): Lemma 5.9 applied to the
-Laplace expansions of Proposition 2.1 gives (1.14) and (5.41) (`Thm19vaTails`); (5.42) and (5.46) give the
-tails of `S_a`, `T_b` (`Thm19vaLevels`); Corollary 4.8 and Proposition 4.5 reduce (1.15)-(1.16) to a
-dominated sum over the events `E^k_{ij}` (`Thm19vaAssembly`), whose first moments are computed in
-`Thm19vaMoments`.
 -/
 
 @[expose] public section

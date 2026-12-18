@@ -3,13 +3,8 @@ module
 public import Mathlib
 public import BipolarBusemann.Infrastructure.Walk.StrongMarkov
 
-/-!
-# Optional stopping at bounded stopping times for i.i.d. sequences (Sec7Base)
+/-! # Optional stopping at bounded stopping times for i.i.d. sequences (Sec7Base)
 
-For an i.i.d. sequence `ω : ℕ → α` with law `iidLaw ν` and a mean-zero integrable `f : α → ℝ`, the stopped
-sum `∑_{i < n ∧ T} f (ω i)` has expectation `0` for every coordinate stopping time `T`.  This is the optional
-stopping step in the proof of Lemma 7.1 (`paper.txt:L4682-4690`); it is the `α`-valued version of the
-`ℤ`-valued Wald identity of the dependency, proved here by the same independence argument.
 -/
 
 @[expose] public section

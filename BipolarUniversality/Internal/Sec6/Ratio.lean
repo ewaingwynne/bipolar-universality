@@ -3,16 +3,8 @@ module
 public import BipolarUniversality.Internal.Sec5.Lemma54
 public import BipolarUniversality.Infrastructure.Sec6Aux.ExplicitLog
 
-/-!
-# Proposition 6.2 / (6.12) for the SDP case, by reflection
+/-! # Proposition 6.2 / (6.12) for the SDP case, by reflection
 
-Source: `paper.txt:L3620-L3660` (Proposition 6.2) and L3790-L3800 ((6.12), (6.13)), PDF pp. 57, 60.
-
-With `refl q k = q (-k)` one has `lawChar (refl q) t = conj (lawChar q t)` for real `t`, so Lemma 6.1 for `(qG, qH)` is
-Lemma 5.1 for `(refl qG, refl qH)`.  The one-sided Lemma 5.4 (`lemma54_pos`, valid for arbitrary laws)
-then gives: there are `λ ∈ {λ₊, λ₋}` and `C₁ > 0` with, for small `t > 0`,
-`|arg ε(t) + arg δ(t) - arg λ| ≤ C₁ a(t)^η` and `|log (|ε|/|δ|) - log (σ_L/σ_R)| ≤ C₁ a(t)^η`,
-where `ε = lawDefect qG`, `δ = lawDefect qH` (here `δ(t) = 1 - H(t)`, the complex conjugate of the paper's `δ̄(t)`).
 -/
 
 @[expose] public section

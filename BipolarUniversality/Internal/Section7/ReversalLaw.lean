@@ -8,12 +8,8 @@ public import BipolarBusemann.Frozen.Walk.Weights_nuMass
 public import BipolarBusemann.Frozen.Walk.Weights_c
 public import BipolarBusemann.Frozen.Walk.instIsProbabilityMeasureNu
 
-/-!
-# Reversal, the law of the reversed walk (packet S7-R, part 6)
+/-! # ReversalLaw
 
-The reversed-and-swapped step sequence `revSeq n ζ j = (ζ (n - 1 - j)).swap` (for `j < n`) has,
-under `W.lawN`, the law `W.dual.lawN`: time reversal of an i.i.d. sequence together with the
-push-forward `nuDual` of the step distribution.
 -/
 
 @[expose] public section

@@ -1,7 +1,7 @@
 /-
 Universality of directed distances in bipolar-oriented planar maps: a Lean formalization.
 -/
--- FROZEN_ANCHOR_PREFIX_BEGIN
+
 module
 
 public import BipolarBusemann.Frozen.Walk.Weights_lawZ
@@ -25,10 +25,8 @@ public import BipolarUniversality.Frozen.Defs.laplacePsi
 public import BipolarUniversality.Frozen.Defs.laplacePhi
 import BipolarUniversality.Internal.Anchors.prop_2_3
 
-/-!
-# Proposition 2.3 (Laplace expansions for the SDP case)
+/-! # Proposition 2.3 (Laplace expansions for the SDP case)
 
-`paper.txt:L1120-1129`, PDF p. 19 (Proposition 2.3, (2.4)-(2.7)).  There is `c_s ∈ ℝ_{>0}` such that `Ψ(y) = 1 + c_s y^{d_S/2} + o(y^{d_S/2})` (2.6) and `Φ(y) = 1 + (σ_R/σ_L) c_s y^{d_S/2} + o(y^{d_S/2})` (2.7) as `y ↓ 0`, where `Ψ(y) = G(iy)`, `Φ(y) = H(iy)` are the Laplace transforms of the SDP increments `𝒳(1) - 𝒳(0)` and `𝒴(1) - 𝒴(0)`.  One anchor, the constant `c_s` is shared by (2.6) and (2.7).
 -/
 
 @[expose] public section
@@ -52,10 +50,7 @@ theorem prop_2_3 (W : Weights) (X : (ℤ → Step) → ℤ → ℤ) (hX : Measur
       ((fun y : ℝ => laplacePhi W XDPKind.sdp Y y -
           (1 + (((W.sigmaR / W.sigmaL) * cs * y ^ (dS (gammaOf W) / 2) : ℝ) : ℂ))) =o[𝓝[>] 0]
         fun y : ℝ => y ^ (dS (gammaOf W) / 2)) :=
--- FROZEN_ANCHOR_PROOF_BEGIN
+
   by exact BipolarUniversality.Internal.prop_2_3 W X hX hBX Y hY hBY
--- FROZEN_ANCHOR_PROOF_END
--- FROZEN_ANCHOR_SUFFIX_BEGIN
 
 end BipolarUniversality
--- FROZEN_ANCHOR_SUFFIX_END

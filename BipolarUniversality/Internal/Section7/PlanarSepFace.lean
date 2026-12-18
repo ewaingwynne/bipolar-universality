@@ -3,12 +3,8 @@ module
 public import Mathlib
 public import BipolarUniversality.Internal.Section7.PlanarSepStep
 
-/-!
-# Planar separation along the upper boundary: the face step (packet S7-P)
+/-! # PlanarSepFace
 
-`SepInv` is preserved by `KState.stepFace`.  The new boundary list replaces the consumed block of the old one
-by `y` fresh vertices (and, when the face reaches the source, prepends one fresh source), and the only new
-present edge is the new active edge, joining two consecutive vertices of the new list.
 -/
 
 @[expose] public section

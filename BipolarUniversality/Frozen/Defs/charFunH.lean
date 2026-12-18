@@ -8,13 +8,8 @@ public import BipolarBusemann.Frozen.Geodesic.XDPKind
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.Analysis.SpecialFunctions.Exp
 
-/-!
-# `charFunH`: the characteristic function `H` of the increment `𝒴(1) - 𝒴(0)`
+/-! # `charFunH`: the characteristic function `H` of the increment `𝒴(1) - 𝒴(0)`
 
-(2.1) and (2.4) (`paper.txt:L1066-1075`, `paper.txt:L1103-1112`, PDF p. 18) and (4.1), (4.2) (`paper.txt:L1585-1600`,
-PDF p. 27), and the display after Proposition 4.2 (PDF p. 28): `H(t) = E[e^{-it𝒴(1)}]` in the LDP case and
-`H(t) = E[e^{it𝒴(1)}]` in the SDP case, where `𝒴(1) = 𝒴(1) - 𝒴(0)` is the increment of the Busemann function `𝒴`
-along the leftmost directed path `β_0^V`.
 -/
 
 @[expose] public section

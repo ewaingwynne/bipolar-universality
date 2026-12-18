@@ -2,14 +2,8 @@ module
 
 public import BipolarUniversality.Internal.Sec5.Lemma54
 
-/-!
-# The auxiliary functions `T₁`, `T₂` of §5.3.1 and the boundary estimates (5.22)
+/-! # The auxiliary functions `T₁`, `T₂` of §5.3.1 and the boundary estimates (5.22)
 
-Source: `paper.txt:L2900-L2990`, PDF pp. 46-47 ((5.18)-(5.22), Lemma 5.4).
-
-`CoreHyp` is the package of hypotheses of the abstract §5 core: laws `qG, qH` on `ℤ≥1`
-(`G(t) = lawChar qG t`, `H(t) = lawChar qH t`), the Lemma 5.1 relation (5.5) and the Lemma 5.3 bound.
-It is shown to hold for the real objects in `Sec5/Prop21.lean` (`coreHyp_of_weights`).
 -/
 
 @[expose] public section

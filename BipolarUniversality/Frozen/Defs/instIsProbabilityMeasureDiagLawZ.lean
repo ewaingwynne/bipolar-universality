@@ -6,10 +6,8 @@ module
 public import Mathlib
 public import BipolarUniversality.Frozen.Defs.DiagWeights_lawZ
 
-/-!
-# `DiagWeights.lawZ` is a probability measure
+/-! # `DiagWeights.lawZ` is a probability measure
 
-`paper.txt:L896-899`, PDF p. 15.
 -/
 
 @[expose] public section

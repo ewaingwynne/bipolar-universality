@@ -9,14 +9,8 @@ public import BipolarBusemann.Internal.Section4.Prop18QMain
 public import BipolarBusemann.Internal.Section4.RecoverFinal
 public import BipolarBusemann.Internal.Section4.Prop41LawMain
 
-/-!
-# `Y(J)` as a function of `hatMap` (packet P6a)
+/-! # YHat
 
-* `Afun_eq_neg_busLimY`: for every `ξ` and `J`, `A = XDP(x_0, w) - XDP(y_J, w) = -Y(J)`, where `Y = busLimY`
-  is the Busemann function along the left boundary path `y_k` of `M_{0,∞}` (note `y_0 = x_0`).
-  Hence `A = -Y(J)` on `E^k_{ij}` with `J = i + 1 - k`, and `A` is (almost surely) a function of `Ẑ`.
-* `YG`, `measurable_YG`, `ae_busLimY_eq_YG_hatMap`: (L-A2) `Y(m)` is almost surely a measurable function of
-  `hatMap (shiftSeq ξ 0)` (via `Ẑ`, `ae_Y_eq_bdPhi`, `ae_phiHT_hatMap`).
 -/
 
 @[expose] public section

@@ -3,12 +3,8 @@ module
 public import BipolarUniversality.Internal.Section7.ReversalIso
 public import BipolarBusemann.Frozen.Geodesic.XDPKind_dist
 
-/-!
-# Reversal, directed distances in the arrow-reversed quiver (packet S7-R, part 5)
+/-! # ReversalDist
 
-If `φ : V ≃ W` reverses all arrows (`Hom x y ≃ Hom (φ y) (φ x)` for all `x y`), then directed paths
-`a → b` in `V` correspond to directed paths `φ b → φ a` in `W` with the same length, so `ldp`, `sdp` and
-`XDPKind.dist` satisfy `dist (φ b) (φ a) = dist a b`.  Consequently the same holds for a `RevIso`.
 -/
 
 @[expose] public section

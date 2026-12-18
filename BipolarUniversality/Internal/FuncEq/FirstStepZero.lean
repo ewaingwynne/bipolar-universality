@@ -6,12 +6,8 @@ module
 public import BipolarUniversality.Internal.FuncEq.FirstStepStage
 public import BipolarUniversality.Internal.FuncEq.Prop45
 
-/-!
-# First-step analysis, part 3: the cases with `X(1) - Y(1) = 0` (packet P7)
+/-! # FirstStepZero
 
-* `S_zero_face`: first step `face x y` with `x ≥ 1` (Case 3 of the paper): `x_1 = y_1`.
-* `S_zero_east`: first step `east` and the walk after the first step does not exit through `E^1_{ij}`
-  (the event `Ẽ^{<0}` of Case 1): `x_1 = y_1`.
 -/
 
 @[expose] public section

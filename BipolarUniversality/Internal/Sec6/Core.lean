@@ -3,15 +3,8 @@ module
 public import BipolarUniversality.Internal.Sec6.Boundary
 public import BipolarUniversality.Internal.Sec6.Engine
 
-/-!
-# The abstract SDP core: expansions of `ε(iy)` and `δ(iy)`
+/-! # The abstract SDP core: expansions of `ε(iy)` and `δ(iy)`
 
-Source: `paper.txt:L4125-L4170`, PDF pp. 65-66 ((6.26)-(6.31)).
-
-From the boundary bounds (`sdp_boundary`), the harmonic engine (`harmonic_engine`,
-`exists_tendsto_re_of_grad`) and the real-axis structure of `ε(iy)`, `δ(iy)` (real, nonpositive, nonzero) we get
-integers `n, m` and `c₁` with, for `α = (m - n) - arccos ρ / π`,
-`ε(iy) = -√(σ_L/σ_R) e^{c₁/2} y^α (1 + o(1))` and `δ(iy) = -√(σ_R/σ_L) e^{c₁/2} y^α (1 + o(1))`.
 -/
 
 @[expose] public section

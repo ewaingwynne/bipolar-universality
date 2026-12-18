@@ -2,13 +2,8 @@ module
 
 public import BipolarUniversality.Infrastructure.StableFCLT.Tail.Integrand
 
-/-!
-# Stable FCLT tail packet P2: the finite-window Abelian lemma
+/-! # AbelianMiddle
 
-A summation-by-parts identity for `C¹` test functions against a finite measure on a window
-`(A, B]`, and `abelian_middle`: if `P(Z > x) = C x^{-α} + o(x^{-α})` then
-`s^{-α} E[g_α(sZ); A/s < Z ≤ B/s] → C α ∫_A^B g_α(y) y^{-α-1} dy` as `s ↓ 0`
-(design `review/plans/fclt-design.md`, §3.4, packet P2, statement `(T1-mid)`).
 -/
 
 open MeasureTheory Filter Set

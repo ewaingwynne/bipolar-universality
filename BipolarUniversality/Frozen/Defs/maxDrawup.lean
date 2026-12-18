@@ -6,11 +6,8 @@ module
 public import Mathlib
 public import BipolarBusemann.Infrastructure.Brownian.Wiener
 
-/-!
-# `maxDrawup`: the maximal drawup functional on `[0,1]`
+/-! # `maxDrawup`: the maximal drawup functional on `[0,1]`
 
-(1.26), `paper.txt:L936-942`, PDF p. 15: `f ↦ sup_{t ∈ [0,1]} (f(t) - inf_{s ∈ [0,t]} f(s))` (erratum E-2: the proof of
-Proposition 1.14 must use this functional, which is what (1.26) states).
 -/
 
 @[expose] public section

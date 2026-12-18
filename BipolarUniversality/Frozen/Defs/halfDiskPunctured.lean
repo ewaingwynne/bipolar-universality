@@ -5,13 +5,8 @@ module
 
 public import Mathlib.Analysis.Complex.Basic
 
-/-!
-# `halfDiskPunctured`: the punctured closed half-disc `D⁺`
+/-! # `halfDiskPunctured`: the punctured closed half-disc `D⁺`
 
-Proposition 5.7, `paper.txt:L3004-L3010`, PDF p. 48: `D⁺ = {z ∈ closed upper half-plane : 0 < |z| < r₀}`.
-Same definition as `BipolarUniversality.Harmonic.halfDiskPunctured` of `Infrastructure/Harmonic/Prop57.lean`
-(a different full name; the infrastructure module cannot be imported by the frozen surface because it contains the
-proof of Proposition 5.7).
 -/
 
 @[expose] public section

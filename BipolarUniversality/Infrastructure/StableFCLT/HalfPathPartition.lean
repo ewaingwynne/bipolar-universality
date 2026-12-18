@@ -8,14 +8,8 @@ module
 
 public import BipolarUniversality.Infrastructure.StableFCLT.HalfPathFdd
 
-/-!
-# Partition characteristic function of the half-line limit (packet F5, pair)
+/-! # HalfPathPartition
 
-Source-independent limit-theory infrastructure for Theorem 1.6
-(design `review/plans/FCLT-design.md`, §3.2 F5; AUTO-14).  `partition_of_window`: if the window
-law has the partition characteristic function at all monotone times starting at `0`, then the
-half-line law `ν` has it at all monotone times `t` with `0 ≤ t 0` (prepend the time `0` with the
-coefficient `0`).
 -/
 
 open MeasureTheory ProbabilityTheory Filter Set Topology

@@ -4,18 +4,8 @@ public import Mathlib
 public import BipolarUniversality.Internal.Section7.CellSdpLowerDet
 public import BipolarUniversality.Internal.Section7.SdpRegular
 
-/-!
-# The SDP lower bound of Corollary 1.13, bullet 3 (packet S7-F, [BG25, Lemmas 7.5, 7.6])
+/-! # CellSdpLower
 
-`cellSdpLower`: for each `δ > 0` there is `C > 1` such that for all `n ≥ 1`, with probability at least
-`1 - δ/3` there are `x = x_0` (tail of the root edge) and a lower-right boundary head `y` of the cell `M_{0,n}`
-with `⌈C⁻¹ n^{1/d_S}⌉ ≤ SDP(x, y)`; this is the third conjunct of the event of the frozen `cor_1_13`,
-with failure probability `δ/3`.
-
-Route: the deterministic inequality `SDP_{M_{0,n}}(x_0, x_r) ≥ -X(r)` (`exists_sdp_pair_of_busemann`, valid
-when `η_{r-1} ≤ n`), the regularity of `0` for the SDP Busemann function (`sdpRegular`, S7-C2:
-`P(∃ r ≤ m, X(r) ≤ -a m^{2/d_S}) ≥ 1 - ε`), and the right boundary time `τ_m = η_m ≤ n` for
-`m = ⌊θ √n⌋` with probability `≥ 1 - δ/6` (`lawN_tauS_tail`).  Small `n` use the root edge.
 -/
 
 public section

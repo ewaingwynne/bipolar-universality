@@ -7,12 +7,8 @@ public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import BipolarBusemann.Frozen.Diffusive.Weights_rho
 
-/-!
-# `gammaOf`: the parameter `γ` of the weights
+/-! # `gammaOf`: the parameter `γ` of the weights
 
-(1.10), `paper.txt:L284-290`, PDF p. 6: "we also fix `γ ∈ (0, √2)` so that `ρ = -cos(γ² π / 4) ∈ (-1, 0)`".
-The number `γ` is the unique solution in `(0, √2)` of this equation; it is given by the inverse formula
-`γ = √((4/π) arccos(-ρ))`.
 -/
 
 @[expose] public section

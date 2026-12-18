@@ -5,13 +5,8 @@ public import BipolarUniversality.Infrastructure.StableFCLT.Basic
 import all DirectedDistances.Probability.SkorokhodJ1WholeLineLocal
 import Mathlib.Tactic.Positivity
 
-/-!
-# Local J1 estimates for the time dilation of a whole-line path (packet P10)
+/-! # Dilate
 
-New file (the UST project only treats integer scales; no counterpart).  If `g t = a^{-c} f (a t)`
-with `1 ≤ a ≤ 2`, then the local J1 distance between `g` and `f` is controlled by `a - 1`, by
-`1 - a^{-c}` and by a bound `M` of `f` on a fixed window (`dist_dilate_le`).  The explicit
-piecewise linear time change fixing both window endpoints is `dilProfile`.
 -/
 
 open MeasureTheory ProbabilityTheory Filter Set Topology

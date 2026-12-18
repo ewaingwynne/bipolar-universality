@@ -5,13 +5,8 @@ public import BipolarUniversality.Internal.Section7.HatTransfer
 public import BipolarUniversality.Internal.Section7.CellSdpLower
 public import BipolarUniversality.Internal.Section7.CellReach
 
-/-!
-# Section 7: Lemma 7.7, the SDP lower bound for the hat cell
+/-! # Section 7: Lemma 7.7, the SDP lower bound for the hat cell
 
-`paper.txt` ([BG25, Lemma 7.12]).  `hat_sdp_pair` is the deterministic core: the hat right boundary has exactly
-`r` edges, so for a hat left-right head `x_j` (`1 ≤ j ≤ r`) the hat cell is carried by the dictionary `DictB`
-into the half-plane, and `SDP_{M̂}(x̂_0, ŷ) ≥ -X(j)` (`sdp_busemann_le_length`).  `lemma_7_7` combines this with
-the regularity of `0` (`sdpRegular`) and the transfer `hat_lawZ_le`.
 -/
 
 @[expose] public section

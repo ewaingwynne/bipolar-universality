@@ -6,14 +6,8 @@ module
 public import Mathlib
 public import BipolarUniversality.Internal.Sec5.TailAlg
 
-/-!
-# Uniform tail bound for sums (5.46)
+/-! # Uniform tail bound for sums (5.46)
 
-`paper.txt:L3470-3499`, PDF pp. 55-56.  If `U₀, U₁, …` are a.s. non-negative with
-`P(U_r > t) ≤ K t^{-ν}` for all `t ≥ 1` (`0 < ν < 1`) then there is `C` with
-`P(∑_{r<a} U_r > k) ≤ C a k^{-ν}` for all `a` and `k ≥ 1` (`tail_sum_bound`).
-The proof is the union bound plus Markov's inequality on the truncated sums, using the truncated
-first moment bound `E[U 1{U ≤ k}] ≤ K' k^{1-ν}` (`integral_truncAt_le`).
 -/
 
 @[expose] public section

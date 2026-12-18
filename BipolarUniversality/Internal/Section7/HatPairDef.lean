@@ -8,19 +8,8 @@ public import BipolarBusemann.Frozen.Walk.ZwalkN
 public import BipolarBusemann.Frozen.KMSW.KReps
 public import BipolarUniversality.Frozen.Defs.MRightMarked
 
-/-!
-# Section 7: the hat pair `(M̂(r), ẑ(r))` of the quadrant walk (Lemma 7.4, statement objects)
+/-! # Section 7: the hat pair `(M̂(r), ẑ(r))` of the quadrant walk (Lemma 7.4, statement objects)
 
-`paper.txt:L4880-4895` (Lemma 7.4).  For the quadrant walk `ζ` with increments `ζ 0, ζ 1, …`:
-
-* `hatTauR r ζ = τ̂_r^R`, the first time `n` with `R̂(n) = -r`;
-* `M̂(r)` is the state `stageN ζ k` with `k + 1 = τ̂_r^R` (the KMSW image of `Ẑ|[0, τ̂ - 1]`, which has
-  `k` steps);
-* `ulVtx s i`, `0 ≤ i ≤ |UL|`, is the `i`-th vertex of the upper-left boundary of the state `s`
-  (counted from the source side), and `zHatIdx ζ s` the index of `ẑ`: the last vertex of the upper-left
-  boundary of `s` that also lies on the left boundary of the quadrant map built from `ζ`;
-* `HatPairIs r ζ p`: the marked class of `(M̂(r), ẑ(r))` is `p`; the mark is the distance of `ẑ` from the
-  sink along the left boundary, i.e. `|UL| - zHatIdx`.
 -/
 
 @[expose] public section

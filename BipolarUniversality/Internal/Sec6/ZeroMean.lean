@@ -2,16 +2,8 @@ module
 
 public import BipolarUniversality.Internal.Sec6.Ratio
 
-/-!
-# Lemma 6.3, second half: finite means force `a = b = 0`
+/-! # Lemma 6.3, second half: finite means force `a = b = 0`
 
-Source: `paper.txt:L3640-L3672` (Lemma 6.3, "We now show that `E[X] = 0` and `E[Y] = 0`"), PDF p. 57.
-
-For laws `qG`, `qH` on `ℤ` with finite first absolute moments satisfying the relation (6.4)
-(`Rel61`), both means vanish.  `tendsto_lawDefect_div` is the expansion `ε(t) = -i a t + o(t)`
-(`[Dur19, Theorem 3.3.18]`); `sdp_ratio_gen` is Proposition 6.2 for arbitrary laws (no mean assumption,
-cf. `sdp_ratio`); `zero_means_of_rel61` runs the case analysis of the paper (argument or modulus of
-`ε(t)/δ(t)` would contradict (6.5)).
 -/
 
 public section

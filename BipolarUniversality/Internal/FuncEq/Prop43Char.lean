@@ -10,17 +10,8 @@ public import BipolarBusemann.Frozen.Anchors.prop_1_8_i
 public import BipolarBusemann.Frozen.Anchors.prop_1_8_ii
 public import BipolarBusemann.Frozen.Anchors.prop_1_8_v
 
-/-!
-# Proposition 4.3, characteristic-function bookkeeping (packet P8)
+/-! # Prop43Char
 
-`cfZ μ f t = ∫ exp(i t f) dμ` for an integer-valued `f`; additivity under independence, invariance under
-`IdentDistrib`, and the power law for sums of i.i.d. integer variables.  For the canonical Busemann
-functions `Xcan`, `Ycan`, `Zcan` (`busLim`, `busLimY`, `busLimZ` of `shiftSeq ξ 0`, which a.s. satisfy
-the Busemann hypotheses) and `P(t) = E e^{itX(1)}`, `Q(t) = E e^{-itY(1)}`:
-
-* `cfZ_Xpow`: `E e^{itX(m)} = P(t)^m`; `cfZ_negYpow`: `E e^{-itY(m)} = Q(t)^m`;
-* `cfZ_X_negY`: `E e^{it(X(a) - Y(b))} = P(t)^a Q(t)^b` (`X(1)`, `Y(1)` independent: `prop_1_8_v`);
-* `cfZ_S`: `E e^{it(X(1) - Y(1))} = P(t) Q(t)` (eq. (4.15)).
 -/
 
 @[expose] public section

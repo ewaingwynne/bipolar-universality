@@ -6,16 +6,8 @@ module
 public import BipolarUniversality.Internal.FuncEq.WalkBlocks
 public import BipolarUniversality.Internal.FuncEq.Prop45
 
-/-!
-# `E^k_{ij}` is independent of `Ẑ` (packet P6b, walk level)
+/-! # ZhatBlock
 
-`Ẑ = p ++ [east] ++ Ẑ'`, where `(p, s)` is the first piece of the walk (`Adm`: a nonnegative word `p` followed by a
-jump `s` below `0`) and `Ẑ' = Ẑ(shiftN N^R_1 ·)` is independent of it (strong Markov at `N^R_1`, `lawN_block`).
-
-* `gamOp_zhatLaw`: the law of `Ẑ` is a fixed point of the first-piece operator `gamOp` of `WalkBlocks.lean`.
-* `sum_NNset_zero`: `∑_{p ∈ NN_0} ν(p) = 1/ν(east)` (from Prop 4.5, `lawN_EsetN`, and `exists_face_pos`).
-* `lawN_EsetN_inter`: `P(E^k_{ij} ∩ {Ẑ ∈ B}) = ν(face i j) · (T_{i-k} law(Ẑ))(B)`.
-* `lawN_EsetN_inter_zhat`: with `blockOp_eq_of_fixed` this gives `P(E^k_{ij} ∩ {Ẑ ∈ B}) = P(E^k_{ij}) P(Ẑ ∈ B)`.
 -/
 
 @[expose] public section

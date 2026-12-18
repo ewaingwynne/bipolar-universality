@@ -10,12 +10,8 @@ public import BipolarBusemann.Frozen.Maps.weight
 public import BipolarBusemann.Frozen.Maps.instMeasurableSpaceMnlr
 public import BipolarUniversality.Frozen.Defs.MRight
 
-/-!
-# `leftTiltedMass`: the unnormalized weight of (1.22)
+/-! # `leftTiltedMass`: the unnormalized weight of (1.22)
 
-(1.22), `paper.txt:L544-558`, PDF p. 10: `(ℓ(m) + 1) c^{s(m)} ∏_{a,b ≥ 1} (ω_{a,b})^{f_{a,b}(m)}`, where `s(m)` is the
-number of edges (`n` for `m ∈ M_{n,ℓ,r}`), `ℓ(m)` the left boundary length and `f_{a,b}(m)` the number of inner
-faces of type `(a,b)` (the frozen `weight`).
 -/
 
 @[expose] public section

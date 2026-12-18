@@ -6,17 +6,8 @@ module
 public import BipolarBusemann.Internal.LocalLimit.ExhaustOsc
 public import BipolarBusemann.Infrastructure.Walk.Fluct.Reversal
 
-/-!
-# Expected visits of `L` before an upward crossing (Proposition 4.5, Steps 2-4)
+/-! # Expected visits of `L` before an upward crossing (Proposition 4.5, Steps 2-4)
 
-For the `L`-coordinate of the one-sided walk under `W.lawN`, write `a ∈ ℕ` for a level and
-* `Bset a n = {L_m ≥ 0 for all m ≤ n, L_n = a}` (the walks of `W^k_i(n)` of `paper.txt:L1744`),
-* `Cset a n = {L_j ≤ a for all j ≤ n, L_n = a}` (their time-space reversals).
-
-Time reversal (`measurePreserving_revSeq`) gives `P(Bset a n) = P(Cset a n)`.  Since `L` is upward
-skip-free and a.s. unbounded above, the first time `L` exceeds `a` is `n + 1` for exactly one `n`
-with `ζ ∈ Cset a n` and `ζ n = east`, so `ν(east) * ∑ₙ P(Cset a n) = 1` (this replaces Steps 4-5 of
-the paper's proof and also gives finiteness of the sum).
 -/
 
 @[expose] public section

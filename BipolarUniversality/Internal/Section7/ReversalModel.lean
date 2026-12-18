@@ -4,11 +4,8 @@ public import Mathlib
 public import BipolarBusemann.Frozen.Walk.Step
 public import BipolarBusemann.Frozen.Walk.Step_swap
 
-/-!
-# Reversal, id-free model of the KMSW boundary process (packet S7-R, part 1)
+/-! # ReversalModel
 
-An id-free model `MS` of the KMSW boundary process with two vertex-name supplies, the orientation
-reversal `Rv`, back/front steps, relabelling equivalence `Sim`/`Equiv'`, and the invariants `Good`, `Names`.
 -/
 
 @[expose] public section
@@ -131,7 +128,7 @@ theorem Good.backEast {s : MS} (h : Good s) : Good (backEast s) := by
     refine ⟨by simp, by simp, ?_, ?_⟩
     · cases hUL : s.UL with
       | nil => exact absurd hUL h1
-      | cons a l => 
+      | cons a l =>
         cases hLR : s.LR with
         | nil => exact absurd hLR h2
         | cons b l' => simp_all

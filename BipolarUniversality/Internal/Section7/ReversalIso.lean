@@ -8,11 +8,8 @@ public import BipolarUniversality.Frozen.Defs.IsUpperBdyVtx
 public import BipolarUniversality.Frozen.Defs.HasOutEdge
 public import BipolarUniversality.Frozen.Defs.HasInEdge
 
-/-!
-# Reversal, the vertex, boundary and arrow correspondence (packet S7-R, part 4)
+/-! # ReversalIso
 
-`RevIso s s'` says that `s'` is the arrow-reversed copy of `s`. `revIso_runSteps` shows it for
-`s = runSteps l`, `s' = runSteps (revW l)`.
 -/
 
 @[expose] public section

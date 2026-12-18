@@ -5,16 +5,8 @@ module
 
 public import BipolarUniversality.Internal.FuncEq.BCEntry
 
-/-!
-# Prefix dependence of the entry data and the entry value `phiVal` (packets P5/P9, part 1)
+/-! # EntryPhi
 
-* `dist_past_congr`: distances in the past map `PastHP ζ n` depend only on the first `n` steps of `ζ`
-  (the arrows of `PastHP ζ n` are the `λ_j`, `j ≤ n`, with endpoints `endId ζ j _`).
-* `entryLen`, `entryC`, `entryLen_congr`, `entryC_congr`: `ℓ = |UR(m_n)|` and the past distances
-  `c_s = XDP_{PastHP ζ n}(x_0, u_s)` are functions of the first `n` steps.
-* `optRange_add_nat`, `phiVal`, `phiVal_eq`: the entry value
-  `A = opt_{s ≤ ℓ} [c_s + δ_s]` is a function `phiVal X ℓ c δ` of `(ℓ, c, δ|_{≤ ℓ})`, and every solution
-  `(N, p)` of `p = opt_{s ≤ ℓ} [c_s + (N + δ_s)]` (with `N + δ_s ≥ 0`) has `p - N = phiVal X ℓ c δ`.
 -/
 
 @[expose] public section

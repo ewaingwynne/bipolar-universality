@@ -3,15 +3,8 @@ module
 public import BipolarUniversality.Internal.Sec5.Core
 public import BipolarUniversality.Internal.Sec5.EpsAnalytic
 
-/-!
-# Propositions 5.5 and 5.6 (abstract form)
+/-! # Propositions 5.5 and 5.6 (abstract form)
 
-Source: `paper.txt:L3027-L3040` and `L3201-L3225`, PDF pp. 48, 51-52.
-
-With `S₁ = V₁ = Im T₁` and `S₂ = U₂ = Re T₂` (value `0` at the origin) the hypotheses (i)-(iv) of
-Proposition 5.7 are verified on `D⁺ = {0 ≤ Im z, 0 < |z| < r₀}`, and the providers `prop57_gradient`,
-`prop57_extension` give the gradient bound `‖∇V₁(iy)‖ ≤ C y^{η/2-1}` (Prop. 5.5) and
-`U₂(iy) → 0` (Prop. 5.6).
 -/
 
 public section

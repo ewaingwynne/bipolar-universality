@@ -19,15 +19,8 @@ public import BipolarUniversality.Internal.Section7.Cor112
 public import BipolarUniversality.Internal.Section7.Cor113Rev
 public import BipolarUniversality.Internal.Section7.CellSdpLower
 
-/-!
-# Corollary 1.13 (packet S7-G): assembly
+/-! # Cor113
 
-`cor_1_13_of_cellSdpUpper1` is the statement of the frozen `cor_1_13` (binders and conclusion verbatim),
-proved from the SDP upper bound for bullet 1 (for `W`, and for `W.dual` through the reversal
-`bullet2_of_bullet1_dual` for bullet 2) and the committed lower bound `cellSdpLower` for bullet 3, each with
-failure probability `δ/3`, a common constant `C = max C₁ C₂ C₃`, and a union bound; the three events are
-measurable because they depend on `ξ(1), …, ξ(n)` only.  The upper bound is a hypothesis `hup` of this
-conditional helper.
 -/
 
 public section

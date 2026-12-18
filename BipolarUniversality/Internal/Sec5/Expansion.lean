@@ -2,14 +2,8 @@ module
 
 public import BipolarUniversality.Internal.Sec5.Lemma58
 
-/-!
-# The expansions (5.39), (5.40) of `ε(iy)` and `δ(iy)` (abstract core of Proposition 2.1)
+/-! # The expansions (5.39), (5.40) of `ε(iy)` and `δ(iy)` (abstract core of Proposition 2.1)
 
-Source: `paper.txt:L3341-L3380`, PDF p. 53 (proof of Proposition 2.1).
-
-From `U₁(iy) → c₁` and `U₂(iy) → 0` one gets `ε(iy)² / y^{2θ/π} → e^{c₁} σ_L/σ_R` and
-`δ(iy)² / y^{2θ/π} → e^{c₁} σ_R/σ_L`; a negative `θ` would force `ε(iy) → ∞`, impossible as `|ε| ≤ 2`, so
-`λ = λ₊` and `θ/π = arccos ρ / π`.  `core_expansion` is the abstract core of Proposition 2.1.
 -/
 
 public section

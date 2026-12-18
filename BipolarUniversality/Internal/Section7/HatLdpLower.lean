@@ -4,20 +4,8 @@ public import Mathlib
 public import BipolarUniversality.Internal.Section7.HatLdpLowerQuad
 public import BipolarUniversality.Internal.Section7.HatLdpLowerProb
 
-/-!
-# Section 7: Lemma 7.6, the LDP lower bound for the hat cell
+/-! # Section 7: Lemma 7.6, the LDP lower bound for the hat cell
 
-`paper.txt:L4918-4935` ([BG25, Lemma 7.11] with the Radon–Nikodym modification).  `lemma_7_6`: for `μ` with
-`IsQuadrantLaw W 0 μ`, `∀ ε ∃ A > 1 ∀ r ≥ 1`, with `μ`-probability at least `1 - ε` there is `k` with
-`τ̂_r^R = k + 1` such that the hat cell `M̂^(r) = stageN ζ k` has a directed path from the root to the sink with
-at least `⌈A⁻¹ r^{2/d_L}⌉` edges.
-
-Route (see `HatLdpLowerProb.lean` for the probabilistic argument and `HatLdpLowerQuad.lean` for the
-deterministic core).  For `r ≥ r₀`: with `j₀ = ⌊(a/2) r²⌋` and `N = ⌊r²/C⌋`, outside three events of
-probability `≤ ε/4` each (`τ̂_r ≤ ⌊a r²⌋`; `L̂(j₀) ≤ c r`; `L̂(j₀) > c r` and the restarted walk `shiftN j₀ ζ` is
-not in `LongFromEv N ⌊θ√N⌋ ⌈C_ℓ⁻¹ N^{1/d_L}⌉`) the deterministic core `hat_ldp_lower_quad` gives
-`LDP(root, sink) ≥ ⌈C_ℓ⁻¹ N^{1/d_L}⌉ ≥ ⌈A⁻¹ r^{2/d_L}⌉`.  For `r < r₀` the constant `A ≥ r₀^{2/d_L}` makes the
-bound `≤ 1`, and the root and the sink are distinct and joined (`hat_root_sink_ldp_pos`).
 -/
 
 @[expose] public section

@@ -3,10 +3,8 @@ module
 public import Mathlib
 public import BipolarUniversality.Internal.Sec7Base.Def110Total
 
-/-!
-# Definition 1.10 is well defined (Sec7Base)
+/-! # Definition 1.10 is well defined (Sec7Base)
 
-`0 < C̃_r < ∞` (`paper.txt:L4667-4673`): finiteness from Lemma 7.1, positivity from `P(E) > 0`.
 -/
 
 @[expose] public section

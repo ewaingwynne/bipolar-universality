@@ -6,18 +6,8 @@ public import BipolarUniversality.Internal.Section7.HatSdpUpperStep1Det
 public import BipolarUniversality.Internal.Section7.HatSdpUpperStep1Cor
 public import BipolarUniversality.Internal.Thm16.Tails
 
-/-!
-# Section 7: Lemma 7.8, Step 1 (packet S7-L8a)
+/-! # HatSdpUpperStep1
 
-`paper.txt:L4946-4960` ([BG25, Lemma 7.13, Step 1]).  `hat_sdp_step1`: for `μ` with `IsQuadrantLaw W 0 μ` and every
-`ε > 0` there is `A > 1` such that for every `r ≥ 1`, with `μ`-probability at least `1 - ε` there is `k` with
-`τ̂_r^R = k + 1` and a vertex of the upper-left boundary of `M̂(r) = stageN ζ k` with index `b ≥ zHatIdx`, i.e. in `J_r`
-(between `ẑ(r)` and `x_r`), at SDP distance at most `⌊A r^{2/d_S}⌋` from the source `x̂_0` in `M̂(r)`.
-
-Route.  `μ` is the image of `W.lawZ` under `ξ ↦ Zhat (shiftSeq ξ 0)` (`hat_lawZ_le`).  On the event that
-`τ_r ≤ n₀ = ⌊A₀ r²⌋` (`lawN_tauS_tight_upper`) and the plain root has an SDP witness in `M_{0,n₀}` that is the tail of a
-future arrow (`cellSdpUpper1_tail`, the proof of Corollary 1.13 with the exit vertex remembered), the deterministic
-core `hat_step1_det` produces the vertex in `J_r`; `C n₀^{1/d_S} ≤ A r^{2/d_S}` with `A = C A₀^{1/d_S}`.
 -/
 
 @[expose] public section

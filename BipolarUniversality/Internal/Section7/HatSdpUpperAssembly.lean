@@ -6,14 +6,8 @@ public import BipolarUniversality.Internal.Section7.HatPairLaw
 public import BipolarUniversality.Frozen.Defs.dS
 public import BipolarUniversality.Frozen.Defs.gammaOf
 
-/-!
-# Section 7: Lemma 7.8, Step 2 and assembly (conditional on Step 1)
+/-! # Section 7: Lemma 7.8, Step 2 and assembly (conditional on Step 1)
 
-`paper.txt:L4946-5017`.  `lemma_7_8_of_step1`: assuming the statement of Step 1 (`hat_sdp_step1`, with
-`ε/2`), the Lemma 7.8 statement holds with `2A`.  The proof does not couple the hat cell with its reversal:
-the law (7.7) of the marked pair (`lemma_7_4_law`) is invariant, up to the mark law, under reversal +
-reflection (`tsum_bad_le`), and a class with some `a ≤ b` with `SrcOK b`, `SnkOK a` has source-sink
-distance `≤ 2N` (`sdp_le_of_srcOK_snkOK`, planarity).
 -/
 
 @[expose] public section

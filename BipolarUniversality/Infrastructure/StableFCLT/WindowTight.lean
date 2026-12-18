@@ -13,20 +13,8 @@ public import DirectedDistances.Probability.SkorokhodJ1WindowContinuityTimes
 public import DirectedDistances.Probability.SkorokhodJ1WindowCylinder
 public import DirectedDistances.Probability.SkorokhodJ1WindowBorel
 
-/-!
-# Stable FCLT packet P4: finite-dimensional convergence of the half-line windows
+/-! # WindowTight
 
-Generic-exponent limit-theory infrastructure for Theorem 1.6 (design `review/plans/fclt-design.md`,
-§3.4, packet P4).  For i.i.d. `ζ j` whose characteristic function satisfies the expansion
-`1 - κ_± |t|^α + o(|t|^α)` at `0` (`hexp`, supplied by `charFun_expansion_of_regularTails`), the
-half-line scaled windows `scaledPartialSumWindow ζ α n hT` on `[0, T]`:
-
-* `halfWindowLaw`: their laws as probability measures on the window carrier (tightness is
-  `halfWindow_isTight_of_regularTails`);
-* `halfWindow_fdd`: for monotone times `t 0 = 0 ≤ t 1 ≤ ⋯` the window laws evaluated at
-  `t 1, …, t m` converge to the cumulative sum of a vector with characteristic function
-  `θ ↦ ∏ i, exp (-(t (i+1) - t i) ψ(θ i))`, `ψ = levyExponent α Cp Cm`;
-* `halfWindow_tendsto_eval`: the same convergence at an arbitrary finite tuple of times.
 -/
 
 open MeasureTheory ProbabilityTheory Filter Asymptotics

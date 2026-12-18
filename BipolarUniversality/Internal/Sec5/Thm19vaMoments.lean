@@ -8,16 +8,8 @@ public import BipolarUniversality.Frozen.Defs.EEvent
 public import BipolarBusemann.Internal.Walk.StepLaw
 public import BipolarBusemann.Internal.Walk.Donsker
 
-/-!
-# The weights of the events `E^k_{ij}` and their moments
+/-! # The weights of the events `E^k_{ij}` and their moments
 
-`paper.txt:L3499-3520`, PDF p. 56 (Step 4 of the proof of (1.15)-(1.16)).  The events `E^k_{ij}`
-(`i ≥ k ≥ 1`, `j ≥ 0`) are indexed by `EIdx`, the sigma type of pairs `(i, j)` with `u < i` standing
-for `k = u + 1`.  With the weights `ν(-i,j)/ν(1,-1)` (`eWeight`), we prove in `ℝ≥0∞`:
-
-* `eWeight_tsum`: the weights sum to `1`, i.e. `ν(1,-1) = ∑ i ν(-i,j)` (zero mean of `L`);
-* `eWeight_tsum_a`: `2 ∑ w a = σ_L² / ν(1,-1)`, i.e. `E[A] = σ_L² / (2 ν(1,-1))`, `a = i + 1 - k`;
-* `eWeight_tsum_b`: `∑ w b = -ρ σ_L σ_R / ν(1,-1)`, i.e. `E[B] = -ρ σ_L σ_R / ν(1,-1)`, `b = j + 1`.
 -/
 
 @[expose] public section
@@ -48,8 +40,6 @@ theorem lintegral_nu_face (W : Weights) (f : Step → ℝ≥0∞) :
     ∫⁻ s, f s ∂W.nu = W.nuMass Step.east * f Step.east +
       ∑' p : ℕ × ℕ, W.nuMass (Step.face p.1 p.2) * f (Step.face p.1 p.2) := by
   rw [lintegral_nu_tsum, tsum_step, tsum_face (fun s => W.nuMass s * f s)]
-
-
 
 variable (W : Weights)
 
@@ -83,8 +73,6 @@ theorem tsum_face_mass_A :
   rw [← tsum_face_mass_fst W]
   rw [← tsum_add]
   exact tsum_congr fun p => by ring
-
-
 
 theorem integrable_LR_nu :
     Integrable (fun s : Step => ((Lstep s : ℤ) : ℝ) * ((Rstep s : ℤ) : ℝ)) W.nu := by
@@ -148,8 +136,6 @@ theorem tsum_face_mass_B :
   rw [← tsum_face_mass_fst W]
   rw [← tsum_add]
   exact tsum_congr fun p => by ring
-
-
 
 /-- Index set of the events `E^k_{ij}`: `⟨(i, j), u⟩` with `u < i` stands for `k = u + 1`. -/
 abbrev EIdx := Σ p : ℕ × ℕ, Fin p.1
@@ -234,8 +220,6 @@ theorem eWeight_tsum_a (W : Weights) :
       = W.nuMass (Step.face p.1 p.2) * (W.nuMass Step.east)⁻¹ *
         (2 * ((∑ u ∈ Finset.range p.1, (p.1 - u) : ℕ) : ℝ≥0∞)) := by ring
     _ = _ := by rw [h2]; ring
-
-
 
 theorem eWeight_tsum_b (W : Weights) :
     ∑' t : EIdx, eWeight W t * (t.b : ℝ≥0∞) =

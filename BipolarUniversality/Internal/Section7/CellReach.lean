@@ -7,29 +7,8 @@ public import BipolarBusemann.Internal.KMSW.FaceFields
 public import BipolarUniversality.Frozen.Defs.instQuiverStageVtx
 public import BipolarBusemann.Frozen.Geodesic.XDPKind_dist
 
-/-!
-# Reachability inside the cell `M_{0,n}` (packet S7-Z2, item 1)
+/-! # CellReach
 
-The literal statement "every vertex of the cell `M_{0,n}` is reachable from `x_0`" is false
-(`exists_vertex_not_reachable_from_root`: `stageN ζ 1` with `ζ 0 = Step.face 1 0`).  What the cell
-corollaries (Cors 1.12, 1.13, [BG25, Step 3 of Lemma 7.4]) need is proved here by induction over the KMSW
-steps (invariants `LowReach`, `UpReach`, preserved by `east` with `UR` empty / non-empty and by `face`):
-
-* `lowReach_stageN`: the tail of every present edge is reachable, along present edges, from a vertex of the
-  lower boundary (`IsLowerBdyVtx`);
-* `upReach_stageN`: from the head of every present edge a vertex of the upper boundary is reachable.
-
-Consequences in the quiver `StageVtx (stageN ζ n)` (all also for `stage ξ a n`):
-
-* `exists_lower_live_reachable`, `exists_upper_live_reachable`: every vertex carrying a present edge is
-  reachable from a *live* (outgoing edge) lower-boundary vertex and reaches a (incoming edge) upper-boundary
-  vertex;
-* `exists_upper_reachable_of_hasOut` (Cor 1.13 bullet 1) and `exists_lower_reachable_of_hasIn` (bullet 2):
-  the witnesses exist and their `XDPKind.sdp.dist` is a natural number;
-* `lr_head_reachable_root` (bullet 3): `x_0` reaches every `LR`-head along `LR`;
-* `reachable_to_isolated_iff`, `reachable_from_isolated_iff`: a vertex with no present edge is reachable
-  only from itself (so `XDPKind.ldp.dist = ⊥` and `XDPKind.sdp.dist = ⊤` for every other pair, see
-  `dist_ldp_eq_bot_iff`, `dist_sdp_eq_top_iff`).
 -/
 
 @[expose] public section

@@ -8,14 +8,8 @@ module
 public import BipolarUniversality.Infrastructure.StableFCLT.CharFunZero
 public import BipolarUniversality.Infrastructure.StableFCLT.LocalEval
 
-/-!
-# Stochastic continuity of the half-line limit (packet F5, pair)
+/-! # LocalContinuity
 
-Source-independent limit-theory infrastructure for Theorem 1.6
-(design `review/plans/FCLT-design.md`, §3.2 F5; AUTO-14).  `ae_continuousAt_of_increments`: if the
-increments `x b - x a` of a law on `CadlagLocal` have characteristic function
-`exp (-(b - a) ψ(u))` then almost every path is continuous at every fixed time (the left limit is
-the limit of `x a_k`, `a_k ↑ t`, and `x t - x a_k → 0` in law).
 -/
 
 open MeasureTheory ProbabilityTheory Filter Set Topology

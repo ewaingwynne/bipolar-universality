@@ -14,12 +14,8 @@ public import BipolarUniversality.Internal.Section7.CellLdpLower
 public import BipolarUniversality.Internal.Section7.CellLdpUpper
 public import BipolarBusemann.Internal.LocalLimit.MeasBall
 
-/-!
-# Corollary 1.12 (packet S7-E): assembly
+/-! # Cor112
 
-`cor_1_12_proof` is the statement of the frozen `cor_1_12` (binders and conclusion verbatim), proved from the
-lower bound `cellLdpLower` (`1 - δ/2`) and the upper bound `cellLdpUpper` (`1 - δ/2`) with a common constant
-`C = max C₁ C₂` and a union bound; the two events are measurable because they depend on `ξ(1), …, ξ(n)` only.
 -/
 
 public section

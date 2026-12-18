@@ -4,15 +4,8 @@ public import BipolarUniversality.Internal.Sec6.Ratio
 public import BipolarUniversality.Infrastructure.Sec6Aux.Winding
 public import BipolarUniversality.Internal.Sec5.Expansion
 
-/-!
-# Lemmas 6.5, 6.6, 6.7 and Remark 6.4: the boundary behaviour of `T₁`, `T₂`
+/-! # Lemmas 6.5, 6.6, 6.7 and Remark 6.4: the boundary behaviour of `T₁`, `T₂`
 
-Source: `paper.txt:L3790-L3960`, PDF pp. 59-64.
-
-`T1s qG qH κ k z = Lex qG z + Lex qH z - κ Log (-iz) - i k` and `T2s qG qH c z = Lex qG z - Lex qH z - c`
-are the functions (6.20), (6.21) with `κ = 2((m-n)π - θ)/π`, `k = (m+n)π`.
-`sdp_boundary`: for suitable integers `n, m` and `θ = arccos ρ`, on the real axis
-`|Im T₁(t)| ≤ C |t|^η` and `|Re T₂(t)| ≤ C |t|^η`.  Along the way `λ = λ₊` (Remark 6.4, from Lemma A.6).
 -/
 
 @[expose] public section

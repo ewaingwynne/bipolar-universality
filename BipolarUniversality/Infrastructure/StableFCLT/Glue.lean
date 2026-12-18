@@ -11,17 +11,8 @@ public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
 public import BipolarUniversality.Infrastructure.StableFCLT.Basic
 public import DirectedDistances.Probability.ProductLawConvergence
 
-/-!
-# Independent halves and gluing (packet F7b)
+/-! # Glue
 
-Source-independent limit-theory infrastructure for Theorem 1.6
-(design `review/plans/FCLT-design.md`, §3.3; AUTO-14).
-
-* `tendstoInDistribution_glue`: independent half-line paths converging to `μ` and `ν` glue to a
-  whole-line path converging to the glue of `μ ⊗ ν`;
-* `indepFun_halfPathZero_halves`: the half paths of `ξ(· + 1)` and `-ξ(-(· + 1))` are
-  independent when `ξ` is an independent family;
-* hypotheses of both halves from those of the two-sided theorem.
 -/
 
 open MeasureTheory ProbabilityTheory Filter Asymptotics Set Topology

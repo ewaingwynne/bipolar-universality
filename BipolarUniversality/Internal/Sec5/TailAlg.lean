@@ -5,17 +5,8 @@ module
 
 public import Mathlib
 
-/-!
-# Power-law tails of sums and differences of independent variables
+/-! # Power-law tails of sums and differences of independent variables
 
-Abstract probability for Step 2 and Step 3 of the proof of (1.15)-(1.16) (`paper.txt:L3395-3463`,
-PDF pp. 54-55).  For a random variable `U` we say `Tail μ U ν c` when
-`k^ν P(U > k) → c` as `k → ∞` (equivalently `P(U > k) = c k^{-ν} + o(k^{-ν})`,
-`tailAsymp_iff`).  We prove:
-
-* `tail_add`: for independent a.s. non-negative `U`, `V`, tail constants add (`(5.42)`, pair form);
-* `tail_sum`: the same for a finite i.i.d.-type family (`(5.42)`);
-* `tail_sub`: if `V ≥ 0` is independent of `U`, then `U - V` has the tail constant of `U` (`(5.45)`).
 -/
 
 @[expose] public section

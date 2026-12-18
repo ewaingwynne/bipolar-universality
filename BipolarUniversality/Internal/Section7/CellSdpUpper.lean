@@ -14,18 +14,8 @@ public import BipolarBusemann.Internal.Section4.Thm16East
 public import BipolarBusemann.Internal.LocalLimit.ExhaustOsc
 public import BipolarUniversality.Internal.FuncEq.Locality
 
-/-!
-# The SDP upper bound of Corollary 1.13, bullet 1, conditional on the boundary dictionary (packet S7-G)
+/-! # CellSdpUpper
 
-`cellSdpUpper1_tail_of_dict`: if almost surely every cell vertex that is the tail of a future arrow is, in the plane,
-a boundary vertex `x^n_m`, `-|UL| ≤ m ≤ 1 + |UR|`, of `M_{n,∞}` (the dictionary `hdict`), then for each `δ > 0`
-there is `C > 1` such that for all `n ≥ 1`, with probability at least `1 - δ/3`, every lower-boundary vertex of
-`M_{0,n}` with an outgoing edge has an upper-boundary vertex at SDP-distance at most `⌊C n^{1/d_S}⌋`.
-
-Route ([BG25, Lemma 7.8], with the corrected last-exit argument): the boundary lengths are at most
-`2 max_{j ≤ n} |Z_j| + 1` (Doob); the Busemann functions `X` and `X_n = X ∘ shiftZ n` are bounded by
-`A k^{2/d_S}` on `[-k, k]`, `k = 2⌊a √n⌋ + 1` (`busemannSup_sdp`); on that event `sdpExit_core_of_dict_tail` bounds the
-distance by `4 A k^{2/d_S}`.  Four failure events of probability `δ/12` each.
 -/
 
 public section

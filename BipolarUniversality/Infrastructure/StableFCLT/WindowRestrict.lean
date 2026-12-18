@@ -7,19 +7,8 @@ public import DirectedDistances.Probability.SkorokhodJ1LocalLawCriterionFinal
 public import DirectedDistances.Probability.SkorokhodJ1WindowCylinder
 public import DirectedDistances.Probability.SkorokhodJ1WindowDEvalInterior
 
-/-!
-# Restriction of finite-window paths to a shorter window
+/-! # Restriction of finite-window paths to a shorter window
 
-Source-independent limit-theory infrastructure for Theorem 1.6
-(design `review/plans/FCLT-design.md`, §3.2 F4; AUTO-14).  A re-proof, in this project, of the
-generic content of the restriction `J1WindowD T → J1WindowD S` (`S < T`) of Billingsley, Thm 16.2:
-
-* `restrictWindow`: restriction of a path on `[0, T]` to `[0, S]`;
-* `measurable_restrictWindow`: it is Borel measurable;
-* `exists_repairedTimeChange`: a time change of `[0, T]` that is `δ`-close to the identity is
-  repaired near `S` into a time change of `[0, S]` (the point `S` is sent to `S`);
-* `continuousAt_restrictWindow`: the restriction is continuous at every path that is continuous at
-  the right endpoint `S`.
 -/
 
 open Filter Set Topology MeasureTheory

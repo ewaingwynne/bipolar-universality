@@ -7,15 +7,8 @@ public import BipolarBusemann.Frozen.Infinite.instQuiverVtx
 public import BipolarUniversality.Internal.Sec8.Grading
 public import BipolarUniversality.Internal.Sec8.AeDiag
 
-/-!
-# Lemma 8.1 (all directed paths between two vertices have the same length)
+/-! # Lemma 8.1 (all directed paths between two vertices have the same length)
 
-`paper.txt:L5034-5037`. Proof route: instead of the paper's induction on the finite maps `M⁰_{0,n}`
-followed by stationarity and `a → -∞`, `b → ∞`, we grade the whole-plane map directly (the finite
-induction is carried out once and for all on the KMSW state machine in `Height.lean`/`Run.lean`, for
-the stages `m_{a,a+N}` appearing in the gluing relation of `Vtx`): for diagonal steps the height
-`[(j, σ)] ↦ L(j) + σ` is well defined on `Vtx ξ` and increases by one along every edge, and almost
-surely every step of `Z⁰` is diagonal.
 -/
 
 @[expose] public section

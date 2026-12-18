@@ -6,10 +6,8 @@ module
 public import Mathlib
 public import BipolarUniversality.Frozen.Defs.MRight
 
-/-!
-# The discrete measurable structure on `M_r`
+/-! # The discrete measurable structure on `M_r`
 
-Definition 1.10, `paper.txt:L540-560`, PDF p. 10 (the law (1.22) is a law on the countable set `M_r`).
 -/
 
 @[expose] public section

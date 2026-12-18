@@ -6,11 +6,8 @@ module
 public import Mathlib
 public import BipolarUniversality.Frozen.Defs.DiagWeights
 
-/-!
-# `DiagWeights.c`
+/-! # `DiagWeights.c`
 
-(1.25), `paper.txt:L886-894`, PDF p. 15: `c = (1 + ∑_{h ≥ 1} ω⁰_{h,h})⁻¹` (the sum over all `a, b` equals the diagonal
-sum since `Ω⁰` is diagonal).
 -/
 
 @[expose] public section

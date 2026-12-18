@@ -9,17 +9,8 @@ public import BipolarBusemann.Internal.Section4.Prop18YCore
 public import BipolarBusemann.Internal.Section4.Thm16East
 public import BipolarBusemann.Internal.Section4.CommonCutBead
 
-/-!
-# Lemma 6.3, map side: the SDP Busemann functions are negative infinitely often
+/-! # Lemma 6.3, map side: the SDP Busemann functions are negative infinitely often
 
-Source: `paper.txt:L3624-L3638` (Lemma 6.3, first paragraph of the proof), PDF p. 57; [BGW26a, Proposition 3.3].
-
-Let `ζ̂ = Zhat (shiftSeq ξ 0)` be the quadrant walk of `M̂_{0,∞}`.  Its cut vertices `c_i = qbCutVtx ζ̂ i`
-(`i ≥ 1`) lie on both boundaries, so `c_i = x_j` for some `j ≥ 1` (`cut_is_east`) and `c_i = y_k` for some `k`
-(the leftmost path `β_0` is an infinite simple path, hence leaves the finite bead of `c_i`, and every path
-leaving the bead visits `c_i`: `Y_neg_infinite`).  By `eventually_diff_const` (additivity of the SDP distance
-at the cut vertex), a Busemann function takes the value `-XDP(x_0, c_i) ≤ -1` there (`cut_value`).  Hence
-almost surely `𝒳(k) < 0` and `𝒴(k) < 0` for infinitely many `k` (`ae_X_neg`, `ae_Y_neg`).
 -/
 
 public section

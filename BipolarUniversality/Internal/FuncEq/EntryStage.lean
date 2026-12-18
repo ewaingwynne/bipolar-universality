@@ -8,19 +8,8 @@ public import BipolarBusemann.Internal.Section4.Lemma43Vertex
 public import BipolarBusemann.Internal.Section4.Lemma413Stack
 public import BipolarBusemann.Internal.Quadrant.Persist
 
-/-!
-# Entry vertices of the future region: stage-level facts (packet P3, part 1)
+/-! # EntryStage
 
-Everything here is about the one-sided KMSW stages `m_t = stageN ζ t` of `M_{0,∞}`, hence about vertex
-ids of `HalfPlane ζ`, and uses only the list-level invariants `KState.Inv` (no plane geometry).
-Let `n = τ - 1` be the index of the data of `E^k_{ij}` (`hk hki hpos hLn hz` as in `StageTau.lean`).
-
-* `inV_back_stage`: a vertex of stage `m` that is the tail of an upper-left edge or in `urV` of a later
-  stage was already of this kind at stage `m`.
-* `entry_vertex`: a vertex id of `m_{τ-1}` (id `< nv m_{τ-1}`) that is an endpoint of an edge `λ_b` with
-  `b ≥ τ` lies in `urV m_{τ-1}` (the old upper-right path `u_0 = y_J, u_1, …, u_ℓ`; `ℓ = |UR(m_{τ-1})|`
-  is finite).
-* `not_past_out_of_urV`: no past edge `λ_a`, `a ≤ n`, starts at a vertex of `urV m_n`.
 -/
 
 @[expose] public section

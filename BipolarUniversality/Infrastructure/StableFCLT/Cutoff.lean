@@ -5,23 +5,8 @@ module
 
 public import BipolarUniversality.Infrastructure.StableFCLT.WindowRestrict
 
-/-!
-# Billingsley cutoff calculus on finite windows and the local carrier (packet F4)
+/-! # Cutoff
 
-Source-independent limit-theory infrastructure for Theorem 1.6
-(design `review/plans/FCLT-design.md`, §3.2 F4; AUTO-14).  In-project re-proofs of the generic
-statements that DLQG1 keeps inside its heavy `Recursive` modules:
-
-* `cutoffWindowD n`: multiplication of a window path by the Billingsley cutoff `localCutoff n`;
-  `continuous_cutoffWindowD`;
-* `cutoffFactor N`: the first `N + 1` cutoff windows of a path on a window `[0, T]`,
-  `N + 1 < T`, as an element of `LocalCutoffTuple N`; its measurability
-  (`measurable_cutoffFactor`) and continuity at paths that are continuous at the integer times
-  `1, …, N + 1` (`continuousAt_cutoffFactor`);
-* `localWindow`, `cutoffFactor_localWindow`: restricting a local path to `[0, T]` and then taking
-  the cutoff factor is `finiteCutoffWindows N`;
-* `measurable_of_measurable_finiteCutoffWindows`: measurability into `CadlagLocal` from
-  measurability of every cutoff tuple.
 -/
 
 open Filter Set Topology MeasureTheory

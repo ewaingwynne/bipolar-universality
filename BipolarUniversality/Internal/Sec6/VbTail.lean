@@ -7,17 +7,8 @@ public import BipolarUniversality.Internal.Sec6.VbTailAux
 public import BipolarUniversality.Internal.Sec5.Thm19vaMoments
 import BipolarUniversality.Frozen.Anchors.prop_4_2_exists_y
 
-/-!
-# Theorem 1.9 (vb): proof of (1.18)-(1.20)
+/-! # Theorem 1.9 (vb): proof of (1.18)-(1.20)
 
-`paper.txt:L4300-L4540`.  (1.18) is `tails_118`.  For (1.19)-(1.20) Corollary 4.8 and Proposition 4.5 give
-the mixture `P(X(0) - X(-1) ∈ B) = ∑ₜ w_t P(-Y(a_t) + X'(b_t) ∈ B)` (`lawZ_real_decomp_sdp`).  By
-`levels_X_sdp`, `levels_Y_sdp` the walks `X(b)`, `Y(a)` have upper tail constants `b c_S`,
-`a (σ_R/σ_L) c_S` and the two-sided Lemma 6.12 bound `C b k^{-α}`.  The upper tail of `-Y(a) + X'(b)` is
-`b c_S` (`Sec5.prod_diff_tail_swap` after the non-negative shifts `Y(a) + a`, `X(b) + a`), its lower tail
-`a (σ_R/σ_L) c_S` (`Sec5.prod_diff_tail`), and both are bounded by `C (a + b) k^{-α}`
-(`tail_bound_add`), so `tendsto_tsum_weighted_tail2` and the first moments `E a`, `E b`
-(`Sec5.eWeight_real_tsum_a`, `_b`) give the constants of (1.21).
 -/
 
 @[expose] public section

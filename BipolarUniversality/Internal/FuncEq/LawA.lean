@@ -6,15 +6,8 @@ module
 public import BipolarUniversality.Internal.FuncEq.ZhatBlock
 public import BipolarUniversality.Internal.FuncEq.YHat
 
-/-!
-# The law of `A` given `E^k_{ij}` (design step 7, packet P6b)
+/-! # LawA
 
-Route: `A = -Y(J)` identically (`Afun_eq_neg_busLimY`), `Y = bdPhi (Ẑ)` almost surely (`ae_Y_eq_bdPhi`), and
-`E^k_{ij}` is independent of `Ẑ` at the walk level (`lawN_EsetN_inter_zhat`), so that
-
-`P(E^k_{ij} ∩ {A ∈ S}) = P(E^k_{ij}) · P(-Y(i+1-k) ∈ S)` (`lawZ_EEvent_inter_Afun`),
-
-and the conditional law of `A` given `E^k_{ij}` is the law of `-Y(i+1-k)` (`cond_Afun_eq`).
 -/
 
 @[expose] public section

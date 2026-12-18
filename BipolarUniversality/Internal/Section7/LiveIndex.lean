@@ -5,37 +5,8 @@ public import BipolarUniversality.Internal.Section7.Cell
 public import BipolarBusemann.Internal.Section4.Lemma43Final
 public import BipolarBusemann.Internal.Section4.HalfPlaneEdge
 
-/-!
-# The live-vertex index and the merge identities (7.14), (7.27) (packet S7-Z2, item 2)
+/-! # LiveIndex
 
-The paper's `σ_0^{L,R}`, `σ_n^{L,R}` count boundary vertices; here the indexed vertices `x_k` skip the dead
-vertices of the lower-left missing chain (P5 of the source audit), so every count is a *live* count and every
-identity is stated through `xk`, `tauK`, [BGW26a, Lemma 4.3] (`Tk`, `eta` are the left/right ladder times).
-
-Definitions (`ζ : ℕ → Step`, the cell is `M_{0,n} = stageN ζ n`, `ζ' = stepShift ζ n` is the walk seen
-from time `n`, so `M_{n,∞}` is built from `ζ'`):
-
-* `sigmaL0 ζ n = #{k ≥ 0 : τ_{-k} ≤ n}` (`lt_sigmaL0_iff`, `lt_sigmaL0_iff_xk`: `k < σ^L_0` iff `x_{-k}` is a
-  vertex of the cell);
-* `sigmaR0 ζ n = |LR|` (`sigmaR0_eq_ncard`: `= #{k ≥ 0 : τ_k ≤ n}`), `sigmaRn ζ n = 1 + |UR|`;
-* `sigmaLn ζ n = #{j ≥ 0 : H'_j < |UL|}`, the number of live vertices of `M_{n,∞}` on the part of its left
-  boundary shared with `UL` of the cell (`lt_sigmaLn_iff`).
-
-Convention: `x_0 = λ_0^-`, `x_1 = λ_0^+`; `σ^L_0` counts `x_0, …, x_{-(σ-1)} = a_0` (so `σ^L_0 ≤ |LL| + 1`)
-and `σ^L_n` counts `x^n_0, …, x^n_{-(σ-1)} = a_0` (so `σ^L_n ≤ |UL|`); the first index beyond the cell is
-`-σ^L_0` resp. `-σ^L_n`, hence `k ≥ 0` in the identities below as in [BG25, (7.14)].  The right side
-indexes `x_1, …, x_{|LR|}`; the first shared vertex is `x_{σ^R_0} = x^n_{σ^R_n}` (`k = 0`).
-
-Main results.
-
-* `left_merge_time`, `right_merge_time` (deterministic, `L`, resp. `R`, unbounded below): for all `k ≥ 0`
-  `T_{σ^L_0 + k}(ζ) = n + T_{σ^L_n + k}(ζ')` and `τ_{σ^R_0 + k}(ζ) = n + τ_{σ^R_n + k}(ζ')`.
-* `planeVtx_left_merge`, `planeVtx_right_merge` and their almost sure versions
-  `ae_planeVtx_left_merge`, `ae_planeVtx_right_merge`: the vertices `x_{-(σ^L_0+k)}`, `x^n_{-(σ^L_n+k)}`
-  (resp. `x_{σ^R_0+k}`, `x^n_{σ^R_n+k}`) exist and have the same image in the whole-plane map `M_{-∞,∞}`
-  (`planeVtxOf`); this is (7.14) and its SDP twin (7.27).
-* `sigma_le_of_bound`: `σ^L_0 ≤ K₁+1`, `σ^L_n ≤ 2K₁+1`, `σ^R_0 ≤ K₂+1`, `σ^R_n ≤ 2K₂+1` whenever
-  `|L_j| ≤ K₁`, `|R_j| ≤ K₂` for `j ≤ n` (the bound `2 max |Z| + 1`).
 -/
 
 @[expose] public section

@@ -19,14 +19,8 @@ public import BipolarUniversality.Infrastructure.StableFCLT.LevyConstant.Exponen
 public import BipolarUniversality.Internal.Thm16.Reduction
 public import BipolarUniversality.Internal.Thm16.Tails
 
-/-!
-# Theorem 1.6 (SDP) from Theorem 1.9 (vb) (packet P8, conditional helper)
+/-! # Sdp
 
-`thm_1_6_sdp_of_thm_1_9` has exactly the statement of the frozen anchor `thm_1_6_sdp`, with the
-extra hypotheses the (verbatim) conclusions of the frozen anchors `thm_1_9_vb` and
-`thm_1_9_vb_centered`; at seal time they are discharged by `thm_1_9_vb W X hX hB` and
-`thm_1_9_vb_centered W X hX hB`.  `thm_1_6_sdp_of_tails` is the same with the tails (1.18)-(1.20)
-and the centering for a given `c_S > 0`.
 -/
 
 public section

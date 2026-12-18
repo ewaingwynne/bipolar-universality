@@ -12,20 +12,8 @@ public import BipolarUniversality.Infrastructure.StableFCLT.CharFunZero
 import Mathlib.MeasureTheory.Measure.LevyProkhorovMetric
 import Mathlib.Topology.Algebra.Module.Cardinality
 
-/-!
-# Stable FCLT packet P4: the window limit
+/-! # WindowLimit
 
-Generic-exponent limit-theory infrastructure for Theorem 1.6 (design `review/plans/fclt-design.md`,
-§3.4, packet P4).  Builds on `WindowTight`.
-
-* `WindowFdd α Cp Cm ν S`: the finite-dimensional structure of the half-line window limit at the
-  times of `S` (the vector `(x(t 1), …, x(t m))` is the cumulative sum of a vector with
-  characteristic function `∏ i, exp (-(t (i+1) - t i) ψ(θ i))`, `ψ = levyExponent α Cp Cm`).
-* `halfWindow_limit_exists`, `halfWindow_limit`: compactness from tightness; the limit `ν` has
-  `WindowFdd` at a co-countable set, then at **all** times, vanishes at `0`, and has no fixed
-  discontinuity at any `t < T` (`WindowFdd.mem_continuityTimes`, stochastic continuity from the
-  fdd formula and the càdlàg paths, via `ae_eq_zero_of_tendsto_charFun`).
-* `WindowFdd.integral_partition`: the partition characteristic function of the window limit.
 -/
 
 open MeasureTheory ProbabilityTheory Filter Asymptotics
@@ -116,7 +104,7 @@ theorem halfWindow_limit_exists (P : Measure Ω) [IsProbabilityMeasure P]
   have h1 := tendsto_map_windowEvalVec W ν hW (fun i : Fin m => t (i.val + 1))
     (fun i hi => hcontS _ (htS i) hi)
   have := tendsto_nhds_unique h1 hL
-  rw [← ProbabilityMeasure.toMeasure_map] 
+  rw [← ProbabilityMeasure.toMeasure_map]
   exact congrArg (fun p : ProbabilityMeasure (Fin m → ℝ) => (p : Measure (Fin m → ℝ))) this
 
 theorem cumulativeSum_apply' {m : ℕ} (z : EuclideanSpace ℝ (Fin m)) (i : Fin m) :

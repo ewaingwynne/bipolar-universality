@@ -6,10 +6,8 @@ module
 public import Mathlib
 public import BipolarUniversality.Frozen.Defs.leftTiltedMass
 
-/-!
-# `leftTiltedTotal`: the normalizing constant `C̃_r` of (1.22)
+/-! # `leftTiltedTotal`: the normalizing constant `C̃_r` of (1.22)
 
-`paper.txt:L556-564`, PDF p. 10: `C̃_r` is the total unnormalized mass.
 -/
 
 @[expose] public section

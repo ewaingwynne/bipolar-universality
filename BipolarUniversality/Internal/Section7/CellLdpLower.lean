@@ -10,17 +10,8 @@ public import BipolarBusemann.Internal.Section4.Thm16East
 public import BipolarBusemann.Internal.Section4.ZhatLawMain
 public import BipolarBusemann.Internal.LocalLimit.ExhaustOsc
 
-/-!
-# The lower bound of Corollary 1.12 (packet S7-D, [BG25, Lemma 7.2])
+/-! # CellLdpLower
 
-`cellLdpLower`: for each `δ ∈ (0,1)` there is `C > 1` such that for all `n ≥ 1`,
-`P(∃ x y ∈ M_{0,n}, ⌈C⁻¹ n^{1/d_L}⌉ ≤ LDP(x, y)) ≥ 1 - δ/2`; this is the left conjunct of the event of the
-frozen `cor_1_12`, with failure probability `δ/2`.
-
-Route: `long_path_det` (deterministic, `M_{0,τ_{-k}}` contains a path of length `X(-k+1) - X(-k)`); the
-increments `X(-k+1) - X(-k)` are i.i.d. with lower tail `≥ c₁ x^{-d_L/2}` (`CellLdpLowerTail`), so with
-`m = ⌊θ √n⌋` of them one is at least `C⁻¹ n^{1/d_L}` with probability `≥ 1 - δ/4`; the ladder time
-`τ_{-m} ≤ n` with probability `≥ 1 - δ/4` (`lawN_ladderTime_tail`).
 -/
 
 public section

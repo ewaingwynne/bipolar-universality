@@ -6,11 +6,8 @@ module
 public import Mathlib
 public import BipolarUniversality.Frozen.Defs.DiagWeights_nu
 
-/-!
-# `ν⁰` is a probability measure
+/-! # `ν⁰` is a probability measure
 
-(1.25), `paper.txt:L886-894`, PDF p. 15: total mass `c (1 + ∑ ω⁰) = 1`; `∑ ω⁰ < ∞` follows from (1.3) since
-`a^{2+η} + b^{2+η} ≥ 2`. Proof copied from the frozen `BipolarBusemann.instIsProbabilityMeasureNu`.
 -/
 
 @[expose] public section

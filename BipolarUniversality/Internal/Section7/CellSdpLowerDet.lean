@@ -4,17 +4,8 @@ public import Mathlib
 public import BipolarUniversality.Internal.Section7.CellLdpLower
 public import BipolarUniversality.Internal.Section7.BdyTimes
 
-/-!
-# The deterministic SDP lower bound of Corollary 1.13, bullet 3 (packet S7-F, [BG25, Lemma 7.5])
+/-! # CellSdpLowerDet
 
-For a Busemann function `X` of `M_{0,∞}` for SDP along `{x_k}` with an admissible sequence, and every path
-`x_0 → x_r` in the half-plane map `M_{0,∞}`:  `-X(r) ≤ length`  (the triangle inequality against the
-Busemann differences, [BG25, Lemma 7.5]).  Since the cell `M_{0,n}` embeds in `M_{0,∞}`, this gives
-`SDP_{M_{0,n}}(x_0, x_r) ≥ -X(r)` for every `x_r` that is a head of a lower-right boundary edge of the cell
-(i.e. `η_{r-1} ≤ n`).
-
-* `sdp_busemann_le_length`: the half-plane inequality `-X(r) ≤ p.length` for a path `p : u 0 ⟶* u r`.
-* `exists_sdp_pair_of_busemann`: the cell statement.
 -/
 
 public section

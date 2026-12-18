@@ -4,10 +4,8 @@ public import Mathlib
 public import BipolarUniversality.Internal.Sec7Base.Def72Total
 public import BipolarUniversality.Internal.Sec7Base.Def110WellDefined
 
-/-!
-# Definition 7.2 is well defined (Sec7Base)
+/-! # Definition 7.2 is well defined (Sec7Base)
 
-`0 < C_r < ∞` (`paper.txt:L4752-4764`), by comparison with Definition 1.10 via `U(ℓ) ≤ ℓ + 1`.
 -/
 
 @[expose] public section

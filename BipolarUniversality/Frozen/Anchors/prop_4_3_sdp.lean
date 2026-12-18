@@ -1,7 +1,7 @@
 /-
 Universality of directed distances in bipolar-oriented planar maps: a Lean formalization.
 -/
--- FROZEN_ANCHOR_PREFIX_BEGIN
+
 module
 
 public import BipolarBusemann.Frozen.Walk.Weights_lawZ
@@ -21,11 +21,8 @@ public import BipolarUniversality.Frozen.Defs.EEvent
 public import Mathlib
 import BipolarUniversality.Internal.Anchors.prop_4_3_sdp
 
-/-!
-# Proposition 4.3 (functional equation, SDP case)
+/-! # Proposition 4.3 (functional equation, SDP case)
 
-`paper.txt:L1677-1696`, PDF pp. 28-29 (Proposition 4.3, (4.6); the PDF carries the complex-conjugate bar on `H`, which the transcript `paper.txt` drops, ERRATA E-4).  Recall `ν` from (1.6).  There exists `r > 0` such that for `t ∈ (-r, r)`: `∑_{(i,j) ∈ 𝓘} ν(i,j) G(t)^j \overline{H}(t)^{-i} = 1` (4.6), where `G, H` are the SDP characteristic functions (4.2) of the increments `𝒳(1) - 𝒳(0)`, `𝒴(1) - 𝒴(0)`.
-Same conventions and same added (strengthening) conjuncts as `prop_4_3_ldp`.
 -/
 
 @[expose] public section
@@ -50,10 +47,7 @@ theorem prop_4_3_sdp (W : Weights) (X : (ℤ → Step) → ℤ → ℤ) (hX : Me
       ∑' st : Step, ((W.nuMass st).toReal : ℂ) *
         (charFunG W XDPKind.sdp X (t : ℂ)) ^ st.vec.2 *
           (starRingEnd ℂ (charFunH W XDPKind.sdp Y (t : ℂ))) ^ (-st.vec.1) = 1 :=
--- FROZEN_ANCHOR_PROOF_BEGIN
+
   by exact BipolarUniversality.Internal.prop_4_3_sdp W X hX hBX Y hY hBY
--- FROZEN_ANCHOR_PROOF_END
--- FROZEN_ANCHOR_SUFFIX_BEGIN
 
 end BipolarUniversality
--- FROZEN_ANCHOR_SUFFIX_END

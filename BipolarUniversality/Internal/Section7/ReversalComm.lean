@@ -2,11 +2,8 @@ module
 
 public import BipolarUniversality.Internal.Section7.ReversalModel
 
-/-!
-# Reversal, commutation of back and front steps and the main model theorem (packet S7-R, part 2)
+/-! # ReversalComm
 
-Back steps commute with front steps up to renaming, and `backRun initMS (revW w)` is equivalent to
-`Rv (backRun initMS w)`.
 -/
 
 @[expose] public section

@@ -2,18 +2,8 @@ module
 
 public import Mathlib
 
-/-!
-# Planar separation on a boundary list: the abstract combinatorics (packet S7-P)
+/-! # PlanarSepAbs
 
-A graph is a symmetric relation `R` on `ℕ`, and a *boundary list* `L : List ℕ` lists some of its vertices in
-the order in which they occur along the boundary of a disc containing the graph.  A pair of disjoint
-`R`-connected sets `K1, K2` *crosses* along `L` (`Cross L K1 K2`) if some chord of `K2` (two vertices of `K2` on
-the boundary) separates two vertices of `K1` on the boundary; `Sep R L` says that this never happens
-(the discrete Jordan property: two interlacing chords of the boundary are joined by intersecting paths).
-
-The file proves that `Sep` is preserved by the three moves that generate the KMSW construction:
-inserting isolated vertices into the boundary list and forgetting a segment of it
-(`sep_transfer`), and adding one edge between two consecutive boundary vertices (`sep_addEdge`).
 -/
 
 @[expose] public section

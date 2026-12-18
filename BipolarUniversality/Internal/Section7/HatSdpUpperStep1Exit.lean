@@ -3,15 +3,8 @@ module
 public import Mathlib
 public import BipolarUniversality.Internal.Section7.CellSdpExitPath
 
-/-!
-# Exit decomposition between two stages (Lemma 7.8, Step 1, packet S7-L8a)
+/-! # HatSdpUpperStep1Exit
 
-A directed path of the stage `n` of the walk `ζ` that starts in the stage `k ≤ n` either stays in the stage `k`
-(its endpoint is a vertex of the stage `k` and the path is a stage-`k` path of the same length), or there is a first
-arrow `λ_i` with `i > k`; the tail of that arrow is a vertex `z` of the stage `k`, reached by a stage-`k` path
-of length at most that of the prefix, and `z` is the tail of a future arrow (`SdpFutureTail ζ k z.1`).
-`stage_exit_tail` specialises to paths ending at the tail of a future arrow of the stage `n`: in every case there
-is a stage-`k` path to a tail of a future arrow of the stage `k`.
 -/
 
 public section

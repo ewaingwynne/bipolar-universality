@@ -6,16 +6,8 @@ module
 public import BipolarUniversality.Internal.FuncEq.EntryPlane
 public import BipolarBusemann.Internal.Section4.Thm16Main
 
-/-!
-# Busemann form of the entry formula (packet P3, part 6)
+/-! # EntryBusemann
 
-If `U` is a Busemann function (`IsBusemann X K h0 (xkVtx ζ') U`) of the east boundary family
-`x'_k = xkVtx ζ' k` of `M' = M_{τ,∞}` (`ζ' = shiftSeq ξ τ`) whose index set `K` contains
-`j + 1, …, j + 1 + ℓ`, then for every admissible sequence `w'` (and the corresponding vertices `w` of
-`M_{0,∞}`), eventually in `m`: `XDP(y_J, w_m) = N ∈ ℕ` and
-`XDP(x_0, w_m) = opt_{s ≤ ℓ} [ c_s + (N + U(j+1+s) - U(j+1)) ]`, i.e. in Busemann form
-`A = XDP(x_0, w) - XDP(y_J, w) = opt_s [ c_s + U(j+1+s) - U(j+1) ]` (with `c_s = ⊥` or `⊤` terms
-for the unreachable `u_s`, which drop out of the max / min).
 -/
 
 @[expose] public section

@@ -16,14 +16,8 @@ public import BipolarBusemann.Internal.Walk.Donsker
 public import BipolarBusemann.Internal.Walk.StepBasic
 public import BipolarBusemann.Frozen.Geodesic.XDPKind
 
-/-!
-# Theorem 1.6: tail and parameter bookkeeping (packet P7)
+/-! # Tails
 
-* `zero_tail_isLittleO`: a tail that is almost surely empty is `0 * x^(-α) + o(x^(-α))`;
-  with the sign facts of Proposition 1.7 (iii) this gives the vanishing tails (`C = 0`).
-* `rho_eq_rhoOfGamma`, `gammaOf_mem`, `alpha_L_mem`, `alpha_S_mem`: `γ ∈ (0, √2)`, `ρ = ρ(γ)` and
-  the exponent ranges.
-* `nu_east_pos`, `sigmaL_pos'`, `sigmaR_pos'`: the positivity of the constants.
 -/
 
 public section

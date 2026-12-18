@@ -9,17 +9,8 @@ public import BipolarUniversality.Internal.Params.Rho
 public import BipolarUniversality.Internal.Params.Gamma
 public import BipolarUniversality.Internal.Sec5.InstNu
 
-/-!
-# Proof of (1.18) and (6.33): tails of the SDP Busemann increments
+/-! # Proof of (1.18) and (6.33): tails of the SDP Busemann increments
 
-Source: `paper.txt:L4216-L4232` (proof of (1.18) via Lemma 6.11 applied to `X(1) - X(0) + 1`, and (6.33)).
-
-`tails_118`: with `α = d_S / 2 ∈ (1, 2)`, there is `c_S > 0` with `k^α P(X(1) - X(0) > k) → c_S` and
-`k^α P(Y(1) - Y(0) > k) → (σ_R/σ_L) c_S` (`Sec5.TailLim`).  Steps: the Laplace transforms `laplacePsi`,
-`laplacePhi` are `∫ exp (-y D)` (`laplacePsi_eq`, `laplacePhi_eq`); the `ℕ`-valued variable `D + 1` has
-`∑ f_n e^{-yn} = e^{-y} E e^{-yD}` (`laplace_series`), whose expansion follows from (2.6)/(2.7)
-(`expansion_shift`); then `tail_isLittleO_of_laplace` (Lemma 6.11, `Tauberian611`) and a unit shift
-(`tailLim_of_laplace`).  The constant is `c_S = c_s (α - 1) / Γ(2 - α)` (Remark 2.4).
 -/
 
 @[expose] public section

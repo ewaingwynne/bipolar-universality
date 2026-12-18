@@ -7,12 +7,8 @@ public import BipolarBusemann.Internal.KMSW.InvEast
 public import BipolarBusemann.Internal.KMSW.FaceFields
 public import BipolarBusemann.Internal.KMSW.Reach
 
-/-!
-# Reversal, bridge from `KState` to the id-free model (packet S7-R, part 3)
+/-! # ReversalBridge
 
-`toMS s` records the edge records of a KMSW state `s` as vertex-name pairs. For reachable states,
-`toMS (s.step t) = back t (toMS s)`, hence `toMS (runSteps w) = backRun initMS w`, and the model theorem
-`main_ms` gives `toMS (runSteps (revW w)) ~ Rv (toMS (runSteps w))`.
 -/
 
 @[expose] public section

@@ -6,20 +6,8 @@ public import BipolarUniversality.Internal.Section7.CellEmbed
 public import BipolarUniversality.Internal.Section7.LiveIndex
 public import BipolarBusemann.Internal.Quadrant.StructureCutProp
 
-/-!
-# Paths in the half-plane map versus the cell (packet S7-D, geometry II)
+/-! # LongPathReach
 
-Deterministic facts relating directed paths of the half-plane quiver `HalfPlane ζ` to the cell
-`M_{0,n} = StageVtx (stageN ζ n)`:
-
-* `halfPlane_edge_cases`: an edge of `M_{0,∞}` starting at a vertex of the cell is either an edge of the cell
-  or starts on the upper boundary `UL ∪ UR` of the cell;
-* `halfPlane_path_split`: a path of `M_{0,∞}` starting in the cell is either a path of the cell (with the same
-  length) or splits into a cell path followed by a path starting on the upper boundary;
-* `reachable_of_isUpperBdyVtx`: if `R` is unbounded below, every vertex of the upper boundary of the cell
-  is reachable in `M_{0,∞}` from the source `a_0` of the upper boundary (the upper-right edges become
-  present later);
-* `srcVtx_stageN_Tk`: at a left record time `τ_{-k}` the source of the upper boundary is `x_{-k}`.
 -/
 
 @[expose] public section

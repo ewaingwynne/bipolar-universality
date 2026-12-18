@@ -9,11 +9,8 @@ public import BipolarBusemann.Frozen.KMSW.KState_edge
 public import BipolarBusemann.Frozen.Geodesic.XDPKind_dist
 public import BipolarUniversality.Frozen.Defs.instQuiverStageVtx
 
-/-!
-# `diamS`: the SDP diameter of a KMSW stage map
+/-! # `diamS`: the SDP diameter of a KMSW stage map
 
-Proposition 1.14, `paper.txt:L917-931`, PDF p. 15: `diam_S(M) = sup {SDP_M(x,y) : x, y ∈ V(M), SDP_M(x,y) < ∞}`
-(`SDP = ∞` when there is no directed path; the frozen `XDPKind.sdp.dist` is never `⊥`).
 -/
 
 @[expose] public section

@@ -13,17 +13,8 @@ import DirectedDistances.Tauberian.TailGeneratingFunction
 import DirectedDistances.Tauberian.LaplaceFromBoundary
 import DirectedDistances.Tauberian.GeneratingFunctionLaw
 
-/-!
-# Lemma 5.9 (Tauberian theorem below one, Laplace form)
+/-! # Lemma 5.9 (Tauberian theorem below one, Laplace form)
 
-`paper.txt:L3361-3366`, PDF p. 53 (`[Fel71, Example (c), Page 447]`).  For a natural-valued random
-variable `N` with `E e^{-yN} = 1 - c y^ν + o(y^ν)` as `y ↓ 0`, `ν ∈ (0,1)`, `c > 0`, we get
-`P(N > R) = c / Γ(1 - ν) · R^{-ν} + o(R^{-ν})` as `R → ∞` (`tail_asymp_of_laplace`).
-
-The proof reuses the DLQG1 Karamata machinery: the exact identity
-`1 - E e^{-yN} = (1 - e^{-y}) ∑ₖ P(N > k) e^{-yk}` turns the Laplace expansion into a power limit for
-the Laplace transform of the tails, Karamata's theorem gives the partial sums of the tails, and the
-monotone density theorem gives the tails.
 -/
 
 public section

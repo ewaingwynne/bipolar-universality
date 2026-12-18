@@ -3,13 +3,8 @@ module
 public import BipolarUniversality.Internal.Sec6.Core
 public import BipolarUniversality.Infrastructure.Sec6Aux.ExponentRange
 
-/-!
-# The abstract SDP expansion with the exponent `2 - arccos ρ / π`
+/-! # The abstract SDP expansion with the exponent `2 - arccos ρ / π`
 
-Source: `paper.txt:L4125-L4200`, PDF pp. 66-67 (end of the proof of Proposition 2.3).
-
-`sdp_core` gives `ε(iy) = -K y^α (1 + o(1))` with `α = (m - n) - arccos ρ / π`.  Since `1 ≤ α ≤ 2`
-(`one_le_alpha`, `alpha_le_two`) and `arccos ρ / π ∈ (1/2, 1)`, the integer `m - n` equals `2`.
 -/
 
 @[expose] public section

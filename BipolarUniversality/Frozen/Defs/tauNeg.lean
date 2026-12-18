@@ -5,11 +5,8 @@ module
 
 public import BipolarBusemann.Frozen.Walk.Zwalk
 
-/-!
-# `tauNeg`: the stopping time `τ`
+/-! # `tauNeg`: the stopping time `τ`
 
-(4.7), `paper.txt:L1700-1712`, PDF p. 29: `τ := inf{n ≥ 1 : 𝓛(n) < 0}`, for the KMSW encoding walk
-`𝒵 = (𝓛, 𝓡) : ℤ≥0 → ℤ²` of `(M_{0,∞}, λ_0)`, normalised by `𝒵(0) = (0, 0)`.
 -/
 
 @[expose] public section

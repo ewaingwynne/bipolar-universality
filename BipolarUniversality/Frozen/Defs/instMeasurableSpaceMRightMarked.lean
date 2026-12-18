@@ -6,10 +6,8 @@ module
 public import Mathlib
 public import BipolarUniversality.Frozen.Defs.MRightMarked
 
-/-!
-# The discrete measurable structure on marked maps
+/-! # The discrete measurable structure on marked maps
 
-Definition 7.2, `paper.txt:L4739-4755`, PDF p. 75.
 -/
 
 @[expose] public section

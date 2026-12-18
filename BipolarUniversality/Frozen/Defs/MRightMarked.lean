@@ -6,13 +6,8 @@ module
 public import Mathlib
 public import BipolarBusemann.Frozen.Maps.Mnlr
 
-/-!
-# `MRightMarked`: maps of `M_r` with a marked left boundary vertex
+/-! # `MRightMarked`: maps of `M_r` with a marked left boundary vertex
 
-Definition 7.2, `paper.txt:L4739-4746`, PDF p. 75: pairs `(m, z)` with `m ∈ M_r` and `z` a vertex on the left
-boundary of `m`. The left boundary of `m ∈ M_{n,ℓ,r}` is a directed path with `ℓ` edges, so `z` is determined by its
-distance `j ∈ [0, ℓ]` from the sink along the left boundary; the pair is recorded as `(m, j)`. (Rooted
-bipolar-oriented maps have no nontrivial automorphisms, so pairs up to isomorphism are exactly these.)
 -/
 
 @[expose] public section

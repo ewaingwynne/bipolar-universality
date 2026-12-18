@@ -1,7 +1,7 @@
 /-
 Universality of directed distances in bipolar-oriented planar maps: a Lean formalization.
 -/
--- FROZEN_ANCHOR_PREFIX_BEGIN
+
 module
 
 public import BipolarBusemann.Frozen.Walk.Weights_lawZ
@@ -25,11 +25,8 @@ public import BipolarUniversality.Frozen.Defs.laplacePsi
 public import BipolarUniversality.Frozen.Defs.laplacePhi
 import BipolarUniversality.Internal.Anchors.prop_2_1
 
-/-!
-# Proposition 2.1 (Laplace expansions for the LDP case)
+/-! # Proposition 2.1 (Laplace expansions for the LDP case)
 
-`paper.txt:L1081-1090`, PDF p. 18 (Proposition 2.1, (2.1)-(2.3)).  There is `c_ℓ ∈ ℝ_{>0}` such that `Ψ(y) = 1 - c_ℓ y^{d_L/2} (1 + o(1))` (2.2) and `Φ(y) = 1 - (σ_R/σ_L) c_ℓ y^{d_L/2} (1 + o(1))` (2.3) as `y ↓ 0`, where `Ψ(y) = G(iy)`, `Φ(y) = H(iy)` are the Laplace transforms of the LDP increments `𝒳(1) - 𝒳(0)` and `𝒴(1) - 𝒴(0)` (`laplacePsi`, `laplacePhi`).
-Formalized as `Ψ(y) - (1 - c_ℓ y^{d_L/2}) = o(y^{d_L/2})` as `y ↓ 0` (equivalent to `1 - c_ℓ y^{d_L/2}(1 + o(1))` since `c_ℓ ≠ 0`).  One anchor, the constant `c_ℓ` is shared by (2.2) and (2.3).
 -/
 
 @[expose] public section
@@ -53,10 +50,7 @@ theorem prop_2_1 (W : Weights) (X : (ℤ → Step) → ℤ → ℤ) (hX : Measur
       ((fun y : ℝ => laplacePhi W XDPKind.ldp Y y -
           (1 - (((W.sigmaR / W.sigmaL) * cℓ * y ^ (dL (gammaOf W) / 2) : ℝ) : ℂ))) =o[𝓝[>] 0]
         fun y : ℝ => y ^ (dL (gammaOf W) / 2)) :=
--- FROZEN_ANCHOR_PROOF_BEGIN
+
   by exact BipolarUniversality.Internal.prop_2_1 W X hX hBX Y hY hBY
--- FROZEN_ANCHOR_PROOF_END
--- FROZEN_ANCHOR_SUFFIX_BEGIN
 
 end BipolarUniversality
--- FROZEN_ANCHOR_SUFFIX_END

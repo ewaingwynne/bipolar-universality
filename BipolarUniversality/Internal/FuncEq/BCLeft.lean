@@ -8,15 +8,8 @@ public import BipolarBusemann.Internal.Section4.Prop18YMain
 public import BipolarBusemann.Internal.Section4.BdDictZ
 public import BipolarBusemann.Internal.Section4.BdDictLB
 
-/-!
-# `C` as the Busemann increment of the left boundary of `M'` (packet P4, part 3)
+/-! # BCLeft
 
-* `YDict`, `ae_YDict_shift`: the vertex `y_k` of a half plane `M_{m,∞}` is the image of the vertex `y_k` of
-  the quadrant map `Ẑ(M̂_{m,∞})`, for all shifts `m` simultaneously (from `ae_lb_y` and `ae_all_shiftZ`).
-* `ae_z_y'_same`: with `ae_lb_z`, the first vertex `z_1 = leftVtxHalf (x_{-1}) 1` of the z-path of
-  `M_{0,∞}` is the same plane vertex as `y'_1` of `M' = M_{τ,∞}` on `E^k_{ij}`.
-* `YGood`, `ae_YGood_shift`: Busemann function `busLimY` of the family `y_k`, `k ≥ 0`, of every `M_{m,∞}`.
-* `Cfun`, `Yp`, `ae_Cfun_eq`: on `E^k_{ij}`, `C = Y_{-1}(0) - Y_{-1}(1) = -Y'(1)`.
 -/
 
 @[expose] public section

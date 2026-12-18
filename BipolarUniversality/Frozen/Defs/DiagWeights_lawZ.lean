@@ -6,11 +6,8 @@ module
 public import Mathlib
 public import BipolarUniversality.Frozen.Defs.instIsProbabilityMeasureDiagNu
 
-/-!
-# `DiagWeights.lawZ`: the law of the increments of `Z⁰`
+/-! # `DiagWeights.lawZ`: the law of the increments of `Z⁰`
 
-`paper.txt:L896-899`, PDF p. 15: `Z⁰ = (L⁰, R⁰) : ℤ → ℤ²` has i.i.d. increments distributed as in (1.25). As for the
-frozen `Weights.lawZ`, the law of the increment sequence `ξ j = Z⁰(j) - Z⁰(j-1)`.
 -/
 
 @[expose] public section

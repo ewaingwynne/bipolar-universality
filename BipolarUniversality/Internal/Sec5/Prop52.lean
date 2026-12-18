@@ -2,17 +2,8 @@ module
 
 public import Mathlib
 
-/-!
-# Proposition 5.2 (abstract core): the ratio `ε̄(t)/δ(t)` converges to a root of `q`
+/-! # Proposition 5.2 (abstract core): the ratio `ε̄(t)/δ(t)` converges to a root of `q`
 
-Source: `paper.txt:L2493-L2584`, PDF pp. 41-42 (Proposition 5.2 and its proof).
-
-Abstract statement.  Let `u, v : ℝ → ℂ` be continuous and non-vanishing on `(0, r)`, tend to `0` as
-`t ↓ 0`, and satisfy the Lemma 5.1 relation
-`(σ_R²/2) u² - ρ σ_L σ_R u v + (σ_L²/2) v² = o((|u| + |v|)^{2+η})`.
-Then there are `λ ∈ {λ₊, λ₋}` (the two roots of `q`) with `u/v - λ = o((|u| + |v|)^η)` as `t ↓ 0`
-(`prop52_core`).  This is (5.10); the identities (5.11), (5.12) are derived from it in
-`Sec5/Lemma54.lean`.
 -/
 
 @[expose] public section

@@ -5,14 +5,8 @@ public import BipolarUniversality.Internal.Section7.HatPairUL
 public import BipolarUniversality.Internal.Section7.HatLdpLowerSink
 public import BipolarUniversality.Internal.Section7.CellSdpExitPath
 
-/-!
-# The tail of a future arrow of the hat cell lies in `J_r` (Lemma 7.8, Step 1, packet S7-L8a)
+/-! # HatSdpUpperStep1Idx
 
-For a good quadrant walk `ζ` and a time `k` with `ζ k = east` and empty upper-right boundary of `stageN ζ k`, every
-vertex `v` of the stage `k` that is the tail of a future arrow (`SdpFutureTail ζ k v`) is the `b`-th vertex of
-the upper-left boundary with `zHatIdx ζ (stageN ζ k) ≤ b ≤ |UL|` (`hat_futureTail_idx`).  The arrow `λ_{j'}`,
-`j' > k`, is the last upper-left edge of the stage `j'`, hence its tail is the vertex of index `L(j')`, while the
-vertices of index `< min_{j > k} L(j)` do not move (`UL_range_eq`) and `ulVtx` is injective (`ulVtx_inj`).
 -/
 
 public section

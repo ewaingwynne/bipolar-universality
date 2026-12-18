@@ -5,12 +5,8 @@ public import BipolarUniversality.Internal.Section7.Cor113
 public import BipolarUniversality.Internal.Section7.CellSdpUpper
 public import BipolarUniversality.Internal.Section7.CellSdpDict
 
-/-!
-# Corollary 1.13: the unconditional proof (packet S7-G2)
+/-! # Cor113Final
 
-`cellSdpUpper1` is the SDP upper bound for bullet 1 (all weights, all `δ > 0`): the conditional
-`cellSdpUpper1_of_dict` with the almost sure boundary dictionary `ae_sdpDict`.  `cor_1_13_proof` is the
-statement of the frozen `cor_1_13` (copied verbatim), proved by `cor_1_13_of_cellSdpUpper1`.
 -/
 
 public section

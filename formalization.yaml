@@ -1,0 +1,168 @@
+version: v0.4
+project:
+  name: Universality of directed distances in bipolar-oriented planar maps
+  description: >-
+    In random bipolar-oriented planar maps, the correlation of the encoding
+    walk determines exponents for longest and shortest directed distances.
+    For non-diagonal face weights, the formalization gives stable process
+    limits for boundary Busemann functions, power laws for their increments,
+    and finite-map distance estimates. For diagonal weights both diameters
+    agree almost surely and converge after square-root scaling to a multiple
+    of the maximum drawup of standard Brownian motion.
+  authors: [Jacopo Borga, Ewain Gwynne, Yuanzheng Wang]
+  responsible_maintainers: [Jacopo Borga, Ewain Gwynne, Yuanzheng Wang]
+  license: MIT
+classification:
+  arxiv: [math.PR, math.CO]
+  msc2020: [60D05, 05C10]
+sources:
+  - title: Universality of directed distances in bipolar-oriented planar maps
+    type: paper
+    authors: [Jacopo Borga, Ewain Gwynne, Yuanzheng Wang]
+    id: arxiv:2612.18916v1
+    url: https://arxiv.org/abs/2612.18916v1
+    relationship: formalizes
+    note: Three comparisons include Proposition 1.5, Theorems 1.6 and 1.9, normalization in Definition 1.10, Corollaries 1.11–1.13, Proposition 1.14, the seven families in Section 1.4 and Lemma 8.2.
+  - title: Busemann functions for directed distances in bipolar-oriented planar maps
+    type: paper
+    authors: [Jacopo Borga, Ewain Gwynne, Yuanzheng Wang]
+    id: arxiv:2612.18914v1
+    url: https://arxiv.org/abs/2612.18914v1
+    relationship: formalizes
+    note: Proposition 1.5 reuses the boundary result of Theorem 1.6 through the pinned companion library, including a measurable version.
+  - title: "Directed distances in bipolar-oriented triangulations: exact exponents and scaling limits"
+    type: paper
+    authors: [Jacopo Borga, Ewain Gwynne]
+    id: arxiv:2510.26123v2
+    relationship: adapts
+    note: The finite-map arguments extend ideas from the triangulation setting to the weight class of the main paper.
+related_formalizations:
+  - id: https://github.com/ewaingwynne/bipolar-universality
+    relationship: builds-on
+    note: The substantive proof sources accompany this release, derived from commit ec7c38cba75a6d03fa16e19735d3a368f818efbc.
+  - id: https://github.com/ewaingwynne/bipolar-busemann
+    relationship: builds-on
+    note: Pinned at ca90e81d36dfd60998cff8872a5a0dfea4b4a67d. Provides the proof of Proposition 1.5 among other inputs.
+  - id: https://github.com/jacopoborga/DLQG1-bipolar-triangulations-Lean
+    relationship: builds-on
+    note: Pinned at 5c4602bfd296e4e095fa3ea0e489c235ca1654e1. Provides generic distance, planar map and probability infrastructure.
+status:
+  scope: >-
+    The root comparison selects 16 results. The Theorem 1.6 comparison selects
+    both path limits and five supporting facts. The Proposition 1.14 comparison
+    selects both limits under the unique Brownian law, Lemma 8.2 and normalization of
+    the walk law. The underlying library contains 48 theorem anchors.
+    Section 1.6 of the paper and its conjectures are excluded.
+  axioms: [propext, Quot.sound, Classical.choice]
+  sorry_count: 0
+  sorry_in_definitions: 0
+  known_gaps: >-
+    The 26 deliberate Challenge theorem placeholders are excluded from the
+    proof count. The Solutions have no known missing proofs. A complete build
+    and protected comparison for each selection are pending.
+  main_results:
+    - declaration: BipolarUniversality.Palomar.example_triangulation
+      file: Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+    - declaration: BipolarUniversality.Palomar.example_kangulation
+      file: Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+    - declaration: BipolarUniversality.Palomar.example_baxter
+      file: Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+    - declaration: BipolarUniversality.Palomar.example_schnyder
+      file: Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+    - declaration: BipolarUniversality.Palomar.example_poset_edges
+      file: Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+    - declaration: BipolarUniversality.Palomar.example_poset_vertices
+      file: Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+    - declaration: BipolarUniversality.Palomar.example_strong_baxter
+      file: Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+    - declaration: BipolarUniversality.Palomar.prop_1_5
+      file: Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+    - declaration: BipolarUniversality.Palomar.thm_1_9_va
+      file: Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+    - declaration: BipolarUniversality.Palomar.thm_1_9_vb
+      file: Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+    - declaration: BipolarUniversality.Palomar.thm_1_9_vb_centered
+      file: Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+    - declaration: BipolarUniversality.Palomar.def_1_10_wellDefined
+      file: Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+    - declaration: BipolarUniversality.Palomar.def_1_10_prob
+      file: Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+    - declaration: BipolarUniversality.Palomar.cor_1_11
+      file: Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+    - declaration: BipolarUniversality.Palomar.cor_1_12
+      file: Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+    - declaration: BipolarUniversality.Palomar.cor_1_13
+      file: Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+    - declaration: BipolarUniversality.Palomar16.thm_1_6_ldp
+      file: Solution16.lean
+      comparator_config: palomar/theorem-1-6/comparator.json
+      sorry_count: 0
+    - declaration: BipolarUniversality.Palomar16.thm_1_6_sdp
+      file: Solution16.lean
+      comparator_config: palomar/theorem-1-6/comparator.json
+      sorry_count: 0
+    - declaration: BipolarUniversality.Palomar114.lemma_8_2
+      file: Solution114.lean
+      comparator_config: palomar/proposition-1-14/comparator.json
+      sorry_count: 0
+    - declaration: BipolarUniversality.Palomar114.prop_1_14
+      file: Solution114.lean
+      comparator_config: palomar/proposition-1-14/comparator.json
+      sorry_count: 0
+fidelity:
+  divergences: >-
+    Proposition 1.5 uses the companion predicate of eventual reachability from
+    each indexed boundary vertex and includes a measurable version. The link
+    with pairwise reachability is explained informally. Theorem 1.6 uses the
+    local Skorokhod J1 metric and left limits on reversal. Proposition 1.14
+    characterizes the original Wiener measure by the Brownian coordinate
+    process and uniqueness. See docs/ERRATA-AND-DEVIATIONS.md
+    for the moment parameter, finite-map conventions and retained readings of v1.
+automation:
+  methods:
+    - method: agent
+      models: [Claude Sonnet, Claude Fable]
+      tool_setup: Lean 4, Mathlib and project-specific statement, proof and axiom checks.
+      prompting_notes: Original formalization, supporting lemmas and separate source audits.
+    - method: agent
+      models: [OpenAI Codex]
+      tool_setup: Lean 4.36.0-rc2, Mathlib, Lake and the lean-public-release workflow.
+      prompting_notes: Source alignment with arXiv v1, release interface, metadata and targeted checks.
+review:
+  status: agent-reviewed
+  notes: >-
+    The source repository records statement audits and a prior axiom audit.
+    Independent agent review compared the proposed interface with the original
+    statements and definitions. No Palomar review or human peer review is claimed.

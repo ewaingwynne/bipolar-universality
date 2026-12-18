@@ -17,26 +17,8 @@ public import BipolarBusemann.Internal.Infinite.GlueMono
 public import BipolarUniversality.Frozen.Defs.HasOutEdge
 public import BipolarUniversality.Frozen.Defs.HasInEdge
 
-/-!
-# Sub-map embeddings of the cell `M_{0,n}` (packet S7-Z1)
+/-! # CellEmbed
 
-The cell `M_{0,n}` is the quiver `StageVtx (stageN ζ n)` (`stage ξ 0 n = stageN (shiftSeq ξ 0) n`
-by definition).  Vertex ids and edge ids are persistent along the KMSW procedure, so the identity on
-ids is a quiver homomorphism into later cells, into the half-plane map `HalfPlane ζ` and (for
-`ζ = shiftSeq ξ 0`) into the plane quivers.
-
-API.
-
-* `distLdp_le_of_prefunctor`, `distSdp_ge_of_prefunctor`: for any quiver homomorphism `F`,
-  `LDP a b ≤ LDP (F a) (F b)` and `SDP (F a) (F b) ≤ SDP a b` (in `XDPKind.dist`).
-* `stageEmb ζ h : StageVtx (stageN ζ n) ⥤q StageVtx (stageN ζ n')` (`h : n ≤ n'`), `stageEmb_obj_val`
-  (`v ↦ v` on ids), `stageEmb_obj_injective`, `stageEmb_map_injective`,
-  `stageEmb_ldp_le`, `stageEmb_sdp_ge`.
-* `halfEmb ζ n : StageVtx (stageN ζ n) ⥤q HalfPlane ζ` (identity on ids), injective on vertices and
-  arrows, with `halfEmb_ldp_le`, `halfEmb_sdp_ge`.
-* `planeEmb ξ n : StageVtx (stage ξ 0 n) ⥤q PlaneSubV ξ {t | 0 ≤ t}` (the cell inside `M_{0,∞}`),
-  `planeInclEmb ξ n` into the full plane quiver `Vtx ξ`; injective on vertices that carry an arrow
-  (`planeEmb_injOn_live`), with `planeEmb_ldp_le`, `planeEmb_sdp_ge`, `planeInclEmb_ldp_le`, `planeInclEmb_sdp_ge`.
 -/
 
 @[expose] public section

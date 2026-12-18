@@ -3,13 +3,8 @@ module
 public import BipolarUniversality.Infrastructure.StableFCLT.Tail.AbelianPos
 public import DirectedDistances.Probability.ScaledWindowModulusGtOne
 
-/-!
-# Stable FCLT packet P3: the window tightness input
+/-! # TightnessInput
 
-The DLQG1 window tightness theorems `scaledPartialSumWindow_isTight_lt_one'` and
-`scaledPartialSumWindow_isTight_gt_one` take a global bound `P(|ζ₀| > x) ≤ C x^{-α}` for `x ≥ 1`.
-Here the hypothesis is stated by the two one-sided regular-variation tails, in both regimes
-`α < 1` and `1 < α < 2` (design `review/plans/fclt-design.md`, §3.4, packet P3).
 -/
 
 open MeasureTheory ProbabilityTheory Filter Set Asymptotics

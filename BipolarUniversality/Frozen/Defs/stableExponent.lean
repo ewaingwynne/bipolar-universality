@@ -7,12 +7,8 @@ public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import Mathlib.Analysis.Complex.Basic
 
-/-!
-# `stableExponent`: characteristic exponent of a strictly stable Lévy process
+/-! # `stableExponent`: characteristic exponent of a strictly stable Lévy process
 
-Footnote 8 and Theorem 1.6, `paper.txt:L408-424`, `paper.txt:L449-452`, PDF p. 8: "all stable processes are
-strictly stable", skewness parameter `β ∈ (-1, 1)` defined through the jump counts `N_u^±`.  The standard
-(Samorodnitsky–Taqqu) exponent of a strictly `α`-stable law, `α ≠ 1`, with scale `c > 0` and skewness `β`.
 -/
 
 @[expose] public section

@@ -8,19 +8,8 @@ public import DirectedDistances.Tauberian.TailPowerTransfer
 public import DirectedDistances.Tauberian.LaplaceFromBoundary
 public import DirectedDistances.Tauberian.GeneratingFunctionLaw
 
-/-!
-# Lemma 6.11 (Tauberian above one), `ℕ`-valued Laplace form
+/-! # Lemma 6.11 (Tauberian above one), `ℕ`-valued Laplace form
 
-Source: `paper.txt:L4200-L4215` (Lemma 6.11, [BGT87, Theorem 8.1.6]); AUTO-5 (applied to the `ℕ`-valued
-variable `X(1) - X(0) + 1`), AUTO-17 (compiled DLQG1 Tauberian modules).
-
-For a probability mass function `f` on `ℕ` with `∑ f n e^{-yn} = 1 - μ y + C y^{1+ν} + o(y^{1+ν})`
-(`y ↓ 0`, `ν ∈ (0,1)`, `μ, C > 0`) we show `P(X > R) = C ν / Γ(1 - ν) R^{-ν-1} + o(R^{-ν-1})`
-(`tail_isLittleO_of_laplace`).  Route: the identity `1 - Φ(y) = (1 - e^{-y}) T(y)` for the tail Laplace
-transform `T` gives `T(y) → μ`, hence finite mean `μ`; the normalised tail law `g = tailSeq / μ` has real-axis
-PGF defect `(C/μ) y^ν`, so its tail Laplace transform is `(C/μ) y^{ν-1}`; then DLQG1's Karamata theorem
-(`tendsto_partial_sum_range_of_laplace_power_limit`), monotone density and integrated-tail transfer
-(all compiled `DirectedDistances.Tauberian` modules) finish the proof.
 -/
 
 @[expose] public section

@@ -5,18 +5,8 @@ module
 
 public import BipolarUniversality.Internal.FuncEq.Prop46Ind
 
-/-!
-# The factorisation `P(E ∩ {A ∈ S_A, B ∈ S_B, C ∈ S_C}) = P(E ∩ {A ∈ S_A}) · P(X'(j+1) ∈ S_B) · P(-Y'(1) ∈ S_C)`
-(packets P5/P9, part 4)
+/-! # The factorisation `P(E ∩ {A ∈ S_A, B ∈ S_B, C ∈ S_C}) = P(E ∩ {A ∈ S_A}) · P(X'(j+1) ∈ S_B) · P(-Y'(1) ∈ S_C)`
 
-`lawZ_K`: for all sets `S_A, S_B, S_C ⊆ ℤ`,
-`lawZ (E ∩ {A ∈ S_A} ∩ {B ∈ S_B} ∩ {C ∈ S_C}) = lawZ (E ∩ {A ∈ S_A}) · lawZ {X(j+1) ∈ S_B} · lawZ {-Y(1) ∈ S_C}`
-(`X = busLim`, `Y = busLimY` of `shiftSeq ξ 0`).
-
-Route: `PieceSet n S_A S_B S_C` is the part of `{A, B, C ∈ S}` in `{τ = n + 1}`, a countable union over the first
-`n + 1` steps `h` of `Aset ∩ prefixCyl h ∩ {shiftN (n+1) ζ ∈ Dset}`; the strong Markov property
-(`lawN_inter_shift`, i.i.d. prefix/suffix independence) and `lawN_ind` give the product structure
-(`lawN_PieceSet_factor`); `ae_decomp` identifies `{A, B, C ∈ S}` with `⋃ₙ PieceSet n` up to a null set (`lawZ_Xi`).
 -/
 
 @[expose] public section

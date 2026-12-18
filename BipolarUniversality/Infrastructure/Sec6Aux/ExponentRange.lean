@@ -2,14 +2,8 @@ module
 
 public import BipolarUniversality.Infrastructure.Sec6Aux.ExplicitLog
 
-/-!
-# The admissible exponents in the proof of Proposition 2.3
+/-! # The admissible exponents in the proof of Proposition 2.3
 
-Source: `paper.txt:L4170-L4200`, PDF pp. 66-67.
-
-If `ε(iy) = -K y^α (1 + o(1))` with `K > 0` for a law `q` on `ℤ≥-1` with mean zero and two atoms, then
-`1 ≤ α ≤ 2`: for `α < 1` the Laplace transform of `X + 1 ≥ 0` would exceed `1`; for `α > 2` Fatou's lemma
-(here in the form: each atom satisfies `q(k) k² / 2 ≤ lim -ε(iy)/y² = 0`) would force `X = 0`.
 -/
 
 @[expose] public section

@@ -7,12 +7,8 @@ public import Mathlib
 public import BipolarBusemann.Frozen.KMSW.KState
 public import BipolarBusemann.Frozen.KMSW.KState_edge
 
-/-!
-# `StageVtx`: the vertices of a KMSW stage map
+/-! # `StageVtx`: the vertices of a KMSW stage map
 
-Section 1.3.2, `paper.txt:L614-631`, PDF p. 11 and Definition 3.3: `M_{0,n}` is the directed map with missing edges
-produced by the KMSW procedure from `Z|_{[0,n]}`, i.e. the frozen state `stage ξ 0 n`. Its vertices are the vertex
-ids `< nv` of the state. A type synonym, so that no global `Quiver ℕ` instance is created.
 -/
 
 @[expose] public section

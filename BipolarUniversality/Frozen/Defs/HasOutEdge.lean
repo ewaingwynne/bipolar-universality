@@ -7,10 +7,8 @@ public import Mathlib
 public import BipolarBusemann.Frozen.KMSW.KState
 public import BipolarBusemann.Frozen.KMSW.KState_edge
 
-/-!
-# `HasOutEdge`: a vertex with an outgoing non-missing edge
+/-! # `HasOutEdge`: a vertex with an outgoing non-missing edge
 
-Corollary 1.13 first bullet, `paper.txt:L647-648`, PDF p. 11.
 -/
 
 @[expose] public section

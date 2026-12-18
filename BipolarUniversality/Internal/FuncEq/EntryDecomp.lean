@@ -6,15 +6,8 @@ module
 public import Mathlib
 public import BipolarBusemann.Frozen.Busemann.XDPKind_fin_opt
 
-/-!
-# Generic entry decomposition of `XDP` (packet P3, part 2)
+/-! # EntryDecomp
 
-Generic in `[Quiver V]`.  `SubQ V P` is the sub-quiver of `V` (same vertices, carrier name explicit)
-with the arrows satisfying `P`.  If every directed path `a ⇝ w` of `V` splits, at a vertex of the finite
-set `U`, into a path of `SubQ V P` from `a` followed by an arbitrary path, then
-`XDP_V(a, w) = opt_{c ∈ U} [ XDP_{SubQ V P}(a, c) + XDP_V(c, w) ]`
-(`dist_eq_entryOpt`; `opt = max` for LDP and `min` for SDP; values in `WithBot ℕ∞` as for
-`XDPKind.dist`).  No decomposition hypothesis is needed for the inequality `≥` (LDP) / `≤` (SDP).
 -/
 
 @[expose] public section

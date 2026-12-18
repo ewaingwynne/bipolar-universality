@@ -19,13 +19,8 @@ public import BipolarUniversality.Infrastructure.StableFCLT.LevyConstant.Exponen
 public import BipolarUniversality.Internal.Thm16.Reduction
 public import BipolarUniversality.Internal.Thm16.Tails
 
-/-!
-# Theorem 1.6 (LDP) from Theorem 1.9 (va) (packet P8, conditional helper)
+/-! # Ldp
 
-`thm_1_6_ldp_of_thm_1_9` has exactly the statement of the frozen anchor `thm_1_6_ldp`, with the
-single extra hypothesis the (verbatim) conclusion of the frozen anchor `thm_1_9_va`; at seal time it
-is discharged by `thm_1_9_va W X hX hB`.  `thm_1_6_ldp_of_tails` is the same with the tail
-hypotheses (1.14)-(1.16) for a given `c_L > 0`.
 -/
 
 public section

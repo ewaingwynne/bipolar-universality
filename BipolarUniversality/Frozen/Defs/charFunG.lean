@@ -8,12 +8,8 @@ public import BipolarBusemann.Frozen.Geodesic.XDPKind
 public import Mathlib.MeasureTheory.Integral.Bochner.Basic
 public import Mathlib.Analysis.SpecialFunctions.Exp
 
-/-!
-# `charFunG`: the characteristic function `G` of the increment `𝒳(1) - 𝒳(0)`
+/-! # `charFunG`: the characteristic function `G` of the increment `𝒳(1) - 𝒳(0)`
 
-(2.1) and (2.4) (`paper.txt:L1066-1075`, `paper.txt:L1103-1112`, PDF p. 18) and (4.1), (4.2) (`paper.txt:L1585-1600`,
-PDF p. 27): `G(t) = E[e^{-it𝒳(1)}]` in the LDP case and `G(t) = E[e^{it𝒳(1)}]` in the SDP case, where
-`𝒳(1) = 𝒳(1) - 𝒳(0)` is the increment of the Busemann function.
 -/
 
 @[expose] public section

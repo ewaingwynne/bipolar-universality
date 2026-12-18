@@ -9,25 +9,8 @@ public import BipolarBusemann.Internal.LocalLimit.AssemblyTransfer
 public import BipolarBusemann.Internal.KMSW.Lemma218Hit
 public import BipolarBusemann.Internal.Walk.Renewal
 
-/-!
-# Step-level ladder/hitting estimates for the quadrant-free walk `Z = (L, R)` (I1, I2, packet S7-T)
+/-! # StepWalkTails
 
-Transfers of `Infrastructure/Walk7/WalkTails` to the `Step`-valued one-sided walk `ζ : ℕ → Step` with law
-`W.lawN` (i.i.d. `W.nu`), and to `ξ : ℤ → Step` with law `W.lawZ` through `twoToOne`.
-
-* `τ_{-m} = ladderTime m (phiL ζ)` (strict descending ladder epochs of `L`, [BGW26a, Lemma 4.3]),
-* `τ_r = tauS r ζ = hitEq r (-R)` (and `tauR r ξ = tauS r (twoToOne ξ)`).
-
-API (`W : Weights`, `P = W.lawN`; `Pz = W.lawZ`).
-
-* `lawN_ladderTime_tail`, `lawN_tauS_tail`:
-  `∃ C > 0, ∀ m (r ≥ 1) n ≥ 1, P(n < τ) ≤ C m (r) / √n`.
-* `lawN_ladderTime_tight`, `lawN_tauS_tight`:
-  `∀ ε > 0, ∃ A ≥ 1, ∀ r ≥ 1, 1 - ε ≤ P(⌊A⁻¹ r²⌋ < τ_r ∧ τ_r ≤ ⌊A r²⌋)`
-  (and `_upper`, `_lower` one-sided forms).
-* `lawZ_tauR_tight`, `lawZ_tauR_tail`: the same for `tauR r ξ` under `W.lawZ`.
-* `lawN_maximal_L`, `lawN_maximal_R`: `∃ σ2 ≥ 0, ∀ a > 0, ∀ n ≥ 1,
-  P(∃ k ≤ n, a √n ≤ |L(k)|) ≤ σ2 / a²` (Kolmogorov/Doob), and the same for `R`.
 -/
 
 @[expose] public section

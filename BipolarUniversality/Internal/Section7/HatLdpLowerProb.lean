@@ -6,27 +6,8 @@ public import BipolarUniversality.Internal.Section7.HatLdpLowerRestart
 public import BipolarBusemann.Internal.Walk.CondTightCS
 public import BipolarBusemann.Infrastructure.Walk.Cond.TightMarkov
 
-/-!
-# Section 7: the probability layer of Lemma 7.6
+/-! # Section 7: the probability layer of Lemma 7.6
 
-**Chosen argument** (design question of packet S7-L6f; option (c), in a form that needs no stopping time and no
-plain/hat dictionary).  Work directly under the quadrant law `μ = P̂_0` of the hat walk `ζ = (L̂, R̂)` and restart
-it at the *deterministic* hat time `j₀ = ⌊t r²⌋`, `t = a/2`:
-
-1. `τ̂_r > ⌊a r²⌋` with probability `≥ 1 - ε/4` (`hat_lower_tail`, from the sealed `lemma_3_11`);
-2. `L̂(j₀) > c r` with probability `≥ 1 - ε/4` (`hat_level_tail`, this file): portmanteau for the closed event
-   `{f | f₁(t) ≤ c'}` (`hatFstLE`) and `P(A_t ≤ c') → P(A_t = 0) = 0` as `c' → 0` for the Bessel limit
-   `A_t ≥ |W₁(t)|` (`hat_w4_fst_small`);
-3. by the Markov property of `P̂_0` at the time `j₀` (`Phat_inter_shift_le`) and the Cauchy–Schwarz comparison
-   of `P̂_y` with the free law on the first `N` steps (`Phat_toReal_le`; this is the Radon–Nikodym step (7.44)–
-   (7.49) of the paper, with the sandwich of `U`), for levels `y + 1 ≥ c r ≥ σ_L √N` the future event
-   `shiftN j₀ ζ ∈ B` fails with probability at most `P(Bᶜ)/(2s) + s/c_U²` (`hat_restart_bad_le`), where `B` is an
-   event of the first `N` steps of the free walk, here `B = LongFromEv N L0 N0` (`cellLdpLowerFrom_lawN`).
-
-With `N = ⌊r²/C⌋`, `C ≥ max (2/a) (σ_L²/c²)`, one has `j₀ + N ≤ ⌊a r²⌋ < τ̂_r`, and the deterministic core
-`hat_ldp_lower_quad` (`HatLdpLowerQuad.lean`) applies: because `L̂ ≥ 0`, every record vertex of the restarted
-walk is on the upper-left chain of the hat cell at time `j₀`, so no control of the drop of `L̂` is needed.
-The assembly is `lemma_7_6` in `HatLdpLower.lean`.
 -/
 
 @[expose] public section

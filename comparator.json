@@ -1,0 +1,28 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BipolarUniversality.Palomar.example_triangulation",
+    "BipolarUniversality.Palomar.example_kangulation",
+    "BipolarUniversality.Palomar.example_baxter",
+    "BipolarUniversality.Palomar.example_schnyder",
+    "BipolarUniversality.Palomar.example_poset_edges",
+    "BipolarUniversality.Palomar.example_poset_vertices",
+    "BipolarUniversality.Palomar.example_strong_baxter",
+    "BipolarUniversality.Palomar.prop_1_5",
+    "BipolarUniversality.Palomar.thm_1_9_va",
+    "BipolarUniversality.Palomar.thm_1_9_vb",
+    "BipolarUniversality.Palomar.thm_1_9_vb_centered",
+    "BipolarUniversality.Palomar.def_1_10_wellDefined",
+    "BipolarUniversality.Palomar.def_1_10_prob",
+    "BipolarUniversality.Palomar.cor_1_11",
+    "BipolarUniversality.Palomar.cor_1_12",
+    "BipolarUniversality.Palomar.cor_1_13"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

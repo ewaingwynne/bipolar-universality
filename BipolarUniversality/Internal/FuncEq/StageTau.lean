@@ -13,19 +13,8 @@ public import BipolarBusemann.Frozen.Infinite.zVtx
 public import BipolarUniversality.Internal.FuncEq.Prop45
 public import BipolarUniversality.Frozen.Defs.EEvent
 
-/-!
-# Stage-level structure at `τ` (packet P0 of the functional-equation route)
+/-! # StageTau
 
-`τ = tauNeg ξ = westTime 1 (shiftSeq ξ 0)` is the first time `n ≥ 1` with `L(n) < 0`.  On
-`E^k_{ij}` (`L ≥ 0` up to `n = τ - 1`, `L(n) = i - k`, step `n` equal to `face i j`; see
-`exists_stage_of_mem_EEvent`) for the one-sided walk `ζ = shiftSeq ξ 0`:
-
-* (a) `L(n) = |UL(m_n)| - 1 - |LL(m_n)|` (`ZwalkN_fst_eq_UL_sub_LL`);
-* (b) the face added at step `τ` has type `(j + 1, i + 1)` and its source is `x_{-1} = tail(λ_τ)`;
-* (c) `J = i + 1 - k = |UL(m_{τ-1})|`, `UL(m_{τ-1})` is an initial segment of `β^V` and `y_J` is the
-  head of `λ_{τ-1}`;
-* (d) `x'_0 = x_{-1}` and `x'_{j+1} = y_J` as plane vertices of `M_{-∞,∞}`, for the vertices
-  `x'_m = xk (shiftSeq ξ τ) m` of `M_{τ,∞}` (`plane_xprime_zero_eq`, `plane_xprime_succ_eq`).
 -/
 
 @[expose] public section

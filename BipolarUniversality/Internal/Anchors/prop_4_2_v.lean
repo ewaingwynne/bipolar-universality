@@ -6,10 +6,8 @@ module
 public import Mathlib
 public import BipolarBusemann.Frozen.Anchors.prop_1_8_v
 
-/-!
-# Provider for `BipolarUniversality.prop_4_2_v`
+/-! # Provider for `BipolarUniversality.prop_4_2_v`
 
-Re-export of the sealed `BipolarBusemann.prop_1_8_v` (the statements agree: ERRATA.md R4, AUTO-13).
 -/
 
 public section

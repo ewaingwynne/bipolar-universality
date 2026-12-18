@@ -12,15 +12,8 @@ public import BipolarUniversality.Frozen.Anchors.prop_1_7_i
 public import BipolarUniversality.Frozen.Anchors.prop_1_7_ii
 public import BipolarUniversality.Infrastructure.StableFCLT.RealK
 
-/-!
-# Theorem 1.6: reduction of the Busemann function to a two-sided walk (packet P7)
+/-! # Reduction
 
-For a measurable version `X` of a Busemann function, the increments
-`ξ_k = X(k) - X(k-1)` are measurable, independent, identically distributed on `k ≥ 1` and on
-`k ≤ 0` (sealed Proposition 1.7 (i), (ii)), and almost surely `X(j)` is the two-sided walk of `ξ`
-because `X(0) = 0` (Busemann property).  `busemann_fclt_of_tails` feeds this into the whole-line
-stable FCLT `wholeLine_fclt_stable_busemannScalingPath`, with the tail hypotheses stated in the
-shape of Theorem 1.9.
 -/
 
 public section

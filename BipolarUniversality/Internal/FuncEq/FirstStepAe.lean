@@ -5,19 +5,8 @@ module
 
 public import BipolarUniversality.Internal.FuncEq.FirstStepCases
 
-/-!
-# First-step analysis, part 5: almost sure forms of the three cases (packet P7)
+/-! # FirstStepAe
 
-Almost surely (for `ξ ~ W.lawZ`, `ζ = shiftSeq ξ 0`, first step `ζ 0`) and for the canonical Busemann
-functions `busLim`, `busLimY`, `busLimZ`:
-
-* `ae_zero_face`: first step `face x y`, `x ≥ 1`: `S = X(1) - Y(1) = 0` (Case 3);
-* `ae_case2`: first step `face 0 y`: `S = X'(y+1) - Y'(1)` for `ζ' = shiftN 1 ζ` (Case 2);
-* `ae_case1`: first step `east` and `ζ' ∈ E^1_{ij}`: `S = -X'(-1) + (Z'(0) - Z'(1))`;
-* `ae_zero_east`: first step `east` and `ζ'` in no `E^1_{ij}`, `i ≥ 1`: `S = 0`.
-
-`ae_case1` transports the facts of `ae_z_y_same` for the shifted two-sided sequence
-`i ↦ ξ (i + 1)` (`measurePreserving_shiftZ`) to `ξ` through their vertex-id forms.
 -/
 
 @[expose] public section

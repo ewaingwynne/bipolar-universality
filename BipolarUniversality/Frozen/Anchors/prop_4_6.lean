@@ -1,7 +1,7 @@
 /-
 Universality of directed distances in bipolar-oriented planar maps: a Lean formalization.
 -/
--- FROZEN_ANCHOR_PREFIX_BEGIN
+
 module
 
 public import BipolarBusemann.Frozen.Walk.Weights_lawZ
@@ -21,11 +21,8 @@ public import BipolarUniversality.Frozen.Defs.EEvent
 public import Mathlib
 import BipolarUniversality.Internal.Anchors.prop_4_6
 
-/-!
-# Proposition 4.6 (conditional independence of three Busemann increments)
+/-! # Proposition 4.6 (conditional independence of three Busemann increments)
 
-`paper.txt:L1875-1906`, PDF pp. 31-32 (Proposition 4.6, (4.9), Figure 5).  Suppose `ν(-i,j) > 0`, so that `P(E^k_{ij}) > 0` (Proposition 4.5).  Conditioning on `E^k_{ij}`, the three random variables `I_{x_0,y_{i+1-k}} = 𝒴(0) - 𝒴(i+1-k)`, `I_{y_{i+1-k},x_{-1}} = 𝒴(i+1-k) - 𝒳(-1)`, `I_{z_0,z_1} = 𝒴_{-1}(0) - 𝒴_{-1}(1)` are jointly independent; moreover their conditional laws are those of `𝒴'(0) - 𝒴'(i+1-k)`, `𝒳'(j+1) - 𝒳'(0)`, `𝒴''(0) - 𝒴''(1)` for independent copies `𝒴', 𝒴''` of `𝒴` and `𝒳'` of `𝒳`, independent of all events `E^k_{ij}`.
-Formalization (for measurable versions `X`, `Y`, `Y₁` of `𝒳`, `𝒴`, `𝒴_{-1}`): under `cond W.lawZ (E^k_{ij})` the three functions are jointly independent (`iIndepFun`), and each has the same law as the corresponding unconditional function under `W.lawZ`.  By the joint independence this is exactly "the conditional law is the product law of independent copies, independent of the events".
 -/
 
 @[expose] public section
@@ -55,10 +52,7 @@ theorem prop_4_6 (W : Weights) (xdp : XDPKind) (X : (ℤ → Step) → ℤ → �
       (cond W.lawZ (EEvent k i j)) W.lawZ ∧
     IdentDistrib (fun ξ => Y₁ ξ 0 - Y₁ ξ 1) (fun ξ => Y ξ 0 - Y ξ 1)
       (cond W.lawZ (EEvent k i j)) W.lawZ :=
--- FROZEN_ANCHOR_PROOF_BEGIN
+
   by exact BipolarUniversality.Internal.prop_4_6 W xdp X hX hBX Y hY hBY Y₁ hY₁ hBZ k i j hk hki hν
--- FROZEN_ANCHOR_PROOF_END
--- FROZEN_ANCHOR_SUFFIX_BEGIN
 
 end BipolarUniversality
--- FROZEN_ANCHOR_SUFFIX_END

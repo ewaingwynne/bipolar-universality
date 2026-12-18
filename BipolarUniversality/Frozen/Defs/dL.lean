@@ -5,10 +5,8 @@ module
 
 public import Mathlib.Basic.Real.Basic
 
-/-!
-# `dL`: the LDP exponent
+/-! # `dL`: the LDP exponent
 
-(1.13), `paper.txt:L406-410`, PDF p. 8: `d_L(γ) = 2 - γ²/2`.
 -/
 
 @[expose] public section

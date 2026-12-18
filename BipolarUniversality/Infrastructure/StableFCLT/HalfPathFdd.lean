@@ -7,17 +7,8 @@ module
 public import BipolarUniversality.Infrastructure.StableFCLT.HalfLineRealization
 public import BipolarUniversality.Infrastructure.StableFCLT.LocalEval
 
-/-!
-# Transfer of finite-dimensional laws from the windows to the half-line limit (packet F5, pair)
+/-! # HalfPathFdd
 
-Source-independent limit-theory infrastructure for Theorem 1.6
-(design `review/plans/FCLT-design.md`, §3.2 F5; AUTO-14).
-
-* `evalLocal t x`: the value at time `t` of a half-line path (`evalAt` on the
-  zero-at-zero carrier, `evalAt_eq_evalLocal`);
-* `map_eval_eq_of_marginal`: if `ν.map (finiteCutoffWindows N)` is the cutoff factor of a window
-  law `νW`, then the vector of values at times `≤ N` has the same law under `ν` as under `νW`
-  (the Billingsley cutoff is `1` on `[0, N]`).
 -/
 
 open MeasureTheory ProbabilityTheory Filter Set Topology

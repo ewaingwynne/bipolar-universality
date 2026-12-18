@@ -2,20 +2,8 @@ module
 
 public import Mathlib
 
-/-!
-# Lemma 6.12 (one-sided tail bounds for centered i.i.d. sums bounded below)
+/-! # Lemma 6.12 (one-sided tail bounds for centered i.i.d. sums bounded below)
 
-Source: `paper.txt:L4222-L4330` (Lemma 6.12 and its proof), PDF pp. 67-69.
-
-`lemma_6_12`: if `Z ℓ` are i.i.d. real random variables with `E Z = 0`, `Z ≥ -1` a.s. and
-`P(Z > t) ≤ C₀ t^{-α}` for `t ≥ 1` (`1 < α < 2`), there is `C > 0` with
-`P(∑_{ℓ<m} Z ℓ > t) ≤ C m t^{-α}` and `P(∑_{ℓ<m} Z ℓ < -t) ≤ C m t^{-α}` for all `m` and `t ≥ 1`.
-
-The proof is a re-route of the paper's (Bennett inequality / exponential moment): since `α < 2`, a
-truncation of `Z` at level `t` has second moment `≲ t^{2-α}` (layer cake), and the Chebyshev inequality for
-the centred sum of truncations gives the same order `m t^{-α}`.  For the lower tail we truncate from above
-at `t` (`min (Z, t)`), whose mean is `-E (Z - t)⁺ ≥ -C t^{1-α}`, and treat separately the regime
-`m t^{-α} > c` where the bound is trivial.  Both statements are proved here.
 -/
 
 @[expose] public section

@@ -4,15 +4,8 @@ public import BipolarUniversality.Internal.Section7.ReversalDist
 public import BipolarUniversality.Internal.Section7.ReversalLaw
 public import BipolarBusemann.Frozen.Infinite.shiftSeq
 
-/-!
-# Reversal, the stage maps `stageN ζ n` and `stage ξ 0 n` (packet S7-R, part 7)
+/-! # ReversalStage
 
-The finite KMSW stage map `stageN ζ n` of the reversed-and-swapped step sequence
-`revSeq n ζ j = (ζ (n - 1 - j)).swap` is the arrow-reversed copy of `stageN ζ n`
-(`revIso_stageN`): a bijection of the vertices reversing all arrows with multiplicity, exchanging
-the lower and upper boundaries, `HasOutEdge` and `HasInEdge`, and matching the root edges.  The
-directed distances (`XDPKind.dist`, both LDP and SDP) are those of the original with swapped
-arguments, and under `W.lawN` the reversed walk has the law `W.dual.lawN` (`lawN_map_revSeq`).
 -/
 
 @[expose] public section

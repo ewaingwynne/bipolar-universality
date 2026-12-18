@@ -6,11 +6,8 @@ module
 public import Mathlib
 public import BipolarBusemann.Frozen.Walk.Zwalk
 
-/-!
-# `drawupMax`: the discrete maximal drawup `D_n` of Lemma 8.2
+/-! # `drawupMax`: the discrete maximal drawup `D_n` of Lemma 8.2
 
-`paper.txt:L5058-5062`, PDF p. 79: `D_n = max_{t ∈ [0,n] ∩ ℤ} (L⁰(t) - min_{u ∈ [0,t] ∩ ℤ} L⁰(u))`, with `L⁰` the first
-coordinate of the walk `Zwalk ξ` (`Z⁰(0) = 0`).
 -/
 
 @[expose] public section

@@ -5,10 +5,8 @@ module
 
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 
-/-!
-# `rhoOfGamma`: the correlation `ρ` as a function of `γ`
+/-! # `rhoOfGamma`: the correlation `ρ` as a function of `γ`
 
-(1.10), `paper.txt:L284-290`, PDF p. 6: `ρ = -cos(γ² π / 4)`.
 -/
 
 @[expose] public section

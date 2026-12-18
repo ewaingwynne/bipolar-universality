@@ -6,18 +6,8 @@ module
 public import BipolarBusemann.Internal.Section4.ZhatLawMain
 public import BipolarBusemann.Infrastructure.Walk.CondWalk.Unique
 
-/-!
-# Block operators for the first excursion of `Ẑ` (packet P6b, walk level)
+/-! # WalkBlocks
 
-`Ẑ = p ++ [east] ++ Ẑ'` where `p` is the first piece of the walk (a nonnegative word, ended by a jump below `0`)
-and `Ẑ'` is an independent copy.  For a measure `M` on `ℕ → Step` and a level `ℓ`,
-`blockOp W ℓ M` is `∑_{p ∈ NN_ℓ} ν(p) · (law of p ++ [east] ++ ·) ⋆ M` (`NN_ℓ`: nonnegative words ending at
-level `ℓ`); `gamOp W M = ∑_ℓ ν(L < -ℓ) · blockOp W ℓ M` is the full first-piece operator.
-
-* `blockOp_succ`: `T_{ℓ+1} = ν(east) · T_ℓ ∘ T_0` (last exit from levels `≤ ℓ`; bijection `append_east_*`).
-* `gam_unique`: the fixed points of `gamOp` are determined on cylinders by their total mass.
-* `blockOp_eq_of_fixed`: a probability fixed point `ν'` of `gamOp` with `∑_{p ∈ NN_0} ν(p) = 1/ν(east)`
-  satisfies `T_ℓ ν' = ν' / ν(east)` for all `ℓ`.
 -/
 
 @[expose] public section

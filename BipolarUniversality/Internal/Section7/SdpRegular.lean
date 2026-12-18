@@ -4,22 +4,8 @@ public import Mathlib
 public import BipolarUniversality.Infrastructure.Walk7.FluctRegular
 public import BipolarUniversality.Internal.Section7.BusemannSup
 
-/-!
-# Packet S7-C2: regularity of `0` for the SDP Busemann function (T5 / G7 of the §7 design)
+/-! # SdpRegular
 
-For a measurable version `X` of the SDP Busemann function (binders as in the frozen `thm_1_9_vb`) and
-`d = dS (gammaOf W)`:
-
-* `sdpStay_small`:  `∀ ε > 0, ∃ a > 0, ∃ k₀, ∀ k ≥ k₀,
-  P(∀ r ≤ k, -a k^{2/d} ≤ X(r)) ≤ ε`   (the form `P(min_{r ≤ k} X(r) ≥ -a k^{2/d_S}) ≤ ε` of T5);
-* `sdpRegular`:  `∀ ε > 0, ∃ a > 0, ∃ k₀, ∀ k ≥ k₀,
-  1 - ε ≤ P(∃ r ≤ k, X(r) ≤ -a k^{2/d})`   (the form needed by `cor_1_13` bullet 3, BG25 Lemma 7.6).
-
-Route (the discrete route of the design, but not through hitting times or stable limits): the
-increments `X(r+1) - X(r)`, `r ≥ 0`, are i.i.d., `≥ -1`, centred (`thm_1_9_vb_centered`), with
-`P(> x) ≥ (c_S/2) x^{-d/2}` for large `x` (`thm_1_9_vb`, (1.18)); the exponential-martingale
-persistence estimate `Infrastructure/Walk7/FluctRegular` (`stay_prob_small`) applies.
-The exponent is `α = d_S / 2 ∈ (1, 2)`, `1/α = 2/d_S`.
 -/
 
 public section
@@ -30,8 +16,6 @@ open BipolarBusemann MeasureTheory ProbabilityTheory Filter Asymptotics
 open BipolarUniversality.WalkFluct BipolarUniversality.Thm16
 open scoped Topology
 
-/-- **S7-C2 (T5, G7), persistence form.** SDP: for every `ε > 0` there are `a > 0` and `k₀` with
-`P(∀ r ≤ k, -a k^{2/d_S} ≤ X(r)) ≤ ε` for all `k ≥ k₀`. -/
 theorem sdpStay_small (W : Weights) (X : (ℤ → Step) → ℤ → ℤ) (hX : Measurable X)
     (hB : ∀ᵐ ξ ∂W.lawZ, BusemannAlong XDPKind.sdp Set.univ (Set.mem_univ 0) (shiftSeq ξ 0)
       (xk (shiftSeq ξ 0)) (fun k => X ξ k.1)) :
@@ -120,8 +104,6 @@ theorem sdpStay_small (W : Weights) (X : (ℤ → Step) → ℤ → ℤ) (hX : M
         simp only [eq_iff_iff, Set.mem_ofPred_eq, hξ])]
   exact key
 
-/-- **S7-C2 (T5, G7), form used by `cor_1_13` bullet 3.** SDP: for every `ε > 0` there are `a > 0` and `k₀` with
-`P(∃ r ≤ k, X(r) ≤ -a k^{2/d_S}) ≥ 1 - ε` for all `k ≥ k₀`. -/
 theorem sdpRegular (W : Weights) (X : (ℤ → Step) → ℤ → ℤ) (hX : Measurable X)
     (hB : ∀ᵐ ξ ∂W.lawZ, BusemannAlong XDPKind.sdp Set.univ (Set.mem_univ 0) (shiftSeq ξ 0)
       (xk (shiftSeq ξ 0)) (fun k => X ξ k.1)) :

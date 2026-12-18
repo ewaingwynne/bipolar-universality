@@ -6,12 +6,8 @@ module
 public import Mathlib
 public import BipolarBusemann.Frozen.Walk.Step
 
-/-!
-# `DiagWeights`: the weights `Ω⁰` of Section 1.5 (`γ = 0`)
+/-! # `DiagWeights`: the weights `Ω⁰` of Section 1.5 (`γ = 0`)
 
-`paper.txt:L879-884`, PDF p. 15: weights `Ω⁰ = (ω⁰_{a,b})_{a,b ≥ 1}` satisfying (1.3) and (1.4) (but not (1.5)) such
-that `ω⁰_{a,b} ≠ 0` only if `a = b`. Fields `η`, `η_pos`, `moment` are (1.3) and `sum_left`, `sum_right` are (1.4),
-copied verbatim from the frozen `BipolarBusemann.Weights`; the field `diag` replaces its `nonDiag` ((1.5)).
 -/
 
 @[expose] public section

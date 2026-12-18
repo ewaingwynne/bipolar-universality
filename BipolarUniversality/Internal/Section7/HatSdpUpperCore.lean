@@ -6,13 +6,8 @@ public import BipolarUniversality.Internal.Section7.HatSdpUpperRenewal
 public import BipolarUniversality.Internal.Sec7Base.Def72Total
 public import BipolarUniversality.Frozen.Defs.uTiltedTotal
 
-/-!
-# Section 7: the mass bookkeeping of Lemma 7.8, Step 2
+/-! # Section 7: the mass bookkeeping of Lemma 7.8, Step 2
 
-`paper.txt:L4946-5017`.  Let `G1` be the set of marked classes `(c, j)` for which some `b ∈ [ℓ - j, ℓ]` has
-`SrcOK N c b` (the conclusion of Step 1), and `Bad` the set of marked classes whose class has no
-`a ≤ b ≤ ℓ` with `SrcOK N c b` and `SnkOK N c a`.  Reversal + reflection (`revReflMarked`) and the renewal
-inequality give `uTiltedMass (Bad) ≤ 2 uTiltedMass (G1ᶜ)` (`tsum_bad_le`).
 -/
 
 @[expose] public section
@@ -24,8 +19,6 @@ namespace BipolarUniversality.Section7
 open BipolarBusemann BipolarUniversality
 open scoped ENNReal NNReal
 open Finset
-
-
 
 open Classical in
 /-- The per-class inequality: `U(ℓ) ≤` (mass of failures of `G1`) `+` (mass of failures of the reversed `G1`). -/

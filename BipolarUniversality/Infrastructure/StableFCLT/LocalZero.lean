@@ -10,17 +10,8 @@ public import BipolarUniversality.Infrastructure.StableFCLT.Cutoff
 public import BipolarUniversality.Infrastructure.StableFCLT.LocalEval
 public import BipolarUniversality.Infrastructure.StableFCLT.Basic
 
-/-!
-# Transfer from the local carrier to the zero-at-zero carrier (packet F6e)
+/-! # LocalZero
 
-Source-independent limit-theory infrastructure for Theorem 1.6
-(design `review/plans/FCLT-design.md`, §3.2 F6e; AUTO-14).
-
-* `continuous_cadlagLocal_eval_zero`, `isClosed_cadlagLocal_zero`: `{x | x 0 = 0}` is closed in
-  `CadlagLocal`;
-* `tendstoInDistribution_zero_of_local` (F6e): a sequence of random paths in `CadlagLocalZero`
-  that converges in distribution in `CadlagLocal` to a law carried by `{x | x 0 = 0}` converges
-  in distribution in `CadlagLocalZero` to the corresponding law.
 -/
 
 open MeasureTheory Filter

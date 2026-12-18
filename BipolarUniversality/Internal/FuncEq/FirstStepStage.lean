@@ -5,17 +5,8 @@ module
 
 public import BipolarUniversality.Internal.FuncEq.FirstStepBus
 
-/-!
-# First-step analysis, part 2: stage-level structure of the first step (packet P7)
+/-! # FirstStepStage
 
-Deterministic facts about the KMSW stages of `ζ` and of the shifted walk `shiftN a ζ`:
-
-* `ul_corr`: if the upper-left stack at time `a` is the single active edge, the upper-left stacks of `ζ`
-  at times `a + s` and of `shiftN a ζ` at times `s` consist of the same *times* (list `T`);
-* `yVtx_shift`: `y_1` of `M_{0,∞}` and of `M_{a,∞}` is the head of `λ_{a + t₀}` resp. `λ_{t₀}` for the
-  same `t₀` (when `L ≥ 0` up to `a` and `L(a) = 0`);
-* `yVtx_one_eq_zero_head`: if `L ≥ 1` on `[1, n]` along an `E^k_{ij}` structure at `n`, then
-  `y_1 = λ_0^+`; in particular `y_1 = x_1` (`xk_one_eq`).
 -/
 
 @[expose] public section
@@ -95,8 +86,6 @@ theorem ul_corr (ζ : ℕ → Step) (a : ℕ) (h : (stageN ζ a).UL = [lamId ζ 
       · rw [u2, hj2, h2, List.map_append, List.map_take]
         simp [l2]
 
-
-
 theorem yVtx_one_eq_edgeEnd {ζ : ℕ → Step} (hL : ∀ c : ℤ, ∃ m, (ZwalkN ζ m).1 ≤ c)
     (hR : ∀ c : ℤ, ∃ m, Rw2 ζ m ≤ c) : yVtx ζ 1 = edgeEnd ζ (bedge ζ 0) true := by
   have h1 := leftVtxHalf_eq_bvtx hL hR 1
@@ -112,8 +101,6 @@ theorem bedge_zero_spec {ζ : ℕ → Step} (hL : ∀ c : ℤ, ∃ m, (ZwalkN ζ
   refine ⟨Z, ?_⟩
   rw [hb, hUL]
   simp [NRk_zero, stageN, KState.init]
-
-
 
 theorem L_shiftN (ζ : ℕ → Step) (a s : ℕ) :
     (ZwalkN ζ (a + s)).1 = (ZwalkN ζ a).1 + (ZwalkN (shiftN a ζ) s).1 := by

@@ -3,16 +3,8 @@ module
 public import BipolarUniversality.Internal.Sec5.CoreHarm
 public import BipolarUniversality.Infrastructure.Sec5Aux.ImagAxisLimit
 
-/-!
-# The harmonic engine of §6.2.2-6.2.3 (Propositions 6.8, 6.9, Lemma 6.10)
+/-! # The harmonic engine of §6.2.2-6.2.3 (Propositions 6.8, 6.9, Lemma 6.10)
 
-Source: `paper.txt:L4040-L4125`, PDF pp. 64-65.
-
-Abstract form: let `T₁, T₂ : ℂ → ℂ` be analytic on the open half-disc `D°`, continuous on the punctured
-closed half-disc `D⁺`, with `Im T₁` bounded on `D⁺`, `Re T₂ = O(log (1/|z|))` on `D⁺`, and
-`|Im T₁(t)|, |Re T₂(t)| ≤ C |t|^η` for real `t` (`0 < η < 1`).  Then `‖∇ Im T₁(iy)‖ ≤ C' y^{η-1}`,
-`Re T₂(iy) → 0` (Propositions 6.8 and 6.9 via Proposition 5.7), and `Re T₁(iy)` has a limit as `y ↓ 0`
-(Lemma 6.10, by Cauchy-Riemann and the FTC).
 -/
 
 public section

@@ -6,13 +6,8 @@ public import BipolarUniversality.Frozen.Defs.uTiltedLaw
 public import BipolarBusemann.Internal.Walk.Renewal
 public import BipolarBusemann.Infrastructure.Walk.Fluct.Renewal
 
-/-!
-# The total mass of Definition 7.2 (Sec7Base)
+/-! # The total mass of Definition 7.2 (Sec7Base)
 
-`paper.txt:L4739-4764`.  Summing the weights of (7.7) over the marked vertex `j ∈ [0, ℓ(m)]` telescopes to
-`U(ℓ(m)) c^{s(m)} ∏ ω^{f(m)}` (`uTiltedTotal_eq`).  Since `1 ≤ U(ℓ) ≤ ℓ + 1` (`renewalU_le`, the dependency's
-version of the linear bound (7.6)), `C_r` is sandwiched between `∑_m c^{s(m)} ∏ ω^{f(m)}` and `C̃_r`, hence
-`0 < C_r < ∞`.
 -/
 
 @[expose] public section

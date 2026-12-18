@@ -3,13 +3,8 @@ module
 public import Mathlib
 public import BipolarUniversality.Internal.Section7.CellSdpDictStep
 
-/-!
-# The upper-left dictionary of the SDP upper bound: survival of the cell edges (packet S7-G2)
+/-! # CellSdpDictUL
 
-Let `v` be an old vertex (a vertex of the cell `M_{0,n}`), not on the upper-right list, which is the tail of
-the `p`-th upper-left edge `e0` of the cell.  Follow the stages `n + s`: the edge stays at index `p` of `UL`
-until the first future arrow whose tail is `v`; before that, either the index `p` survives the step, or `v` has
-been removed from the tails of `UL` for ever (and then never is the tail of a future arrow).
 -/
 
 public section

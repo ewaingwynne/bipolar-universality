@@ -2,12 +2,8 @@ module
 
 public import BipolarUniversality.Infrastructure.Harmonic.FTC
 
-/-!
-# Limit along the imaginary axis from an integrable gradient bound
+/-! # Limit along the imaginary axis from an integrable gradient bound
 
-If `U : ℂ → ℝ` is differentiable along the open segment `{i s | 0 < s < r₀}` with
-`‖∇U (i s)‖ ≤ C s ^ (ξ - 1)`, `ξ > 0`, then `y ↦ U (i y)` has a (finite) limit as `y ↓ 0`.  This is the
-Cauchy-criterion step of Lemma 5.8 of the source paper (`paper.txt:L3283-L3310`, PDF p. 52).
 -/
 
 public section

@@ -7,20 +7,8 @@ public import BipolarBusemann.Frozen.Busemann.Admissible
 public import BipolarBusemann.Frozen.Busemann.XDPKind_fin_opt
 public import BipolarBusemann.Internal.Section4.Lemma43WestMain
 
-/-!
-# The deterministic long-path lemma (packet S7-D, [BG25, Lemma 7.1])
+/-! # LongPath
 
-`long_path_det`: let `u : ℤ → HalfPlane ζ` enumerate the boundary vertices `x_k` of `M_{0,∞}` (`xk ζ k = u k`)
-and let `U` be a Busemann function for LDP along `u` with an admissible sequence `w` (so that the Busemann
-differences are realised along `w`).  If `R` is unbounded below and `L` too, then for `l < k` the cell
-`M_{0,τ_{-k}}` contains a directed path of length at least `max {U(-l) - U(-k), 0}`.
-
-Proof (the geodesic coalescence of [BG25] is not needed): along `w_j` realising the Busemann differences,
-`LDP(x_{-l}, w_j) - LDP(x_{-k}, w_j) = U(-l) - U(-k)`.  A longest path `P` from `x_{-l}` to `w_j` either stays in
-the cell (and is long enough), or leaves it for the first time at a vertex `z` of the upper boundary `UL ∪ UR`;
-the source `a_0 = x_{-k}` of the upper boundary reaches `z` in `M_{0,∞}` (`reachable_of_isUpperBdyVtx`), so the
-part of `P` after `z` has length at most `LDP(x_{-k}, w_j)`, and the part before `z` has length at least
-`LDP(x_{-l}, w_j) - LDP(x_{-k}, w_j)`.
 -/
 
 @[expose] public section

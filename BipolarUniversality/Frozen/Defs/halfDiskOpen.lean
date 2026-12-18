@@ -5,11 +5,8 @@ module
 
 public import Mathlib.Analysis.Complex.Basic
 
-/-!
-# `halfDiskOpen`: the open half-disc `D°`
+/-! # `halfDiskOpen`: the open half-disc `D°`
 
-Proposition 5.7, `paper.txt:L3004-L3010`, PDF p. 48: `D° = {z ∈ ℍ⁺ : 0 < |z| < r₀}` with `ℍ⁺` the open upper half-plane.
-Same definition as `BipolarUniversality.Harmonic.halfDiskOpen` of `Infrastructure/Harmonic/Prop57.lean`.
 -/
 
 @[expose] public section

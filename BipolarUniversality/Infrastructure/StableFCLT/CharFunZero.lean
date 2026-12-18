@@ -1,7 +1,7 @@
 /- Vendored from directed-distance-ust (author's project),
 DirectedUST/Infrastructure/LimitTheory/HeavyTail/WindowLimit.lean (the single lemma
 `ae_eq_zero_of_tendsto_charFun`); changes: moved verbatim into its own file (the rest of WindowLimit
-is exponent-dependent and belongs to a later packet), namespace
+is exponent-dependent and belongs to a later module), namespace
 `DirectedUST.Infrastructure.HeavyTail -> BipolarUniversality.StableFCLT`. -/
 module
 

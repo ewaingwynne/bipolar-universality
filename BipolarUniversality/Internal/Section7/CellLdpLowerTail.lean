@@ -3,18 +3,8 @@ module
 public import Mathlib
 public import BipolarUniversality.Internal.Section7.BusemannSup
 
-/-!
-# Lower tail of the Busemann increment and the existence of a large increment (packet S7-D, G2)
+/-! # CellLdpLowerTail
 
-For a measurable version `X` of the LDP Busemann function (binders as in the frozen `thm_1_9_va`), with
-`α = d_L / 2`:
-
-* `incrementTail_lower` (T2 of the design): there is `c₁ > 0` with
-  `P(X(0) - X(-1) > x) ≥ c₁ x^{-α}` for all real `x ≥ 1`.  From the sealed `thm_1_9_va` (1.15) for large `x`
-  and monotonicity in `x` for the finitely many small values.
-* `prob_exists_big_increment` ((7.6)-(7.7) of [BG25]): the increments `X(-k+1) - X(-k)`, `k ≥ 1`, are i.i.d.
-  with the law of `X(0) - X(-1)` (sealed Prop 1.7 (i), (ii)), so if `P(X(0) - X(-1) > a) ≥ p` then
-  `P(∀ k ∈ [1, m], X(-k+1) - X(-k) ≤ a) ≤ exp(-m p)`.
 -/
 
 public section

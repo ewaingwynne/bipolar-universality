@@ -6,20 +6,8 @@ public import BipolarUniversality.Internal.Section7.HatPairDef
 public import BipolarUniversality.Frozen.Defs.instQuiverStageVtx
 public import BipolarBusemann.Frozen.Geodesic.XDPKind_dist
 
-/-!
-# Planar separation on the upper-left boundary of a stage (packet S7-P, for Lemma 7.8)
+/-! # PlanarSeparation
 
-`paper.txt:L4946-5017`, last paragraph of the proof of Lemma 7.8 (after [BG25, Lemma 7.13]): "the vertices
-`x0, y', ẑ'(r), ẑ(r), y, x_r` are ordered along the left boundary of `M̂(r)`.  By planarity, any two paths in
-`M̂(r)` from `x0` to `y` and from `y'` to `x_r` must have a vertex in common."
-
-For every stage `stageN ζ k`, with `ulVtx s i` the `i`-th vertex of the upper-left boundary, a directed path from
-`ulVtx s 0` to `ulVtx s b` and a directed path from `ulVtx s a` to the last vertex `ulVtx s |UL|`, `a ≤ b`,
-share a vertex (`planarSep_path`); consequently the shortest directed distances satisfy
-`sdp (ulVtx 0) (ulVtx |UL|) ≤ sdp (ulVtx 0) (ulVtx b) + sdp (ulVtx a) (ulVtx |UL|)` (`planarSep_sdp_le`).
-
-The proof is the invariant `SepInv` of `PlanarSepStep.lean`, `PlanarSepFace.lean` (one KMSW step at a time),
-transported to quiver paths.
 -/
 
 @[expose] public section
@@ -111,9 +99,6 @@ theorem isConn_pathSet {s : KState} {a b : StageVtx s} (P : Quiver.Path a b) :
     rintro _ ⟨w, hw, rfl⟩
     exact pathSet_reach (K := pathSet P) P (fun w hw => ⟨w, hw, rfl⟩) w hw⟩
 
-/-- **Planar separation on the upper-left boundary of a stage** (for Lemma 7.8, `paper.txt:L4946-5017`).
-For `a ≤ b ≤ |UL|`, every directed path from the vertex `ulVtx s 0` to `ulVtx s b` shares a vertex with every
-directed path from `ulVtx s a` to `ulVtx s |UL|`. -/
 theorem planarSep_path (ζ : ℕ → Step) (k : ℕ) {a b : ℕ} (hab : a ≤ b)
     (hb : b ≤ (stageN ζ k).UL.length) {u0 u1 ua ub : StageVtx (stageN ζ k)}
     (h0 : ulVtx (stageN ζ k) 0 = some u0.1) (hbv : ulVtx (stageN ζ k) b = some ub.1)

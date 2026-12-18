@@ -5,17 +5,8 @@ public import BipolarUniversality.Internal.Sec5.ArgLemmas
 public import BipolarUniversality.Internal.Sec5.EpsProps
 public import BipolarUniversality.Infrastructure.CharFun.Lemma51
 
-/-!
-# Lemma 5.4 (one-sided form, abstract)
+/-! # Lemma 5.4 (one-sided form, abstract)
 
-Source: `paper.txt:L2936-L2960`, PDF p. 47 (Lemma 5.4 and proof), with Proposition 5.2.
-
-Let `qG, qH` be laws on `ℤ≥1` (`G(t) = lawChar qG t`, `H(t) = lawChar qH t`; `ε = lawDefect qG`,
-`δ = lawDefect qH`) satisfying the Lemma 5.1 relation (5.5).  Then there are `λ ∈ {λ₊, λ₋}`, `r₁ > 0` and
-constants such that for `0 < t < r₁`
-`|arg ε(t) + arg δ(t) + arg λ| ≤ C₁ a(t)^η`, `|log (|ε|/|δ|) - log (σ_L/σ_R)| ≤ C₁ a(t)^η` and
-`|δ(t)| ≤ K |ε(t)|`, where `a = |ε| + |δ|`: this is (5.21) (for `t > 0`; `t < 0` follows by conjugation
-symmetry in `Sec5/Core.lean`).
 -/
 
 public section

@@ -8,24 +8,8 @@ public import BipolarUniversality.Internal.FuncEq.ReachClosed
 public import BipolarUniversality.Internal.FuncEq.LeftBoundary
 public import BipolarBusemann.Internal.Section4.ContainPath
 
-/-!
-# Locality: distances from `x_{-1}`, `y_J` agree in `M_{0,∞}` and `M_{τ,∞}` (packet P2)
+/-! # Locality
 
-Instances of the generic reach-closed comparison `ReachClosedFrom` (`ReachClosed.lean`) for the
-Route X carriers.  All carriers are named: plane quivers `PlaneSubV ξ {t | 0 ≤ t}` (`= M_{0,∞}`),
-`PlaneSubV ξ {t | (m : ℤ) ≤ t}` (`= M_{m,∞}`), and the half-plane quivers `HalfPlane (shiftSeq ξ a)`,
-which are bridged to the plane quivers at fixed `a` by `halfToPlane_dist_eq` (`ContainQEmb.lean`).
-
-* `FutureOnlyFrom ξ n v`: every arrow of `M_{0,∞}` leaving a vertex reachable from `v` has time `≥ n`.
-* `ae_futureOnlyFrom_xk`: a.s. `FutureOnlyFrom ξ τ_k (x_k)` (from `contain_arrows`, BG25 Lemma 5.2).
-* `FutureOnlyFrom.reachClosed`, `.plane_dist_eq`, `.plane_fin_eq`: the inclusion `M_{n,∞} ⊂ M_{0,∞}` of plane
-  quivers is reach-closed from `v`, so `XDP`/`fin?` from vertices reachable from `v` agree.
-* `half_dist_eq_of_futureOnlyFrom`, `half_fin_eq_of_futureOnlyFrom`: half-plane form, for used
-  vertex ids `a, a'` with `SamePlaneVtx` (same plane vertex).
-* `ae_locality_E`: on `E^k_{ij}` the vertices `x_{-1} = x'_0` and `y_J = x'_{j+1}` (P0) satisfy
-  `FutureOnlyFrom ξ τ`; `y_J` and all `z_t` are reachable from `x_{-1}` (`LeftBoundary.lean`).
-* `reachClosed_one`, `dist_eq_one`, `fin_eq_one`, `half_dist_eq_one` (for P7): distances from
-  `v ≠ x_0` agree in `M_{0,∞}` and `M_{1,∞}`; `x_0` has no incoming arrow (`source_no_in`).
 -/
 
 @[expose] public section

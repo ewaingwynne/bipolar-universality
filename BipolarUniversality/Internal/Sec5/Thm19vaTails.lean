@@ -23,13 +23,8 @@ import BipolarUniversality.Internal.Sec5.Prop21
 import BipolarUniversality.Internal.Sec5.Tauberian
 import BipolarUniversality.Internal.Params.Rho
 
-/-!
-# Theorem 1.9 (va), tails of the increments: (1.14) and (5.41)
+/-! # Theorem 1.9 (va), tails of the increments: (1.14) and (5.41)
 
-`paper.txt:L3355-3385`, PDF pp. 53-54.  From Proposition 2.1 (the Laplace expansions (2.2)/(2.3)) and
-the Tauberian Lemma 5.9 (`tail_asymp_of_laplace`) we get, with `ν = d_L/2` and
-`c_L = c_ℓ / Γ(1 - ν)`, the tail asymptotics of `-(X(1) - X(0))` with constant `c_L`
-(`tail_increments`, (1.14)) and of `-(Y(1) - Y(0))` with constant `(σ_R/σ_L) c_L` ((5.41)).
 -/
 
 @[expose] public section
@@ -73,8 +68,6 @@ theorem laplace_eq_ofReal (μ : Measure Ω) [IsProbabilityMeasure μ] (Z : Ω �
   rw [show (-Complex.I) * (Complex.I * (y : ℂ)) = (y : ℂ) by
     rw [← mul_assoc, neg_mul, Complex.I_mul_I]; ring]
   ring
-
-
 
 /-- From a complex Laplace expansion to the tail constant. -/
 theorem tailLim_of_laplace_expansion (μ : Measure Ω) [IsProbabilityMeasure μ] (Z : Ω → ℤ)

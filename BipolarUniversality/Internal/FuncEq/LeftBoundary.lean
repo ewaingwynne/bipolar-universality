@@ -7,16 +7,8 @@ public import BipolarUniversality.Internal.FuncEq.StageTau
 public import BipolarBusemann.Internal.Section4.Lemma413Side
 public import BipolarBusemann.Internal.Quadrant.StructureCutProp
 
-/-!
-# The left boundary of the face added at `τ` is a directed path `x_{-1} → y_J` (packet P2)
+/-! # LeftBoundary
 
-On the stage data of `E^k_{ij}` (see `StageTau.lean`) the face added at step `τ = n + 1` has left
-boundary `λ_τ` followed by the `j` new upper-right missing edges.  These are consecutive edges of the
-stage `m_τ` with explicit endpoints (`leftBdy_edge`, vertex chain `leftBdyVtx`), and they are all
-active edges of `M_{0,∞}` (`λ_τ` by definition, the others by `ur_active`, as `R` is unbounded below).
-Hence `x_{-1} = λ_τ^-` reaches `y_J = λ_{τ-1}^+` by a directed path of the half-plane quiver
-`HalfPlane ζ` (`reach_xneg_yJ`), which is the reachability needed to extend the containment
-`contain_arrows` (stated for paths from `x_{-1}`) to `y_J`.
 -/
 
 @[expose] public section

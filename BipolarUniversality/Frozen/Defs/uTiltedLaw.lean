@@ -7,10 +7,8 @@ public import Mathlib
 public import BipolarUniversality.Frozen.Defs.uTiltedTotal
 public import BipolarUniversality.Frozen.Defs.instMeasurableSpaceMRightMarked
 
-/-!
-# `uTiltedLaw`: the `U`-left-tilted map with a marked left boundary vertex (Definition 7.2)
+/-! # `uTiltedLaw`: the `U`-left-tilted map with a marked left boundary vertex (Definition 7.2)
 
-(7.7), `paper.txt:L4739-4757`, PDF p. 75.
 -/
 
 @[expose] public section

@@ -4,13 +4,8 @@ public import Mathlib
 public import BipolarUniversality.Internal.Section7.CellSdpUpper
 public import BipolarUniversality.Internal.Section7.CellSdpDict
 
-/-!
-# Corollary 1.13, bullet 1, with future-tail witnesses (Lemma 7.8, Step 1, packet S7-L8a)
+/-! # HatSdpUpperStep1Cor
 
-`cellSdpUpper1_tail` is the unconditional form of `cellSdpUpper1_tail_of_dict` (`CellSdpUpper.lean`), obtained
-from the almost sure boundary dictionary `ae_sdpDict`: the upper-boundary witness `y` is moreover the tail of a
-future arrow (`SdpFutureTail (shiftSeq ξ 0) n y.1`), and the high-probability event is a measurable set `G`
-together with an almost sure inclusion.
 -/
 
 public section

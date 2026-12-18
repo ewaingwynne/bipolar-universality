@@ -7,15 +7,8 @@ public import BipolarUniversality.Internal.FuncEq.EntryPhi
 public import BipolarUniversality.Internal.FuncEq.LawA
 public import BipolarUniversality.Internal.FuncEq.BCLeft
 
-/-!
-# Decomposition of `(A, B, C)` on `E^k_{ij}` along the pieces `{τ = n + 1}` (packets P5/P9, part 2)
+/-! # Prop46Dec
 
-* `Aset k i j n`: the piece `{L_m ≥ 0 (m ≤ n), L_n = i - k, ζ n = face i j}` of `EsetN`; the pieces are
-  pairwise disjoint (`aset_disjoint`), depend only on the first `n + 1` steps (`depsBelow_Aset`) and
-  `ζ ∈ Aset k i j n ↔ τ = n + 1` on `E^k_{ij}` (`tauNeg_of_mem_Aset`).
-* `ae_decomp`: almost surely, on `E^k_{ij}` with `ζ = shiftSeq ξ 0` in the piece `n`, `ζ' = shiftN (n+1) ζ`:
-  `A = phiVal X ℓ c (dlt X ζ' j)` where `(ℓ, c)` is a function of the first `n` steps,
-  `B = busLim X ζ' (j+1)` and `C = -busLimY X ζ' 1`.
 -/
 
 @[expose] public section

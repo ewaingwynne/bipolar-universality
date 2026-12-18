@@ -3,14 +3,8 @@ module
 public import BipolarUniversality.Internal.Sec5.CoreHarm
 public import BipolarUniversality.Infrastructure.Sec5Aux.ImagAxisLimit
 
-/-!
-# Lemma 5.8 (abstract form) and the logarithmic asymptotics (5.37)-(5.38)
+/-! # Lemma 5.8 (abstract form) and the logarithmic asymptotics (5.37)-(5.38)
 
-Source: `paper.txt:L3254-L3340`, PDF pp. 52-53 (Lemma 5.8 and the beginning of the proof of Prop. 2.1).
-
-By Cauchy-Riemann `‖∇U₁‖ = ‖∇V₁‖` on `D°`, so the gradient bound of Prop. 5.5 integrates along the imaginary
-axis to a finite limit `c₁ = lim_{y↓0} U₁(iy)`.  Since `ε(iy), δ(iy) > 0`, (5.24), (5.25) read
-`U₁(iy) = log (ε(iy) δ(iy)) - (2θ/π) log y` and `U₂(iy) = log (ε(iy)/δ(iy)) - log (σ_L/σ_R)`.
 -/
 
 public section

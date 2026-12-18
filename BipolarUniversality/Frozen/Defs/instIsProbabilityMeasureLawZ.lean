@@ -6,12 +6,8 @@ module
 public import BipolarBusemann.Frozen.Walk.Weights_lawZ
 public import BipolarBusemann.Frozen.Walk.instIsProbabilityMeasureNu
 
-/-!
-# `instIsProbabilityMeasureLawZ`: `W.lawZ` is a probability measure
+/-! # `instIsProbabilityMeasureLawZ`: `W.lawZ` is a probability measure
 
-Companion of the frozen `BipolarBusemann.Weights.lawZ` (`paper.txt:L711-712`, the law of the bi-infinite walk with
-i.i.d. steps of law `ν`). Needed to state convergence in distribution over `W.lawZ` (Theorem 1.6); the only existing
-instance of the dependency lives in a heavy internal module that frozen statements may not import.
 -/
 
 @[expose] public section

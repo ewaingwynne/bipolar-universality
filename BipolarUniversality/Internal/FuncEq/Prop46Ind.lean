@@ -9,14 +9,8 @@ import BipolarBusemann.Frozen.Anchors.prop_1_8_v
 import BipolarBusemann.Internal.Section4.Prop18YMain
 import BipolarBusemann.Internal.Section4.Thm16Main
 
-/-!
-# Independence of the post-`τ` Busemann data (packets P5/P9, part 3)
+/-! # Prop46Ind
 
-`lawN_ind`: under the one-sided walk law `W.lawN`, with `X'` the Busemann function `busLim X ζ`, `Y'` the
-function `busLimY X ζ`, the three variables
-`X'(j+1)` (`= X'(j+1) - X'(0)`), the window `(X'(j+1+s) - X'(j+1))_{s ≤ ℓ}` and `Y'(1)` are mutually
-independent.  Proof: transfer to `W.lawZ` and use independent increments of `X'` (`thm_1_7_i`) on the
-disjoint index sets `{1..j+1}`, `{j+2..j+1+ℓ}`, and `Y' ⊥ X'|ℕ` (`prop_1_8_v`).
 -/
 
 @[expose] public section

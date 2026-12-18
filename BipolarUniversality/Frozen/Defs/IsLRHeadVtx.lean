@@ -7,12 +7,8 @@ public import Mathlib
 public import BipolarBusemann.Frozen.KMSW.KState
 public import BipolarBusemann.Frozen.KMSW.KState_edge
 
-/-!
-# `IsLRHeadVtx`: lower boundary vertices to the right of the root edge
+/-! # `IsLRHeadVtx`: lower boundary vertices to the right of the root edge
 
-Corollary 1.13 third bullet, `paper.txt:L653-654`, PDF p. 11: "a vertex `y` on the lower boundary of `M_{0,n}`, lying
-to the right of the root edge `λ_0` from `x_0` to `x_1`". The lower-right chain `LR` of the state starts with the root
-edge and consists of present edges (frozen `KState.wf`); its heads are `x_1, x_2, …`.
 -/
 
 @[expose] public section

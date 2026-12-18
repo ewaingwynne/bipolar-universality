@@ -11,17 +11,8 @@ public import BipolarBusemann.Internal.Section4.Thm16East
 public import BipolarBusemann.Internal.LocalLimit.ExhaustOsc
 public import BipolarUniversality.Internal.FuncEq.Locality
 
-/-!
-# The upper bound of Corollary 1.12 (packet S7-E, [BG25, Lemma 7.4])
+/-! # CellLdpUpper
 
-`cellLdpUpper`: for each `δ > 0` there is `C > 1` such that for all `n ≥ 1`, with probability at least
-`1 - δ/2`, every directed path of the cell `M_{0,n}` has at most `⌊C n^{1/d_L}⌋` edges (the second conjunct of
-the frozen `cor_1_12`).
-
-Route ([BG25, Lemma 7.4]): the boundary lengths of the cell are at most `2 max_{j ≤ n} |Z_j| + 1`
-(Kolmogorov/Doob, `lawN_maximal_L/R`); the Busemann functions `X` of `M_{0,∞}` and `X_n = X ∘ shiftZ n` of
-`M_{n,∞}` (stationarity, `lawZ_map_shiftZ`) are bounded by `A k^{2/d_L}` on `[-k, k]` with `k = 2⌊a √n⌋ + 1`
-(`busemannSup_ldp`); on that event `cellUp_diam_bound` bounds every path by `4 A k^{2/d_L}`.
 -/
 
 public section

@@ -5,18 +5,8 @@ public import BipolarUniversality.Internal.Section7.HatTransfer
 public import BipolarUniversality.Frozen.Anchors.cor_1_12
 public import BipolarUniversality.Internal.Thm16.Tails
 
-/-!
-# Section 7: Lemma 7.5, the LDP upper bound for the hat cell
+/-! # Section 7: Lemma 7.5, the LDP upper bound for the hat cell
 
-`paper.txt:L4905-4915` ([BG25, Lemma 7.10]).  `lemma_7_5`: for `μ` with `IsQuadrantLaw W 0 μ`,
-`∀ ε ∃ A > 1 ∀ r ≥ 1`, with `μ`-probability at least `1 - ε` there is `k` with `τ̂_r^R = k + 1` such that every
-longest directed path of `M̂^(r) = stageN ζ k` has at most `⌊A r^{2/d_L}⌋` edges.
-
-Route.  `μ` is the image of `W.lawZ` under `ξ ↦ Zhat (shiftSeq ξ 0)`.  On the event that `τ_r ≤ n₀ = ⌊A₀ r²⌋`
-(`lawN_tauS_tight_upper`) and that every directed path of the plain cell `M_{0,n₀}` has at most
-`⌊C n₀^{1/d_L}⌋` edges (the sealed `cor_1_12`), the hat cell is a sub-cell of the plain cell
-(`hat_cell_ldp_det`: `τ_r = Ŝ_{τ̂_r^R}`, (7.37), and the dictionary `DictB`), and `C n₀^{1/d_L} ≤ A r^{2/d_L}` with
-`A = C A₀^{1/d_L}`.
 -/
 
 @[expose] public section

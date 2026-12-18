@@ -5,14 +5,8 @@ module
 
 public import BipolarUniversality.Internal.FuncEq.EntryHalf
 
-/-!
-# Entry vertices are the vertices `x'_{j+1+s}` of `M_{τ,∞}` (packet P3, part 4)
+/-! # EntryIdent
 
-Stage level.  `urV m_τ = L ++ urV m_{τ-1}` with `|L| = j` (`urV_stepFace`); along the east steps of the
-shifted walk, `urV` is popped one vertex at a time (`urV_east_stack`), hence
-`λ^-_{τ + η'_q} = (urV m_τ)[q - 1]` for `1 ≤ q ≤ |UR(m_τ)| + 1` (`endId_eta_eq_urV`), i.e. the old
-upper-right vertices `u_s = (urV m_{τ-1})[s]`, `0 ≤ s ≤ ℓ = |UR(m_{τ-1})|`, are the vertices
-`x'_{j+1+s}` (`entry_eq_xprime`).
 -/
 
 @[expose] public section

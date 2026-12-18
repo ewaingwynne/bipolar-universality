@@ -6,19 +6,8 @@ public import BipolarUniversality.Infrastructure.StableFCLT.Slutsky
 public import BipolarUniversality.Infrastructure.StableFCLT.HalfLine
 public import BipolarUniversality.Frozen.Defs.LevyPartitionLaw
 
-/-!
-# Whole-line stable FCLT (packet P6)
+/-! # WholeLine
 
-Ported from directed-distance-ust (author's project),
-`DirectedUST/Infrastructure/LimitTheory/HeavyTail/TwoSided.lean`; changes: the exponent `3/2` is
-replaced by a general `α ∈ (0,2) \ {1}`, the single upward-jump law by two independent halves with
-Lévy-form exponents `levyExponent α CRp CRm` and `levyExponent α CLm CLp` (the left half is
-`ζ^L_j = -ξ_{-(j+1)}`, hence the swap), the tail and mean hypotheses are the two-sided regular
-variation ones of `halfLine_fclt_stable`, and the integer-valued corollaries are dropped.
-
-* `wholeLine_fclt_stable`: the rescaled whole-line path of the two-sided walk of an independent
-  family, identically distributed on `k ≥ 1` and on `k ≤ 0`, with regularly varying two-sided tails
-  converges in the local J1 topology to the glue of two independent half-line limits.
 -/
 
 open MeasureTheory ProbabilityTheory Filter Asymptotics Set Topology
@@ -86,13 +75,6 @@ theorem measurable_twoSidedWalk (ξ : ℤ → Ω → ℝ) (hm : ∀ k, Measurabl
   · exact Finset.measurable_sum _ fun j _ => hm j
   · exact (Finset.measurable_sum _ fun j _ => hm j).neg
 
-/-- **Whole-line stable FCLT** (design `review/plans/fclt-design.md`, §3.4, packet P6).  The
-rescaled path `t ↦ (k+1)^{-1/α} S ⌊(k+1) t⌋` of the two-sided walk `S = twoSidedWalk ξ` of an
-independent family `ξ`, identically distributed on `k ≥ 1` and on `k ≤ 0`, with regularly varying
-two-sided tails (mean zero if `α > 1`), converges in distribution in the whole-line local J1
-topology to the glue of two independent half-line limits with Lévy exponents
-`levyExponent α CRp CRm` (right half `ξ_{j+1}`) and `levyExponent α CLm CLp` (left half
-`-ξ_{-(j+1)}`). -/
 theorem wholeLine_fclt_stable (P : Measure Ω) [IsProbabilityMeasure P]
     (ξ : ℤ → Ω → ℝ) (hm : ∀ k, Measurable (ξ k)) (hind : iIndepFun ξ P)
     (hidR : ∀ k : ℤ, 1 ≤ k → IdentDistrib (ξ k) (ξ 1) P P)

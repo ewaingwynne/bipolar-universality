@@ -12,19 +12,8 @@ public import BipolarUniversality.Frozen.Defs.IsUpperBdyVtx
 public import BipolarUniversality.Frozen.Defs.HasOutEdge
 public import BipolarBusemann.Internal.Section4.BdCoreHat
 
-/-!
-# Lemma 7.8, Step 1: the deterministic core (packet S7-L8a)
+/-! # HatSdpUpperStep1Det
 
-Setting: the a.s. plane context `CmpCtx ξ 0`, `ω = shiftSeq ξ 0`, `Ẑ = Zhat ω` a good quadrant walk, `η(ω, r) ≤ n`,
-and a witness of Corollary 1.13 (bullet 1, with future tail) at the plain root `x_0` in the cell `M_{0,n}`:
-a directed path `P` from `x_0` of length `≤ B` to the tail `y` of a future arrow.
-
-1. `hat_lift_path` lifts `P` to a path `q` of the hat stage `nS ω n` from the hat root to a reachable hat vertex
-   `ŵ` with `ν ŵ = y`;
-2. `ŵ` is the tail of a future hat arrow (`bd_hat_edge_at`, `jdict`);
-3. `stage_exit_tail` cuts `q` at the hat cell `M̂(r) = stageN Ẑ k`: a path of `M̂(r)` from the hat root to the tail
-   `z` of a future arrow of `M̂(r)`, of length `≤ B`;
-4. `hat_futureTail_idx` places `z` on the upper-left boundary at index `≥ ẑ`, i.e. in `J_r`.
 -/
 
 @[expose] public section

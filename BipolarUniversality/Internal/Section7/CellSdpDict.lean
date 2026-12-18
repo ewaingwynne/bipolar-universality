@@ -8,15 +8,8 @@ public import BipolarUniversality.Internal.FuncEq.Locality
 public import BipolarBusemann.Internal.LocalLimit.ExhaustOsc
 public import BipolarBusemann.Internal.Section4.Lemma43Final
 
-/-!
-# The boundary dictionary of the SDP upper bound of Corollary 1.13, bullet 1 (packet S7-G2)
+/-! # CellSdpDict
 
-`sdpDict_of_boundaries`: a vertex of the cell `M_{0,n}` that is the tail of an arrow `λ_t`, `t > n`, is, in the
-whole-plane map, a boundary vertex `x^n_m`, `-|UL| ≤ m ≤ 1 + |UR|`, of `M_{n,∞}`.  Upper-right and top
-vertices are the heads of future arrows, identified literally with the end ids of `M_{n,∞}`
-(`head_ur_eq_endId`).  A vertex of the upper-left chain that is not on the upper-right list is, by
-`sdpDict_ul_record`, the tail of an arrow `λ_{n+t'}` with `t'` a strict record time of the left walk seen
-from time `n`, i.e. `t' = T_k` for the ladder of `M_{n,∞}`.  `ae_sdpDict` is the almost sure version.
 -/
 
 public section

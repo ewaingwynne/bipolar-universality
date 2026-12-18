@@ -3,16 +3,8 @@ module
 public import BipolarUniversality.Infrastructure.StableFCLT.Tail.AbelianPos
 public import DirectedDistances.Probability.SkewedStableHexpOfPos
 
-/-!
-# Stable FCLT packet P3: tail asymptotics give the characteristic-function expansion
+/-! # CharFun
 
-For `Z` with two-sided regularly varying tails `P(Z > x) ~ Cp x^{-α}`, `P(-Z > x) ~ Cm x^{-α}`,
-`α ∈ (0,1) ∪ (1,2)`, and `E Z = 0` when `α > 1`, the characteristic function satisfies
-`φ(t) = 1 - κ_± |t|^α + o(|t|^α)` at `0`, with `κ = levyKappa α Cp Cm` for `t ≥ 0` and its complex
-conjugate for `t < 0` (design `review/plans/fclt-design.md`, §3.4, packet P3).
-
-The positive half is `abelian_pos` applied to `Z` and to `-Z` (using `g_α(-y) = conj g_α(y)`); the
-`t < 0` side is DLQG1 `charFun_hexp_of_pos_expansion`.
 -/
 
 open MeasureTheory Filter Set Asymptotics

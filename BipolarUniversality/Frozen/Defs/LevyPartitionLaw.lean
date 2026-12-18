@@ -9,7 +9,7 @@ public import DirectedDistances.Probability.WholeLineGlueLaw
 /-!
 # `LevyPartitionLaw`: law of a Lévy process with a prescribed characteristic exponent
 
-Theorem 1.6, `paper.txt:L408-424`, PDF p. 8 ("stable Lévy process").  Copy of DLQG1's
+Theorem 1.6, PDF p. 8 ("stable Lévy process").  Copy of DLQG1's
 `StablePartitionLaw` (Apache-2.0, `DirectedDistances/PaperProofs/Section1/BusemannConvergenceIdentified.lean`),
 generic in the exponent `Ψ`; copied because the home module of the original has a very large import closure.
 -/

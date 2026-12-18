@@ -9,11 +9,8 @@ public import BipolarBusemann.Frozen.KMSW.KState_edge
 public import BipolarBusemann.Frozen.Geodesic.XDPKind_dist
 public import BipolarUniversality.Frozen.Defs.instQuiverStageVtx
 
-/-!
-# `diamL`: the LDP diameter of a KMSW stage map
+/-! # `diamL`: the LDP diameter of a KMSW stage map
 
-Proposition 1.14, `paper.txt:L914-931`, PDF p. 15: `diam_L(M) = sup_{x,y ∈ V(M)} LDP_M(x,y)` with `LDP = -∞` when there
-is no directed path (the frozen `XDPKind.ldp.dist`, valued in `WithBot ℕ∞`).
 -/
 
 @[expose] public section

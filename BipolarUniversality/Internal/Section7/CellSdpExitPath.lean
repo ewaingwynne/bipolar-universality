@@ -12,14 +12,8 @@ public import BipolarBusemann.Internal.Section4.ContainQEmb
 public import BipolarUniversality.Internal.Section7.BdyTimes
 public import BipolarBusemann.Internal.LocalLimit.ExhaustRun
 
-/-!
-# Path decomposition for the SDP exit argument of Corollary 1.13 (packet S7-G)
+/-! # CellSdpExitPath
 
-A path of the half-plane map `M_{0,∞}` that starts in the cell `M_{0,n}` splits (`sdpExit_decomp`) into a cell
-path ending at the tail `z` of a future arrow (time `> n`), and a path `S` of future arrows starting at a cell
-vertex `c`; `z` and `c` lie on the upper boundary of the cell (`sdpExit_futureTail_upper`, Fact A, from the
-monotonicity `onUpper_stageN`), and `S` is a path of the plane map `M_{n,∞}` (`sdpExit_suffix_dist`).
-The merge vertices `x_{σ^R_0 + j}`, `j ≥ 1`, are not vertices of the cell (`sdpExit_east_new`).
 -/
 
 public section

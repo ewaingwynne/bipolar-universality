@@ -42,20 +42,6 @@ public import DirectedDistances.Probability.PowerTailBounds
 public import DirectedDistances.Probability.ProductLawConvergence
 public import DirectedDistances.Probability.TwoSidedFluctuation
 
-/-!
-# The DLQG1 modules this project may import
+/-! # Generic directed distances, planar maps and probability
 
-The generic part of DLQG1 (jacopoborga/DLQG1-bipolar-triangulations-Lean @ 5c4602b, Apache-2.0)
-that the bipolar-busemann M0 surveys found importable (inherited unchanged; extensions need a
-closure check with `tools/closure/clos.py` and a row here): quiver distances and extremal paths,
-finite combinatorial maps and their mirror, the ball-class local topology criterion, finite-alphabet
-Hoeffding, countable Markov trajectories, Hewitt–Savage and independence-across-cuts tools. Each
-import closure was checked with `tools/closure/clos.py` (at most 10 DLQG1 modules). Downstream files
-import the individual modules they need, not this file; it exists so that the M0 gate builds the
-whole allowed set once.
-
-AUTO-11 (2026-12-07) adds the 17 Skorokhod/stable-FCLT modules from
-`DirectedDistances.Probability` used by Theorem 1.6 (`review/plans/fclt-design.md` §3.2:
-union closure
-63 modules, 19,294 lines, all under `Probability`, no triangulation-specific code).
--/
+Imports from DLQG1 (Apache-2.0, revision 5c4602b), including the Skorokhod spaces used in Theorem 1.6. -/

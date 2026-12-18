@@ -19,20 +19,8 @@ public import DirectedDistances.Probability.SkorokhodJ1WindowBorel
 import all DirectedDistances.Probability.SkorokhodJ1WholeLineLocal
 import Mathlib.Tactic.Positivity
 
-/-!
-# Stable FCLT infrastructure: basic definitions
+/-! # Stable FCLT infrastructure: basic definitions
 
-Generic-exponent limit-theory infrastructure for Theorem 1.6 (design `review/plans/fclt-design.md`,
-§3.1-§3.4, packet P1).  Contents:
-
-* `evalAt`: the value at time `t` of a path in the zero-at-zero local carrier;
-* `scalingPathR α x k`: the whole-line rescaled floor path `t ↦ (k+1)^{-1/α} x ⌊(k+1) t⌋` as an
-  element of `WholeLineCadlag`; it is continuous (hence measurable) in `x : ℤ → ℝ`;
-* `halfPath α ζ k`, `halfPathZero α ζ k`: the half-line rescaled partial-sum paths
-  `t ↦ (k+1)^{-1/α} ∑_{j < ⌊(k+1) t⌋} ζ j` in the local J1 carriers, and `measurable_halfPath`;
-* `levyJ`, `levyKappa`, `levyExponent`: the Lévy-form constants of a stable law with two-sided
-  power tails `Cp x^{-α}`, `Cm x^{-α}` (`α ∈ (0,2)`, `α ≠ 1`);
-* `twoSidedWalk_telescope`: the two-sided walk of the increments of `x` is `x` when `x 0 = 0`.
 -/
 
 open MeasureTheory ProbabilityTheory Filter Asymptotics

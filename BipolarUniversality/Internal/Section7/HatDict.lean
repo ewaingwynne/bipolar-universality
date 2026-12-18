@@ -6,18 +6,8 @@ public import BipolarUniversality.Internal.Section7.HatEdges
 public import BipolarBusemann.Internal.Section4.BR2QDict
 public import BipolarBusemann.Internal.Section4.Lemma412RDict
 
-/-!
-# Section 7: the hat cell sits inside the plain cell (G12, packet S7-L5)
+/-! # HatDict
 
-For a step sequence `ω` with `L`, `R` unbounded below, the state `stageN (Zhat ω) (nS ω n)` is carried
-into `stageN ω n` by the dictionary `DictB` of `canonQ_all` (Lemma 4.13): an edge map `ι` and a vertex map
-`ν` with `edge (ι a) = (ν tail, ν head, missing)`.  Hence `dictPrefunctor` is a quiver homomorphism of the
-cells and longest directed paths of the hat cell are bounded by those of the plain cell
-(`hat_ldp_le_of_plain`).
-
-With `τ̂ = η(Ẑ, r) = k + 1` (the hat hitting time `hatTauR`, `hatTauR_eq_eta`) and the east-time dictionary
-`jdict ω τ̂ = η(ω, r)` (`jdict_eta_Zhat`, i.e. `τ_r = Ŝ_{τ̂_r^R}`, (7.37)), the hat map `M̂^(r) = stageN Ẑ k` is a
-sub-cell of the plain cell `stageN ω n` as soon as `η(ω, r) ≤ n` (`hat_cell_ldp_det`).
 -/
 
 @[expose] public section

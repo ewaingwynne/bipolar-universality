@@ -8,19 +8,8 @@ public import BipolarBusemann.Frozen.Busemann.IsBusemann
 public import BipolarBusemann.Frozen.Busemann.XDPKind_fin_opt
 public import BipolarBusemann.Frozen.Busemann.BusemannExists
 
-/-!
-# One-sided, reach-closed comparison of quivers (packet P2, generic part)
+/-! # ReachClosed
 
-`QEmb` (fully faithful, full image) does not apply to the inclusions of `M_{τ,∞}` or `M_{1,∞}` into
-`M_{0,∞}` (design review F2).  Here `f : V → W` is an injective map such that arrows of `V` give
-arrows of `W` (`map`) and such that, *starting from `a`*, every arrow of `W` leaving the image of a
-vertex reachable from `a` comes from an arrow of `V` (`closed`).  Then directed paths from `f a` are
-exactly the images of directed paths from `a`, so path lengths, `XDPKind.dist`, `XDPKind.fin?` agree
-(`ReachClosedFrom.dist_eq`, `fin_eq`), and the property propagates to every vertex reachable
-from `a` (`ReachClosedFrom.of_reach`).  Everything is generic in `[Quiver V] [Quiver W]`.
-
-No transport of `IsBusemann` is claimed (design review F2): the uniqueness argument only needs the
-target sequence to be admissible in the smaller quiver, see `ReachClosedFrom.admissible_of_map`.
 -/
 
 @[expose] public section

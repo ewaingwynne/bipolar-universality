@@ -11,11 +11,8 @@ public import BipolarBusemann.Frozen.Maps.instMeasurableSpaceMnlr
 public import BipolarUniversality.Frozen.Defs.MRightMarked
 public import BipolarUniversality.Frozen.Defs.uJump
 
-/-!
-# `uTiltedMass`: the unnormalized weight of (7.7)
+/-! # `uTiltedMass`: the unnormalized weight of (7.7)
 
-(7.7), `paper.txt:L4745-4752`, PDF p. 75: `(U(j) - U(j-1)) c^{s(m)} ∏ ω_{a,b}^{f_{a,b}(m)}` for the pair `(m, z)`
-whose marked vertex is at distance `j` from the sink.
 -/
 
 @[expose] public section

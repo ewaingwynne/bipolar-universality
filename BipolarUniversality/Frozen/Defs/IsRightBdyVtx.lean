@@ -6,11 +6,8 @@ module
 public import Mathlib
 public import BipolarBusemann.Frozen.Maps.rightLen
 
-/-!
-# `IsRightBdyVtx`: vertices on the right boundary of a finite map
+/-! # `IsRightBdyVtx`: vertices on the right boundary of a finite map
 
-Corollary 1.11 third bullet, `paper.txt:L577-580`, PDF p. 10. Same convention as the frozen `rightLen` (Definition 2.2
-of [BGW26a]): right boundary edges are the present backward darts on the external face.
 -/
 
 @[expose] public section

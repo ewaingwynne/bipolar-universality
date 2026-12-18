@@ -19,23 +19,8 @@ public import BipolarUniversality.Infrastructure.StableFCLT.Tail.TightnessInput
 public import BipolarUniversality.Internal.Thm16.Reduction
 public import BipolarUniversality.Internal.Thm16.Tails
 
-/-!
-# Packet S7-C1: sup-tightness of the Busemann function (T3 of the §7 design)
+/-! # BusemannSup
 
-For a measurable version `X` of the Busemann function (LDP, resp. SDP), with `d = dL (gammaOf W)`
-(resp. `dS (gammaOf W)`):
-`∀ ε > 0, ∃ A > 1, ∀ k ≥ 1, P(max_{|l| ≤ k} |X(l)| ≤ A k^{2/d}) ≥ 1 - ε`
-(`busemannSup_ldp`, `busemannSup_sdp`).
-
-Route (the design's fallback for risk R4, not the Skorokhod sup-functional): the increments
-`X(k) - X(k-1)` are independent and identically distributed on `k ≥ 1` and on `k ≤ 0`
-(sealed Proposition 1.7 (i), (ii)), `X(0) = 0` almost surely, and the tails of Theorem 1.9 give
-`P(|ξ| > x) ≤ C x^{-α}` with `α = d/2`.  The maximal inequality for heavy-tailed walks of DLQG1
-(`twoSidedWalk_max_le` for `1 < α < 2` with centred increments, `twoSidedWalk_max_le_lt_one` for
-`α < 1` without centering; both are generic, Apache-2.0) then gives
-`P(max_{|l| ≤ k} |X l| > A k^{1/α}) ≤ C' A^{-α}` uniformly in `k ≥ 1`.
-The consumption is through the verbatim conclusions of the sealed anchors `thm_1_9_va`, `thm_1_9_vb`,
-`thm_1_9_vb_centered`.
 -/
 
 public section
@@ -161,9 +146,6 @@ theorem busemannSup_of_tails (W : Weights) (xdp : XDPKind) (X : (ℤ → Step) �
   rw [hcongr] at hk'
   linarith
 
-/-- **S7-C1, LDP (T3).** For every measurable version `X` of the LDP Busemann function (binders as in the frozen
-`thm_1_9_va`) and every `ε > 0` there is `A > 1` with
-`P(max_{|l| ≤ k} |X(l)| ≤ A k^{2/d_L}) ≥ 1 - ε` for all `k ≥ 1`. -/
 theorem busemannSup_ldp (W : Weights) (X : (ℤ → Step) → ℤ → ℤ) (hX : Measurable X)
     (hB : ∀ᵐ ξ ∂W.lawZ, BusemannAlong XDPKind.ldp Set.univ (Set.mem_univ 0) (shiftSeq ξ 0)
       (xk (shiftSeq ξ 0)) (fun k => X ξ k.1)) :
@@ -196,8 +178,6 @@ theorem busemannSup_ldp (W : Weights) (X : (ℤ → Step) → ℤ → ℤ) (hX :
   have := hAk k hk
   rwa [e] at this
 
-/-- **S7-C1, SDP (T3).** The same for the SDP Busemann function (binders as in the frozen `thm_1_9_vb`), with
-`d = d_S`: `P(max_{|l| ≤ k} |X(l)| ≤ A k^{2/d_S}) ≥ 1 - ε` for all `k ≥ 1`. -/
 theorem busemannSup_sdp (W : Weights) (X : (ℤ → Step) → ℤ → ℤ) (hX : Measurable X)
     (hB : ∀ᵐ ξ ∂W.lawZ, BusemannAlong XDPKind.sdp Set.univ (Set.mem_univ 0) (shiftSeq ξ 0)
       (xk (shiftSeq ξ 0)) (fun k => X ξ k.1)) :

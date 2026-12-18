@@ -19,21 +19,8 @@ public import BipolarBusemann.Internal.Section4.ZhatLawMain
 public import BipolarBusemann.Internal.Section4.QBusLim
 public import BipolarBusemann.Internal.LocalLimit.MeasBall
 
-/-!
-# Corollary 1.13, bullet 2 from bullet 1 by reversal (packet S7-H prep, [BG25, Section 7])
+/-! # Cor113Rev
 
-For the dual weights `W.dual` the stage map of the reversed-and-swapped steps is the arrow-reversed copy of the
-stage map (`Reversal.revIso_stage`); this exchanges the lower and upper boundaries and `HasOutEdge` with
-`HasInEdge`, and reverses the arguments of the directed distances.  Hence bullet 2 of `cor_1_13` for `W`
-is the same event as bullet 1 for the reversed walk, whose law is `W.dual.lawN`.
-
-* `gammaOf_dual`: `gammaOf W.dual = gammaOf W` (the correlation `ρ`, hence `γ`, `d_L`, `d_S` are unchanged).
-* `Bullet1State`, `Bullet2State`: the first two conjuncts of `cor_1_13` as properties of a `KState`, with the
-  bound `K` (the number `⌊C n^{1/d_S}⌋₊`) abstracted.
-* `bullet2State_iff_bullet1State_rev`: the deterministic exchange under a `RevIso`.
-* `lawZ_bullet2_eq_dual_bullet1`: `P_W(bullet 2 at `n`) = P_{W.dual}(bullet 1 at `n`)`.
-* `bullet2_of_bullet1_dual`: the conditional helper: bullet 1 of `cor_1_13` for `W.dual` (some `C`, all `n`)
-  implies bullet 2 for `W` with the same `C` and the same probability bound.
 -/
 
 public section

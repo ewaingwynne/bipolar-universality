@@ -10,23 +10,8 @@ public import BipolarBusemann.Internal.Quadrant.StructureWalk
 public import BipolarUniversality.Internal.Sec7Base.Def72Total
 public import BipolarUniversality.Frozen.Defs.uTiltedLaw
 
-/-!
-# Section 7: Lemma 7.4, the law (7.7) of the hat pair `(M̂(r), ẑ(r))`
+/-! # Section 7: Lemma 7.4, the law (7.7) of the hat pair `(M̂(r), ẑ(r))`
 
-`paper.txt:L4880-4895`.  `lemma_7_4_law`: for every `μ` with `IsQuadrantLaw W 0 μ` (satisfied by the conditioned
-walk, `isQuadrantLaw_Phat`, and unique, `exists_unique_quadrantLaw`) and `r ≥ 1`,
-`μ {ζ | HatPairIs r ζ p} = uTiltedLaw W r {p}` for every marked class `p`, and `μ`-almost surely some `p`
-satisfies `HatPairIs r ζ p`.
-
-Route.  `μ = P̂_0` (uniqueness of the quadrant law).  For `p = (n, ℓ, c, j)` the event `HatPairIs r ζ p` is, almost
-surely, `hatSet r hr p` (`hatPairIs_iff`): the cylinder of the cone word of `c` followed by an east step
-(`τ̂ = n`, `M̂ = c` by the sealed Lemma 2.18 cylinder identification) intersected with
-`{min_{i ≥ n} L̂(i) = ℓ - j}` (`ẑ` has index `ℓ̂ = min`, `zHatIdx_eq`).  The cylinder has mass
-`U(ℓ) c^n ∏ ω^f` by the h-transform formula `IsQuadrantLaw`; the Markov property of `P̂` at time `n`
-(`Phat_cyl_inter_shift`) and BGW26a Lemma 3.10 (`Phat_forever_ge_frozen`) give the conditional probability
-`(U(j) - U(j-1)) / U(ℓ)` of the minimum event, so `μ (hatSet p) = uTiltedMass W p` (`mu_hatSet`).  The sets
-`hatSet p` are disjoint (`hatSet_unique`) and almost surely cover (`exists_hatSet_of_good`), so the total mass
-`C_r` equals `1` and `uTiltedLaw W r {p} = uTiltedMass W p`.
 -/
 
 @[expose] public section

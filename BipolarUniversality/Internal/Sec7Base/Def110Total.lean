@@ -6,13 +6,8 @@ public import BipolarUniversality.Frozen.Defs.leftTiltedLaw
 public import BipolarUniversality.Frozen.Defs.instIsProbabilityMeasureLawZ
 public import BipolarBusemann.Internal.KMSW.Lemma218Final
 
-/-!
-# The total mass of Definition 1.10 (Sec7Base)
+/-! # The total mass of Definition 1.10 (Sec7Base)
 
-`paper.txt:L4640-4673`.  The events `E ∩ {M'(r) = m}`, `m ∈ M_r`, are the cylinders of the cone walks followed
-by an east step: they are disjoint, cover `E` up to the null set `{τ = ∞}` (sealed Lemma 2.18), have
-probability `c^{s(m)} ∏ ω^{f(m)}` (that is (7.3)), and carry `L(τ) = ℓ(m)`.  Hence
-`C̃_r = E[(L(τ)+1) 1_E]` (`leftTiltedTotal_eq`), which is finite by Lemma 7.1 and at least `P(E) > 0`.
 -/
 
 @[expose] public section
@@ -40,7 +35,7 @@ theorem lawZ_mapEvent (W : Weights) {r : ℕ} (hr : 1 ≤ r) (m : MRight r) :
     W.lawZ (mapEvent r m) = W.c ^ m.1 * (weight W.ω m.2.2 : ℝ≥0∞) :=
   lawZ_eventR_inter W r hr m.2.2
 
-/-- On `E ∩ {M'(r) = m}`: `L(τ) = ℓ(m)` (the KMSW boundary-length formula, `paper.txt:L4671-4673`). -/
+
 theorem bdyLen_of_mem {r : ℕ} (hr : 1 ≤ r) (m : MRight r) {ξ : ℤ → Step} (hξ : ξ ∈ mapEvent r m) :
     bdyLen r ξ = ((m.2.1 : ℕ) : ℝ≥0∞) + 1 := by
   obtain ⟨hE, k, hk, hKR⟩ := hξ
@@ -87,7 +82,7 @@ theorem eventR_diff_null (W : Weights) {r : ℕ} (hr : 1 ≤ r) :
   rintro ⟨ℓ, n, c, k, hk, hKR⟩
   exact hn (Set.mem_iUnion.2 ⟨⟨n, ℓ, c⟩, hE, k, hk, hKR⟩)
 
-/-- `C̃_r = E[(L(τ)+1) 1_E]`: the comparison of (7.3) and (1.22) (`paper.txt:L4667-4673`). -/
+
 theorem leftTiltedTotal_eq (W : Weights) {r : ℕ} (hr : 1 ≤ r) :
     leftTiltedTotal W r = ∫⁻ ξ in eventR r, bdyLen r ξ ∂W.lawZ := by
   have : Countable (MRight r) := by unfold MRight; infer_instance

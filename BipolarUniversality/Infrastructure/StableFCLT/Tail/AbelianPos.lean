@@ -3,17 +3,8 @@ module
 public import BipolarUniversality.Infrastructure.StableFCLT.Tail.AbelianMiddle
 public import DirectedDistances.Probability.PowerTailBounds
 
-/-!
-# Stable FCLT tail packet P2: the three-range Abelian lemma
+/-! # AbelianPos
 
-For `Z` with `P(Z > x) = C x^{-α} + o(x^{-α})` and `α ∈ (0,1) ∪ (1,2)`:
-
-* `abelian_small`: `|E[g_α(sZ); 0 < Z ≤ A/s]| ≤ M A^p s^α` with `p = 1-α` (`α<1`) resp. `2-α`
-  (`α>1`), from the DLQG1 truncated-moment bounds applied to `Z⁺`;
-* `abelian_large`: `|E[g_α(sZ); Z > B/s]| ≤ M B^q s^α` with `q = -α` resp. `1-α`;
-* `abelian_pos`: `s^{-α} E[g_α(sZ); Z > 0] → C α ∫₀^∞ g_α(y) y^{-α-1} dy` as `s ↓ 0`, by the
-  three-range argument (small, middle = `abelian_middle`, large) and an `ε`-argument
-  (design `review/plans/fclt-design.md`, §3.4, packet P2).
 -/
 
 open MeasureTheory Filter Set

@@ -10,14 +10,8 @@ public import BipolarUniversality.Internal.Sec8.Stage82
 public import BipolarUniversality.Internal.Sec8.AeDiag
 public import BipolarUniversality.Internal.Sec8.Grading
 
-/-!
-# Lemma 8.2 (`diam_L = diam_S = 1 + D_n`)
+/-! # Lemma 8.2 (`diam_L = diam_S = 1 + D_n`)
 
-`paper.txt:L5058-5068`. For diagonal steps (almost surely) every directed path of the stage map
-`M⁰_{0,n}` has length at most `1 + D_n` (`path_len_le`) and the upper-left boundary of a suitable stage
-`t ≤ n` realises `1 + D_n` (`exists_long_path`); lengths between fixed endpoints agree by the grading
-(`path_len_HG`), which gives the `SDP` statement.  This proves (8.1) directly, bypassing the recursion
-(8.2) of arXiv:2612.18916v1.
 -/
 
 @[expose] public section

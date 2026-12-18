@@ -10,12 +10,8 @@ public import BipolarBusemann.Frozen.Maps.isoSetoid
 public import BipolarBusemann.Frozen.Maps.faceCount
 public import BipolarBusemann.Frozen.Maps.IsMnLR
 
-/-!
-# `FacesIn`: maps all of whose non-external faces have types coming from a step subset `𝒥`
+/-! # `FacesIn`: maps all of whose non-external faces have types coming from a step subset `𝒥`
 
-Lemma 3.5, `paper.txt:L1526-1553`, PDF p. 26 (second bullet): "bipolar-oriented maps with `n` total edges, having only
-non-external faces of type `(y+1, -x+1)` with `(x, y) ∈ 𝒥 \ {(1,-1)}`".  Here `(x, y)` is the step vector, so for the
-frozen `Step.face x y` (the step `(-x, y)`, `x, y ≥ 0`) the face type is `(y + 1, x + 1)` as in (1.6).
 -/
 
 @[expose] public section

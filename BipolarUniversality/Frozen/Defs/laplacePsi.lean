@@ -5,10 +5,8 @@ module
 
 public import BipolarUniversality.Frozen.Defs.charFunG
 
-/-!
-# `laplacePsi`: the Laplace transform `Ψ(y) = G(iy)`
+/-! # `laplacePsi`: the Laplace transform `Ψ(y) = G(iy)`
 
-(2.1) and (2.5), `paper.txt:L1066-1075`, `paper.txt:L1103-1112`, PDF p. 18.
 -/
 
 @[expose] public section

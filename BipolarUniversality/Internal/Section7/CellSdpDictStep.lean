@@ -4,12 +4,8 @@ public import Mathlib
 public import BipolarUniversality.Internal.Section7.CellSdpExitPath
 public import BipolarUniversality.Internal.Section7.LiveIndex
 
-/-!
-# One-step facts for the upper-left dictionary of the SDP upper bound (packet S7-G2)
+/-! # CellSdpDictStep
 
-Single-step descriptions of the upper-left boundary `UL` of a KMSW state under `Step.east` and `Step.face`
-(`sdpDict_east_data`, `sdpDict_face_data`), the backward monotonicity of the upper-right vertex list on
-old vertices (`sdpDict_urV_step`, `sdpDict_urV_stageN`), and the tail of the active edge after a step.
 -/
 
 public section

@@ -13,12 +13,8 @@ import BipolarUniversality.Frozen.Anchors.prop_1_7_ii
 import BipolarUniversality.Frozen.Anchors.prop_1_7_iii
 import BipolarUniversality.Internal.FuncEq.Cor48
 
-/-!
-# Theorem 1.9 (va), Steps 1-2: tails of `-X(b)` and `-Y(a)`
+/-! # Theorem 1.9 (va), Steps 1-2: tails of `-X(b)` and `-Y(a)`
 
-`paper.txt:L3395-3463`.  By Propositions 1.7 and 4.2 the increments of `X` (on `k ≥ 1`) and of `Y` are
-i.i.d. and a.s. `≤ -1`; with `X(0) = Y(0) = 0` a.s. the tail constants of `-X(b)`, `-Y(a)` are `b c`,
-`a c'` (5.42) and `P(-Y(a) > k) ≤ C a k^{-ν}` (5.46), via `tail_levels`.
 -/
 
 @[expose] public section
@@ -106,8 +102,6 @@ theorem levels_Y (W : Weights) (Y : (ℤ → Step) → ℕ → ℤ) (hY : Measur
       funext ξ; simp only [hS]; push_cast; ring
     rw [this]; exact hc
   exact tail_levels hν0 hν1 hS0 hmeas hD0 hind hid hc'
-
-
 
 /-- Level tails for `X`: `P(-X(b) > k) = b c_L k^{-ν} + o(k^{-ν})`, uniformly bounded by `C b k^{-ν}`. -/
 theorem levels_X (W : Weights) (X : (ℤ → Step) → ℤ → ℤ) (hX : Measurable X)

@@ -6,14 +6,8 @@ module
 public import Mathlib
 public import BipolarUniversality.Internal.Sec5.TailUniform
 
-/-!
-# Tails of the levels of a process with i.i.d. non-negative increments
+/-! # Tails of the levels of a process with i.i.d. non-negative increments
 
-Packaging of (5.42) and (5.46) (`paper.txt:L3395-3499`): if `S 0 = 0` a.s., the increments
-`D_r = S (r+1) - S r` are independent, identically distributed, a.s. non-negative and `D_0` has the
-tail constant `c`, then `S a` has the tail constant `a c`, and `P(S a > k) ≤ C a k^{-ν}` uniformly
-(`tail_levels`).  Also the transfer of tails to the product space `μ ⊗ μ` (`TailLim.comp_fst`,
-`TailLim.comp_snd`).
 -/
 
 @[expose] public section

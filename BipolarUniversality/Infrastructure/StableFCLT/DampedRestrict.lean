@@ -5,14 +5,8 @@ module
 
 public import BipolarUniversality.Infrastructure.StableFCLT.Cutoff
 
-/-!
-# Damped restriction is globally continuous (packet F5, part 2)
+/-! # DampedRestrict
 
-Source-independent limit-theory infrastructure for Theorem 1.6
-(design `review/plans/FCLT-design.md`, §3.2 F5; AUTO-14).  The restriction of a finite-window path to
-`[0, n + 1]` is only continuous at paths continuous at `n + 1` (`continuousAt_restrictWindow`);
-after multiplication by the Billingsley cutoff `localCutoff n`, which vanishes at `n + 1`, it is
-continuous everywhere.  Consequently the cutoff factor `cutoffFactor N hT` is continuous.
 -/
 
 open Filter Set Topology MeasureTheory

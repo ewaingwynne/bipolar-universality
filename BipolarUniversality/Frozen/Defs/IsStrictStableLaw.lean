@@ -6,11 +6,8 @@ module
 public import BipolarUniversality.Frozen.Defs.stableExponent
 public import BipolarUniversality.Frozen.Defs.LevyPartitionLaw
 
-/-!
-# `IsStrictStableLaw`: strictly `α`-stable Lévy process with scale `c` and skewness `β`
+/-! # `IsStrictStableLaw`: strictly `α`-stable Lévy process with scale `c` and skewness `β`
 
-Theorem 1.6, `paper.txt:L408-424`, PDF p. 8 ("here, all stable processes are strictly stable"; skewness in the
-sense of footnote 8).
 -/
 
 @[expose] public section

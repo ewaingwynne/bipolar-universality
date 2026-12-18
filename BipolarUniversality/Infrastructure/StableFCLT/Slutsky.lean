@@ -6,13 +6,8 @@ module
 public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
 public import Mathlib.MeasureTheory.Measure.Portmanteau
 
-/-!
-# Slutsky's lemma for metric targets (packet F7a)
+/-! # Slutsky
 
-Mathlib's `tendstoInDistribution_of_tendstoInMeasure_sub` needs a normed group.  Here the
-target is only a metric space, and the closeness hypothesis is a pointwise bound
-`dist (Y k ω) (X k ω) ≤ δ k ω` with `∫ min 1 (δ k) → 0`.  The proof follows the bounded
-Lipschitz test function pattern of Mathlib.
 -/
 
 open MeasureTheory ProbabilityTheory Filter

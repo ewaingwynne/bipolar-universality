@@ -9,15 +9,8 @@ import BipolarUniversality.Frozen.Anchors.prop_4_5
 import BipolarUniversality.Frozen.Anchors.cor_4_8
 import BipolarUniversality.Internal.FuncEq.LawA
 
-/-!
-# Theorem 1.9 (va), Steps 3-4: conditional tails and dominated summation
+/-! # Theorem 1.9 (va), Steps 3-4: conditional tails and dominated summation
 
-`paper.txt:L3463-3536`, PDF pp. 55-56.  The events `E^k_{ij}` (indexed by `EIdx`) are disjoint, measurable
-and cover almost surely (Proposition 4.5 and `eWeight_tsum`), so for every measurable `B ⊆ ℤ`,
-`P(X(0) - X(-1) ∈ B) = ∑ₜ P(E_t) P(-Y(a_t) + X'(b_t) ∈ B)` (`lawZ_real_decomp`, from Corollary 4.8).
-The conditional tails of `S_a - T_b` (Step 3, `prod_diff_tail`, `prod_diff_tail_swap`) are
-dominated by `C a k^{-ν}` (resp. `C b k^{-ν}`) by Step 4 (5.46), and
-`tendsto_tsum_weighted_tail` is the dominated convergence step.
 -/
 
 @[expose] public section
@@ -57,8 +50,6 @@ theorem tendsto_tsum_weighted_tail {ι : Type*} {ν Cb cc : ℝ} (w m : ι → �
           rw [show k ^ ν * (Cb * m t * k ^ (-ν)) = Cb * m t * (k ^ ν * k ^ (-ν)) by ring,
             ← Real.rpow_add hk0]
           simp
-
-
 
 /-- The event `E^k_{ij}` attached to an index. -/
 abbrev eEvent (t : EIdx) : Set (ℤ → Step) := EEvent t.k t.i t.j
@@ -114,8 +105,6 @@ theorem lawZ_decomp (W : Weights) {s : Set (ℤ → Step)} (hs : MeasurableSet s
   · intro t
     exact hs.inter (measurableSet_eEvent t)
 
-
-
 theorem lawZ_eEvent_inter (W : Weights) (X : (ℤ → Step) → ℤ → ℤ) (hX : Measurable X)
     (hBX : ∀ᵐ ξ ∂W.lawZ, BusemannAlong XDPKind.ldp Set.univ (Set.mem_univ 0) (shiftSeq ξ 0)
       (xk (shiftSeq ξ 0)) (fun k => X ξ k.1))
@@ -157,8 +146,6 @@ theorem lawZ_eEvent_inter (W : Weights) (X : (ℤ → Step) → ℤ → ℤ) (hX
     rw [EIdx.a_eq] at h2
     exact h2
 
-
-
 theorem lawZ_real_decomp (W : Weights) (X : (ℤ → Step) → ℤ → ℤ) (hX : Measurable X)
     (hBX : ∀ᵐ ξ ∂W.lawZ, BusemannAlong XDPKind.ldp Set.univ (Set.mem_univ 0) (shiftSeq ξ 0)
       (xk (shiftSeq ξ 0)) (fun k => X ξ k.1))
@@ -179,8 +166,6 @@ theorem lawZ_real_decomp (W : Weights) (X : (ℤ → Step) → ℤ → ℤ) (hX 
   unfold Measure.real
   rw [h1, ENNReal.tsum_toReal_eq hterm]
   exact tsum_congr fun t => by rw [ENNReal.toReal_mul]
-
-
 
 section Product
 
@@ -230,8 +215,6 @@ theorem prod_diff_tail_swap {P Q : Ω → ℝ} (hP : Measurable P) (hQ : Measura
     exact (h1.trans_eq h2).trans (hQb k hk)
 
 end Product
-
-
 
 theorem cast_G (Y : (ℤ → Step) → ℕ → ℤ) (X : (ℤ → Step) → ℤ → ℤ) (p : (ℤ → Step) × (ℤ → Step))
     (a b : ℕ) :

@@ -6,13 +6,8 @@ public import BipolarUniversality.Internal.Sec6.VbDecomp
 public import BipolarUniversality.Internal.Sec5.Thm19vaMoments
 import BipolarUniversality.Frozen.Anchors.prop_4_2_exists_y
 
-/-!
-# Theorem 1.9 (vb), last sentence: the SDP increments are centered
+/-! # Theorem 1.9 (vb), last sentence: the SDP increments are centered
 
-`paper.txt:L4540-L4569`.  `centered_core`: `X(0) - X(-1)` is integrable with mean zero.  By the mixture formula
-`map_decomp_sdp` its law is `∑ₜ w_t · law(-Y(a_t) + X'(b_t))`, and `E|S_b| ≤ b E|D|` (`levels_X_sdp`,
-`levels_Y_sdp`) together with `∑ w_t (a_t + b_t) < ∞` (`Sec5.eWeight_real_tsum_a`, `_b`) gives integrability
-(`integrable_sum_smul`); the mean is `∑ w_t (E X(b_t) - E Y(a_t)) = 0`.
 -/
 
 @[expose] public section

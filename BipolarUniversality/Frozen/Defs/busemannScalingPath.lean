@@ -6,11 +6,8 @@ module
 public import DirectedDistances.Probability.SkorokhodFloorStep
 public import DirectedDistances.Probability.WholeLineGlueLaw
 
-/-!
-# `busemannScalingPath`: the rescaled Busemann function `{k^{-2/d} X(⌊k t⌋)}_{t ∈ ℝ}`
+/-! # `busemannScalingPath`: the rescaled Busemann function `{k^{-2/d} X(⌊k t⌋)}_{t ∈ ℝ}`
 
-Theorem 1.6, `paper.txt:L408-424`, PDF p. 8.  A real-valued càdlàg path on `ℝ`, i.e. a point of the whole-line càdlàg
-space with the local Skorokhod metric (DLQG1 `WholeLineCadlag`).
 -/
 
 @[expose] public section

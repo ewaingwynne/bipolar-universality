@@ -9,16 +9,8 @@ public import BipolarBusemann.Internal.KMSW.FaceFields
 public import BipolarBusemann.Internal.KMSW.InvEast
 public import BipolarBusemann.Internal.KMSW.GeoEast
 
-/-!
-# Persistence of the upper boundary and the upper-right boundary (packet S7-D, geometry I)
+/-! # LongPathBdy
 
-Two deterministic facts about the KMSW states `stageN ζ n` used by the long-path lemma:
-
-* `isUpperBdyVtx_stageN_back`: a vertex of the cell `M_{0,n}` that lies on the upper boundary `UL ∪ UR` of a
-  later cell `M_{0,m}` already lies on the upper boundary of `M_{0,n}` (new edges only attach to the upper
-  boundary, and the upper boundary of the new state consists of old upper boundary vertices and new vertices).
-* `ur_isActiveEdge`: if the right walk `R` is unbounded below, every (missing) edge of the upper-right
-  boundary `UR` of `M_{0,n}` is eventually present, i.e. it is an edge `λ_i` of the half-plane map.
 -/
 
 @[expose] public section

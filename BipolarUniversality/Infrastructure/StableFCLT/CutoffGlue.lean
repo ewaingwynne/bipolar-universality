@@ -7,22 +7,8 @@ public import BipolarUniversality.Infrastructure.StableFCLT.DampedRestrict
 public import BipolarUniversality.Infrastructure.StableFCLT.LocalEval
 public import DirectedDistances.Probability.SkorokhodJ1LocalProjectiveLimit
 
-/-!
-# Gluing a compatible sequence of cutoff tuples into a local path (packet F5, part 3)
+/-! # CutoffGlue
 
-Source-independent limit-theory infrastructure for Theorem 1.6
-(design `review/plans/FCLT-design.md`, §3.2 F5; AUTO-14).  An in-project construction (not copied
-from DLQG1, which keeps its gluing inside a huge `Recursive` module) of the passage from
-projective laws of cutoff tuples to a law on `CadlagLocal`:
-
-* `Wn n`, `stepWindow n`: the `n`-th cutoff window carrier and the consistency map between
-  consecutive windows (restrict, multiply by `localCutoff n`); continuous by
-  `continuous_cutoffWindowD_restrictWindow`;
-* `finiteCutoffWindows_step`: the cutoff windows of one path are `stepWindow`-consistent;
-* `CutoffTrajectory`: compatible sequences of cutoff tuples; `GoodTrajectory`: those whose windows
-  are `stepWindow`-consistent;
-* `isCadlag_of_local_windows`, `glueTrajectory`: the glued càdlàg path, with
-  `finiteCutoffWindows_glueTrajectory`.
 -/
 
 open MeasureTheory Filter Set Topology

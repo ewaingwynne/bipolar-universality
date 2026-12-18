@@ -5,19 +5,8 @@ module
 
 public import BipolarUniversality.Internal.FuncEq.FirstStepZero
 
-/-!
-# First-step analysis, part 4: Cases 1 and 2 at the level of Busemann increments (packet P7)
+/-! # FirstStepCases
 
-Deterministic (given the good events) identifications of `S = X(1) - Y(1)` of `M_{0,∞}` with Busemann
-quantities of the shifted map `M_{1,∞}`, by transporting eventual east-boundary increments
-(`evInc_transport`, locality from every vertex other than `x_0`):
-
-* `case2_sub`: first step `face 0 y`: `S = X'(y+1) - Y'(1)`;
-* `case1_sub`: first step `east` and the shifted walk exits through `E^1_{ij}`:
-  `S = -X'(-1) + (Z'(0) - Z'(1))`, i.e. `A + B + C` of the shifted map.
-
-Vertex-level ingredients: `endId_east_of_stack` (a stack-discipline form of Property 4, vertex part),
-`endId_one_false_of_east`, locality `futureOnlyFrom_one`, and `samePlane_of_endId`.
 -/
 
 @[expose] public section

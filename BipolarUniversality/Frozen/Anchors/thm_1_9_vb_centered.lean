@@ -1,7 +1,7 @@
 /-
 Universality of directed distances in bipolar-oriented planar maps: a Lean formalization.
 -/
--- FROZEN_ANCHOR_PREFIX_BEGIN
+
 module
 
 public import BipolarBusemann.Frozen.Walk.Weights_lawZ
@@ -23,10 +23,8 @@ public import BipolarUniversality.Frozen.Defs.dS
 public import Mathlib
 import BipolarUniversality.Internal.Anchors.thm_1_9_vb_centered
 
-/-!
-# Theorem 1.9 (vb), last sentence: the SDP increments are centered
+/-! # Theorem 1.9 (vb), last sentence: the SDP increments are centered
 
-`paper.txt:L509-513`, PDF p. 9 ("Moreover, in this case `E[𝒳(0) - 𝒳(-1)] = E[𝒳(1) - 𝒳(0)] = 0`"; AUTO-7).  Integrability of both increments is part of the conclusion (a Bochner integral of a non-integrable function would be the junk value `0`).
 -/
 
 @[expose] public section
@@ -44,10 +42,7 @@ theorem thm_1_9_vb_centered (W : Weights) (X : (ℤ → Step) → ℤ → ℤ) (
     Integrable (fun ξ => ((X ξ 1 - X ξ 0 : ℤ) : ℝ)) W.lawZ ∧
     ∫ ξ, ((X ξ 0 - X ξ (-1) : ℤ) : ℝ) ∂W.lawZ = 0 ∧
     ∫ ξ, ((X ξ 1 - X ξ 0 : ℤ) : ℝ) ∂W.lawZ = 0 :=
--- FROZEN_ANCHOR_PROOF_BEGIN
+
   by exact BipolarUniversality.Internal.thm_1_9_vb_centered W X hX hB
--- FROZEN_ANCHOR_PROOF_END
--- FROZEN_ANCHOR_SUFFIX_BEGIN
 
 end BipolarUniversality
--- FROZEN_ANCHOR_SUFFIX_END

@@ -16,16 +16,8 @@ public import BipolarUniversality.Infrastructure.StableFCLT.Tail.CharFun
 public import BipolarUniversality.Infrastructure.StableFCLT.Tail.TightnessInput
 public import BipolarUniversality.Frozen.Defs.LevyPartitionLaw
 
-/-!
-# Stable FCLT packet P4: the half-line FCLT in the local J1 topology
+/-! # HalfLine
 
-* `halfLine_local_single`, `halfLine_local_single_of_regularTails`: the half-line paths
-  `halfPath α ζ k` of an i.i.d. sequence converge in distribution on `CadlagLocal` to a law `ν`
-  that vanishes at `0`, has no fixed discontinuity, and has the partition characteristic function
-  with exponent `levyExponent α Cp Cm`.
-* `halfLine_fclt_stable`: the same on `CadlagLocalZero`, with the frozen predicate
-  `BipolarUniversality.LevyPartitionLaw (levyExponent α Cp Cm)` (design
-  `review/plans/fclt-design.md`, §3.4, packet P4).
 -/
 
 open MeasureTheory ProbabilityTheory Filter Asymptotics Set Topology
@@ -165,10 +157,6 @@ theorem halfLine_local_single_of_regularTails (P : Measure Ω) [IsProbabilityMea
     (charFun_expansion_of_regularTails P (ζ 0) (hm 0) hα0 hα2 hα1 hup hlow hmean)
     (fun hT => halfWindow_isTight_of_regularTails P ζ hm hi hd hα0 hα2 hα1 hup hlow hmean hT)
 
-/-- **Half-line stable FCLT** (design `review/plans/fclt-design.md`, §3.4, packet P4).  The
-half-line rescaled partial-sum paths of an i.i.d. sequence with regularly varying two-sided tails
-converge in distribution in the local J1 topology on `CadlagLocalZero` to a law with the Lévy
-partition characteristic function with exponent `levyExponent α Cp Cm`. -/
 theorem halfLine_fclt_stable {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω)
     [IsProbabilityMeasure P] (ζ : ℕ → Ω → ℝ) (hm : ∀ j, Measurable (ζ j))
     (hi : iIndepFun ζ P) (hd : ∀ j, IdentDistrib (ζ j) (ζ 0) P P)

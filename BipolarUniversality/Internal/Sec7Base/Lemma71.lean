@@ -5,14 +5,8 @@ public import BipolarUniversality.Internal.Sec7Base.Stopping
 public import BipolarUniversality.Internal.Sec7Base.WaldStep
 public import BipolarBusemann.Internal.KMSW.Lemma218Final
 
-/-!
-# Lemma 7.1, integrability of the boundary length (Sec7Base)
+/-! # Lemma 7.1, integrability of the boundary length (Sec7Base)
 
-The estimate (7.4) of Lemma 7.1 (`paper.txt:L4676-4715`): with `σ = min {n : L n < 0}` and `τ = τ_r`,
-`L (n ∧ τ ∧ σ) - L σ ≥ 0` has expectation `E[-L σ]` (optional stopping), `E[-L σ] < ∞` is the finite mean of the
-first descending ladder height of a centred, square-integrable, upward skip-free walk
-(`hasSum_mul_ladderLaw`, the dependency's form of [Chu01, Thm 8.4.7]), and Fatou's lemma gives
-`E[L(τ ∧ σ) - L σ] ≤ E[-L σ]`.  The statement `lemma_7_1_integrable_proof` is the frozen anchor verbatim.
 -/
 
 @[expose] public section

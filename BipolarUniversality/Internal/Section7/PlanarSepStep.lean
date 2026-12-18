@@ -4,17 +4,8 @@ public import Mathlib
 public import BipolarUniversality.Internal.Section7.PlanarSepAbs
 public import BipolarBusemann.Internal.Quadrant.QInv
 
-/-!
-# Planar separation along the upper boundary of a KMSW state: the one-step invariant (packet S7-P)
+/-! # PlanarSepStep
 
-For a KMSW state `s`, `upV s` is the list of vertices of the upper boundary `UL ++ UR`, read from the source
-(`tailsV s` = the tails of the `UL` edges, then the terminal vertex `ft s` of the active edge, then the heads
-of the `UR` edges).  `PAdj s` is the (symmetric) adjacency relation of present edges.  `SepInv s` says that
-`upV s` has no repetition, consists of vertices of `s`, and has the separation property `Sep (PAdj s) (upV s)`.
-
-`SepInv` holds for `KState.init` and is preserved by `stepEast` and `stepFace` (`SepInv.step`): each step adds
-one present edge between two consecutive vertices of the new boundary list, and replaces a block of the list by a
-block of new isolated vertices (`sep_transfer`, `sep_addEdge`).
 -/
 
 @[expose] public section

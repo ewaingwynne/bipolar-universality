@@ -9,12 +9,8 @@ public import DirectedDistances.Probability.SkorokhodJ1WindowDEvalInterior
 public import DirectedDistances.Probability.WholeLineGlueLaw
 public import BipolarUniversality.Infrastructure.StableFCLT.Basic
 
-/-!
-# Measurability of evaluation on the local J1 carrier
+/-! # Measurability of evaluation on the local J1 carrier
 
-Source-independent limit-theory infrastructure for Theorem 1.6
-(design `review/plans/FCLT-design.md`, §3.2 F4/F6b; AUTO-14).  Evaluation `x ↦ x t` on `CadlagLocal` is Borel measurable: for `t ≤ N` it
-factors through the `N`-th cutoff window, where the Billingsley cutoff equals `1`.
 -/
 
 open MeasureTheory

@@ -7,12 +7,8 @@ public import Mathlib
 public import BipolarUniversality.Internal.Section7.HatSdpUpperAssembly
 public import BipolarUniversality.Internal.Section7.HatSdpUpperStep1
 
-/-!
-# Section 7: Lemma 7.8 (SDP upper bound for the hat cell)
+/-! # Section 7: Lemma 7.8 (SDP upper bound for the hat cell)
 
-`paper.txt:L4946-5017`.  With probability tending to one as `A → ∞`, uniformly in `r`,
-`SDP_{M̂(r)}(x_0, x_r) ≤ A r^{2/d_S}`.  Step 1 is `hat_sdp_step1`; Step 2 and the assembly are
-`lemma_7_8_of_step1`.
 -/
 
 @[expose] public section

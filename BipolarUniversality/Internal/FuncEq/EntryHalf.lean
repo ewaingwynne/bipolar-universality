@@ -7,19 +7,8 @@ public import BipolarUniversality.Internal.FuncEq.EntryStage
 public import BipolarUniversality.Internal.FuncEq.EntryDecomp
 public import BipolarUniversality.Internal.FuncEq.Locality
 
-/-!
-# Entry decomposition in the half-plane quiver `M_{0,∞}` (packet P3, part 3)
+/-! # EntryHalf
 
-Carriers.  `HalfPlane ζ` is the quiver of `M_{0,∞}` built from the one-sided step sequence `ζ`
-(`ζ = shiftSeq ξ 0`).  `PastHP ζ n = SubQ (HalfPlane ζ) (PastArrow ζ n)` is its sub-quiver of the arrows
-`λ_j`, `j ≤ n` (the past map `M_{0,τ-1}`, `τ = n + 1`; same vertex ids).  Entry vertices are
-`entryVtx ζ n = urV m_n` (the old upper-right path `u_0 = y_J, …, u_ℓ`).
-
-* `path_split`: every path of `HalfPlane ζ` from `x_0` is either a past path (ending at a vertex that is
-  `x_0` or the head of a past edge) or splits as a past path to some `c ∈ urV m_n` followed by a path.
-* `half_dist_eq_entryOpt`: for every vertex `w` that is an endpoint of a future edge `λ_b`, `b ≥ τ`,
-  `XDP(x_0, w) = opt_{c ∈ urV m_n} [ XDP_{PastHP}(x_0, c) + XDP(c, w) ]`.
-* `futureOnly_of_urV`: from `c ∈ urV m_n` every arrow of a path of `HalfPlane ζ` has time `≥ τ`.
 -/
 
 @[expose] public section

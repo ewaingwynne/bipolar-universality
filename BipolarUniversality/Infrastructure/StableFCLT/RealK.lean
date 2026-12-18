@@ -7,16 +7,8 @@ public import BipolarUniversality.Frozen.Defs.busemannScalingPath
 import all DirectedDistances.Probability.SkorokhodJ1WholeLineLocal
 import Mathlib.Tactic.Positivity
 
-/-!
-# Whole-line stable FCLT along a real scale (packet P10)
+/-! # RealK
 
-New file (the UST project only treats integer scales).  The frozen scaling path
-`busemannScalingPath` uses a real scale `k` and the path `t ↦ k^{-2/d} X ⌊k t⌋`.  With
-`α = d / 2` this is `scalingPathReal α x k`, and for `K = k ≥ 1` and `N = ⌊K⌋` one has
-`scalingPathReal α x K = (K/N)^{-1/α} (scalingPathR α x (N-1))(K/N · ·)`.  The dilation estimate of
-`StableFCLT.Dilate` and tightness (portmanteau for the open sets `boundedOnWindow T R`) give that
-`scalingPathReal` and `scalingPathR` along `N → ∞` are close in probability, hence
-`wholeLine_fclt_stable_real`.
 -/
 
 open MeasureTheory ProbabilityTheory Filter Asymptotics Set Topology
@@ -384,10 +376,6 @@ theorem tendstoInDistribution_scalingPathReal (P : Measure Ω) [IsProbabilityMea
 
 end Convergence
 
-/-- **Whole-line stable FCLT along a real scale** (design `review/plans/fclt-design.md`, §2.2
-variant R and packet P10): the statement of `wholeLine_fclt_stable` for the paths
-`t ↦ K^{-1/α} S ⌊K t⌋` (`scalingPathReal`, the shape of the frozen `busemannScalingPath`) along real
-`K → ∞`. -/
 theorem wholeLine_fclt_stable_real {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω)
     [IsProbabilityMeasure P]
     (ξ : ℤ → Ω → ℝ) (hm : ∀ k, Measurable (ξ k)) (hind : iIndepFun ξ P)

@@ -5,13 +5,8 @@ public import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
 public import Mathlib.Analysis.SpecialFunctions.Integrability.Basic
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds
 
-/-!
-# Stable FCLT tail packet P2: the test function `g_α`
+/-! # Integrand
 
-The test function `g_α(y) = e^{iy} - 1 - i y 1_{α>1}` of the Lévy-form exponent, its pointwise
-bounds (`‖g_α(y)‖ ≤ min |y| 2` for `α ≤ 1`, `≤ 3 min (y²) |y|` for `α > 1`), its derivative, and
-the integrability of `g_α(y) y^{-α-1}` on `(0, ∞)` for `α ∈ (0,1) ∪ (1,2)`
-(design `review/plans/fclt-design.md`, §3.4, packet P2).
 -/
 
 open MeasureTheory Filter Set

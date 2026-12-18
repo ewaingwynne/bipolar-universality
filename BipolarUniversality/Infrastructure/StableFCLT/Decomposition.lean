@@ -5,18 +5,8 @@ public import BipolarUniversality.Infrastructure.StableFCLT.Basic
 import all DirectedDistances.Probability.SkorokhodJ1WholeLineLocal
 import Mathlib.Tactic.Positivity
 
-/-!
-# Stable FCLT: origin decomposition of the whole-line path (packet P6)
+/-! # Decomposition
 
-Ported from directed-distance-ust (author's project),
-`DirectedUST/Infrastructure/LimitTheory/HeavyTail/Decomposition.lean`; changes: the exponent
-`3/2` (resp. `2/3`) is replaced by `α` (resp. `1/α`), `halfPath`/`halfPathZero`/`scalingPathR`
-take the index `α` explicitly, and the J1-distance lemmas live in `StableFCLT.Basic`.
-
-The scaling path of the two-sided walk `S = twoSidedWalk ξ` equals the glue of the two rescaled
-half-line paths of `ξ(· + 1)` and `-ξ(-(· + 1))`, up to the constant `(k+1)^{-1/α} ξ 0` on `t < 0`
-(`glue_apply_sub_scalingPathR`); hence the local J1 distance is at most `(k+1)^{-1/α} |ξ 0|`
-(`dist_scalingPathR_glue_le`).
 -/
 
 open MeasureTheory ProbabilityTheory Filter Asymptotics
@@ -168,10 +158,6 @@ theorem glue_apply_sub_scalingPathR (α : ℝ) {Ω : Type*} (ξ : ℤ → Ω →
     rw [sum_Ioc_neg_eq ξ ω n, Finset.sum_neg_distrib]
     ring
 
-/-- The origin decomposition: the scaling path of the two-sided walk `S = twoSidedWalk ξ` is
-within sup-distance `(k+1)^{-1/α} |ξ 0|` (hence within the local J1 distance) of the glue of the
-two rescaled half-line paths of `ξ(· + 1)` and `-ξ(-(· + 1))`.  The negative half is read through
-the left-limit reversal (AUTO-13), which introduces exactly one extra term `ξ 0` at the origin. -/
 theorem dist_scalingPathR_glue_le (α : ℝ) {Ω : Type*} (ξ : ℤ → Ω → ℝ) (ω : Ω) (k : ℕ) :
     dist (wholeLineGlueZero (halfPathZero α (fun j ω => ξ ((j : ℤ) + 1) ω) k ω,
         halfPathZero α (fun j ω => -ξ (-((j : ℤ) + 1)) ω) k ω))

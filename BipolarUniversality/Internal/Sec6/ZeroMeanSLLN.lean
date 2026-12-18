@@ -3,16 +3,8 @@ module
 public import Mathlib.Probability.StrongLaw
 public import Mathlib.Probability.IdentDistrib
 
-/-!
-# Lemma 6.3, first half: a mean that is not `≤ 0` forces `S_n → ∞`
+/-! # Lemma 6.3, first half: a mean that is not `≤ 0` forces `S_n → ∞`
 
-Source: `paper.txt:L3624-L3640` (Lemma 6.3, "This implies that `E[X] ≤ 0`"), PDF p. 57.
-
-If `D_i` are identically distributed, pairwise independent, `≥ -1` almost surely, and the partial sums
-`∑_{i<n} D_i` are almost surely negative infinitely often, then `D_0` is integrable with mean `≤ 0`.
-Proof: otherwise some truncation `min (D_0, M)` has positive mean (`exists_truncation_pos`, by monotone
-convergence), and the strong law of large numbers for the truncations (`strong_law_ae_real`) makes the
-partial sums eventually positive.
 -/
 
 public section

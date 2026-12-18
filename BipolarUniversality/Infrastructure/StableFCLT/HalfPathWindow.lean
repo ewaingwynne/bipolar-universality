@@ -8,13 +8,8 @@ module
 public import BipolarUniversality.Infrastructure.StableFCLT.WindowLimit
 public import BipolarUniversality.Infrastructure.StableFCLT.Cutoff
 
-/-!
-# Stable FCLT packet P4: relating the half-line path to the window path
+/-! # HalfPathWindow
 
-`tendstoInDistribution_cutoff_halfPath`: window convergence to a limit without fixed discontinuity
-before `T` gives convergence in distribution of the cutoff tuples of `halfPath α ζ k`.  (The
-identities `localWindow_halfPath`, `finiteCutoffWindows_halfPath` and `measurable_halfPath` are in
-`Basic`.)
 -/
 
 open MeasureTheory ProbabilityTheory Filter

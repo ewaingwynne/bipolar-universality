@@ -6,10 +6,8 @@ module
 public import Mathlib
 public import BipolarUniversality.Frozen.Defs.DiagWeights_nuMass
 
-/-!
-# `DiagWeights.nu`: the step law `ν⁰`
+/-! # `DiagWeights.nu`: the step law `ν⁰`
 
-(1.25), `paper.txt:L886-894`, PDF p. 15.
 -/
 
 @[expose] public section
