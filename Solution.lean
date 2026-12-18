@@ -1,3 +1,8 @@
+/-
+Portions adapted from DLQG1, copyright (c) 2026 DirectedDistances contributors.
+All rights reserved. Apache License 2.0. See ATTRIBUTION.md for files and changes.
+Other definitions are from bipolar-busemann and bipolar-universality.
+-/
 module
 
 public import BipolarUniversality.Frozen.Anchors.example_triangulation
@@ -16,15 +21,27 @@ public import BipolarUniversality.Frozen.Anchors.def_1_10_prob
 public import BipolarUniversality.Frozen.Anchors.cor_1_11
 public import BipolarUniversality.Frozen.Anchors.cor_1_12
 public import BipolarUniversality.Frozen.Anchors.cor_1_13
+public import BipolarUniversality.Frozen.Anchors.thm_1_6_ldp
+public import BipolarUniversality.Frozen.Anchors.thm_1_6_sdp
+import all DirectedDistances.Probability.SkorokhodJ1WholeLineLocal
+import all DirectedDistances.Probability.WholeLineGlueLaw
+import all DirectedDistances.Probability.SkorokhodJ1LocalLawCriterionFinal
+public import BipolarUniversality.Frozen.Anchors.lemma_8_2
+public import BipolarUniversality.Frozen.Anchors.prop_1_14
+import BipolarUniversality.Internal.Prop114.Limit
 
 /-!
-# Proofs of the selected results
+# Proofs for the 26 selected declarations of arXiv:2612.18916v1
 
-Each theorem applies its proved counterpart from the original library.
-The proof modules have no import of the Challenge.
+The first group applies the proved results for the seven weight families, the Busemann
+function, its increment tails and the finite-map estimates. For Theorem 1.6 we identify
+the explicit window metrics with the library metrics and apply the two path limits.
+For Proposition 1.14 we use the original Wiener measure and prove its uniqueness from the
+finite-dimensional distributions. Each section uses the same statements as the Challenge.
 -/
 
 @[expose] public section
+
 namespace BipolarUniversality
 
 open BipolarBusemann MeasureTheory ProbabilityTheory Filter Asymptotics
@@ -218,4 +235,314 @@ theorem cor_1_13 (W : Weights) (δ : ℝ) (hδ : 0 < δ) (hδ1 : δ < 1) :
   by exact BipolarUniversality.cor_1_13 W δ hδ hδ1
 
 end Palomar
+end BipolarUniversality
+
+/-! ## Local Skorokhod topology and Theorem 1.6 -/
+
+namespace BipolarUniversality.Palomar16
+
+open BipolarBusemann MeasureTheory Filter TopologicalSpace
+open scoped Topology
+
+namespace PalomarJ1
+
+/-- Increasing bijections of the closed time interval compare two windowed paths. -/
+noncomputable def windowDistance (T : ℝ) (x y : Set.Icc (0 : ℝ) T → ℝ) : ℝ :=
+  ⨅ φ : OrderIso (Set.Icc (0 : ℝ) T) (Set.Icc (0 : ℝ) T),
+    max (⨆ t : Set.Icc (0 : ℝ) T, |(φ t : ℝ) - (t : ℝ)|)
+        (⨆ t : Set.Icc (0 : ℝ) T, |x (φ t) - y t|)
+
+/-- The half-line cutoff decreases linearly from one at n to zero at n + 1. -/
+noncomputable def halfWindow (n : ℕ) (x : Set.Ici (0 : ℝ) → ℝ)
+    (t : Set.Icc (0 : ℝ) ((n : ℝ) + 1)) : ℝ :=
+  x ⟨t.1, t.2.1⟩ * max 0 (min 1 ((n : ℝ) + 1 - (t : ℝ)))
+
+/-- Local J₁ distance on càdlàg paths on the positive half-line. -/
+noncomputable def halfDistance (x y : Set.Ici (0 : ℝ) → ℝ) : ℝ :=
+  ∑' n : ℕ, (1 / 2 : ℝ) ^ (n + 1) *
+    min 1 (windowDistance ((n : ℝ) + 1) (halfWindow n x) (halfWindow n y))
+
+/-- The centered window is parameterized from its left endpoint −(n + 1). -/
+noncomputable def wholeWindow (n : ℕ) (x : ℝ → ℝ)
+    (u : Set.Icc (0 : ℝ) (2 * ((n : ℝ) + 1))) : ℝ :=
+  let t := (u : ℝ) - ((n : ℝ) + 1)
+  max 0 (min 1 ((n : ℝ) + 1 - |t|)) * x t
+
+/-- Local J₁ distance on càdlàg paths on the real line. -/
+noncomputable def wholeDistance (x y : ℝ → ℝ) : ℝ :=
+  ∑' n : ℕ, (1 / 2 : ℝ) ^ (n + 1) *
+    min 1 (windowDistance (2 * ((n : ℝ) + 1)) (wholeWindow n x) (wholeWindow n y))
+
+end PalomarJ1
+
+/-! ## Path spaces with the local J₁ metric and its Borel sets -/
+
+/-- The four properties required to construct the corresponding metric space. -/
+def MetricLaws {A : Type} (d : A → A → ℝ) : Prop :=
+  (∀ x, d x x = 0) ∧ (∀ x y, d x y = d y x) ∧
+  (∀ x y z, d x z ≤ d x y + d y z) ∧ (∀ {x y}, d x y = 0 → x = y)
+
+/-- Real-valued càdlàg paths on the positive half-line including zero. -/
+abbrev CadlagLocal := {x : Set.Ici (0 : ℝ) → ℝ // IsCadlag x}
+
+/-- The explicit local distance on this space. -/
+noncomputable def halfDist (x y : CadlagLocal) := PalomarJ1.halfDistance x.1 y.1
+
+/-- The window formula gives an actual metric on these paths. -/
+theorem halfMetricLaws : MetricLaws halfDist := by
+  let m := DirectedDistances.Probability.j1LocalMetricSpace
+  exact ⟨m.dist_self, m.dist_comm, m.dist_triangle, fun h => m.eq_of_dist_eq_zero h⟩
+
+/-- The metric induced by the window formula on this path space. -/
+@[instance_reducible] noncomputable def halfMetric : MetricSpace CadlagLocal where
+  dist := halfDist
+  dist_self := halfMetricLaws.1
+  dist_comm := halfMetricLaws.2.1
+  dist_triangle := halfMetricLaws.2.2.1
+  eq_of_dist_eq_zero := fun h => halfMetricLaws.2.2.2 h
+
+attribute [local instance high] halfMetric
+
+/-- The local Skorokhod topology induced by this metric. -/
+@[instance_reducible] noncomputable def halfTopology : TopologicalSpace CadlagLocal :=
+  halfMetric.toUniformSpace.toTopologicalSpace
+
+attribute [local instance high] halfTopology
+
+/-- The σ-algebra generated by open sets in this local topology. -/
+@[instance_reducible] noncomputable def halfBorel : MeasurableSpace CadlagLocal := borel CadlagLocal
+
+attribute [local instance high] halfBorel
+
+/-- The chosen measurable space is precisely the Borel space. -/
+theorem halfBorelSpace : BorelSpace CadlagLocal := ⟨rfl⟩
+
+attribute [local instance high] halfBorelSpace
+
+/-- Real-valued càdlàg paths on the real line. -/
+abbrev WholeLineCadlag := {x : ℝ → ℝ // IsCadlag x}
+
+/-- The explicit local distance on this space. -/
+noncomputable def wholeDist (x y : WholeLineCadlag) := PalomarJ1.wholeDistance x.1 y.1
+
+/-- The window formula gives an actual metric on these paths. -/
+theorem wholeMetricLaws : MetricLaws wholeDist := by
+  let m := DirectedDistances.Probability.wholeLineLocalMetricSpace
+  exact ⟨m.dist_self, m.dist_comm, m.dist_triangle, fun h => m.eq_of_dist_eq_zero h⟩
+
+/-- The metric induced by the window formula on this path space. -/
+@[instance_reducible] noncomputable def wholeMetric : MetricSpace WholeLineCadlag where
+  dist := wholeDist
+  dist_self := wholeMetricLaws.1
+  dist_comm := wholeMetricLaws.2.1
+  dist_triangle := wholeMetricLaws.2.2.1
+  eq_of_dist_eq_zero := fun h => wholeMetricLaws.2.2.2 h
+
+attribute [local instance high] wholeMetric
+
+/-- The local Skorokhod topology induced by this metric. -/
+@[instance_reducible] noncomputable def wholeTopology : TopologicalSpace WholeLineCadlag :=
+  wholeMetric.toUniformSpace.toTopologicalSpace
+
+attribute [local instance high] wholeTopology
+
+/-- The σ-algebra generated by open sets in this local topology. -/
+@[instance_reducible] noncomputable def wholeBorel : MeasurableSpace WholeLineCadlag := borel WholeLineCadlag
+
+attribute [local instance high] wholeBorel
+
+/-- The chosen measurable space is precisely the Borel space. -/
+theorem wholeBorelSpace : BorelSpace WholeLineCadlag := ⟨rfl⟩
+
+attribute [local instance high] wholeBorelSpace
+
+/-- Half-line paths started at zero, with the induced measurable space. -/
+abbrev CadlagLocalZero := {x : CadlagLocal // x.1 ⟨0, le_rfl⟩ = 0}
+
+/-- Glue at zero using left limits on the negative side to obtain right continuity. -/
+noncomputable def glue (p : CadlagLocalZero × CadlagLocalZero) (t : ℝ) : ℝ :=
+  if ht : t ∈ Set.Ici (0 : ℝ) then p.1.1.1 ⟨t, ht⟩ else
+    p.2.1.1.leftLim ⟨-t, neg_nonneg.mpr (le_of_lt (lt_of_not_ge (by simpa using ht)))⟩
+
+/-- The glued path is càdlàg on all of ℝ. -/
+theorem glueRegularity (p : CadlagLocalZero × CadlagLocalZero) : IsCadlag (glue p) :=
+  DirectedDistances.Probability.wholeLineGlue_isCadlag p.1.1 p.2.1 p.1.2 p.2.2
+
+/-- The gluing map used with a product measure in both conclusions. -/
+noncomputable def wholeLineGlueZero (p : CadlagLocalZero × CadlagLocalZero) : WholeLineCadlag :=
+  ⟨glue p, glueRegularity p⟩
+
+/-- Floor interpolation is càdlàg for every positive time scaling. -/
+theorem floorRegularity (X : ℤ → ℝ) (a b : ℝ) (hb : 0 < b) :
+    IsCadlag (fun t : ℝ => a * X ⌊b * t⌋) :=
+  DirectedDistances.Probability.floorStep_isCadlag X a b hb
+
+/-! ## Scaling, independent increments and stable processes -/
+
+/-- The parameter `γ` of (1.10) attached to a set of weights `W`: `γ = √((4/π) arccos(-ρ))`, where
+`ρ = ρ(Ω)` is the correlation of (1.9) (the frozen `Weights.rho`). For `ρ ∈ (-1, 0)` this is the unique
+`γ ∈ (0, √2)` with `ρ = -cos(γ² π / 4)`. -/
+noncomputable def gammaOf (W : Weights) : ℝ := Real.sqrt (4 / Real.pi * Real.arccos (-W.rho))
+
+/-- `d_L(γ) = 2 - γ² / 2` (1.13). -/
+noncomputable def dL (γ : ℝ) : ℝ := 2 - γ ^ 2 / 2
+
+/-- `d_S(γ) = 2 + γ² / 2` (1.13). -/
+noncomputable def dS (γ : ℝ) : ℝ := 2 + γ ^ 2 / 2
+
+/-- `ρ(γ) = -cos(γ² π / 4)`, the relation (1.10) between the correlation `ρ ∈ (-1, 0)` and the parameter
+`γ ∈ (0, √2)`. -/
+noncomputable def rhoOfGamma (γ : ℝ) : ℝ := -Real.cos (γ ^ 2 * Real.pi / 4)
+
+/-- `sk_L(γ) = (1 + 2ρ) / (1 - 2ρ)` (1.13), with `ρ = rhoOfGamma γ` the correlation attached to `γ` by (1.10). -/
+noncomputable def skL (γ : ℝ) : ℝ := (1 + 2 * rhoOfGamma γ) / (1 - 2 * rhoOfGamma γ)
+
+/-- `sk_S(γ) = -(1 + 2ρ) / (1 - 2ρ)` (1.13), with `ρ = rhoOfGamma γ` the correlation attached to `γ` by (1.10). -/
+noncomputable def skS (γ : ℝ) : ℝ := -((1 + 2 * rhoOfGamma γ) / (1 - 2 * rhoOfGamma γ))
+
+/-- The characteristic exponent of a strictly `α`-stable Lévy process (`α ≠ 1`) with scale `c` and skewness `β`
+(the parametrisation in which `β = (C⁺ - C⁻)/(C⁺ + C⁻)` for Lévy measure `α C^± |x|^{-α-1} dx`, i.e. the paper's
+footnote 8): `Ψ(u) = c |u|^α (1 - i β tan(π α / 2) sign u)`, so that `E exp(i u Z_t) = exp(-t Ψ(u))`. -/
+noncomputable def stableExponent (α c β : ℝ) (u : ℝ) : ℂ :=
+  (c : ℂ) * ((|u| ^ α : ℝ) : ℂ) *
+    (1 - Complex.I * (β : ℂ) * (Real.tan (Real.pi * α / 2) : ℂ) *
+      ((if 0 < u then (1 : ℝ) else if u < 0 then -1 else 0 : ℝ) : ℂ))
+
+/-- `μ` is the law, on càdlàg paths started at `0`, of a Lévy process whose increment over a time interval of length
+`h` has characteristic function `exp (-h Ψ(u))`: the joint characteristic function of the consecutive increments over
+every partition `0 = t₀ ≤ t₁ ≤ … ≤ t_k` is `∏ⱼ exp (-(tⱼ₊₁ - tⱼ) Ψ(uⱼ))` (stationary independent increments with
+exponent `Ψ`, zero drift location). -/
+def LevyPartitionLaw (Ψ : ℝ → ℂ) (μ : ProbabilityMeasure CadlagLocalZero) : Prop :=
+  ∀ (k : ℕ) (t : Fin (k + 1) → Set.Ici (0 : ℝ)),
+    (t 0 : ℝ) = 0 → Monotone t → ∀ u : Fin k → ℝ,
+    (∫ x : CadlagLocalZero, Complex.exp
+      (((∑ j : Fin k, u j * (x.1.1 (t j.succ) - x.1.1 (t j.castSucc)) : ℝ) : ℂ) * Complex.I)
+        ∂(μ : Measure CadlagLocalZero)) =
+      ∏ j : Fin k, Complex.exp
+        (-((((t j.succ : ℝ) - (t j.castSucc : ℝ) : ℝ) : ℂ) * Ψ (u j)))
+
+/-- `μ` is the law (on càdlàg paths started at `0`) of a strictly `α`-stable Lévy process, `0 < α < 2`, `α ≠ 1`, with
+scale `c > 0` and skewness `β ∈ [-1, 1]`: the Lévy process with characteristic exponent `stableExponent α c β`. -/
+def IsStrictStableLaw (α c β : ℝ) (μ : ProbabilityMeasure CadlagLocalZero) : Prop :=
+  0 < α ∧ α < 2 ∧ α ≠ 1 ∧ 0 < c ∧ -1 ≤ β ∧ β ≤ 1 ∧ LevyPartitionLaw (stableExponent α c β) μ
+
+/-- `μ` is the law of the negative of a strictly `α`-stable subordinator with scale `c`: `α < 1` and `μ` is strictly
+stable with skewness `-1`. -/
+def IsNegStableSubordinatorLaw (α c : ℝ) (μ : ProbabilityMeasure CadlagLocalZero) : Prop :=
+  α < 1 ∧ IsStrictStableLaw α c (-1) μ
+
+/-- `μ` is the law of a strictly `α`-stable Lévy process with scale `c` and only upward jumps: `1 < α` and `μ` is strictly
+stable with skewness `1`. -/
+def IsSpectrallyPositiveStableLaw (α c : ℝ) (μ : ProbabilityMeasure CadlagLocalZero) : Prop :=
+  1 < α ∧ IsStrictStableLaw α c 1 μ
+
+/-- The rescaled floor path `t ↦ k^{-2/d} 𝒳(⌊k t⌋)` of Theorem 1.6, for a Busemann function `X : ℤ → ℤ` (`X k = 𝒳(k)`),
+a real scale `k` and an exponent `d`, as an element of the whole-line càdlàg space. For `k < 1` the value is the junk path
+for `max k 1` (so that the path is càdlàg for every `k`); only `k → ∞` is ever used. -/
+noncomputable def busemannScalingPath (d : ℝ) (X : ℤ → ℤ) (k : ℝ) : WholeLineCadlag :=
+  ⟨fun t => (max k 1) ^ (-(2 / d)) * (X ⌊max k 1 * t⌋ : ℝ),
+    floorRegularity (fun j => (X j : ℝ)) _ (max k 1) (by positivity)⟩
+
+/-- The two-sided walk law is a probability measure. -/
+theorem lawZ_prob (W : Weights) : IsProbabilityMeasure W.lawZ :=
+  BipolarUniversality.instIsProbabilityMeasureLawZ W
+
+attribute [local instance high] lawZ_prob
+
+/-! ## Theorem 1.6 -/
+
+/-- Theorem 1.6 (LDP). For every measurable version `X` of the Busemann function of Proposition 1.5 (LDP), the rescaled
+Busemann function `{k^{-2/d_L} X(⌊k t⌋)}_{t ∈ ℝ}` converges in law, as `k → ∞`, to the process glued at `0` from two
+independent halves: `X|[0,∞)` of law `μR` (the negative of a `d_L/2`-stable subordinator) and the reversal of `X|(-∞,0]` of
+law `μL` (a strictly `d_L/2`-stable Lévy process with skewness `-sk_L`), with `γ = gammaOf W`. -/
+theorem thm_1_6_ldp (W : Weights) (X : (ℤ → Step) → ℤ → ℤ) (hX : Measurable X)
+    (hB : ∀ᵐ ξ ∂W.lawZ, BusemannAlong XDPKind.ldp Set.univ (Set.mem_univ 0) (shiftSeq ξ 0)
+      (xk (shiftSeq ξ 0)) (fun k => X ξ k.1)) :
+    ∃ (cR cL : ℝ) (μR μL : ProbabilityMeasure CadlagLocalZero),
+      IsNegStableSubordinatorLaw (dL (gammaOf W) / 2) cR μR ∧
+      IsStrictStableLaw (dL (gammaOf W) / 2) cL (-skL (gammaOf W)) μL ∧
+      TendstoInDistribution
+        (fun (k : ℝ) (ξ : ℤ → Step) => busemannScalingPath (dL (gammaOf W)) (X ξ) k) atTop
+        wholeLineGlueZero (fun _ => W.lawZ)
+        ((μR : Measure CadlagLocalZero).prod (μL : Measure CadlagLocalZero)) :=
+  BipolarUniversality.thm_1_6_ldp W X hX hB
+
+/-- Theorem 1.6 (SDP). For every measurable version `X` of the Busemann function of Proposition 1.5 (SDP), the rescaled
+Busemann function `{k^{-2/d_S} X(⌊k t⌋)}_{t ∈ ℝ}` converges in law, as `k → ∞`, to the process glued at `0` from two
+independent halves: `X|[0,∞)` of law `μR` (a strictly `d_S/2`-stable Lévy process with only upward jumps) and the reversal
+of `X|(-∞,0]` of law `μL` (a strictly `d_S/2`-stable Lévy process with skewness `-sk_S`), with `γ = gammaOf W`. -/
+theorem thm_1_6_sdp (W : Weights) (X : (ℤ → Step) → ℤ → ℤ) (hX : Measurable X)
+    (hB : ∀ᵐ ξ ∂W.lawZ, BusemannAlong XDPKind.sdp Set.univ (Set.mem_univ 0) (shiftSeq ξ 0)
+      (xk (shiftSeq ξ 0)) (fun k => X ξ k.1)) :
+    ∃ (cR cL : ℝ) (μR μL : ProbabilityMeasure CadlagLocalZero),
+      IsSpectrallyPositiveStableLaw (dS (gammaOf W) / 2) cR μR ∧
+      IsStrictStableLaw (dS (gammaOf W) / 2) cL (-skS (gammaOf W)) μL ∧
+      TendstoInDistribution
+        (fun (k : ℝ) (ξ : ℤ → Step) => busemannScalingPath (dS (gammaOf W)) (X ξ) k) atTop
+        wholeLineGlueZero (fun _ => W.lawZ)
+        ((μR : Measure CadlagLocalZero).prod (μL : Measure CadlagLocalZero)) :=
+  BipolarUniversality.thm_1_6_sdp W X hX hB
+
+end BipolarUniversality.Palomar16
+
+/-! ## Diagonal weights, Lemma 8.2 and Proposition 1.14 -/
+
+namespace BipolarUniversality
+
+open BipolarBusemann MeasureTheory ProbabilityTheory Filter
+open scoped ENNReal NNReal
+open BipolarBusemann.Infrastructure.Brownian
+
+namespace Palomar114
+
+/-- The two-sided i.i.d. step law is a probability measure. -/
+theorem lawZ_prob (D : DiagWeights) : IsProbabilityMeasure D.lawZ :=
+  by exact BipolarUniversality.instIsProbabilityMeasureDiagLawZ D
+
+attribute [local instance high] lawZ_prob
+
+/-- Lemma 8.2. Both diameters are one plus the discrete maximum drawup at every time. -/
+theorem lemma_8_2 (D : DiagWeights) :
+    ∀ᵐ ξ ∂D.lawZ, ∀ n : ℕ,
+      diamL (stage ξ 0 n) = (((1 + drawupMax ξ n).toNat : ℕ∞) : WithBot ℕ∞) ∧
+      diamS (stage ξ 0 n) = ((1 + drawupMax ξ n).toNat : ℕ∞) :=
+  by exact BipolarUniversality.lemma_8_2 D
+
+/-- Proposition 1.14. The unique standard Brownian law gives the limit for both diameters. -/
+theorem prop_1_14 :
+    ∃ μ : ProbabilityMeasure ContPath,
+      IsBrownianReal (fun (t : ℝ≥0) (ω : ContPath) => ω.1 t) (μ : Measure ContPath) ∧
+      (∀ ν : Measure ContPath,
+        IsBrownianReal (fun (t : ℝ≥0) (ω : ContPath) => ω.1 t) ν → ν = (μ : Measure ContPath)) ∧
+      ∀ D : DiagWeights,
+        TendstoInDistribution
+            (fun (n : ℕ) (ξ : ℤ → Step) =>
+              (((diamL (stage ξ 0 n)).unbotD 0 : ℕ∞).toNat : ℝ) / Real.sqrt n)
+            atTop (fun f : ContPath => D.sigmaL * maxDrawup f) (fun _ => D.lawZ) (μ : Measure ContPath) ∧
+          TendstoInDistribution
+            (fun (n : ℕ) (ξ : ℤ → Step) => ((diamS (stage ξ 0 n)).toNat : ℝ) / Real.sqrt n)
+            atTop (fun f : ContPath => D.sigmaL * maxDrawup f) (fun _ => D.lawZ) (μ : Measure ContPath) := by
+  refine ⟨⟨wienerMeasure, inferInstance⟩, Prop114.isBrownianReal_coord, ?_,
+    BipolarUniversality.prop_1_14⟩
+  intro ν hν
+  show ν = wienerMeasure
+  -- The evaluation maps determine the pushforward to the full product.
+  have projective (ρ : Measure ContPath)
+      (hρ : IsBrownianReal (fun (t : ℝ≥0) (ω : ContPath) => ω.1 t) ρ) :
+      IsProjectiveLimit (α := fun _ : ℝ≥0 => ℝ) (ρ.map Subtype.val)
+        BrownianReal.projectiveFamily := by
+    intro I
+    have hr : Measurable (I.restrict : (ℝ≥0 → ℝ) → I → ℝ) :=
+      measurable_pi_iff.2 fun i => measurable_pi_apply i.1
+    rw [Measure.map_map hr measurable_subtype_coe]
+    exact (hρ.hasLaw I).map_eq
+  have hm := (projective ν hν).unique (projective wienerMeasure Prop114.isBrownianReal_coord)
+  -- A measurable set of continuous paths is a preimage under the inclusion.
+  apply Measure.ext
+  intro s hs
+  obtain ⟨t, ht, rfl⟩ := hs
+  rw [← Measure.map_apply measurable_subtype_coe ht, hm,
+    Measure.map_apply measurable_subtype_coe ht]
+
+end Palomar114
 end BipolarUniversality

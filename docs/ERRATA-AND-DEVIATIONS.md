@@ -25,7 +25,7 @@ result in either dependency.
 * **Lemma 8.2, page 79, equation (8.1).** The second superscript is printed as $n$.
   [The formal statement](../BipolarUniversality/Frozen/Anchors/lemma_8_2.lean)
   uses the same diagonal cell at both occurrences, consistent with the grading
-  argument and Proposition 1.14. The Proposition 1.14 comparison includes this identity.
+  argument and Proposition 1.14. The comparison includes this finite-time identity.
 
 ## Four groups of choices for the main paper
 
@@ -53,11 +53,11 @@ result in either dependency.
    quantify over the indicated live vertices. The boundary in Corollary 1.13(iii)
    includes the head of the root edge as v1 specifies. Each corollary uses a single
    common bound on its joint event.
-4. **Path conventions.** [Theorem 1.6](../Challenge16.lean) uses windowed local
+4. **Path conventions.** [Theorem 1.6](../Challenge.lean) uses windowed local
    Skorokhod metrics on the half-line and whole line. Reversal takes left limits.
    The floor paths use a scale of at least one, which leaves the limit unchanged.
    The stable laws use joint characteristic functions of successive increments.
-   [Proposition 1.14](../Challenge114.lean) characterizes the standard Brownian law
+   [Proposition 1.14](../Challenge.lean) characterizes the standard Brownian law
    uniquely on continuous paths with their coordinate σ-algebra. Its witness
    is the pinned Wiener measure of the original theorem. Lemma 8.2 supplies the
    finite identity, and Proposition 1.14 supplies the two convergence statements.

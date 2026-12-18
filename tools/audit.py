@@ -1,39 +1,22 @@
-"""Check the axioms in a built library and all three Solutions. Run outside the build."""
+"""Check the axioms in a built library and its Solution. Run outside the build."""
 from pathlib import Path
 import json
 import re
 import subprocess
 import tempfile
-import sys
 
 root = Path(__file__).resolve().parents[1]
-selection = {
-    "comparator.json": 16,
-    "palomar/theorem-1-6/comparator.json": 7,
-    "palomar/proposition-1-14/comparator.json": 3,
-}
-single = len(sys.argv) > 1
-if single:
-    if len(sys.argv) != 2 or sys.argv[1] not in selection:
-        raise SystemExit("Expected a known configuration path")
-    selection = {sys.argv[1]: selection[sys.argv[1]]}
+config = json.loads((root / "comparator.json").read_bytes())
 allowed = {"propext", "Classical.choice", "Quot.sound"}
-solutions, selected = [], []
-for path, count in selection.items():
-    config = json.loads((root / path).read_bytes())
-    if set(config["permitted_axioms"]) != allowed or config.get("definition_names"):
-        raise SystemExit(f"Unexpected axiom or definition list in {path}")
-    if len(config["theorem_names"]) != count:
-        raise SystemExit(f"Unexpected selection in {path}")
-    solutions.append(config["solution_module"])
-    selected.extend(config["theorem_names"])
-anchors = [] if single else sorted((root / "BipolarUniversality/Frozen/Anchors").glob("*.lean"))
+if set(config["permitted_axioms"]) != allowed or config.get("definition_names"):
+    raise SystemExit("Unexpected axiom list")
+anchors = sorted((root / "BipolarUniversality/Frozen/Anchors").glob("*.lean"))
 names = ["BipolarUniversality." + p.stem for p in anchors]
-targets = names + selected
-if len(set(targets)) != len(targets) or (not single and (len(names), len(targets)) != (48, 74)):
+targets = names + config["theorem_names"]
+if len(names) != 48 or len(targets) != 74 or len(set(targets)) != 74:
     raise SystemExit("Unexpected scope")
 imports = [".".join(p.relative_to(root).with_suffix("").parts) for p in anchors]
-source = "".join("import " + m + "\n" for m in [*solutions, *imports])
+source = "".join("import " + m + "\n" for m in [config["solution_module"], *imports])
 source += "\n" + "".join("#print axioms " + n + "\n" for n in targets)
 
 with tempfile.TemporaryDirectory(prefix="audit-", dir=root / ".lake") as tmp:
@@ -53,4 +36,4 @@ for match in re.finditer(r"'([^']+)' (?:depends on axioms:\s*\[([^\]]*)\]|does n
 for n in targets:
     if n not in found or not found[n] <= allowed:
         raise SystemExit(f"Missing or unexpected axiom result for {n}: {found.get(n)}")
-print(f"PASS {len(names)} original anchors and {len(selected)} Solution declarations")
+print("PASS 48 original theorems and 26 Solution declarations")

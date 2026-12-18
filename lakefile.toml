@@ -25,15 +25,3 @@ name = "Challenge"
 
 [[lean_lib]]
 name = "Solution"
-
-[[lean_lib]]
-name = "Challenge16"
-
-[[lean_lib]]
-name = "Solution16"
-
-[[lean_lib]]
-name = "Challenge114"
-
-[[lean_lib]]
-name = "Solution114"

@@ -17,7 +17,17 @@
     "BipolarUniversality.Palomar.def_1_10_prob",
     "BipolarUniversality.Palomar.cor_1_11",
     "BipolarUniversality.Palomar.cor_1_12",
-    "BipolarUniversality.Palomar.cor_1_13"
+    "BipolarUniversality.Palomar.cor_1_13",
+    "BipolarUniversality.Palomar16.halfMetricLaws",
+    "BipolarUniversality.Palomar16.wholeMetricLaws",
+    "BipolarUniversality.Palomar16.glueRegularity",
+    "BipolarUniversality.Palomar16.floorRegularity",
+    "BipolarUniversality.Palomar16.lawZ_prob",
+    "BipolarUniversality.Palomar16.thm_1_6_ldp",
+    "BipolarUniversality.Palomar16.thm_1_6_sdp",
+    "BipolarUniversality.Palomar114.lawZ_prob",
+    "BipolarUniversality.Palomar114.lemma_8_2",
+    "BipolarUniversality.Palomar114.prop_1_14"
   ],
   "permitted_axioms": [
     "propext",

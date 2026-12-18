@@ -22,7 +22,7 @@ sources:
     id: arxiv:2612.18916v1
     url: https://arxiv.org/abs/2612.18916v1
     relationship: formalizes
-    note: Three comparisons include Proposition 1.5, Theorems 1.6 and 1.9, normalization in Definition 1.10, Corollaries 1.11–1.13, Proposition 1.14, the seven families in Section 1.4 and Lemma 8.2.
+    note: The comparison includes Proposition 1.5, Theorems 1.6 and 1.9, normalization in Definition 1.10, Corollaries 1.11–1.13, Proposition 1.14, the seven families in Section 1.4 and Lemma 8.2.
   - title: Busemann functions for directed distances in bipolar-oriented planar maps
     type: paper
     authors: [Jacopo Borga, Ewain Gwynne, Yuanzheng Wang]
@@ -48,18 +48,21 @@ related_formalizations:
     note: Pinned at 5c4602bfd296e4e095fa3ea0e489c235ca1654e1. Provides generic distance, planar map and probability infrastructure.
 status:
   scope: >-
-    The root comparison selects 16 results. The Theorem 1.6 comparison selects
-    both path limits and five supporting facts. The Proposition 1.14 comparison
-    selects both limits under the unique Brownian law, Lemma 8.2 and normalization of
-    the walk law. The underlying library contains 48 theorem anchors.
+    One comparison selects 26 declarations. Sixteen concern boundary Busemann
+    functions, increment tails, finite-map estimates, the tilted law and weight
+    examples. Seven cover both stable path limits in Theorem 1.6 and five
+    supporting properties. Three cover both diameter limits under the unique
+    Brownian law in Proposition 1.14, Lemma 8.2 and normalization of the
+    diagonal walk law. The underlying library contains 48 theorem anchors.
     Section 1.6 of the paper and its conjectures are excluded.
   axioms: [propext, Quot.sound, Classical.choice]
   sorry_count: 0
   sorry_in_definitions: 0
   known_gaps: >-
     The 26 deliberate Challenge theorem placeholders are excluded from the
-    proof count. The Solutions have no known missing proofs. A complete build
-    and protected comparison for each selection are pending.
+    proof count. The Solution has no known missing proofs. A complete build,
+    an axiom audit of the compiled proofs and protected verification of the
+    unified interface are pending.
   main_results:
     - declaration: BipolarUniversality.Palomar.example_triangulation
       file: Solution.lean
@@ -125,21 +128,45 @@ status:
       file: Solution.lean
       comparator_config: comparator.json
       sorry_count: 0
+    - declaration: BipolarUniversality.Palomar16.halfMetricLaws
+      file: Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+    - declaration: BipolarUniversality.Palomar16.wholeMetricLaws
+      file: Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+    - declaration: BipolarUniversality.Palomar16.glueRegularity
+      file: Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+    - declaration: BipolarUniversality.Palomar16.floorRegularity
+      file: Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+    - declaration: BipolarUniversality.Palomar16.lawZ_prob
+      file: Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
     - declaration: BipolarUniversality.Palomar16.thm_1_6_ldp
-      file: Solution16.lean
-      comparator_config: palomar/theorem-1-6/comparator.json
+      file: Solution.lean
+      comparator_config: comparator.json
       sorry_count: 0
     - declaration: BipolarUniversality.Palomar16.thm_1_6_sdp
-      file: Solution16.lean
-      comparator_config: palomar/theorem-1-6/comparator.json
+      file: Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+    - declaration: BipolarUniversality.Palomar114.lawZ_prob
+      file: Solution.lean
+      comparator_config: comparator.json
       sorry_count: 0
     - declaration: BipolarUniversality.Palomar114.lemma_8_2
-      file: Solution114.lean
-      comparator_config: palomar/proposition-1-14/comparator.json
+      file: Solution.lean
+      comparator_config: comparator.json
       sorry_count: 0
     - declaration: BipolarUniversality.Palomar114.prop_1_14
-      file: Solution114.lean
-      comparator_config: palomar/proposition-1-14/comparator.json
+      file: Solution.lean
+      comparator_config: comparator.json
       sorry_count: 0
 fidelity:
   divergences: >-

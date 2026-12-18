@@ -19,9 +19,11 @@ records the history of shared code.
 * [DirectedDistances](https://github.com/jacopoborga/DLQG1-bipolar-triangulations-Lean/tree/5c4602bfd296e4e095fa3ea0e489c235ca1654e1)
   is by Jacopo Borga and contributors. Its [Apache 2.0 license](third-party/DLQG1/LICENSE)
   and [NOTICE](third-party/DLQG1/NOTICE) accompany this release. The Challenge
-  collects definitions from the two directed path modules and three planar map
-  modules identified in its header, shortening their documentation and spelling
-  out the supremum instance. The library's `LevyPartitionLaw` adapts
+  collects definitions from `DirectedPath/Distance.lean`, `DirectedPath/LongestDistance.lean`,
+  `PlanarMap/CombinatorialMap.lean`, `PlanarMap/BipolarBoundaryData.lean` and
+  `PlanarMap/GeneralEndpointGeodesic.lean` under `DirectedDistances`. It shortens
+  their documentation and spells out the supremum instance.
+  The library's `LevyPartitionLaw` adapts
   `StablePartitionLaw` from `BusemannConvergenceIdentified.lean` to a general exponent.
 * Portions of the stable limit theory originate in the authors' directed-distance
   work on uniform spanning trees, revision `49cf5c9`. The corresponding headers
@@ -34,30 +36,31 @@ records the history of shared code.
 
 ## Interface construction
 
-The root Challenge and Solution use the same 16 signatures. Lean can reuse automatically generated
-case distinctions when many files are combined. In the Challenge, four explicit
-case distinctions for step masses, sewing and the two directions of boundary traversal
-keep the definitions comparable with the separate modules. Their bodies are just the
-corresponding cases of a walk step or natural number.
+The [Challenge](Challenge.lean) and [Solution](Solution.lean) share 26 theorem
+signatures. The Challenge defines the directed path distances, encoding walk and
+sewing operation once for all the results. Lean can reuse automatically generated
+case distinctions when many files are combined. Explicit cases for the two step
+mass functions, sewing and the two directions of boundary traversal keep these
+definitions comparable with the separate library modules.
 
-The root statement module also spells out three auxiliary proofs whose compiler-generated
+The statement module also spells out auxiliary proofs whose compiler-generated
 names otherwise depend on the grouping of source files. One shows that the face weight
-is invariant under map isomorphisms. Two select the numeral and scalar-action instances
-used by the original definitions. The local notation `twoS` means the real number 2.
-The helpers are proved in the Challenge and add no assumptions. The Solution applies the original
-theorems directly. No definition is left unspecified.
+is invariant under map isomorphisms. Others select the numeral and scalar-action
+instances used by the original definitions. The local notations `twoL` and `twoS`
+both denote the real number 2, and `fourΓ` denotes 4. The helpers are proved in
+the Challenge and add no assumptions. No definition is left unspecified.
 
-The additional statement modules reproduce the two directed path distances and
-the relevant walk and sewing definitions. Challenge16 and Solution16 adapt
-the formulas in DirectedDistances/Probability/SkorokhodJ1Window.lean,
-SkorokhodJ1LocalPositive.lean, SkorokhodJ1WholeLineLocal.lean,
-SkorokhodJ1WholeLineGlue.lean, SkorokhodJ1GlueContinuity.lean and WholeLineGlueLaw.lean.
-They write the distances on path values, build the two metrics from explicit laws,
-and use the left-limit reversal. The floor regularity result uses SkorokhodFloorStep.lean.
-The stable exponent and increment laws are the project's frozen definitions.
-Challenge114 uses the companion's continuous path subtype. Solution114 proves
-uniqueness using Mathlib's Brownian projective family and supplies the original
-Wiener law. All changes to the interfaces are local to these new modules.
+For Theorem 1.6, both modules adapt formulas from the following files under
+`DirectedDistances/Probability` in DLQG1. The local distances use the path values
+from `SkorokhodJ1Window.lean`, `SkorokhodJ1LocalPositive.lean` and
+`SkorokhodJ1WholeLineLocal.lean`. The gluing map uses the left-limit reversal
+from `SkorokhodJ1WholeLineGlue.lean`, `SkorokhodJ1GlueContinuity.lean` and
+`WholeLineGlueLaw.lean`. The floor regularity proof uses `SkorokhodFloorStep.lean`.
+The stable exponent and increment laws come from this project's frozen definitions.
+
+For Proposition 1.14, the Challenge uses the continuous path subtype from
+Bipolar Busemann. The Solution supplies that library's Wiener measure and proves
+uniqueness using Mathlib's Brownian projective family.
 
 Release preparation used Scott Armstrong's
 [LeanAutoformalizationSkills](https://github.com/scottnarmstrong/LeanAutoformalizationSkills/tree/ad66167fc8997111c3e227a50bdbca622ce69d20)
